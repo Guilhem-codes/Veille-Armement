@@ -213,6 +213,33 @@
    "summary": "L'entreprise suédoise Saab a décroché une commande de radars d'un montant de 492 millions de dollars passée par l'Ukraine.",
    "source": "Zonebourse Suisse",
    "url": "https://ch.zonebourse.com/actualite-bourse/saab-decroche-une-commande-de-radars-de-492-millions-de-dollars-aupres-de-la-ukraine-ce7851ded98ef321"
+  },
+  {
+   "id": "a-017",
+   "date": "2026-11-29",
+   "pays": [
+    804,
+    752
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Ukraine commande des radars Giraffe 1X à la Suède pour 450 millions d'euros",
+   "summary": "L'Ukraine a commandé des systèmes de radars de surveillance aérienne Giraffe 1X auprès de la Suède pour un montant de 450 millions d'euros.",
+   "source": "Defensehere",
+   "url": "https://defensehere.com/en/ukraine-orders-giraffe-1x-radar-systems-for-e450-million/"
+  },
+  {
+   "id": "a-018",
+   "date": "2026-11-29",
+   "pays": [
+    250
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "France : Harmattan AI livre le système anti-drone Gobi",
+   "summary": "L'entreprise Harmattan AI a livré le système de lutte anti-drone Gobi aux forces armées françaises. Cette livraison intervient moins de deux mois après la passation de la première commande.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/harmattan-ai-delivers-gobi-counter-drone-system-to-french-armed-forces-less-than-two-months-after-first-order/"
   }
  ]
 }

@@ -376,30 +376,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-11-29",
-   "date_incertaine": false,
-   "titre": "Ukraine commande des radars Giraffe 1X à la Suède pour 450 millions d'euros",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    804,
-    752
-   ],
-   "resume": "L'Ukraine a commandé des systèmes de radars de surveillance aérienne Giraffe 1X auprès de la Suède pour un montant de 450 millions d'euros.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defensehere",
-   "lien": "https://defensehere.com/en/ukraine-orders-giraffe-1x-radar-systems-for-e450-million/",
-   "autres_liens": [
-    {
-     "media": "Zone Militaire",
-     "lien": "https://www.opex360.com/2026/11/29/lukraine-commande-des-radars-de-surveillance-aerienne-giraffe-1x-a-la-suede-pour-450-millions-deuros/"
-    }
-   ],
-   "ajoute_le": "2026-11-30",
-   "statut": "valide"
-  },
-  {
    "date": "2026-11-30",
    "date_incertaine": false,
    "titre": "Émirats arabes unis : EDGE Group dévoile l'intercepteur de drones Shaheen",
@@ -490,24 +466,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-11-30",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-11-29",
-   "date_incertaine": false,
-   "titre": "France : Harmattan AI livre le système anti-drone Gobi",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    250
-   ],
-   "resume": "L'entreprise Harmattan AI a livré le système de lutte anti-drone Gobi aux forces armées françaises. Cette livraison intervient moins de deux mois après la passation de la première commande.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/harmattan-ai-delivers-gobi-counter-drone-system-to-french-armed-forces-less-than-two-months-after-first-order/",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-30",
-   "statut": "valide"
   },
   {
    "date": "2026-11-30",
