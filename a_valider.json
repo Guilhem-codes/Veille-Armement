@@ -206,24 +206,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-11-30",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-11-30",
-   "date_incertaine": false,
-   "titre": "Europe - Smart Shooter : contrat de lutte anti-drone de 1,1 million de dollars avec un nouveau client gouvernemental de l'OTAN",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    376
-   ],
-   "resume": "La société Smart Shooter a décroché un contrat anti-drone d'une valeur de 1,1 million de dollars avec un nouveau client gouvernemental issu d'un pays membre de l'OTAN en Europe.",
-   "incomplet": false,
-   "src": "C",
-   "media": "sUAS News",
-   "lien": "https://www.suasnews.com/2026/11/smart-shooter-secures-1-1m-counter-drone-contract-with-neweuropean-nato-government-customer/",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-30",
-   "statut": "valide"
   }
  ]
 }
