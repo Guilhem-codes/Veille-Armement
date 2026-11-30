@@ -93,25 +93,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-11-30",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-11-30",
-   "date_incertaine": false,
-   "titre": "Myanmar : livraison de chars T-90 par la Russie",
-   "cat": "nouveau",
-   "domaine": "Terrestre",
-   "pays": [
-    643,
-    104
-   ],
-   "resume": "La Russie a procédé à la livraison de chars de combat T-90 au Myanmar, selon des reportages de la télévision du ministère de la Défense russe.",
-   "incomplet": true,
-   "src": "C",
-   "media": "The Moscow Times",
-   "lien": "https://www.themoscowtimes.com/2026/11/30/russia-delivers-t-90-battle-tanks-to-myanmar-defense-ministry-tv-reports-a812414",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-30",
-   "statut": "valide"
   }
  ]
 }
