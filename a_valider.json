@@ -503,24 +503,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-11-30",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-11-30",
-   "date_incertaine": false,
-   "titre": "Émirats arabes unis : Edge Group dévoile un intercepteur anti-drone",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    784
-   ],
-   "resume": "Le groupe émirati Edge Group a dévoilé un nouvel intercepteur destiné à la lutte anti-drone. Ce nouveau modèle vient enrichir l'offre de l'industriel dans le domaine de la défense aérienne rapprochée.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Aviation Week",
-   "lien": "https://aviationweek.com/defense/missile-defense-weapons/edge-group-unveils-counter-drone-interceptor",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-30",
-   "statut": "valide"
   }
  ]
 }
