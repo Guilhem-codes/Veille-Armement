@@ -452,6 +452,46 @@
    "summary": "La société Smart Shooter a décroché un contrat anti-drone d'une valeur de 1,1 million de dollars avec un nouveau client gouvernemental issu d'un pays membre de l'OTAN en Europe.",
    "source": "sUAS News",
    "url": "https://www.suasnews.com/2026/11/smart-shooter-secures-1-1m-counter-drone-contract-with-neweuropean-nato-government-customer/"
+  },
+  {
+   "id": "a-035",
+   "date": "2026-11-30",
+   "pays": [
+    276,
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "title": "Allemagne - Northrop Grumman et Rheinmetall : premier fuselage central de F-35 assemblé",
+   "summary": "Northrop Grumman et Rheinmetall ont achevé la fabrication du tout premier fuselage central de chasseur F-35A Lightning II dans l'usine de Weeze en Allemagne. Cette réalisation permet d'étendre la capacité de production mondiale du programme de l'appareil.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/northrop-grumman-says-first-german-built-f-35-center-fuselage-expands-production-capacity/"
+  },
+  {
+   "id": "a-036",
+   "date": "2026-11-30",
+   "pays": [
+    376
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Israël - Elbit Systems : dévoilement du drone intercepteur Iron Hawk et d'une munition de 30 mm",
+   "summary": "La société israélienne Elbit Systems a dévoilé lors d'une démonstration en direct un drone intercepteur autonome nommé Iron Hawk ainsi qu'un obus de canon de 30 mm doté d'une détonation de proximité. Ces équipements visent à renforcer la lutte anti-drone en proposant des solutions multicouches pour contrer les essaims de drones d'attaque.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/elbit-shows-how-troops-could-fight-off-drone-swarms/"
+  },
+  {
+   "id": "a-037",
+   "date": "2026-11-30",
+   "pays": [
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Chine - Dévoilement d'un nouveau turboréacteur pour drones rapides et à bas coût",
+   "summary": "La Chine a dévoilé un nouveau turboréacteur d'une poussée de 176 livres destiné à propulser des véhicules aériens sans pilote à bas coût et à plus grande vitesse.",
+   "source": "Interesting Engineering",
+   "url": "https://interestingengineering.com/military/china-unveils-aej8-turbojet-engine"
   }
  ]
 }
