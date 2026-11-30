@@ -40,24 +40,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-11-27",
-   "date_incertaine": false,
-   "titre": "États-Unis : contrat de 2,5 milliards de dollars attribué à Pratt & Whitney pour des moteurs d'avions de chasse",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Pratt & Whitney s'est vu attribuer un contrat d'une valeur de 2,5 milliards de dollars portant sur des travaux concernant des moteurs d'avions de chasse.",
-   "incomplet": true,
-   "src": "C",
-   "media": "WTNH.com",
-   "lien": "https://www.wtnh.com/news/connecticut/hartford/pratt-whitney-awarded-2-5b-contract-to-work-on-fighter-jet-engines/",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-30",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-11-30",
    "date_incertaine": false,
    "titre": "Iran : dévoilement de trois nouveaux drones militaires",
@@ -206,24 +188,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-11-30",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-11-27",
-   "date_incertaine": false,
-   "titre": "États-Unis - Pratt & Whitney : contrat de 2,5 milliards de dollars pour des moteurs d'avions de chasse",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Pratt & Whitney, basée dans le Connecticut, s'est vu attribuer un contrat d'une valeur de 2,5 milliards de dollars portant sur la fourniture de moteurs destinés à des avions de chasse.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Yahoo Finance",
-   "lien": "https://finance.yahoo.com/economy/policy/articles/connecticut-based-pratt-whitney-awarded-185236969.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-30",
-   "statut": "rejete"
   },
   {
    "date": "2026-11-30",
