@@ -1,10 +1,10 @@
 name: Veille quotidienne
 on:
   schedule:
-    - cron: "40 5 * * *"   # tous les jours à 05h40 UTC (06h40 ou 07h40 à Paris)
-  workflow_dispatch:        # lancement à la main
+    - cron: "40 5 * * *"
+  workflow_dispatch:
   push:
-    paths: ["a_valider.json"]   # se déclenche quand tu enregistres tes validations
+    paths: ["a_valider.json"]
 permissions:
   contents: write
 jobs:
