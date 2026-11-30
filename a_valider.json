@@ -1,1 +1,641 @@
-{"mise_a_jour": null, "propositions": []}
+{
+ "mise_a_jour": "2026-11-30",
+ "propositions": [
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Pologne : livraison finale de chars M1A2 SEPv3 Abrams par les États-Unis",
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "pays": [
+    616,
+    840
+   ],
+   "resume": "La Pologne a pris livraison des 33 derniers chars M1A2 SEPv3 Abrams dans le cadre de son accord d'avril 2022 avec les États-Unis. Cela porte le total des livraisons de ces nouveaux chars à 250 unités.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/u-s-completes-delivery-of-250-m1a2-sepv3-abrams-main-battle-tanks-to-poland/",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Inde : partenariat entre Orqa et DroneVerse pour la production de drones militaires",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    356,
+    191
+   ],
+   "resume": "Le fabricant de drones croate Orqa et le fournisseur indien DroneVerse ont annoncé un partenariat lundi sous une nouvelle marque, Orqa India. Cette coentreprise vise à produire des drones militaires directement dans le pays pour les forces armées indiennes.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/indian-drone-maker-taps-croatian-tech-to-mass-produce-fpvs/",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-27",
+   "date_incertaine": false,
+   "titre": "États-Unis : contrat de 2,5 milliards de dollars attribué à Pratt & Whitney pour des moteurs d'avions de chasse",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Pratt & Whitney s'est vu attribuer un contrat d'une valeur de 2,5 milliards de dollars portant sur des travaux concernant des moteurs d'avions de chasse.",
+   "incomplet": true,
+   "src": "C",
+   "media": "WTNH.com",
+   "lien": "https://www.wtnh.com/news/connecticut/hartford/pratt-whitney-awarded-2-5b-contract-to-work-on-fighter-jet-engines/",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Iran : dévoilement de trois nouveaux drones militaires",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    364
+   ],
+   "resume": "Les médias iraniens ont révélé l'existence de trois nouveaux modèles de drones militaires. Aucun détail technique supplémentaire n'est fourni dans le résumé factuel.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Forbes",
+   "lien": "https://www.forbes.com/sites/vikrammittal/2026/11/30/iranian-media-reveals-three-new-military-drones/",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Turquie : le drone kamikaze FPV STM ALKAN entre en service",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "Le drone kamikaze FPV STM ALKAN développé en Turquie a achevé avec succès ses tests de réception. L'appareil a officiellement intégré l'inventaire des forces turques.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Envanter Medya",
+   "lien": "https://envantermedya.com/en/stm-alkan-kamikaze-fpv-drone-enters-inventory/",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "OTAN : contrat anti-drone de 1,1 million de dollars pour Smart Shooter",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    376,
+    56
+   ],
+   "resume": "L'entreprise israélienne Smart Shooter a remporté un contrat de lutte anti-drone d'une valeur de 1,1 million de dollars auprès de l'OTAN.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Jerusalem Post",
+   "lien": "https://www.jpost.com/defense-and-tech/article-916595",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Myanmar : livraison de chars T-90 par la Russie",
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "pays": [
+    643,
+    104
+   ],
+   "resume": "La Russie a procédé à la livraison de chars de combat T-90 au Myanmar, selon des reportages de la télévision du ministère de la Défense russe.",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Moscow Times",
+   "lien": "https://www.themoscowtimes.com/2026/11/30/russia-delivers-t-90-battle-tanks-to-myanmar-defense-ministry-tv-reports-a812414",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Colombie : attribution d'un contrat ILS à Ghenova pour la frégate PES",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    528,
+    170,
+    724
+   ],
+   "resume": "Damen Naval a attribué un contrat de soutien logistique intégré (ILS) à Ghenova Colombia dans le cadre du programme de frégate PES destiné à la marine colombienne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Ocean News & Technology",
+   "lien": "https://oceannews.com/news/defense/damen-naval-awards-ghenova-colombia-ils-contract-for-colombian-pes-frigate/",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Ukraine : commande de radars Giraffe 1X à Saab pour 450 millions d'euros",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    804,
+    752
+   ],
+   "resume": "L'Ukraine a passé commande de radars Giraffe 1X auprès de l'industriel suédois Saab dans le cadre d'un accord financier s'élevant à 450 millions d'euros.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Envanter Medya",
+   "lien": "https://envantermedya.com/en/ukraine-saab-giraffe-1x-radar-order/",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Allemagne - Northrop Grumman et Rheinmetall : premier fuselage central de F-35 assemblé",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    276,
+    840
+   ],
+   "resume": "Northrop Grumman et Rheinmetall ont achevé la fabrication du tout premier fuselage central de chasseur F-35A Lightning II dans l'usine de Weeze en Allemagne. Cette réalisation permet d'étendre la capacité de production mondiale du programme de l'appareil.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/northrop-grumman-says-first-german-built-f-35-center-fuselage-expands-production-capacity/",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Israël - Elbit Systems : dévoilement du drone intercepteur Iron Hawk et d'une munition de 30 mm",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    376
+   ],
+   "resume": "La société israélienne Elbit Systems a dévoilé lors d'une démonstration en direct un drone intercepteur autonome nommé Iron Hawk ainsi qu'un obus de canon de 30 mm doté d'une détonation de proximité. Ces équipements visent à renforcer la lutte anti-drone en proposant des solutions multicouches pour contrer les essaims de drones d'attaque.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/elbit-shows-how-troops-could-fight-off-drone-swarms/",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-27",
+   "date_incertaine": false,
+   "titre": "États-Unis - Pratt & Whitney : contrat de 2,5 milliards de dollars pour des moteurs d'avions de chasse",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Pratt & Whitney, basée dans le Connecticut, s'est vu attribuer un contrat d'une valeur de 2,5 milliards de dollars portant sur la fourniture de moteurs destinés à des avions de chasse.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Yahoo Finance",
+   "lien": "https://finance.yahoo.com/economy/policy/articles/connecticut-based-pratt-whitney-awarded-185236969.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Chine - Dévoilement d'un nouveau turboréacteur pour drones rapides et à bas coût",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a dévoilé un nouveau turboréacteur d'une poussée de 176 livres destiné à propulser des véhicules aériens sans pilote à bas coût et à plus grande vitesse.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Interesting Engineering",
+   "lien": "https://interestingengineering.com/military/china-unveils-aej8-turbojet-engine",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Europe - Smart Shooter : contrat de lutte anti-drone de 1,1 million de dollars avec un nouveau client gouvernemental de l'OTAN",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    376
+   ],
+   "resume": "La société Smart Shooter a décroché un contrat anti-drone d'une valeur de 1,1 million de dollars avec un nouveau client gouvernemental issu d'un pays membre de l'OTAN en Europe.",
+   "incomplet": false,
+   "src": "C",
+   "media": "sUAS News",
+   "lien": "https://www.suasnews.com/2026/11/smart-shooter-secures-1-1m-counter-drone-contract-with-neweuropean-nato-government-customer/",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "France : Livraison des premiers drones intercepteurs Gobi Zephyr par Harmattan AI",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    250
+   ],
+   "resume": "La France a reçu ses premiers drones intercepteurs anti-drones Gobi Zephyr développés par Harmattan AI, tout juste deux mois après la passation de la commande. Ces équipements rejoignent les forces françaises pour renforcer leurs capacités de lutte anti-drone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/11/30/france-gets-first-homegrown-gobi-zephyr-interceptor-drones-two-months-after-order/",
+   "autres_liens": [
+    {
+     "media": "Aerospatium",
+     "lien": "https://www.aerospatium.info/livraison-des-premiers-drones-anti-drones-harmattan-ai/"
+    }
+   ],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Estonie / Ukraine : Clarum Electronic Systems présente le leurre électronique Mockingbird",
+   "cat": "nouveau",
+   "domaine": "Électronique",
+   "pays": [
+    233,
+    804
+   ],
+   "resume": "Une entreprise fondée par un vétéran ukrainien et basée en Estonie, Clarum Electronic Systems, a conçu le système Mockingbird. Ce leurre électronique est capable de reproduire presque n'importe quel signal radio, qu'il s'agisse de la radio d'un char ou d'un radar de défense aérienne, afin de tromper l'ennemi.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/ukrainian-veterans-build-mockingbird-to-fake-enemy-radar-signals/",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Russie : Dévoilement de l'intelligence artificielle de combat Argus pour essaims de drones",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    643
+   ],
+   "resume": "La Russie a dévoilé l'intelligence artificielle de combat baptisée Argus, conçue spécifiquement pour le contrôle et la gestion des essaims de drones. Cette innovation vise à coordonner les actions de plusieurs drones de manière autonome en opération.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Военное дело",
+   "lien": "https://voennoedelo.com/en/posts/id22870-russia-unveils-argus-combat-ai-for-drone-swarm-control",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Smart Shooter : Contrat de lutte anti-drone attribué par un État membre européen de l'OTAN",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    376
+   ],
+   "resume": "La société Smart Shooter a remporté un contrat de lutte anti-drone (C-UAS) auprès d'un État membre européen de l'OTAN. Aucun détail financier ou quantitatif précis n'a été divulgué concernant cette commande.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Unmanned airspace",
+   "lien": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/smart-shooter-awarded-c-uas-contract-by-european-nato-member/",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni - Contrat de maintenance de sous-marins pour Babcock",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    826
+   ],
+   "resume": "L'entreprise Babcock a décroché un contrat de maintenance de sous-marins d'une valeur de 8,7 milliards de livres sterling auprès du Royaume-Uni.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Overt Defense -",
+   "lien": "https://www.overtdefense.com/2026/11/30/babcock-secures-a-8-7bn-uk-submarine-maintenance-contract/",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat de développement pour Northrop Grumman sur l'E-130J",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "Northrop Grumman a remporté un contrat d'une valeur de 1,13 milliard de dollars portant sur le développement de l'appareil E-130J.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Israel Defense",
+   "lien": "https://www.israeldefense.co.il/en/node/73393",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Suède - Accord de coopération entre ABX Dynamics et SWEBAL",
+   "cat": "programme",
+   "domaine": "Armement",
+   "pays": [
+    752
+   ],
+   "resume": "Les entreprises ABX Dynamics et SWEBAL ont signé un accord de coopération industrielle et stratégique.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Nordic Defence Sector",
+   "lien": "https://nordicdefencesector.com/fr/article/abx-dynamics-and-swebal-sign-cooperation-agreement",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-28",
+   "date_incertaine": false,
+   "titre": "Suède / Ukraine - Commande de radars à Saab",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    752,
+    804
+   ],
+   "resume": "L'entreprise suédoise Saab a décroché une commande de radars d'un montant de 492 millions de dollars passée par l'Ukraine.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Zonebourse Suisse",
+   "lien": "https://ch.zonebourse.com/actualite-bourse/saab-decroche-une-commande-de-radars-de-492-millions-de-dollars-aupres-de-la-ukraine-ce7851ded98ef321",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Suède : SWEBAL signe un contrat de fourniture de TNT avec ABX Dynamics",
+   "cat": "vente",
+   "domaine": "Munitions",
+   "pays": [
+    752
+   ],
+   "resume": "Le fabricant de défense suédois SWEBAL a signé un accord à long terme pour fournir du TNT à ABX Dynamics, un fabricant de munitions pour drones basé en Suède. Cette démarche intervient en amont d'une relance prévue de la production suédoise destinée aux marchés nordiques et européens.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/swebal-signs-tnt-supply-deal-with-abx-dynamics-ahead-of-planned-swedish-production-restart/",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-29",
+   "date_incertaine": false,
+   "titre": "Ukraine commande des radars Giraffe 1X à la Suède pour 450 millions d'euros",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    804,
+    752
+   ],
+   "resume": "L'Ukraine a commandé des systèmes de radars de surveillance aérienne Giraffe 1X auprès de la Suède pour un montant de 450 millions d'euros.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defensehere",
+   "lien": "https://defensehere.com/en/ukraine-orders-giraffe-1x-radar-systems-for-e450-million/",
+   "autres_liens": [
+    {
+     "media": "Zone Militaire",
+     "lien": "https://www.opex360.com/2026/11/29/lukraine-commande-des-radars-de-surveillance-aerienne-giraffe-1x-a-la-suede-pour-450-millions-deuros/"
+    }
+   ],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Émirats arabes unis : EDGE Group dévoile l'intercepteur de drones Shaheen",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    784
+   ],
+   "resume": "Le groupe émirati EDGE Group a dévoilé le Shaheen, un nouvel intercepteur de drones destiné à la lutte anti-drone.",
+   "incomplet": true,
+   "src": "B",
+   "media": "Breaking Defense",
+   "lien": "https://breakingdefense.com/2026/11/uaes-edge-group-unveils-shaheen-drone-interceptor/",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "France : Acquisition du système de défense anti-drone autonome d'Harmattan AI",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    250
+   ],
+   "resume": "La France a acquis le système de défense anti-drone autonome développé par la société Harmattan AI.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Superpower Daily",
+   "lien": "https://superpowerdaily.com/posts/france-acquires-harmattan-ai-s-autonomous-counter-drone-defense-system",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Pays-Bas/Espagne : Damen sous-traite à Ghenova le support des frégates PES colombiennes",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    528,
+    724,
+    170
+   ],
+   "resume": "Le constructeur naval Damen a attribué un contrat à Ghenova pour assurer le support des frégates PES destinées à la Colombie.",
+   "incomplet": false,
+   "src": "C",
+   "media": "NavalToday",
+   "lien": "https://www.navaltoday.com/2026/11/30/damen-contracts-ghenova-for-colombian-pes-frigate-support",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-27",
+   "date_incertaine": false,
+   "titre": "États-Unis : Pratt & Whitney décroche un contrat de 2,5 milliards de dollars pour des moteurs d'avions de chasse",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Pratt & Whitney, basée dans le Connecticut, s'est vue attribuer un contrat d'une valeur de 2,5 milliards de dollars portant sur des moteurs d'avions de chasse.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Stamford Advocate",
+   "lien": "https://www.stamfordadvocate.com/business/article/pratt-whitney-f-35-engine-contract-ct-22552197.php",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : Hanwha développe une fusée GPS pour obus K9",
+   "cat": "programme",
+   "domaine": "Munitions",
+   "pays": [
+    410
+   ],
+   "resume": "La Corée du Sud a sélectionné l'entreprise Hanwha pour développer une fusée correctrice de trajectoire GPS destinée aux obus d'artillerie du système K9. Ce programme vise à accroître la précision des tirs de l'artillerie sud-coréenne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/11/30/hanwha-gps-course-correcting-fuze/",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Israël : Oraqon Labs dévoile un radar optique anti-drone à IA",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    376
+   ],
+   "resume": "L'entreprise Oraqon Labs a dévoilé un nouveau radar optique basé sur l'intelligence artificielle destiné à la lutte anti-drone. Ce système vise à améliorer la détection et le suivi des menaces aériennes sans pilote.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Globes - Israel Business News",
+   "lien": "https://en.globes.co.il/en/article-oraqon-labs-unveils-anti-drone-ai-optical-radar-1001565570",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-29",
+   "date_incertaine": false,
+   "titre": "France : Harmattan AI livre le système anti-drone Gobi",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    250
+   ],
+   "resume": "L'entreprise Harmattan AI a livré le système de lutte anti-drone Gobi aux forces armées françaises. Cette livraison intervient moins de deux mois après la passation de la première commande.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/harmattan-ai-delivers-gobi-counter-drone-system-to-french-armed-forces-less-than-two-months-after-first-order/",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni : Babcock signe un contrat de soutien aux sous-marins de 8,7 milliards de livres",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    826
+   ],
+   "resume": "L'entreprise Babcock a signé un accord de soutien aux sous-marins d'une valeur de 8,7 milliards de livres sterling avec le Royaume-Uni. Ce contrat couvre la maintenance et le maintien en condition opérationnelle de la flotte sous-marine.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Engineer",
+   "lien": "https://www.theengineer.co.uk/content/news/babcock-signs-87bn-submarine-support-agreement-with-mod",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Pologne : signature d'un contrat de maintenance pour les chars Abrams",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    616,
+    840
+   ],
+   "resume": "Une entreprise militaire polonaise a signé un contrat de maintenance pour assurer l'entretien des chars de combat Abrams en service dans les forces armées polonaises.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Polska Agencja Prasowa SA",
+   "lien": "https://www.pap.pl/en/news/polish-military-firm-signs-maintenance-contract-abrams-tanks",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Émirats arabes unis : Edge Group dévoile un intercepteur anti-drone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    784
+   ],
+   "resume": "Le groupe émirati Edge Group a dévoilé un nouvel intercepteur destiné à la lutte anti-drone. Ce nouveau modèle vient enrichir l'offre de l'industriel dans le domaine de la défense aérienne rapprochée.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Aviation Week",
+   "lien": "https://aviationweek.com/defense/missile-defense-weapons/edge-group-unveils-counter-drone-interceptor",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  }
+ ]
+}
