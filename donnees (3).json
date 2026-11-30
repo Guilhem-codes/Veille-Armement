@@ -1,0 +1,191 @@
+{
+ "updated": "2026-11-30",
+ "news": [
+  {
+   "id": "a-001",
+   "date": "2026-10-22",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "title": "Pentagone et Lockheed Martin : accord de dix ans pour 850 F-35",
+   "summary": "Accord annoncé pour produire 850 chasseurs F-35 sur dix ans. Aucun montant précisé dans l'article consulté ; Lockheed Martin financerait 7 Md$ de projets liés au F-35, sous réserve de l'approbation du Congrès.",
+   "source": "Daily Sabah",
+   "url": "https://www.dailysabah.com/business/defense/pentagon-lockheed-martin-seal-10-year-deal-for-850-f-35-jets/amp"
+  },
+  {
+   "id": "a-002",
+   "date": "2026-11-19",
+   "pays": [
+    792
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Turquie : le drone de combat Kizilelma entre en service",
+   "summary": "Trois Bayraktar Kizilelma de Baykar remis aux forces turques ; présenté comme le premier avion de combat sans pilote en service. Charge utile jusqu'à 1 500 kg.",
+   "source": "Al-Monitor",
+   "url": "https://www.al-monitor.com/originals/2026/11/turkeys-unmanned-kizilelma-fighter-jet-enters-military-service-what-know"
+  },
+  {
+   "id": "a-003",
+   "date": "2026-11-04",
+   "pays": [
+    804
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Ukraine : Ukrspetsdronprom présente le drone modulaire Chomga",
+   "summary": "Drone à voilure fixe pour reconnaissance, frappe et missions spéciales : 15 kg de charge, 75 km/h en croisière, environ 90 min d'autonomie, prix annoncé 5 000 à 7 000 $.",
+   "source": "Ukrainska Pravda",
+   "url": "https://www.pravda.com.ua/eng/news/2026/11/04/8061194/"
+  },
+  {
+   "id": "a-004",
+   "date": "2026-11-03",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Shield AI dévoile le prototype X-BAT, chasseur autonome à décollage vertical",
+   "summary": "Vidéo présentée à Munich (International Fighter Conference). Premier vol prévu avant fin 2026 selon Aviation Week, essais près de Wichita (Kansas).",
+   "source": "AIAA",
+   "url": "https://aiaa.org/?p=37640"
+  },
+  {
+   "id": "a-005",
+   "date": "2026-11-03",
+   "pays": [
+    804
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Ukraine : intercepteurs contre Shahed à réaction, production de masse visée fin 2026",
+   "summary": "Selon Serhii Sternenko (ex-conseiller du ministre de la Défense), une solution en quasi-production de masse est attendue d'ici fin 2026. Les intercepteurs à turboréacteur sont jugés prometteurs mais complexes (moteurs) ; une petite série existe déjà, notamment à partir du missile-drone Bars. Déclaration, pas annonce officielle.",
+   "source": "Ukrainska Pravda",
+   "url": "https://www.pravda.com.ua/eng/news/2026/11/03/8060987/"
+  },
+  {
+   "id": "a-006",
+   "date": "2026-11-18",
+   "pays": [
+    356,
+    376
+   ],
+   "cat": "vente",
+   "domaine": "Naval",
+   "title": "Inde : contrat de 1 976 crore de roupies avec IAI pour moderniser le Barak de la Marine",
+   "summary": "Le ministère indien de la Défense signe avec Israel Aerospace Industries la mise à niveau du système antimissile Barak Point Defence des navires, avec une portée d'engagement élargie.",
+   "source": "UNI India",
+   "url": "https://www.uniindia.com/national/defence-mod-deal-with-israel-barak/250077"
+  },
+  {
+   "id": "a-007",
+   "date": "2026-09-29",
+   "pays": [
+    840
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "États-Unis : dix contrats anti-drones (plafond cumulé 4,15 Md$)",
+   "summary": "JIATF-401 et l'Armée : Allen Control Systems, Digital Force Technologies, DroneShield, Napatree, RADA, SRC, L3Harris WESCAM (500 M$ chacun), Echodyne, PVP Advanced EO (250 M$) et SmartShooter (150 M$). Seuls 50 M$ engagés, le reste dépend du Congrès.",
+   "source": "DefenseScoop",
+   "url": "https://defensescoop.com/2026/09/29/pentagon-task-force-army-announce-billions-in-counter-drone-tech-awards/"
+  },
+  {
+   "id": "a-008",
+   "date": "2026-07-16",
+   "pays": [
+    250,
+    804
+   ],
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "title": "L'Ukraine confirme une commande ferme de 16 Rafale",
+   "summary": "Commande à Dassault Aviation, première étape vers 100 appareils prévus par la lettre d'intention de novembre 2025 ; inclut quatre SAMP/T-NG, pour près de 2 Md€. Premiers avions attendus vers 2028-2029.",
+   "source": "XTB",
+   "url": "https://www.xtb.com/fr/analyses-marches/rafale-ukraine-commande-historique-de-16-chasseurs"
+  },
+  {
+   "id": "a-009",
+   "date": "2026-07-09",
+   "pays": [
+    792
+   ],
+   "cat": "programme",
+   "domaine": "Armement",
+   "title": "Sommet OTAN d'Ankara : plus de 50 Md$ d'achats et accords industriels annoncés",
+   "summary": "Forum industriel en marge du sommet : certains accords sont fermes, d'autres soumis à négociation ou approbation. Cités : jusqu'à 10 avions GlobalEye (Saab), ATACMS fabriqués en Allemagne (Lockheed Martin et Rheinmetall), Tomahawk pour l'Allemagne.",
+   "source": "Arab News Pakistan",
+   "url": "https://www.arabnews.pk/node/2650232"
+  },
+  {
+   "id": "a-010",
+   "date": "2026-05-06",
+   "pays": [
+    792,
+    360
+   ],
+   "cat": "vente",
+   "domaine": "Drones",
+   "title": "Première exportation du Kizilelma : 12 appareils pour l'Indonésie",
+   "summary": "Contrat signé à SAHA 2026 entre Baykar et PT Republik Aero Dirgantara ; livraisons dès 2028, option de 48 appareils au total, production et maintenance locales prévues.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/turkiyes-baykar-secures-first-export-order-for-bayraktar-kizilelma-combat-drones-from-indonesia/"
+  },
+  {
+   "id": "a-011",
+   "date": "2026-04-22",
+   "pays": [
+    276
+   ],
+   "cat": "vente",
+   "domaine": "Drones",
+   "title": "Allemagne : accord-cadre de plusieurs milliards avec Rheinmetall pour la munition rôdeuse FV-014",
+   "summary": "Première commande d'environ 300 M€ ; portée jusqu'à 100 km, charge de 4 kg, 70 min d'autonomie. Livraisons dès le premier semestre 2027.",
+   "source": "Rheinmetall",
+   "url": "https://www.rheinmetall.com/en/media/news-watch/news/2026/04/2026-04-22-rheinmetall-receives-major-contract-in-the-drone-sector"
+  },
+  {
+   "id": "a-012",
+   "date": "2026-04-18",
+   "pays": [
+    392,
+    36
+   ],
+   "cat": "vente",
+   "domaine": "Naval",
+   "title": "L'Australie signe pour trois frégates Mogami modernisées de MHI",
+   "summary": "Construction au chantier de Nagasaki ; première livraison avant décembre 2029. La presse évoque environ 6,5 à 7 Md$ ; montant non précisé par MHI.",
+   "source": "Mitsubishi Heavy Industries",
+   "url": "https://www.mhi.com/news/260418.html"
+  },
+  {
+   "id": "a-013",
+   "date": "2026-08-11",
+   "pays": [
+    376
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Israël : le laser Iron Beam n'est pas encore pleinement opérationnel",
+   "summary": "Selon The Defense Post (citant Ynet), un seul système livré en décembre 2025 ; ajustements encore requis. Laser de 100 à 150 kW, essais d'intégration avec le Dôme de fer en juillet 2026.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/08/11/israel-iron-beam-operational-delay/"
+  },
+  {
+   "id": "a-014",
+   "date": "2026-12-07",
+   "pays": [
+    156
+   ],
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "title": "À venir : Airshow China (Zhuhai), du 7 au 13 décembre",
+   "summary": "Plus de 3 000 équipements, environ 10 % en première apparition, 1 100 entreprises de près de 50 pays ; première zone d'exposition navale de l'APL. Date à confirmer : d'autres sources la situaient en novembre.",
+   "source": "CGTN",
+   "url": "https://news.cgtn.com/news/2026-10-13/Airshow-China-is-back-with-3-000-pieces-of-kit--1Rd3ycDrtqE/share_amp.html"
+  }
+ ]
+}
