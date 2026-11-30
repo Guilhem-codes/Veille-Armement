@@ -253,6 +253,59 @@
    "summary": "Le groupe émirati Edge Group a dévoilé un nouvel intercepteur destiné à la lutte anti-drone. Ce nouveau modèle vient enrichir l'offre de l'industriel dans le domaine de la défense aérienne rapprochée.",
    "source": "Aviation Week",
    "url": "https://aviationweek.com/defense/missile-defense-weapons/edge-group-unveils-counter-drone-interceptor"
+  },
+  {
+   "id": "a-020",
+   "date": "2026-11-30",
+   "pays": [
+    410
+   ],
+   "cat": "programme",
+   "domaine": "Munitions",
+   "title": "Corée du Sud : Hanwha développe une fusée GPS pour obus K9",
+   "summary": "La Corée du Sud a sélectionné l'entreprise Hanwha pour développer une fusée correctrice de trajectoire GPS destinée aux obus d'artillerie du système K9. Ce programme vise à accroître la précision des tirs de l'artillerie sud-coréenne.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/11/30/hanwha-gps-course-correcting-fuze/"
+  },
+  {
+   "id": "a-021",
+   "date": "2026-11-30",
+   "pays": [
+    376
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Israël : Oraqon Labs dévoile un radar optique anti-drone à IA",
+   "summary": "L'entreprise Oraqon Labs a dévoilé un nouveau radar optique basé sur l'intelligence artificielle destiné à la lutte anti-drone. Ce système vise à améliorer la détection et le suivi des menaces aériennes sans pilote.",
+   "source": "Globes - Israel Business News",
+   "url": "https://en.globes.co.il/en/article-oraqon-labs-unveils-anti-drone-ai-optical-radar-1001565570"
+  },
+  {
+   "id": "a-022",
+   "date": "2026-11-30",
+   "pays": [
+    826
+   ],
+   "cat": "vente",
+   "domaine": "Naval",
+   "title": "Royaume-Uni : Babcock signe un contrat de soutien aux sous-marins de 8,7 milliards de livres",
+   "summary": "L'entreprise Babcock a signé un accord de soutien aux sous-marins d'une valeur de 8,7 milliards de livres sterling avec le Royaume-Uni. Ce contrat couvre la maintenance et le maintien en condition opérationnelle de la flotte sous-marine.",
+   "source": "The Engineer",
+   "url": "https://www.theengineer.co.uk/content/news/babcock-signs-87bn-submarine-support-agreement-with-mod"
+  },
+  {
+   "id": "a-023",
+   "date": "2026-11-30",
+   "pays": [
+    616,
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "title": "Pologne : signature d'un contrat de maintenance pour les chars Abrams",
+   "summary": "Une entreprise militaire polonaise a signé un contrat de maintenance pour assurer l'entretien des chars de combat Abrams en service dans les forces armées polonaises.",
+   "source": "Polska Agencja Prasowa SA",
+   "url": "https://www.pap.pl/en/news/polish-military-firm-signs-maintenance-contract-abrams-tanks"
   }
  ]
 }
