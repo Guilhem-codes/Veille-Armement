@@ -306,6 +306,139 @@
    "summary": "Une entreprise militaire polonaise a signé un contrat de maintenance pour assurer l'entretien des chars de combat Abrams en service dans les forces armées polonaises.",
    "source": "Polska Agencja Prasowa SA",
    "url": "https://www.pap.pl/en/news/polish-military-firm-signs-maintenance-contract-abrams-tanks"
+  },
+  {
+   "id": "a-024",
+   "date": "2026-11-30",
+   "pays": [
+    250
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "France : Livraison des premiers drones intercepteurs Gobi Zephyr par Harmattan AI",
+   "summary": "La France a reçu ses premiers drones intercepteurs anti-drones Gobi Zephyr développés par Harmattan AI, tout juste deux mois après la passation de la commande. Ces équipements rejoignent les forces françaises pour renforcer leurs capacités de lutte anti-drone.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/11/30/france-gets-first-homegrown-gobi-zephyr-interceptor-drones-two-months-after-order/"
+  },
+  {
+   "id": "a-025",
+   "date": "2026-11-30",
+   "pays": [
+    233,
+    804
+   ],
+   "cat": "nouveau",
+   "domaine": "Électronique",
+   "title": "Estonie / Ukraine : Clarum Electronic Systems présente le leurre électronique Mockingbird",
+   "summary": "Une entreprise fondée par un vétéran ukrainien et basée en Estonie, Clarum Electronic Systems, a conçu le système Mockingbird. Ce leurre électronique est capable de reproduire presque n'importe quel signal radio, qu'il s'agisse de la radio d'un char ou d'un radar de défense aérienne, afin de tromper l'ennemi.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/ukrainian-veterans-build-mockingbird-to-fake-enemy-radar-signals/"
+  },
+  {
+   "id": "a-026",
+   "date": "2026-11-30",
+   "pays": [
+    643
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Russie : Dévoilement de l'intelligence artificielle de combat Argus pour essaims de drones",
+   "summary": "La Russie a dévoilé l'intelligence artificielle de combat baptisée Argus, conçue spécifiquement pour le contrôle et la gestion des essaims de drones. Cette innovation vise à coordonner les actions de plusieurs drones de manière autonome en opération.",
+   "source": "Военное дело",
+   "url": "https://voennoedelo.com/en/posts/id22870-russia-unveils-argus-combat-ai-for-drone-swarm-control"
+  },
+  {
+   "id": "a-027",
+   "date": "2026-11-30",
+   "pays": [
+    376
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Smart Shooter : Contrat de lutte anti-drone attribué par un État membre européen de l'OTAN",
+   "summary": "La société Smart Shooter a remporté un contrat de lutte anti-drone (C-UAS) auprès d'un État membre européen de l'OTAN. Aucun détail financier ou quantitatif précis n'a été divulgué concernant cette commande.",
+   "source": "Unmanned airspace",
+   "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/smart-shooter-awarded-c-uas-contract-by-european-nato-member/"
+  },
+  {
+   "id": "a-028",
+   "date": "2026-11-30",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "title": "États-Unis - Contrat de développement pour Northrop Grumman sur l'E-130J",
+   "summary": "Northrop Grumman a remporté un contrat d'une valeur de 1,13 milliard de dollars portant sur le développement de l'appareil E-130J.",
+   "source": "Israel Defense",
+   "url": "https://www.israeldefense.co.il/en/node/73393"
+  },
+  {
+   "id": "a-029",
+   "date": "2026-11-30",
+   "pays": [
+    752
+   ],
+   "cat": "programme",
+   "domaine": "Armement",
+   "title": "Suède - Accord de coopération entre ABX Dynamics et SWEBAL",
+   "summary": "Les entreprises ABX Dynamics et SWEBAL ont signé un accord de coopération industrielle et stratégique.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/fr/article/abx-dynamics-and-swebal-sign-cooperation-agreement"
+  },
+  {
+   "id": "a-030",
+   "date": "2026-11-30",
+   "pays": [
+    752
+   ],
+   "cat": "vente",
+   "domaine": "Munitions",
+   "title": "Suède : SWEBAL signe un contrat de fourniture de TNT avec ABX Dynamics",
+   "summary": "Le fabricant de défense suédois SWEBAL a signé un accord à long terme pour fournir du TNT à ABX Dynamics, un fabricant de munitions pour drones basé en Suède. Cette démarche intervient en amont d'une relance prévue de la production suédoise destinée aux marchés nordiques et européens.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/swebal-signs-tnt-supply-deal-with-abx-dynamics-ahead-of-planned-swedish-production-restart/"
+  },
+  {
+   "id": "a-031",
+   "date": "2026-11-30",
+   "pays": [
+    784
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Émirats arabes unis : EDGE Group dévoile l'intercepteur de drones Shaheen",
+   "summary": "Le groupe émirati EDGE Group a dévoilé le Shaheen, un nouvel intercepteur de drones destiné à la lutte anti-drone.",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/11/uaes-edge-group-unveils-shaheen-drone-interceptor/"
+  },
+  {
+   "id": "a-032",
+   "date": "2026-11-30",
+   "pays": [
+    250
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "France : Acquisition du système de défense anti-drone autonome d'Harmattan AI",
+   "summary": "La France a acquis le système de défense anti-drone autonome développé par la société Harmattan AI.",
+   "source": "Superpower Daily",
+   "url": "https://superpowerdaily.com/posts/france-acquires-harmattan-ai-s-autonomous-counter-drone-defense-system"
+  },
+  {
+   "id": "a-033",
+   "date": "2026-11-30",
+   "pays": [
+    528,
+    724,
+    170
+   ],
+   "cat": "vente",
+   "domaine": "Naval",
+   "title": "Pays-Bas/Espagne : Damen sous-traite à Ghenova le support des frégates PES colombiennes",
+   "summary": "Le constructeur naval Damen a attribué un contrat à Ghenova pour assurer le support des frégates PES destinées à la Colombie.",
+   "source": "NavalToday",
+   "url": "https://www.navaltoday.com/2026/11/30/damen-contracts-ghenova-for-colombian-pes-frigate-support"
   }
  ]
 }
