@@ -23,24 +23,6 @@
   {
    "date": "2026-12-01",
    "date_incertaine": false,
-   "titre": "États-Unis : Contrat de 1,8 milliard de dollars pour 25 hélicoptères MH-60R/CG Sikorsky",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    840
-   ],
-   "resume": "La US Navy a attribué à Sikorsky (Lockheed Martin) un contrat d'une valeur de 1,8 milliard de dollars visant le développement et la construction de 25 hélicoptères MH-60R/CG destinés à l'US Coast Guard. Les livraisons et la mise en service s'échelonneront par étapes jusqu'en septembre 2032.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/lockheed-martins-sikorsky-lands-1-8-billion-contract-for-25-u-s-coast-guard-helicopters/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-01",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
    "titre": "États-Unis : Commande de 15 ravitailleurs KC-46A supplémentaires pour l'US Air Force à Boeing",
    "cat": "vente",
    "domaine": "Aéronautique",
