@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "news": [
   {
    "id": "a-001",
@@ -547,6 +547,19 @@
    "summary": "Les médias iraniens ont révélé l'existence de trois nouveaux modèles de drones militaires. Aucun détail technique supplémentaire n'est fourni dans le résumé factuel.",
    "source": "Forbes",
    "url": "https://www.forbes.com/sites/vikrammittal/2026/11/30/iranian-media-reveals-three-new-military-drones/"
+  },
+  {
+   "id": "a-042",
+   "date": "2026-11-30",
+   "pays": [
+    792
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Turquie : le drone kamikaze FPV STM ALKAN entre en service",
+   "summary": "Le drone kamikaze FPV STM ALKAN développé en Turquie a achevé avec succès ses tests de réception. L'appareil a officiellement intégré l'inventaire des forces turques.",
+   "source": "Envanter Medya",
+   "url": "https://envantermedya.com/en/stm-alkan-kamikaze-fpv-drone-enters-inventory/"
   }
  ]
 }

@@ -1,24 +1,6 @@
 {
- "mise_a_jour": "2026-11-30",
+ "mise_a_jour": "2026-12-01",
  "propositions": [
-  {
-   "date": "2026-11-30",
-   "date_incertaine": false,
-   "titre": "Turquie : le drone kamikaze FPV STM ALKAN entre en service",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    792
-   ],
-   "resume": "Le drone kamikaze FPV STM ALKAN développé en Turquie a achevé avec succès ses tests de réception. L'appareil a officiellement intégré l'inventaire des forces turques.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Envanter Medya",
-   "lien": "https://envantermedya.com/en/stm-alkan-kamikaze-fpv-drone-enters-inventory/",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-30",
-   "statut": "valide"
-  },
   {
    "date": "2026-11-30",
    "date_incertaine": false,
@@ -36,6 +18,454 @@
    "lien": "https://www.jpost.com/defense-and-tech/article-916595",
    "autres_liens": [],
    "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "États-Unis : Contrat de 1,8 milliard de dollars pour 25 hélicoptères MH-60R/CG Sikorsky",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "La US Navy a attribué à Sikorsky (Lockheed Martin) un contrat d'une valeur de 1,8 milliard de dollars visant le développement et la construction de 25 hélicoptères MH-60R/CG destinés à l'US Coast Guard. Les livraisons et la mise en service s'échelonneront par étapes jusqu'en septembre 2032.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/lockheed-martins-sikorsky-lands-1-8-billion-contract-for-25-u-s-coast-guard-helicopters/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "États-Unis : Commande de 15 ravitailleurs KC-46A supplémentaires pour l'US Air Force à Boeing",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "Boeing a reçu une commande pour construire 15 avions ravitailleurs KC-46A supplémentaires au profit de l'US Air Force.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Aerospace Manufacturing and Design",
+   "lien": "https://www.aerospacemanufacturinganddesign.com/news/boeing-build-15-additional-us-air-force-kc-46a-tankers/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Turquie : Essai de missile air-air réussi pour le KIZILELMA et abattage de drones au Soudan",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792,
+    729,
+    156
+   ],
+   "resume": "Le drone turc KIZILELMA a complété un test de missile air-air. Par ailleurs, des drones AKINCI de fabrication turque ont abattu des drones chinois CH-95 au Soudan.",
+   "incomplet": false,
+   "src": "C",
+   "media": "ssbulten.com.tr",
+   "lien": "https://ssbulten.com.tr/en/gundem/detay/turkeys-akinci-shoots-down-chinese-ch-95-drones-in-sudan-kizilelma-completes-air-to-air-missile-test--31519",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Grèce : Mandat de production locale de 25 % pour les contrats de défense et offre de sous-marins coréens",
+   "cat": "programme",
+   "domaine": "Naval",
+   "pays": [
+    300,
+    410
+   ],
+   "resume": "La Grèce impose une exigence de production locale de 25 % pour ses contrats de défense, incitant les constructeurs navals coréens dans le cadre d'un appel d'offres de sous-marins évalué à 33,6 milliards de dollars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Businesskorea",
+   "lien": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282574",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Colombie : Damen Naval attribue un contrat à Ghenova pour le programme de frégates PES",
+   "cat": "programme",
+   "domaine": "Naval",
+   "pays": [
+    528,
+    170,
+    724
+   ],
+   "resume": "Damen Naval a attribué un contrat à l'entreprise Ghenova dans le cadre du programme de frégates PES destiné à la marine colombienne.",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Maritime Executive",
+   "lien": "https://maritime-executive.com/corporate/damen-naval-awards-ghenova-contract-for-colombian-pes-frigate-programme",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Iran : Dévoilement de nouveaux drones tueurs de troupes",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    364,
+    840
+   ],
+   "resume": "L'Iran a dévoilé de nouveaux drones dits « tueurs de troupes », incluant un modèle présentant une ressemblance avec une arme américaine.",
+   "incomplet": true,
+   "src": "C",
+   "media": "WFIW",
+   "lien": "https://www.wfiwradio.com/2026/11/30/iran-unveils-new-troop-killer-drones-including-us-weapon-look-alike-expert-warns/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Elbit Systems dévoile l'intercepteur Iron Hawk et les munitions Skyburst",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    376
+   ],
+   "resume": "L'entreprise Elbit Systems a dévoilé Iron Hawk, un intercepteur de drones autonome, lors d'une démonstration en direct comprenant également de nouvelles munitions Skyburst.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/elbit-systems-unveils-iron-hawk-and-shows-skyburst-round-in-live-counter-drone-demonstration/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Pologne - Contrat de maintenance de 10 ans pour la flotte de chars Abrams",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    616,
+    840
+   ],
+   "resume": "La Pologne a signé un accord-cadre de 10 ans avec l'entreprise Military Automotive Works (WZM) pour la réparation, l'inspection et la maintenance de ses 366 chars Abrams M1A1 FEP et M1A2.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/polish-firm-wins-10-year-deal-to-maintain-abrams-tank-fleet/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "États-Unis - Sikorsky décroche un contrat de 1,8 milliard de dollars pour 25 hélicoptères",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Sikorsky (Lockheed Martin) a reçu un contrat d'une valeur de 1,8 milliard de dollars pour la construction de 25 hélicoptères destinés aux Garde-côtes américains.",
+   "incomplet": false,
+   "src": "C",
+   "media": "WTNH.com",
+   "lien": "https://www.wtnh.com/news/connecticut/fairfield/sikorsky-receives-1-8b-contract-to-build-25-helicopters-for-us-coast-guard/",
+   "autres_liens": [
+    {
+     "media": "Defence Industry Europe",
+     "lien": "https://defence-industry.eu/lockheed-martins-sikorsky-lands-1-8-billion-contract-for-25-u-s-coast-guard-helicopters/"
+    }
+   ],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Iran - Dévoilement de nouveaux drones tueurs de troupes",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    364
+   ],
+   "resume": "L'Iran a dévoilé de nouveaux drones dits tueurs de troupes, incluant un modèle ressemblant à un armement américain.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Fox News",
+   "lien": "https://www.foxnews.com/world/iran-unveils-new-troop-killer-drones-including-one-resembling-us-weapon-expert-warns",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Rheinmetall - Dévoilement du concept d'un drone de surface arsenal",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    276
+   ],
+   "resume": "L'entreprise Rheinmetall a dévoilé le concept d'un nouveau drone de surface de type arsenal.",
+   "incomplet": true,
+   "src": "B",
+   "media": "Zone Militaire",
+   "lien": "https://www.opex360.com/2026/11/30/rheinmetall-devoile-le-concept-dun-drone-de-surface-arsenal/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Suède et Norvège - Accord de développement conjoint entre Sweden Dynamics et Noorder Dynamics",
+   "cat": "programme",
+   "domaine": "Armement",
+   "pays": [
+    752,
+    578
+   ],
+   "resume": "Les entreprises Sweden Dynamics et Noorder Dynamics ont signé un accord de développement conjoint.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Nordic Defence Sector",
+   "lien": "https://nordicdefencesector.com/fr/article/sweden-dynamics-and-noorder-dynamics-enter-development-partnership",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "États-Unis - Commande d'un véhicule robotique terrestre à la compagnie canadienne Canadensys Aerospace",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    840,
+    124
+   ],
+   "resume": "L'armée américaine, via le DEVCOM, a passé commande d'un véhicule terrestre sans pilote à six roues nommé RAPTOR, développé par l'entreprise canadienne Canadensys Aerospace à partir de technologies issues de son programme de rover lunaire.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/u-s-army-orders-moon-rover-based-robot-from-canada/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "États-Unis - Essai de tir de missile avec le drone de combat YFQ-42A Vengeance",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "L'US Air Force a mené un essai de tir réel de missile en utilisant le drone de combat YFQ-42A Vengeance.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Fox News",
+   "lien": "https://www.foxnews.com/us/air-force-conducts-live-fire-missile-test-yfq-42a-vengeance-combat-drone",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "UE - Lancement de l'Alliance des drones UE-Ukraine",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    804,
+    250
+   ],
+   "resume": "L'Union européenne lance l'Alliance des drones UE-Ukraine et ouvre un appel à candidatures pour l'année 2026. Cette initiative vise à renforcer la coopération dans le domaine des drones entre l'industrie européenne et l'Ukraine.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Clubic.com",
+   "lien": "https://www.clubic.com/actualite-642025-l-ue-lance-l-alliance-des-drones-ue-ukraine-appel-a-candidatures-ouvert-pour-2026.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Émirats arabes unis - EDGE Group dévoile l'intercepteur anti-drone SHAHEEN",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    784
+   ],
+   "resume": "Le groupe émirati EDGE a dévoilé le SHAHEEN, un intercepteur autonome conçu pour détruire les drones hostiles en vol. Cette présentation intervient à la suite d'essais en vol réussis.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/edge-group-unveils-shaheen-autonomous-counter-drone-interceptor-after-flight-trials/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Israël - Elbit dévoile le système anti-drone Iron Hawk",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    376
+   ],
+   "resume": "La société israélienne Elbit a dévoilé l'Iron Hawk ainsi que de nouveaux systèmes de défense multicouches basés sur l'utilisation de drones pour intercepter d'autres drones.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Ynetnews",
+   "lien": "https://www.ynetnews.com/business/article/skmlj4jkxg",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Koweït - Electro Optic Systems décroche un contrat anti-drone",
+   "cat": "vente",
+   "domaine": "Anti-drone",
+   "pays": [
+    414,
+    36
+   ],
+   "resume": "L'entreprise Electro Optic Systems a remporté un contrat de lutte anti-drone auprès du Koweït. Aucun détail financier global ou volume précis n'est mentionné dans l'article.",
+   "incomplet": true,
+   "src": "C",
+   "media": "www.marketscreener.com",
+   "lien": "https://www.marketscreener.com/news/electro-optic-systems-secures-kuwait-counter-drone-contract-shares-rise-3-ce7851dfd98cf42d",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat de 1,8 milliard de dollars pour les hélicoptères MH-60R/CG",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "L'US Navy et les Gardes-côtes américains ont attribué un contrat d'une valeur de 1,8 milliard de dollars pour des aéronefs de nouvelle génération MH-60R/CG.",
+   "incomplet": false,
+   "src": "A",
+   "media": "navy.mil",
+   "lien": "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4661420/coast-guard-navy-announce-18b-contract-award-for-next-generation-mh-60rcg-aircr/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Chine - AVIC dévoile le modèle biplace J-10CSE",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    156
+   ],
+   "resume": "Le constructeur AVIC a dévoilé un modèle de chasseur biplace J-10CSE, positionné pour concurrencer le Rafale B, le Gripen E et le F-16D sur les marchés internationaux.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Meta-Defense",
+   "lien": "https://meta-defense.fr/en/2026/11/30/avic-presente-j-10cse-biplace/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Israël - Esh-Tech teste son laser anti-drone DroneLight",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    376
+   ],
+   "resume": "La startup israélienne Esh-Tech a réalisé des essais sur le terrain de son arme laser DroneLight aux côtés de partenaires de défense. Le système est conçu pour neutraliser des drones en une à deux secondes.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/israeli-startup-tests-laser-that-can-down-a-drone-in-2-seconds/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Israël : Elbit dévoile un nouvel intercepteur de drone et une munition à proximétité",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    376
+   ],
+   "resume": "L'entreprise Elbit a dévoilé un nouvel intercepteur de drone ainsi qu'une munition à proximité dans le cadre d'une initiative de défense multicouche.",
+   "incomplet": false,
+   "src": "C",
+   "media": "CTech",
+   "lien": "https://www.calcalistech.com/ctechnews/article/qudsw9uqz",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Turquie : Le drone kamikaze FPV ALKAN de STM entre en service",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "Le drone FPV kamikaze STM ALKAN a achevé ses tests de recette et est entré dans l'inventaire des forces turques.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Envanter Medya",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZnBaRFFETF9IQTZNcnFVaFVsS0lTX1Vlc1R0T0FjZTAzNFF1OTlrY1Y2dF9LTXlyeHVNM01lckdFd2VFNzhtamJYZGR6ZWlyWk9tTXlhbWhtTUtUbkF1SHRLOENKRnd0V2loQ2Y0TnRPcXBUblFERzJSWjRUY0JRcw?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Émirats arabes unis : EDGE Group dévoile l'intercepteur anti-drone autonome SHAHEEN",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    784
+   ],
+   "resume": "Le groupe EDGE a dévoilé le SHAHEEN, un intercepteur anti-drone autonome.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Envanter Medya",
+   "lien": "https://envantermedya.com/en/edge-group-unveils-shaheen-counter-drone-interceptor/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
    "statut": "à vérifier"
   }
  ]
