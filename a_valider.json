@@ -298,24 +298,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-01",
-   "date_incertaine": true,
-   "titre": "Australie - Drone MQ-28 Ghost Bat",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    36
-   ],
-   "resume": "Le drone MQ-28 Ghost Bat de Boeing a réalisé avec succès un engagement armé air-sol autonome contre une cible terrestre, démontrant une flexibilité de mission accrue.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/australias-ghost-bat-fighter-drone-tests-ground-attack/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-01",
-   "statut": "valide"
-  },
-  {
    "date": "2026-11-29",
    "date_incertaine": false,
    "titre": "Canada - Speer Ammunition, contrat de munitions",

@@ -725,6 +725,19 @@
    "summary": "Les Émirats arabes unis mènent des discussions avancées pour l'acquisition du système de missiles BrahMos auprès de l'Inde, pour un montant estimé à 800 millions de dollars.",
    "source": "Reuters",
    "url": "https://www.reuters.com/world/india/uae-advanced-talks-buy-800-million-brahmos-missile-system-india-2026-12-01/"
+  },
+  {
+   "id": "a-055",
+   "date": "2026-12-01",
+   "pays": [
+    36
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Australie - Drone MQ-28 Ghost Bat",
+   "summary": "Le drone MQ-28 Ghost Bat de Boeing a réalisé avec succès un engagement armé air-sol autonome contre une cible terrestre, démontrant une flexibilité de mission accrue.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/australias-ghost-bat-fighter-drone-tests-ground-attack/"
   }
  ]
 }
