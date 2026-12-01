@@ -629,6 +629,33 @@
    "summary": "Les entreprises Sweden Dynamics et Noorder Dynamics ont signé un accord de développement conjoint.",
    "source": "Nordic Defence Sector",
    "url": "https://nordicdefencesector.com/fr/article/sweden-dynamics-and-noorder-dynamics-enter-development-partnership"
+  },
+  {
+   "id": "a-048",
+   "date": "2026-12-01",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "États-Unis - Essai de tir de missile avec le drone de combat YFQ-42A Vengeance",
+   "summary": "L'US Air Force a mené un essai de tir réel de missile en utilisant le drone de combat YFQ-42A Vengeance.",
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/us/air-force-conducts-live-fire-missile-test-yfq-42a-vengeance-combat-drone"
+  },
+  {
+   "id": "a-049",
+   "date": "2026-12-01",
+   "pays": [
+    804,
+    250
+   ],
+   "cat": "programme",
+   "domaine": "Drones",
+   "title": "UE - Lancement de l'Alliance des drones UE-Ukraine",
+   "summary": "L'Union européenne lance l'Alliance des drones UE-Ukraine et ouvre un appel à candidatures pour l'année 2026. Cette initiative vise à renforcer la coopération dans le domaine des drones entre l'industrie européenne et l'Ukraine.",
+   "source": "Clubic.com",
+   "url": "https://www.clubic.com/actualite-642025-l-ue-lance-l-alliance-des-drones-ue-ukraine-appel-a-candidatures-ouvert-pour-2026.html"
   }
  ]
 }

@@ -175,43 +175,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "États-Unis - Essai de tir de missile avec le drone de combat YFQ-42A Vengeance",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "L'US Air Force a mené un essai de tir réel de missile en utilisant le drone de combat YFQ-42A Vengeance.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Fox News",
-   "lien": "https://www.foxnews.com/us/air-force-conducts-live-fire-missile-test-yfq-42a-vengeance-combat-drone",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-01",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "UE - Lancement de l'Alliance des drones UE-Ukraine",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    804,
-    250
-   ],
-   "resume": "L'Union européenne lance l'Alliance des drones UE-Ukraine et ouvre un appel à candidatures pour l'année 2026. Cette initiative vise à renforcer la coopération dans le domaine des drones entre l'industrie européenne et l'Ukraine.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Clubic.com",
-   "lien": "https://www.clubic.com/actualite-642025-l-ue-lance-l-alliance-des-drones-ue-ukraine-appel-a-candidatures-ouvert-pour-2026.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-01",
-   "statut": "valide"
-  },
-  {
    "date": "2026-11-30",
    "date_incertaine": false,
    "titre": "Émirats arabes unis - EDGE Group dévoile l'intercepteur anti-drone SHAHEEN",
