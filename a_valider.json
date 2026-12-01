@@ -335,24 +335,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "Turquie - ALPİN 2, premier vol autonome",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    792
-   ],
-   "resume": "L'ALPİN 2, présenté comme le premier hélicoptère sans pilote de fabrication turque, a réalisé avec succès son premier vol autonome dans sa configuration entièrement équipée.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defensehere",
-   "lien": "https://defensehere.com/fr/alpin-2-premier-helicoptere-sans-pilote-de-turquie-realise-son-premier-vol-autonome-dans-sa-configuration-entierement-equipee/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-01",
-   "statut": "valide"
-  },
-  {
    "date": "2026-11-30",
    "date_incertaine": false,
    "titre": "Palladyne AI - Essai du logiciel SwarmOS pour drones",
@@ -369,24 +351,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-01",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "États-Unis : Amentum retenu pour le soutien des missiles nucléaires intercontinentaux",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "L'US Air Force a attribué à Amentum un contrat d'une valeur maximale de 5,24 milliards de dollars pour fournir des services d'ingénierie et de soutien à sa force de missiles balistiques intercontinentaux jusqu'à la mi-2035. Ce contrat couvre à la fois le missile Minuteman III et son remplaçant, le missile Sentinel, en assurant un soutien technique, scientifique et d'ingénierie.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/amentum-wins-up-to-5-2-billion-for-u-s-nuclear-missile-engineering/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-01",
-   "statut": "valide"
   }
  ]
 }
