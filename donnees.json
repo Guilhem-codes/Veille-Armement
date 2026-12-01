@@ -601,6 +601,34 @@
    "summary": "Le drone turc KIZILELMA a complété un test de missile air-air. Par ailleurs, des drones AKINCI de fabrication turque ont abattu des drones chinois CH-95 au Soudan.",
    "source": "ssbulten.com.tr",
    "url": "https://ssbulten.com.tr/en/gundem/detay/turkeys-akinci-shoots-down-chinese-ch-95-drones-in-sudan-kizilelma-completes-air-to-air-missile-test--31519"
+  },
+  {
+   "id": "a-046",
+   "date": "2026-12-01",
+   "pays": [
+    300,
+    410
+   ],
+   "cat": "programme",
+   "domaine": "Naval",
+   "title": "Grèce : Mandat de production locale de 25 % pour les contrats de défense et offre de sous-marins coréens",
+   "summary": "La Grèce impose une exigence de production locale de 25 % pour ses contrats de défense, incitant les constructeurs navals coréens dans le cadre d'un appel d'offres de sous-marins évalué à 33,6 milliards de dollars.",
+   "source": "Businesskorea",
+   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282574"
+  },
+  {
+   "id": "a-047",
+   "date": "2026-12-01",
+   "pays": [
+    752,
+    578
+   ],
+   "cat": "programme",
+   "domaine": "Armement",
+   "title": "Suède et Norvège - Accord de développement conjoint entre Sweden Dynamics et Noorder Dynamics",
+   "summary": "Les entreprises Sweden Dynamics et Noorder Dynamics ont signé un accord de développement conjoint.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/fr/article/sweden-dynamics-and-noorder-dynamics-enter-development-partnership"
   }
  ]
 }

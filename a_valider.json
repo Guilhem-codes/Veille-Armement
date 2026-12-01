@@ -21,25 +21,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "Grèce : Mandat de production locale de 25 % pour les contrats de défense et offre de sous-marins coréens",
-   "cat": "programme",
-   "domaine": "Naval",
-   "pays": [
-    300,
-    410
-   ],
-   "resume": "La Grèce impose une exigence de production locale de 25 % pour ses contrats de défense, incitant les constructeurs navals coréens dans le cadre d'un appel d'offres de sous-marins évalué à 33,6 milliards de dollars.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Businesskorea",
-   "lien": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282574",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-01",
-   "statut": "valide"
-  },
-  {
    "date": "2026-11-30",
    "date_incertaine": false,
    "titre": "Colombie : Damen Naval attribue un contrat à Ghenova pour le programme de frégates PES",
@@ -173,25 +154,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-01",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "Suède et Norvège - Accord de développement conjoint entre Sweden Dynamics et Noorder Dynamics",
-   "cat": "programme",
-   "domaine": "Armement",
-   "pays": [
-    752,
-    578
-   ],
-   "resume": "Les entreprises Sweden Dynamics et Noorder Dynamics ont signé un accord de développement conjoint.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Nordic Defence Sector",
-   "lien": "https://nordicdefencesector.com/fr/article/sweden-dynamics-and-noorder-dynamics-enter-development-partnership",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-01",
-   "statut": "valide"
   },
   {
    "date": "2026-11-30",
