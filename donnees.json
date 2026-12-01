@@ -818,6 +818,32 @@
    "summary": "L'armée américaine, via le DEVCOM, a passé commande d'un véhicule terrestre sans pilote à six roues nommé RAPTOR, développé par l'entreprise canadienne Canadensys Aerospace à partir de technologies issues de son programme de rover lunaire.",
    "source": "The Defence Blog – Military and Defense News",
    "url": "https://defence-blog.com/u-s-army-orders-moon-rover-based-robot-from-canada/"
+  },
+  {
+   "id": "a-062",
+   "date": "2026-11-30",
+   "pays": [
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "title": "Chine - AVIC dévoile le modèle biplace J-10CSE",
+   "summary": "Le constructeur AVIC a dévoilé un modèle de chasseur biplace J-10CSE, positionné pour concurrencer le Rafale B, le Gripen E et le F-16D sur les marchés internationaux.",
+   "source": "Meta-Defense",
+   "url": "https://meta-defense.fr/en/2026/11/30/avic-presente-j-10cse-biplace/"
+  },
+  {
+   "id": "a-063",
+   "date": "2026-11-30",
+   "pays": [
+    376
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Israël - Esh-Tech teste son laser anti-drone DroneLight",
+   "summary": "La startup israélienne Esh-Tech a réalisé des essais sur le terrain de son arme laser DroneLight aux côtés de partenaires de défense. Le système est conçu pour neutraliser des drones en une à deux secondes.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/israeli-startup-tests-laser-that-can-down-a-drone-in-2-seconds/"
   }
  ]
 }
