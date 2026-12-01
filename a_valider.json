@@ -4,45 +4,6 @@
   {
    "date": "2026-11-30",
    "date_incertaine": false,
-   "titre": "Colombie : Damen Naval attribue un contrat à Ghenova pour le programme de frégates PES",
-   "cat": "programme",
-   "domaine": "Naval",
-   "pays": [
-    528,
-    170,
-    724
-   ],
-   "resume": "Damen Naval a attribué un contrat à l'entreprise Ghenova dans le cadre du programme de frégates PES destiné à la marine colombienne.",
-   "incomplet": true,
-   "src": "C",
-   "media": "The Maritime Executive",
-   "lien": "https://maritime-executive.com/corporate/damen-naval-awards-ghenova-contract-for-colombian-pes-frigate-programme",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-01",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-11-30",
-   "date_incertaine": false,
-   "titre": "Iran : Dévoilement de nouveaux drones tueurs de troupes",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    364,
-    840
-   ],
-   "resume": "L'Iran a dévoilé de nouveaux drones dits « tueurs de troupes », incluant un modèle présentant une ressemblance avec une arme américaine.",
-   "incomplet": true,
-   "src": "C",
-   "media": "WFIW",
-   "lien": "https://www.wfiwradio.com/2026/11/30/iran-unveils-new-troop-killer-drones-including-us-weapon-look-alike-expert-warns/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-01",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-11-30",
-   "date_incertaine": false,
    "titre": "Elbit Systems dévoile l'intercepteur Iron Hawk et les munitions Skyburst",
    "cat": "antidrone",
    "domaine": "Anti-drone",
