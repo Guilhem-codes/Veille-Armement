@@ -319,25 +319,6 @@
   {
    "date": "2026-12-01",
    "date_incertaine": false,
-   "titre": "Émirats arabes unis et Inde - Missiles BrahMos et drones",
-   "cat": "programme",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    784,
-    356
-   ],
-   "resume": "Les Émirats arabes unis sont proches de signer un contrat record de 800 millions de dollars pour l'acquisition de missiles BrahMos et manifestent également un intérêt pour des drones indiens, selon un rapport.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Moneycontrol.com",
-   "lien": "https://www.moneycontrol.com/defence/uae-eyes-biggest-ever-brahmos-deal-worth-800-million-turns-to-india-for-drones-amid-us-supply-concerns-report-article-14092888.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-01",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
    "titre": "États-Unis - BAE Systems, véhicules de dépannage M88A2 Hercules",
    "cat": "vente",
    "domaine": "Terrestre",
