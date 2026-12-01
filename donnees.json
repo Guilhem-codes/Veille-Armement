@@ -857,6 +857,46 @@
    "summary": "Le drone FPV kamikaze STM ALKAN a achevé ses tests de recette et est entré dans l'inventaire des forces turques.",
    "source": "Envanter Medya",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZnBaRFFETF9IQTZNcnFVaFVsS0lTX1Vlc1R0T0FjZTAzNFF1OTlrY1Y2dF9LTXlyeHVNM01lckdFd2VFNzhtamJYZGR6ZWlyWk9tTXlhbWhtTUtUbkF1SHRLOENKRnd0V2loQ2Y0TnRPcXBUblFERzJSWjRUY0JRcw?oc=5"
+  },
+  {
+   "id": "a-065",
+   "date": "2026-11-29",
+   "pays": [
+    124,
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Munitions",
+   "title": "Canada - Speer Ammunition, contrat de munitions",
+   "summary": "L'entreprise Speer Ammunition a remporté un contrat de défense pour des munitions auprès du Canada. Aucun détail supplémentaire sur les volumes ou les montants n'est fourni dans l'article.",
+   "source": "Wisevoter",
+   "url": "https://wisevoter.com/world/ca/2026/11/29/speer-ammunition-canadian-defence-contract"
+  },
+  {
+   "id": "a-066",
+   "date": "2026-11-30",
+   "pays": [
+    276
+   ],
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "title": "Rheinmetall - Véhicules de combat Lynx",
+   "summary": "L'entreprise Rheinmetall a remporté une commande majeure portant sur ses véhicules de combat Lynx. L'article ne précise pas l'acheteur étatique exact ni le montant total.",
+   "source": "Asia Pacific Defence Reporter",
+   "url": "https://asiapacificdefencereporter.com/posts/rheinmetall-wins-major-lynx-combat-vehicle-order"
+  },
+  {
+   "id": "a-067",
+   "date": "2026-11-30",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Palladyne AI - Essai du logiciel SwarmOS pour drones",
+   "summary": "L'entreprise Palladyne AI a testé son logiciel SwarmOS en simulation en temps réel en faisant coopérer 300 drones virtuels comme une seule équipe pour localiser et suivre des cibles en mouvement.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/palladyne-ai-tests-swarmos-with-300-virtual-drones-in-its-largest-simulation-to-date/"
   }
  ]
 }
