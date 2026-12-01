@@ -573,6 +573,34 @@
    "summary": "La US Navy a attribué à Sikorsky (Lockheed Martin) un contrat d'une valeur de 1,8 milliard de dollars visant le développement et la construction de 25 hélicoptères MH-60R/CG destinés à l'US Coast Guard. Les livraisons et la mise en service s'échelonneront par étapes jusqu'en septembre 2032.",
    "source": "Defence Industry Europe",
    "url": "https://defence-industry.eu/lockheed-martins-sikorsky-lands-1-8-billion-contract-for-25-u-s-coast-guard-helicopters/"
+  },
+  {
+   "id": "a-044",
+   "date": "2026-12-01",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "title": "États-Unis : Commande de 15 ravitailleurs KC-46A supplémentaires pour l'US Air Force à Boeing",
+   "summary": "Boeing a reçu une commande pour construire 15 avions ravitailleurs KC-46A supplémentaires au profit de l'US Air Force.",
+   "source": "Aerospace Manufacturing and Design",
+   "url": "https://www.aerospacemanufacturinganddesign.com/news/boeing-build-15-additional-us-air-force-kc-46a-tankers/"
+  },
+  {
+   "id": "a-045",
+   "date": "2026-12-01",
+   "pays": [
+    792,
+    729,
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Turquie : Essai de missile air-air réussi pour le KIZILELMA et abattage de drones au Soudan",
+   "summary": "Le drone turc KIZILELMA a complété un test de missile air-air. Par ailleurs, des drones AKINCI de fabrication turque ont abattu des drones chinois CH-95 au Soudan.",
+   "source": "ssbulten.com.tr",
+   "url": "https://ssbulten.com.tr/en/gundem/detay/turkeys-akinci-shoots-down-chinese-ch-95-drones-in-sudan-kizilelma-completes-air-to-air-missile-test--31519"
   }
  ]
 }

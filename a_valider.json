@@ -23,44 +23,6 @@
   {
    "date": "2026-12-01",
    "date_incertaine": false,
-   "titre": "États-Unis : Commande de 15 ravitailleurs KC-46A supplémentaires pour l'US Air Force à Boeing",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    840
-   ],
-   "resume": "Boeing a reçu une commande pour construire 15 avions ravitailleurs KC-46A supplémentaires au profit de l'US Air Force.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Aerospace Manufacturing and Design",
-   "lien": "https://www.aerospacemanufacturinganddesign.com/news/boeing-build-15-additional-us-air-force-kc-46a-tankers/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-01",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "Turquie : Essai de missile air-air réussi pour le KIZILELMA et abattage de drones au Soudan",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    792,
-    729,
-    156
-   ],
-   "resume": "Le drone turc KIZILELMA a complété un test de missile air-air. Par ailleurs, des drones AKINCI de fabrication turque ont abattu des drones chinois CH-95 au Soudan.",
-   "incomplet": false,
-   "src": "C",
-   "media": "ssbulten.com.tr",
-   "lien": "https://ssbulten.com.tr/en/gundem/detay/turkeys-akinci-shoots-down-chinese-ch-95-drones-in-sudan-kizilelma-completes-air-to-air-missile-test--31519",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-01",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
    "titre": "Grèce : Mandat de production locale de 25 % pour les contrats de défense et offre de sous-marins coréens",
    "cat": "programme",
    "domaine": "Naval",
