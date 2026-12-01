@@ -791,6 +791,33 @@
    "summary": "La Pologne a signé un accord-cadre de 10 ans avec l'entreprise Military Automotive Works (WZM) pour la réparation, l'inspection et la maintenance de ses 366 chars Abrams M1A1 FEP et M1A2.",
    "source": "The Defence Blog – Military and Defense News",
    "url": "https://defence-blog.com/polish-firm-wins-10-year-deal-to-maintain-abrams-tank-fleet/"
+  },
+  {
+   "id": "a-060",
+   "date": "2026-11-30",
+   "pays": [
+    276
+   ],
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "title": "Rheinmetall - Dévoilement du concept d'un drone de surface arsenal",
+   "summary": "L'entreprise Rheinmetall a dévoilé le concept d'un nouveau drone de surface de type arsenal.",
+   "source": "Zone Militaire",
+   "url": "https://www.opex360.com/2026/11/30/rheinmetall-devoile-le-concept-dun-drone-de-surface-arsenal/"
+  },
+  {
+   "id": "a-061",
+   "date": "2026-11-30",
+   "pays": [
+    840,
+    124
+   ],
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "title": "États-Unis - Commande d'un véhicule robotique terrestre à la compagnie canadienne Canadensys Aerospace",
+   "summary": "L'armée américaine, via le DEVCOM, a passé commande d'un véhicule terrestre sans pilote à six roues nommé RAPTOR, développé par l'entreprise canadienne Canadensys Aerospace à partir de technologies issues de son programme de rover lunaire.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/u-s-army-orders-moon-rover-based-robot-from-canada/"
   }
  ]
 }
