@@ -261,25 +261,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-01",
-   "date_incertaine": true,
-   "titre": "Émirats arabes unis et Inde - Système de missiles BrahMos",
-   "cat": "programme",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    784,
-    356
-   ],
-   "resume": "Les Émirats arabes unis mènent des discussions avancées pour l'acquisition du système de missiles BrahMos auprès de l'Inde, pour un montant estimé à 800 millions de dollars.",
-   "incomplet": false,
-   "src": "A",
-   "media": "Reuters",
-   "lien": "https://www.reuters.com/world/india/uae-advanced-talks-buy-800-million-brahmos-missile-system-india-2026-12-01/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-01",
-   "statut": "valide"
-  },
-  {
    "date": "2026-11-30",
    "date_incertaine": false,
    "titre": "Smart Shooter - Contrat anti-drone de 1,1 million de dollars",
