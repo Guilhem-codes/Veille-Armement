@@ -319,24 +319,6 @@
   {
    "date": "2026-12-01",
    "date_incertaine": false,
-   "titre": "États-Unis - BAE Systems, véhicules de dépannage M88A2 Hercules",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    840
-   ],
-   "resume": "L'U.S. Army a ajouté 56,3 millions de dollars à un contrat attribué à BAE Systems pour la production et la livraison de nouveaux véhicules blindés de dépannage M88A2 Hercules ainsi que des travaux de prolongation de durée de vie, suite à l'abandon du projet de mise à niveau vers le M88A3.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/u-s-army-orders-more-m88a2-hercules-after-scrapping-m88a3-upgrade/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-01",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
    "titre": "État membre de l'OTAN - Smart Shooter, viseurs SMASH 3000",
    "cat": "vente",
    "domaine": "Électronique",
