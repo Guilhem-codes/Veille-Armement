@@ -58,24 +58,6 @@
   {
    "date": "2026-12-01",
    "date_incertaine": false,
-   "titre": "Suisse - Assouplissement du régime d'exportation d'armement",
-   "cat": "programme",
-   "domaine": "Armement",
-   "pays": [
-    756
-   ],
-   "resume": "La Suisse, traditionnellement neutre sur le plan militaire, a procédé à un assouplissement de son régime d'exportation d'armement. Cette modification législative ou réglementaire ajuste les conditions de vente de matériel militaire à l'étranger.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Breaking Defense",
-   "lien": "https://breakingdefense.com/2026/12/military-neutral-switzerland-loosens-arms-export-regime/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
    "titre": "États-Unis (Rhoads Industries) - Contrat de sous-marins de 2,5 milliards de dollars",
    "cat": "vente",
    "domaine": "Naval",
