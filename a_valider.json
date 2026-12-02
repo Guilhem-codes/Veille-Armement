@@ -4,43 +4,6 @@
   {
    "date": "2026-12-01",
    "date_incertaine": false,
-   "titre": "Émirats arabes unis (Edge Group) - Dévoilement d'un intercepteur anti-drone",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    784
-   ],
-   "resume": "Edge Group a dévoilé un nouvel intercepteur destiné à la lutte anti-drone. Ce système vient enrichir l'offre du groupe en matière de neutralisation des menaces aériennes sans pilote.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Aviation Week",
-   "lien": "https://aviationweek.com/aerospacedailydepartments/brief-edge-group-unveils-counter-drone-interceptor",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": true,
-   "titre": "EAU - Discussions pour l'achat de missiles BrahMos",
-   "cat": "programme",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    784,
-    356
-   ],
-   "resume": "Les Émirats arabes unis sont en discussion pour l'acquisition de missiles BrahMos dans le cadre d'un contrat potentiel estimé à 800 millions de dollars, qui pourrait être conclu début 2027.",
-   "incomplet": true,
-   "src": "C",
-   "media": "BigGo Finance",
-   "lien": "https://finance.biggo.com/news/cea1d8b4-0363-40bd-8394-3b8b380d49e4",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
    "titre": "Inde et Émirats arabes unis - Missiles BrahMos",
    "cat": "vente",
    "domaine": "Missiles et défense aérienne",
