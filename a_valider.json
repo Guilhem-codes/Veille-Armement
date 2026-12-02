@@ -312,24 +312,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-02",
-   "date_incertaine": false,
-   "titre": "Inde - Commande de deux corvettes à un chantier naval",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    356
-   ],
-   "resume": "Un constructeur naval indien a obtenu une commande portant sur la construction de deux corvettes.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Baird Maritime",
-   "lien": "https://www.bairdmaritime.com/amp/story/security/naval/naval-ships/grse-lt-indian-navy-corvettes",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-01",
    "date_incertaine": false,
    "titre": "Russie - Présentation du missile 305E au salon aéronautique en Chine par Rostec",
