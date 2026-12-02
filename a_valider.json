@@ -40,24 +40,6 @@
   {
    "date": "2026-12-01",
    "date_incertaine": false,
-   "titre": "US Air Force - Test de tir réel CCA avec General Atomics",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "L'US Air Force a mené avec succès un test de tir réel impliquant un drone de type Collaborative Combat Aircraft (CCA) développé par General Atomics. Ce test marque une étape importante dans l'évaluation des capacités de combat collaboratif de l'appareil.",
-   "incomplet": false,
-   "src": "C",
-   "media": "DefenseScoop",
-   "lien": "https://defensescoop.com/2026/12/01/air-force-cca-live-fire-test-general-atomics/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
    "titre": "Israël (IAI) - Dévoilement du système de défense Radar Guard",
    "cat": "nouveau",
    "domaine": "Électronique",
