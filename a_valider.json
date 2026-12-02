@@ -4,24 +4,6 @@
   {
    "date": "2026-12-01",
    "date_incertaine": false,
-   "titre": "Israël - Elbit dévoile l'intercepteur de drones Iron Hawk",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    376
-   ],
-   "resume": "La société Elbit a dévoilé l'intercepteur de drones Iron Hawk, destiné aux forces mobiles et à la défense de sites. Aucun détail supplémentaire sur les performances ou les contrats n'est précisé dans l'article.",
-   "incomplet": true,
-   "src": "B",
-   "media": "Breaking Defense",
-   "lien": "https://breakingdefense.com/2026/12/elbit-unveils-iron-hawk-drone-interceptor-for-mobile-forces-and-site-defense/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
    "titre": "États-Unis - Les drones YFQ-42 de l'US Air Force déclarés opérationnels après un test de tir réel",
    "cat": "nouveau",
    "domaine": "Drones",
