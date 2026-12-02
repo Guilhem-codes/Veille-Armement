@@ -212,24 +212,6 @@
   },
   {
    "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "France - ArianeGroup, missile balistique anti-navire B-Strike 1000",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    250
-   ],
-   "resume": "ArianeGroup a dévoilé le nouveau missile balistique anti-navire B-Strike 1000.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Naval News",
-   "lien": "https://www.navalnews.com/naval-news/2026/12/arianegroup-unveils-b-strike-1000-anti-ship-ballistic-missile/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-01",
    "date_incertaine": true,
    "titre": "Pays-Bas / Colombie - Damen Naval attribue un contrat à Ghenova pour la frégate PES",
    "cat": "vente",
