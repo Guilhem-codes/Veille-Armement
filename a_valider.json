@@ -1,24 +1,4 @@
 {
  "mise_a_jour": "2026-12-02",
- "propositions": [
-  {
-   "date": "2026-12-01",
-   "date_incertaine": true,
-   "titre": "Australie / États-Unis - Premier essai de largage de bombe par le drone MQ-28 Ghost Bat",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    36,
-    840
-   ],
-   "resume": "Boeing a annoncé que le drone MQ-28 Ghost Bat a réalisé avec succès son tout premier essai de largage air-sol d'une bombe GBU-39/B. Cet essai marque une étape importante dans le développement des capacités offensives de l'appareil.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/boeing-says-mq-28-ghost-bat-released-gbu-39-b-bomb-in-its-first-air-to-ground-test/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "rejete"
-  }
- ]
+ "propositions": []
 }
