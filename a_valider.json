@@ -4,24 +4,6 @@
   {
    "date": "2026-12-01",
    "date_incertaine": false,
-   "titre": "Israël (IAI) - Dévoilement du système de défense Radar Guard",
-   "cat": "nouveau",
-   "domaine": "Électronique",
-   "pays": [
-    376
-   ],
-   "resume": "Israel Aerospace Industries (IAI) a dévoilé le système Radar Guard, conçu pour défendre les radars militaires stratégiques contre les attaques de missiles. Ce nouveau dispositif vise à renforcer la protection des infrastructures de détection et de commandement.",
-   "incomplet": false,
-   "src": "C",
-   "media": "CTech",
-   "lien": "https://www.calcalistech.com/ctechnews/article/sjp11lwnjmx",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
    "titre": "États-Unis (Rhoads Industries) - Contrat de sous-marins de 2,5 milliards de dollars",
    "cat": "vente",
    "domaine": "Naval",
