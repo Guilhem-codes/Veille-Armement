@@ -4,24 +4,6 @@
   {
    "date": "2026-12-01",
    "date_incertaine": false,
-   "titre": "États-Unis - Northrop Grumman, production de propergol pour artillerie M1128",
-   "cat": "programme",
-   "domaine": "Munitions",
-   "pays": [
-    840
-   ],
-   "resume": "Northrop Grumman a obtenu un contrat de l'armée américaine pour développer un processus automatisé de fabrication d'un composant clé des munitions d'artillerie M1128 de 155 mm.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/northrop-grumman-to-develop-m1128-artillery-propellant-production-process-under-u-s-army-award/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
    "titre": "Ukraine - Ptashka Drones, drone FPV Ptashka-17",
    "cat": "nouveau",
    "domaine": "Drones",
