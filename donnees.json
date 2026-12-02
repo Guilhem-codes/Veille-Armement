@@ -990,6 +990,46 @@
    "summary": "Les Émirats arabes unis sont en discussion avec l'Inde pour l'achat de missiles BrahMos dans le cadre d'un contrat évalué à 800 millions de dollars, ce qui constituerait la plus grande exportation jamais réalisée pour ce système.",
    "source": "Swarajya",
    "url": "https://swarajyamag.com/amp/story/world%2Findia-eyes-biggest-ever-brahmos-export-deal-as-uae-in-talks-to-buy-missiles-worth-800-million-report"
+  },
+  {
+   "id": "a-075",
+   "date": "2026-12-01",
+   "pays": [
+    158,
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Taïwan - Tests de frappes coordonnées de deux drones avec des munitions rôdeuses Altius-600M",
+   "summary": "Taïwan a testé des frappes coordonnées impliquant deux drones utilisant des munitions rôdeuses Altius-600M. Aucun autre détail sur les quantités ou les contrats futurs n'est mentionné.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/01/taiwan-two-drone-coordinated-strikes/amp/"
+  },
+  {
+   "id": "a-076",
+   "date": "2026-12-01",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Naval",
+   "title": "États-Unis - Modification de contrat de 495 millions de dollars attribuée à HII pour la R&D sur les technologies de sous-marins",
+   "summary": "L'entreprise HII a reçu une modification de contrat potentielle de 495 millions de la part de la marine américaine pour la recherche et le développement (R&D) de technologies liées aux sous-marins.",
+   "source": "ExecutiveBiz",
+   "url": "https://www.executivebiz.com/articles/hii-navy-submarine-rd-contract-modification"
+  },
+  {
+   "id": "a-077",
+   "date": "2026-12-01",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "États-Unis - Production en série d'une nouvelle suite avionique par Griffon Aerospace pour les drones",
+   "summary": "Le fabricant de drones Griffon Aerospace a mis en production une nouvelle suite avionique développée avec des chercheurs de l'U.S. Army. Selon ces derniers, cette avionique coûte deux fois moins cher que les versions précédentes tout en offrant de meilleures performances.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/u-s-army-says-its-research-paves-way-for-cheaper-scalable-drone-production/"
   }
  ]
 }
