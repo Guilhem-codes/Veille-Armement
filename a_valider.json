@@ -131,42 +131,6 @@
   {
    "date": "2026-12-01",
    "date_incertaine": false,
-   "titre": "États-Unis - Attribution d'un contrat d'ingénierie de missiles nucléaires à Amentum",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "La société Amentum a remporté un contrat d'ingénierie pour les missiles nucléaires d'une valeur de 5,2 milliards de dollars.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Washington Technology",
-   "lien": "https://www.washingtontechnology.com/contracts/2026/12/amentum-wins-52b-nuclear-missile-engineering-task-order/417477/?oref=wt-homepage-river",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "Chine - Dévoilement du missile YJ-21E/S pour les chasseurs J-10C",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    156
-   ],
-   "resume": "La Chine a dévoilé le missile YJ-21E/S destiné à être emporté par les chasseurs J-10C.",
-   "incomplet": false,
-   "src": "C",
-   "media": "UA.NEWS",
-   "lien": "https://ua.news/en/dovkolo-svitu/u-kitayi-naperedodni-aviasalonu-pokazali-novu-balistichnu-raketu-dlia-vinishchuvacha-the-war-zone",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
    "titre": "Inde et Émirats arabes unis - Missiles BrahMos",
    "cat": "vente",
    "domaine": "Missiles et défense aérienne",
