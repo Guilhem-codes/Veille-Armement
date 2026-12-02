@@ -210,24 +210,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-02",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-02",
-   "date_incertaine": true,
-   "titre": "États-Unis - Livraison du 500e missile anti-navire AGM-158C LRASM",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin a livré le 500e missile de croisière anti-navire AGM-158C LRASM à l'U.S. Navy, selon l'annonce de cette dernière. Ce jalon confirme la production en cours et la montée en puissance de ce système pour l'aéronavale américaine.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/lockheed-martin-delivers-500th-agm-158c-lrasm-anti-ship-cruise-missile-u-s-navy-says/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "rejete"
   }
  ]
 }
