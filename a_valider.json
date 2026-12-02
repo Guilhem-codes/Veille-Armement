@@ -40,25 +40,6 @@
   {
    "date": "2026-12-01",
    "date_incertaine": false,
-   "titre": "États-Unis et Turquie - Annonce d'un accord potentiel sur les F-35 et le contrat du système de missile russe",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    840,
-    792
-   ],
-   "resume": "L'administration américaine envisage de fournir des avions F-35 à la Turquie en échange de l'abandon par cette dernière de son contrat relatif au système de missile russe. L'article mentionne cette annonce politique sans préciser de calendrier de livraison ou de montant de contrat signé.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Washington Examiner",
-   "lien": "https://www.washingtonexaminer.com/news/white-house/4819216/trump-reversal-from-first-administration-turkey-f35s-dropping-russian-missile-contract/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
    "titre": "US Air Force - Test de tir réel CCA avec General Atomics",
    "cat": "nouveau",
    "domaine": "Drones",
