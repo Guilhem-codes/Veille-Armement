@@ -4,24 +4,6 @@
   {
    "date": "2026-12-01",
    "date_incertaine": false,
-   "titre": "Allemagne - Préparation au premier vol du prototype VESTA de POLARIS Spaceplanes",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    276
-   ],
-   "resume": "La start-up aérospatiale allemande POLARIS Spaceplanes prépare le premier vol de son nouvel appareil plus grand baptisé VESTA, de la classe de masse au décollage d'une tonne. Cet événement intervient quelques mois seulement après le premier vol de son prototype de transporteur de missiles COBRA, l'appareil étant déjà en phase de préparation au vol.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/german-spaceplane-startup-readies-vesta-for-first-flight/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
    "titre": "Israël - Elbit dévoile l'intercepteur de drones Iron Hawk",
    "cat": "antidrone",
    "domaine": "Anti-drone",
@@ -395,24 +377,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-02",
-   "date_incertaine": false,
-   "titre": "Norvège - Contrat pour une base sous-marine",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    578
-   ],
-   "resume": "La Norvège a signé un contrat d'une valeur de 3,6 milliards de couronnes norvégiennes (NOK) pour la construction d'une base sous-marine.",
-   "incomplet": false,
-   "src": "C",
-   "media": "UA.NEWS",
-   "lien": "https://ua.news/en/dovkolo-svitu/u-norvegiyi-uklali-kontrakt-na-3-6-mlrd-kron-dlia-bazi-pidvodnikh-chovniv-defence24",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-01",
    "date_incertaine": false,
    "titre": "Inde - Systèmes de contrôle et lanceurs BrahMos pour la marine",
@@ -483,25 +447,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-02",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-02",
-   "date_incertaine": true,
-   "titre": "Inde - Émirats arabes unis : discussions pour l'exportation de missiles BrahMos",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    356,
-    784
-   ],
-   "resume": "Les Émirats arabes unis sont en discussion avec l'Inde pour l'achat de missiles BrahMos dans le cadre d'un contrat évalué à 800 millions de dollars, ce qui constituerait la plus grande exportation jamais réalisée pour ce système.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Swarajya",
-   "lien": "https://swarajyamag.com/amp/story/world%2Findia-eyes-biggest-ever-brahmos-export-deal-as-uae-in-talks-to-buy-missiles-worth-800-million-report",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "valide"
   },
   {
    "date": "2026-12-01",

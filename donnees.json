@@ -950,6 +950,46 @@
    "summary": "Un constructeur naval indien a obtenu une commande portant sur la construction de deux corvettes.",
    "source": "Baird Maritime",
    "url": "https://www.bairdmaritime.com/amp/story/security/naval/naval-ships/grse-lt-indian-navy-corvettes"
+  },
+  {
+   "id": "a-072",
+   "date": "2026-12-01",
+   "pays": [
+    276
+   ],
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "title": "Allemagne - Préparation au premier vol du prototype VESTA de POLARIS Spaceplanes",
+   "summary": "La start-up aérospatiale allemande POLARIS Spaceplanes prépare le premier vol de son nouvel appareil plus grand baptisé VESTA, de la classe de masse au décollage d'une tonne. Cet événement intervient quelques mois seulement après le premier vol de son prototype de transporteur de missiles COBRA, l'appareil étant déjà en phase de préparation au vol.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/german-spaceplane-startup-readies-vesta-for-first-flight/"
+  },
+  {
+   "id": "a-073",
+   "date": "2026-12-02",
+   "pays": [
+    578
+   ],
+   "cat": "vente",
+   "domaine": "Naval",
+   "title": "Norvège - Contrat pour une base sous-marine",
+   "summary": "La Norvège a signé un contrat d'une valeur de 3,6 milliards de couronnes norvégiennes (NOK) pour la construction d'une base sous-marine.",
+   "source": "UA.NEWS",
+   "url": "https://ua.news/en/dovkolo-svitu/u-norvegiyi-uklali-kontrakt-na-3-6-mlrd-kron-dlia-bazi-pidvodnikh-chovniv-defence24"
+  },
+  {
+   "id": "a-074",
+   "date": "2026-12-02",
+   "pays": [
+    356,
+    784
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Inde - Émirats arabes unis : discussions pour l'exportation de missiles BrahMos",
+   "summary": "Les Émirats arabes unis sont en discussion avec l'Inde pour l'achat de missiles BrahMos dans le cadre d'un contrat évalué à 800 millions de dollars, ce qui constituerait la plus grande exportation jamais réalisée pour ce système.",
+   "source": "Swarajya",
+   "url": "https://swarajyamag.com/amp/story/world%2Findia-eyes-biggest-ever-brahmos-export-deal-as-uae-in-talks-to-buy-missiles-worth-800-million-report"
   }
  ]
 }
