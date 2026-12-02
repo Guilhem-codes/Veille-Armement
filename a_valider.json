@@ -4,24 +4,6 @@
   {
    "date": "2026-12-01",
    "date_incertaine": false,
-   "titre": "États-Unis (Rhoads Industries) - Contrat de sous-marins de 2,5 milliards de dollars",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    840
-   ],
-   "resume": "Rhoads Industries développe ses activités au Navy Yard à la suite de l'attribution d'un contrat de 2,5 milliards de dollars lié à la construction de sous-marins. Cette expansion industrielle renforcera les capacités de production navale sur site.",
-   "incomplet": false,
-   "src": "C",
-   "media": "PHILADELPHIA.Today",
-   "lien": "https://philadelphia.today/2026/12/rhoads-industries-navy-yard-submarine-deal/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
    "titre": "Émirats arabes unis (Edge Group) - Dévoilement d'un intercepteur anti-drone",
    "cat": "antidrone",
    "domaine": "Anti-drone",
