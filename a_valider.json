@@ -220,25 +220,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-02",
-   "date_incertaine": false,
-   "titre": "Arabie saoudite et Qatar - Signature d'un accord de coopération de défense",
-   "cat": "programme",
-   "domaine": "Armement",
-   "pays": [
-    682,
-    634
-   ],
-   "resume": "L'Arabie saoudite et le Qatar ont signé un accord officiel de coopération dans le domaine de la défense. Ce pacte renforce les liens bilatéraux et sécuritaires entre les deux pays.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Al Jazeera",
-   "lien": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-01",
    "date_incertaine": false,
    "titre": "Émirats arabes unis (Edge Group) - Dévoilement d'un intercepteur anti-drone",
