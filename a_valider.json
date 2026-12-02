@@ -112,24 +112,6 @@
   {
    "date": "2026-12-01",
    "date_incertaine": false,
-   "titre": "Sikorsky - Contrat de 1,8 milliard de dollars pour des hélicoptères MH-60R",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    840
-   ],
-   "resume": "Sikorsky a décroché un contrat de 1,8 milliard de dollars portant sur de nouveaux hélicoptères MH-60R destinés aux garde-côtes américains. La fabrication doit débuter immédiatement sur plusieurs sites, avec un premier vol d'essai programmé pour 2028.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Breaking Defense",
-   "lien": "https://breakingdefense.com/2026/12/sikorsky-nabs-1-8-billion-contract-for-new-coast-guard-mh-60r-helicopters/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
    "titre": "États-Unis et Australie - Maintenance d'un sous-marin à HMAS Stirling",
    "cat": "nouveau",
    "domaine": "Naval",
