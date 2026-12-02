@@ -4,24 +4,6 @@
   {
    "date": "2026-12-01",
    "date_incertaine": false,
-   "titre": "États-Unis - Les drones YFQ-42 de l'US Air Force déclarés opérationnels après un test de tir réel",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "Les drones YFQ-42 de l'US Air Force sont désormais dotés de capacités de combat après avoir réussi un test de tir réel. L'article ne fournit pas de détails chiffrés sur le nombre d'appareils concernés ou les spécificités du test.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The National Interest",
-   "lien": "https://nationalinterest.org/blog/buzz/us-air-forces-yfq-42-drones-now-combat-capable-after-live-fire-test-ps-120126",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
    "titre": "Israël (IAI) - Dévoilement du système de défense Radar Guard",
    "cat": "nouveau",
    "domaine": "Électronique",
