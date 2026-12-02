@@ -211,26 +211,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-01",
-   "date_incertaine": true,
-   "titre": "Pays-Bas / Colombie - Damen Naval attribue un contrat à Ghenova pour la frégate PES",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    528,
-    170,
-    724
-   ],
-   "resume": "Damen Naval a attribué un contrat à l'entreprise Ghenova dans le cadre du programme colombien de frégates PES. Les détails spécifiques du contrat et les montants n'ont pas été précisés dans l'article.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Envanter Medya",
-   "lien": "https://envantermedya.com/en/en-damen-ghenova-colombia-pes-frigate-contract/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-11-30",
    "date_incertaine": true,
    "titre": "Pologne - Signature d'un contrat de maintenance pour 366 chars Abrams",
@@ -285,24 +265,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-02",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": true,
-   "titre": "Chine - Révélation du missile balistique air-sol YJ-21E/S transportable par chasseur",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    156
-   ],
-   "resume": "Un nouveau missile balistique air-sol chinois, désigné YJ-21E/S et conçu pour être emporté par un avion de chasse, a été dévoilé. L'apparition de ce modèle met en lumière l'extension des capacités de frappe aéroportées de l'armée chinoise.",
-   "incomplet": false,
-   "src": "B",
-   "media": "TWZ",
-   "lien": "https://www.twz.com/air/chinese-yj-21e-s-air-launched-ballistic-missile-that-can-be-carried-by-a-fighter-emerges",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "rejete"
   }
  ]
 }
