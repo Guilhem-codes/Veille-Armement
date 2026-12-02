@@ -3,24 +3,6 @@
  "propositions": [
   {
    "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "Ukraine - Ptashka Drones, drone FPV Ptashka-17",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    804
-   ],
-   "resume": "L'entreprise Ptashka Drones a dévoilé le drone FPV Ptashka-17, doté d'un contrôle par satellite Starlink et d'une fonction de veille.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Мілітарний",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KSmNRTjBnSVZIS1JBNjhpYVQwclBjSGpZZzJIbGk5R0JGTjZOby1HbGo3VVQ0LWF6SzVTVENrTEE4ekp5MTktSHV0YWR0UTd5ajl0T0F1QWRyRm5KOTYtTm00bWZsdWducjVlLWNtYWJvR3FoeHd4MThWWkw1RjQ?oc=5",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-01",
    "date_incertaine": true,
    "titre": "Australie / États-Unis - Premier essai de largage de bombe par le drone MQ-28 Ghost Bat",
    "cat": "nouveau",
