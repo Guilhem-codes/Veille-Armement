@@ -1,4 +1,674 @@
 {
- "mise_a_jour": "2026-12-01",
- "propositions": []
+ "mise_a_jour": "2026-12-02",
+ "propositions": [
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "États-Unis - Livraison du 500e missile anti-navire AGM-158C LRASM par Lockheed Martin",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "La U.S. Navy a reçu le 500e missile de croisière anti-navire Long-Range Anti-Ship Missile (LRASM) fabriqué par Lockheed Martin. Cette livraison intervient alors que le Pentagone se prépare à acquérir cette arme en quantités nettement plus importantes.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/lockheed-martin-delivers-500th-agm-158c-lrasm-anti-ship-cruise-missile-u-s-navy-says/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Allemagne - Préparation au premier vol du prototype VESTA de POLARIS Spaceplanes",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    276
+   ],
+   "resume": "La start-up aérospatiale allemande POLARIS Spaceplanes prépare le premier vol de son nouvel appareil plus grand baptisé VESTA, de la classe de masse au décollage d'une tonne. Cet événement intervient quelques mois seulement après le premier vol de son prototype de transporteur de missiles COBRA, l'appareil étant déjà en phase de préparation au vol.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/german-spaceplane-startup-readies-vesta-for-first-flight/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Israël - Elbit dévoile l'intercepteur de drones Iron Hawk",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    376
+   ],
+   "resume": "La société Elbit a dévoilé l'intercepteur de drones Iron Hawk, destiné aux forces mobiles et à la défense de sites. Aucun détail supplémentaire sur les performances ou les contrats n'est précisé dans l'article.",
+   "incomplet": true,
+   "src": "B",
+   "media": "Breaking Defense",
+   "lien": "https://breakingdefense.com/2026/12/elbit-unveils-iron-hawk-drone-interceptor-for-mobile-forces-and-site-defense/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "États-Unis - Les drones YFQ-42 de l'US Air Force déclarés opérationnels après un test de tir réel",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "Les drones YFQ-42 de l'US Air Force sont désormais dotés de capacités de combat après avoir réussi un test de tir réel. L'article ne fournit pas de détails chiffrés sur le nombre d'appareils concernés ou les spécificités du test.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The National Interest",
+   "lien": "https://nationalinterest.org/blog/buzz/us-air-forces-yfq-42-drones-now-combat-capable-after-live-fire-test-ps-120126",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Taïwan - Tests de frappes coordonnées de deux drones avec des munitions rôdeuses Altius-600M",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    158,
+    840
+   ],
+   "resume": "Taïwan a testé des frappes coordonnées impliquant deux drones utilisant des munitions rôdeuses Altius-600M. Aucun autre détail sur les quantités ou les contrats futurs n'est mentionné.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/01/taiwan-two-drone-coordinated-strikes/amp/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "États-Unis - Modification de contrat de 495 millions de dollars attribuée à HII pour la R&D sur les technologies de sous-marins",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise HII a reçu une modification de contrat potentielle de 495 millions de la part de la marine américaine pour la recherche et le développement (R&D) de technologies liées aux sous-marins.",
+   "incomplet": false,
+   "src": "C",
+   "media": "ExecutiveBiz",
+   "lien": "https://www.executivebiz.com/articles/hii-navy-submarine-rd-contract-modification",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "États-Unis - Production en série d'une nouvelle suite avionique par Griffon Aerospace pour les drones",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "Le fabricant de drones Griffon Aerospace a mis en production une nouvelle suite avionique développée avec des chercheurs de l'U.S. Army. Selon ces derniers, cette avionique coûte deux fois moins cher que les versions précédentes tout en offrant de meilleures performances.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/u-s-army-says-its-research-paves-way-for-cheaper-scalable-drone-production/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "États-Unis et Turquie - Annonce d'un accord potentiel sur les F-35 et le contrat du système de missile russe",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    840,
+    792
+   ],
+   "resume": "L'administration américaine envisage de fournir des avions F-35 à la Turquie en échange de l'abandon par cette dernière de son contrat relatif au système de missile russe. L'article mentionne cette annonce politique sans préciser de calendrier de livraison ou de montant de contrat signé.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Washington Examiner",
+   "lien": "https://www.washingtonexaminer.com/news/white-house/4819216/trump-reversal-from-first-administration-turkey-f35s-dropping-russian-missile-contract/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "US Air Force - Test de tir réel CCA avec General Atomics",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "L'US Air Force a mené avec succès un test de tir réel impliquant un drone de type Collaborative Combat Aircraft (CCA) développé par General Atomics. Ce test marque une étape importante dans l'évaluation des capacités de combat collaboratif de l'appareil.",
+   "incomplet": false,
+   "src": "C",
+   "media": "DefenseScoop",
+   "lien": "https://defensescoop.com/2026/12/01/air-force-cca-live-fire-test-general-atomics/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Israël (IAI) - Dévoilement du système de défense Radar Guard",
+   "cat": "nouveau",
+   "domaine": "Électronique",
+   "pays": [
+    376
+   ],
+   "resume": "Israel Aerospace Industries (IAI) a dévoilé le système Radar Guard, conçu pour défendre les radars militaires stratégiques contre les attaques de missiles. Ce nouveau dispositif vise à renforcer la protection des infrastructures de détection et de commandement.",
+   "incomplet": false,
+   "src": "C",
+   "media": "CTech",
+   "lien": "https://www.calcalistech.com/ctechnews/article/sjp11lwnjmx",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Suisse - Assouplissement du régime d'exportation d'armement",
+   "cat": "programme",
+   "domaine": "Armement",
+   "pays": [
+    756
+   ],
+   "resume": "La Suisse, traditionnellement neutre sur le plan militaire, a procédé à un assouplissement de son régime d'exportation d'armement. Cette modification législative ou réglementaire ajuste les conditions de vente de matériel militaire à l'étranger.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Breaking Defense",
+   "lien": "https://breakingdefense.com/2026/12/military-neutral-switzerland-loosens-arms-export-regime/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "États-Unis (Rhoads Industries) - Contrat de sous-marins de 2,5 milliards de dollars",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    840
+   ],
+   "resume": "Rhoads Industries développe ses activités au Navy Yard à la suite de l'attribution d'un contrat de 2,5 milliards de dollars lié à la construction de sous-marins. Cette expansion industrielle renforcera les capacités de production navale sur site.",
+   "incomplet": false,
+   "src": "C",
+   "media": "PHILADELPHIA.Today",
+   "lien": "https://philadelphia.today/2026/12/rhoads-industries-navy-yard-submarine-deal/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni - Exclusion d'Ineos de l'appel d'offres de véhicules militaires",
+   "cat": "programme",
+   "domaine": "Terrestre",
+   "pays": [
+    826
+   ],
+   "resume": "L'entreprise Ineos a été écartée d'un appel d'offres de véhicules militaires d'une valeur de 2 milliards de livres sterling. La décision a suscité de vives réactions de la part de la direction de l'entreprise.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Car Dealer Magazine",
+   "lien": "https://cardealermagazine.co.uk/ineos-axed-from-2bn-military-vehicle-tender-as-boss-blasts-bonkers-decision/329194",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "États-Unis (Californie) - Avantage fiscal de 50 millions pour Anduril",
+   "cat": "programme",
+   "domaine": "Armement",
+   "pays": [
+    840
+   ],
+   "resume": "L'État de Californie s'apprête à accorder un allègement fiscal de 50 millions de dollars à l'entreprise de technologie militaire et de surveillance Anduril. Cet accord vise à soutenir le développement industriel de la société sur place.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Mission Local",
+   "lien": "https://missionlocal.org/2026/12/anduril-california-peter-thiel-surveillance-defense-ai-tax-break/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Arabie saoudite et Qatar - Signature d'un accord de coopération de défense",
+   "cat": "programme",
+   "domaine": "Armement",
+   "pays": [
+    682,
+    634
+   ],
+   "resume": "L'Arabie saoudite et le Qatar ont signé un accord officiel de coopération dans le domaine de la défense. Ce pacte renforce les liens bilatéraux et sécuritaires entre les deux pays.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Al Jazeera",
+   "lien": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Émirats arabes unis (Edge Group) - Dévoilement d'un intercepteur anti-drone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    784
+   ],
+   "resume": "Edge Group a dévoilé un nouvel intercepteur destiné à la lutte anti-drone. Ce système vient enrichir l'offre du groupe en matière de neutralisation des menaces aériennes sans pilote.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Aviation Week",
+   "lien": "https://aviationweek.com/aerospacedailydepartments/brief-edge-group-unveils-counter-drone-interceptor",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Sikorsky - Contrat de 1,8 milliard de dollars pour des hélicoptères MH-60R",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "Sikorsky a décroché un contrat de 1,8 milliard de dollars portant sur de nouveaux hélicoptères MH-60R destinés aux garde-côtes américains. La fabrication doit débuter immédiatement sur plusieurs sites, avec un premier vol d'essai programmé pour 2028.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Breaking Defense",
+   "lien": "https://breakingdefense.com/2026/12/sikorsky-nabs-1-8-billion-contract-for-new-coast-guard-mh-60r-helicopters/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "États-Unis et Australie - Maintenance d'un sous-marin à HMAS Stirling",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    840,
+    36
+   ],
+   "resume": "L'US Navy a achevé une période de maintenance et de réparation de 37 jours sur le sous-marin USS Colorado à la base HMAS Stirling en Australie occidentale. Cette opération a permis de tester les techniciens et les installations locales en vue des rotations AUKUS prévues pour 2027.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/u-s-navy-tests-submarine-maintenance-in-australia-ahead-of-uss-colorados-2027-aukus-rotation/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": true,
+   "titre": "EAU - Discussions pour l'achat de missiles BrahMos",
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    784,
+    356
+   ],
+   "resume": "Les Émirats arabes unis sont en discussion pour l'acquisition de missiles BrahMos dans le cadre d'un contrat potentiel estimé à 800 millions de dollars, qui pourrait être conclu début 2027.",
+   "incomplet": true,
+   "src": "C",
+   "media": "BigGo Finance",
+   "lien": "https://finance.biggo.com/news/cea1d8b4-0363-40bd-8394-3b8b380d49e4",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "États-Unis - Achat de 25 hélicoptères MH-60R par les Gardes-côtes",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "Les Gardes-côtes américains vont recevoir 25 hélicoptères MH-60R basés sur les modèles de la Marine et équipés de treuils de sauvetage doubles. Le contrat avec Lockheed Martin s'élève à 1,8 milliard de dollars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Military.com",
+   "lien": "https://www.military.com/coast-guard-navy-awards-lockheed-martin-18-billion-contract-25-next-gen-m-60-seahawk-helicopters",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Inde - Commande de deux corvettes à un chantier naval",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    356
+   ],
+   "resume": "Un constructeur naval indien a obtenu une commande portant sur la construction de deux corvettes.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Baird Maritime",
+   "lien": "https://www.bairdmaritime.com/amp/story/security/naval/naval-ships/grse-lt-indian-navy-corvettes",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Russie - Présentation du missile 305E au salon aéronautique en Chine par Rostec",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    643,
+    156
+   ],
+   "resume": "Le groupe public de défense russe Rostec a annoncé qu'il présenterait pour la première fois son missile guidé aéroporté 305E en Chine lors du salon Airshow China qui s'ouvre le 7 décembre.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/russias-rostec-to-give-305e-helicopter-launched-missile-its-china-debut-at-december-airshow/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "États-Unis - Attribution d'un contrat d'ingénierie de missiles nucléaires à Amentum",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "La société Amentum a remporté un contrat d'ingénierie pour les missiles nucléaires d'une valeur de 5,2 milliards de dollars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Washington Technology",
+   "lien": "https://www.washingtontechnology.com/contracts/2026/12/amentum-wins-52b-nuclear-missile-engineering-task-order/417477/?oref=wt-homepage-river",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Chine - Dévoilement du missile YJ-21E/S pour les chasseurs J-10C",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a dévoilé le missile YJ-21E/S destiné à être emporté par les chasseurs J-10C.",
+   "incomplet": false,
+   "src": "C",
+   "media": "UA.NEWS",
+   "lien": "https://ua.news/en/dovkolo-svitu/u-kitayi-naperedodni-aviasalonu-pokazali-novu-balistichnu-raketu-dlia-vinishchuvacha-the-war-zone",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Inde et Émirats arabes unis - Missiles BrahMos",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    356,
+    784
+   ],
+   "resume": "L'Inde est sur le point de signer un accord d'exportation de missiles BrahMos avec les Émirats arabes unis pour un montant estimé à 800 millions de dollars. Il s'agit du plus important contrat d'exportation jamais réalisé pour ce système de missiles.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Times of India",
+   "lien": "https://timesofindia.indiatimes.com/defence/news/india-nears-800-million-brahmos-missile-deal-with-uae-its-biggest-export-order-yet/articleshow/136335952.cms",
+   "autres_liens": [
+    {
+     "media": "thecradle.co",
+     "lien": "https://thecradle.co/articles-id/41383"
+    },
+    {
+     "media": "Vietnam.vn",
+     "lien": "https://www.vietnam.vn/fr/hop-dong-mua-ten-lua-brahmos-co-gia-tri-lon-nhat-sap-duoc-ky-ket"
+    }
+   ],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Norvège - Contrat pour une base sous-marine",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    578
+   ],
+   "resume": "La Norvège a signé un contrat d'une valeur de 3,6 milliards de couronnes norvégiennes (NOK) pour la construction d'une base sous-marine.",
+   "incomplet": false,
+   "src": "C",
+   "media": "UA.NEWS",
+   "lien": "https://ua.news/en/dovkolo-svitu/u-norvegiyi-uklali-kontrakt-na-3-6-mlrd-kron-dlia-bazi-pidvodnikh-chovniv-defence24",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Inde - Systèmes de contrôle et lanceurs BrahMos pour la marine",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    356
+   ],
+   "resume": "Le ministère indien de la Défense a signé un contrat de 661,50 crores de roupies portant sur l'acquisition de systèmes de conduite de tir et de lanceurs BrahMos destinés aux navires de la marine.",
+   "incomplet": false,
+   "src": "A",
+   "media": "DD News",
+   "lien": "https://ddnews.gov.in/en/defence-ministry-signs-rs-661-50-crore-deal-for-brahmos-fire-control-systems-launchers-for-navy-ships/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "États-Unis - Northrop Grumman, production de propergol pour artillerie M1128",
+   "cat": "programme",
+   "domaine": "Munitions",
+   "pays": [
+    840
+   ],
+   "resume": "Northrop Grumman a obtenu un contrat de l'armée américaine pour développer un processus automatisé de fabrication d'un composant clé des munitions d'artillerie M1128 de 155 mm.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/northrop-grumman-to-develop-m1128-artillery-propellant-production-process-under-u-s-army-award/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Ukraine - Ptashka Drones, drone FPV Ptashka-17",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    804
+   ],
+   "resume": "L'entreprise Ptashka Drones a dévoilé le drone FPV Ptashka-17, doté d'un contrôle par satellite Starlink et d'une fonction de veille.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Мілітарний",
+   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KSmNRTjBnSVZIS1JBNjhpYVQwclBjSGpZZzJIbGk5R0JGTjZOby1HbGo3VVQ0LWF6SzVTVENrTEE4ekp5MTktSHV0YWR0UTd5ajl0T0F1QWRyRm5KOTYtTm00bWZsdWducjVlLWNtYWJvR3FoeHd4MThWWkw1RjQ?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "France - ArianeGroup, missile balistique anti-navire B-Strike 1000",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    250
+   ],
+   "resume": "ArianeGroup a dévoilé le nouveau missile balistique anti-navire B-Strike 1000.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Naval News",
+   "lien": "https://www.navalnews.com/naval-news/2026/12/arianegroup-unveils-b-strike-1000-anti-ship-ballistic-missile/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": true,
+   "titre": "Inde - Émirats arabes unis : discussions pour l'exportation de missiles BrahMos",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    356,
+    784
+   ],
+   "resume": "Les Émirats arabes unis sont en discussion avec l'Inde pour l'achat de missiles BrahMos dans le cadre d'un contrat évalué à 800 millions de dollars, ce qui constituerait la plus grande exportation jamais réalisée pour ce système.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Swarajya",
+   "lien": "https://swarajyamag.com/amp/story/world%2Findia-eyes-biggest-ever-brahmos-export-deal-as-uae-in-talks-to-buy-missiles-worth-800-million-report",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": true,
+   "titre": "Pays-Bas / Colombie - Damen Naval attribue un contrat à Ghenova pour la frégate PES",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    528,
+    170,
+    724
+   ],
+   "resume": "Damen Naval a attribué un contrat à l'entreprise Ghenova dans le cadre du programme colombien de frégates PES. Les détails spécifiques du contrat et les montants n'ont pas été précisés dans l'article.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Envanter Medya",
+   "lien": "https://envantermedya.com/en/en-damen-ghenova-colombia-pes-frigate-contract/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": true,
+   "titre": "Pologne - Signature d'un contrat de maintenance pour 366 chars Abrams",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    616,
+    840
+   ],
+   "resume": "La Pologne a signé un contrat visant à assurer la maintenance et l'entretien de sa flotte de 366 chars Abrams. Aucun détail financier ou calendrier précis n'est fourni dans l'extrait.",
+   "incomplet": true,
+   "src": "C",
+   "media": "UA.NEWS",
+   "lien": "https://ua.news/en/world/u-polshchi-uklali-kontrakt-na-obslugovuvannia-366-tankiv-abrams-rmf24",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": true,
+   "titre": "Australie / États-Unis - Premier essai de largage de bombe par le drone MQ-28 Ghost Bat",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    36,
+    840
+   ],
+   "resume": "Boeing a annoncé que le drone MQ-28 Ghost Bat a réalisé avec succès son tout premier essai de largage air-sol d'une bombe GBU-39/B. Cet essai marque une étape importante dans le développement des capacités offensives de l'appareil.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/boeing-says-mq-28-ghost-bat-released-gbu-39-b-bomb-in-its-first-air-to-ground-test/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": true,
+   "titre": "États-Unis - Livraison du 500e missile anti-navire AGM-158C LRASM",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "Lockheed Martin a livré le 500e missile de croisière anti-navire AGM-158C LRASM à l'U.S. Navy, selon l'annonce de cette dernière. Ce jalon confirme la production en cours et la montée en puissance de ce système pour l'aéronavale américaine.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/lockheed-martin-delivers-500th-agm-158c-lrasm-anti-ship-cruise-missile-u-s-navy-says/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": true,
+   "titre": "Chine - Révélation du missile balistique air-sol YJ-21E/S transportable par chasseur",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    156
+   ],
+   "resume": "Un nouveau missile balistique air-sol chinois, désigné YJ-21E/S et conçu pour être emporté par un avion de chasse, a été dévoilé. L'apparition de ce modèle met en lumière l'extension des capacités de frappe aéroportées de l'armée chinoise.",
+   "incomplet": false,
+   "src": "B",
+   "media": "TWZ",
+   "lien": "https://www.twz.com/air/chinese-yj-21e-s-air-launched-ballistic-missile-that-can-be-carried-by-a-fighter-emerges",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  }
+ ]
 }
