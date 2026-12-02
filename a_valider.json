@@ -111,25 +111,6 @@
   },
   {
    "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "États-Unis et Australie - Maintenance d'un sous-marin à HMAS Stirling",
-   "cat": "nouveau",
-   "domaine": "Naval",
-   "pays": [
-    840,
-    36
-   ],
-   "resume": "L'US Navy a achevé une période de maintenance et de réparation de 37 jours sur le sous-marin USS Colorado à la base HMAS Stirling en Australie occidentale. Cette opération a permis de tester les techniciens et les installations locales en vue des rotations AUKUS prévues pour 2027.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/u-s-navy-tests-submarine-maintenance-in-australia-ahead-of-uss-colorados-2027-aukus-rotation/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-01",
    "date_incertaine": true,
    "titre": "EAU - Discussions pour l'achat de missiles BrahMos",
    "cat": "programme",
@@ -146,43 +127,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-02",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "États-Unis - Achat de 25 hélicoptères MH-60R par les Gardes-côtes",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    840
-   ],
-   "resume": "Les Gardes-côtes américains vont recevoir 25 hélicoptères MH-60R basés sur les modèles de la Marine et équipés de treuils de sauvetage doubles. Le contrat avec Lockheed Martin s'élève à 1,8 milliard de dollars.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Military.com",
-   "lien": "https://www.military.com/coast-guard-navy-awards-lockheed-martin-18-billion-contract-25-next-gen-m-60-seahawk-helicopters",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "Russie - Présentation du missile 305E au salon aéronautique en Chine par Rostec",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    643,
-    156
-   ],
-   "resume": "Le groupe public de défense russe Rostec a annoncé qu'il présenterait pour la première fois son missile guidé aéroporté 305E en Chine lors du salon Airshow China qui s'ouvre le 7 décembre.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/russias-rostec-to-give-305e-helicopter-launched-missile-its-china-debut-at-december-airshow/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "valide"
   },
   {
    "date": "2026-12-01",

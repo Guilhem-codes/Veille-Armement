@@ -1070,6 +1070,34 @@
    "summary": "La Suisse, traditionnellement neutre sur le plan militaire, a procédé à un assouplissement de son régime d'exportation d'armement. Cette modification législative ou réglementaire ajuste les conditions de vente de matériel militaire à l'étranger.",
    "source": "Breaking Defense",
    "url": "https://breakingdefense.com/2026/12/military-neutral-switzerland-loosens-arms-export-regime/"
+  },
+  {
+   "id": "a-081",
+   "date": "2026-12-01",
+   "pays": [
+    840,
+    36
+   ],
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "title": "États-Unis et Australie - Maintenance d'un sous-marin à HMAS Stirling",
+   "summary": "L'US Navy a achevé une période de maintenance et de réparation de 37 jours sur le sous-marin USS Colorado à la base HMAS Stirling en Australie occidentale. Cette opération a permis de tester les techniciens et les installations locales en vue des rotations AUKUS prévues pour 2027.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/u-s-navy-tests-submarine-maintenance-in-australia-ahead-of-uss-colorados-2027-aukus-rotation/"
+  },
+  {
+   "id": "a-082",
+   "date": "2026-12-01",
+   "pays": [
+    643,
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Russie - Présentation du missile 305E au salon aéronautique en Chine par Rostec",
+   "summary": "Le groupe public de défense russe Rostec a annoncé qu'il présenterait pour la première fois son missile guidé aéroporté 305E en Chine lors du salon Airshow China qui s'ouvre le 7 décembre.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/russias-rostec-to-give-305e-helicopter-launched-missile-its-china-debut-at-december-airshow/"
   }
  ]
 }
