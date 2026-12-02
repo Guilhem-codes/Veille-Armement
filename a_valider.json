@@ -74,24 +74,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-11-30",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni - Exclusion d'Ineos de l'appel d'offres de véhicules militaires",
-   "cat": "programme",
-   "domaine": "Terrestre",
-   "pays": [
-    826
-   ],
-   "resume": "L'entreprise Ineos a été écartée d'un appel d'offres de véhicules militaires d'une valeur de 2 milliards de livres sterling. La décision a suscité de vives réactions de la part de la direction de l'entreprise.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Car Dealer Magazine",
-   "lien": "https://cardealermagazine.co.uk/ineos-axed-from-2bn-military-vehicle-tender-as-boss-blasts-bonkers-decision/329194",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-01",
    "date_incertaine": false,
    "titre": "Émirats arabes unis (Edge Group) - Dévoilement d'un intercepteur anti-drone",
@@ -209,25 +191,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-02",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-11-30",
-   "date_incertaine": true,
-   "titre": "Pologne - Signature d'un contrat de maintenance pour 366 chars Abrams",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    616,
-    840
-   ],
-   "resume": "La Pologne a signé un contrat visant à assurer la maintenance et l'entretien de sa flotte de 366 chars Abrams. Aucun détail financier ou calendrier précis n'est fourni dans l'extrait.",
-   "incomplet": true,
-   "src": "C",
-   "media": "UA.NEWS",
-   "lien": "https://ua.news/en/world/u-polshchi-uklali-kontrakt-na-obslugovuvannia-366-tankiv-abrams-rmf24",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-01",
