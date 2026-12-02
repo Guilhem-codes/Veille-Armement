@@ -2,24 +2,6 @@
  "mise_a_jour": "2026-12-02",
  "propositions": [
   {
-   "date": "2026-12-02",
-   "date_incertaine": false,
-   "titre": "États-Unis - Livraison du 500e missile anti-navire AGM-158C LRASM par Lockheed Martin",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "La U.S. Navy a reçu le 500e missile de croisière anti-navire Long-Range Anti-Ship Missile (LRASM) fabriqué par Lockheed Martin. Cette livraison intervient alors que le Pentagone se prépare à acquérir cette arme en quantités nettement plus importantes.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/lockheed-martin-delivers-500th-agm-158c-lrasm-anti-ship-cruise-missile-u-s-navy-says/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-01",
    "date_incertaine": false,
    "titre": "Allemagne - Préparation au premier vol du prototype VESTA de POLARIS Spaceplanes",
