@@ -1413,6 +1413,19 @@
    "summary": "Une startup israélienne a dévoilé un radar optique basé sur l'intelligence artificielle pour pister et suivre les drones capables d'échapper au brouillage électronique traditionnel. Ce système innovant vise à renforcer les capacités de lutte anti-drone.",
    "source": "The Defense Post",
    "url": "https://thedefensepost.com/2026/12/02/ai-optical-radar-track-drones/"
+  },
+  {
+   "id": "a-107",
+   "date": "2026-12-01",
+   "pays": [
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Chine - Dévoilement d'un hélicoptère sans pilote à rotors coaxiaux",
+   "summary": "La Chine a dévoilé un nouvel hélicoptère sans pilote à rotors coaxiaux capable d'atteindre une vitesse de 400 km/h. Les experts estiment que cet appareil pourrait notamment jouer un rôle lors d'opérations de débarquement amphibie.",
+   "source": "Global Times",
+   "url": "https://www.globaltimes.cn/page/202612/1375446.shtml"
   }
  ]
 }

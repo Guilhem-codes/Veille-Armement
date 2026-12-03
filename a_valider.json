@@ -21,24 +21,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "Chine - Dévoilement d'un hélicoptère sans pilote à rotors coaxiaux",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    156
-   ],
-   "resume": "La Chine a dévoilé un nouvel hélicoptère sans pilote à rotors coaxiaux capable d'atteindre une vitesse de 400 km/h. Les experts estiment que cet appareil pourrait notamment jouer un rôle lors d'opérations de débarquement amphibie.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Global Times",
-   "lien": "https://www.globaltimes.cn/page/202612/1375446.shtml",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-03",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-02",
    "date_incertaine": false,
    "titre": "Australie et Canada : contrat d'exportation de défense pour des radars arctiques",
