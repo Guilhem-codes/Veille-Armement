@@ -1,4 +1,479 @@
 {
- "mise_a_jour": "2026-12-02",
- "propositions": []
+ "mise_a_jour": "2026-12-03",
+ "propositions": [
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "États-Unis - Turquie : levée potentielle de l'interdiction de vente de F-35",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    840,
+    792
+   ],
+   "resume": "Le président Donald Trump a déclaré que la Turquie avait accepté de renoncer à ses systèmes de défense aérienne russes S-400. Les États-Unis autoriseront l'achat d'avions de chasse F-35 par Ankara une fois cet abandon effectif.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/trump-says-u-s-will-lift-ban-on-f-35-sales-to-turkey-once-ankara-gives-up-russian-s-400-air-defense-systems/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Ukraine : essais réussis du missile balistique Sapsan",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    804
+   ],
+   "resume": "L'Ukraine teste son missile balistique national Sapsan en l'utilisant contre des cibles réelles en Russie. Les tests sont décrits comme réussis par le commandant des troupes de missiles et d'artillerie, et l'Ukraine prévoit d'adopter formellement le système en service.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/ukraine-confirms-sapsan-ballistic-missile-tested-on-russia/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-03",
+   "date_incertaine": false,
+   "titre": "Chine : essai d'un drone tiré depuis un canon de char de 125 mm",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a développé et testé un drone capable d'être lancé directement depuis le canon de 125 mm d'un char de combat. Le projectile déploie ses ailes en vol après sa sortie du tube.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Interesting Engineering",
+   "lien": "https://interestingengineering.com/military/china-folding-wing-tank-fired-drone",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Inde : Larsen & Toubro remporte une commande pour deux corvettes",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    356
+   ],
+   "resume": "L'entreprise Larsen & Toubro a remporté des contrats pour la construction de deux nouvelles corvettes destinées à l'Inde.",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/02/larsen-toubro-wins-orders-to-build-two-corvettes-for-india/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Allemagne : Contrat de 25 millions d'euros pour 24 Industries et ses drones",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    276
+   ],
+   "resume": "L'entreprise 24 Industries a décroché un contrat de 25 millions d'euros pour fournir des drones à faible coût à la Bundeswehr allemande et assurer la formation associée.",
+   "incomplet": false,
+   "src": "A",
+   "media": "Resilience Media",
+   "lien": "https://resiliencemedia.co/24-industries-snaps-up-e25m-deal-to-supply-and-train-germanys-bundeswehr-on-its-low-cost-drones/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "EDGE : Lancement de l'intercepteur de drone cinétique SHAHEEN C-UAS",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    784
+   ],
+   "resume": "Le groupe EDGE a lancé le SHAHEEN C-UAS, un intercepteur de drone cinétique destiné à la lutte anti-drone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Unmanned airspace",
+   "lien": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/edge-launches-shaheen-c-uas-kinetic-drone-interceptor/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Rafael : Annonce de la maturité de son arme à micro-ondes anti-drone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    376
+   ],
+   "resume": "Rafael déclare que son arme anti-drone à micro-ondes est désormais mature après 20 ans de développement.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Dealroom",
+   "lien": "https://app.dealroom.co/news/note/rafael-says-its-anti-drone-microwave-weapon-is-now-mature-after-20-years",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-03",
+   "date_incertaine": false,
+   "titre": "Lockheed Martin : Dévoilement du missile JASSM ACE lancé depuis le sol",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "Lockheed Martin a dévoilé le JASSM ACE, une version de son missile lancée depuis le sol.",
+   "incomplet": false,
+   "src": "C",
+   "media": "kalkine.com",
+   "lien": "https://kalkine.com/news/announcements/lockheed-martin-unveils-jassm-ace-ground-launched-missile",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Elbit : Dévoilement du drone intercepteur autonome Iron Hawk",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    376
+   ],
+   "resume": "Elbit a dévoilé l'Iron Hawk, un drone intercepteur autonome conçu pour la lutte anti-drone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/02/elbit-iron-hawk-interceptor/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Pérou : Commande de 24 chasseurs Gripen suédois",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    604,
+    752
+   ],
+   "resume": "Le Pérou a décidé de commander 24 avions de combat Gripen suédois, écartant l'option du Rafale.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Paris Match",
+   "lien": "https://www.parismatch.com/defense-le-perou-tourne-le-dos-au-rafale-et-commande-24-gripen-suedois-5LPJniMrRMK7hJrF1INDBB",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "France - Essai d'un véhicule blindé pour la protection anti-drone de navires",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    250
+   ],
+   "resume": "L'armée française teste l'utilisation d'un véhicule blindé de 25 tonnes placé à bord d'un bateau afin d'assurer sa protection contre les drones. Cet essai inédit vise à évaluer la capacité d'un moyen terrestre à faire office de garde du corps anti-drone en mer.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Forum Militaire",
+   "lien": "https://www.forum-militaire.fr/larmee-francaise-teste-une-idee-folle-faire-dun-blinde-de-25-tonnes-le-garde-du-corps-du-bateau-qui-le-transporte-face-aux-drones/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Ukraine - Essais et calendrier du missile balistique Sapsan",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    804,
+    643
+   ],
+   "resume": "L'Ukraine a commencé à tester son propre missile balistique Sapsan en l'utilisant contre des cibles en Russie. Un haut commandant ukrainien a indiqué que le pays espère voir ce système entrer en service d'ici le milieu de l'année 2027.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/ukraine-is-already-testing-its-sapsan-ballistic-missile-against-targets-in-russia-top-commander-says/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat attribué à Asylon pour des logiciels de robots humanoïdes",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Asylon a remporté un contrat de recherche et innovation de phase II d'un montant de 1 999 698 dollars auprès de l'US Air Force. Ce contrat, attribué par le centre de maintenance de Robins Air Force Base, porte sur le développement de logiciels destinés à gérer des flottes de robots humanoïdes pour la maintenance aéronautique.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/u-s-air-force-wants-humanoid-robots-for-aircraft-maintenance/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Chine - Dévoilement d'un hélicoptère sans pilote à rotors coaxiaux",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a dévoilé un nouvel hélicoptère sans pilote à rotors coaxiaux capable d'atteindre une vitesse de 400 km/h. Les experts estiment que cet appareil pourrait notamment jouer un rôle lors d'opérations de débarquement amphibie.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Global Times",
+   "lien": "https://www.globaltimes.cn/page/202612/1375446.shtml",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Chine - Drone tiré depuis un canon de char de 125 mm",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a développé un drone capable d'être tiré depuis le canon principal de 125 mm d'un char. Ses ailes et ses hélices restent repliées à l'intérieur de la munition et se déploient après la sortie du tube. Ce nouveau modèle doit être présenté au public lors du salon Airshow China à Zhuhai.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/china-develops-drone-that-launches-from-a-tank-gun/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat de 99,8 millions de dollars pour Aerovironment (programme LOBO)",
+   "cat": "vente",
+   "domaine": "Spatial",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise AeroVironment a remporté un contrat d'une valeur de 99,8 millions de dollars auprès de l'US Air Force dans le cadre du programme spatial LOBO. Aucun détail supplémentaire sur la nature exacte des équipements n'est fourni.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Defensehere",
+   "lien": "https://defensehere.com/en/av-99-8m-air-force-contract-lobo-space/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Israël et Maroc - Lancement d'entreprises de fabrication d'armes avec Al Nasr",
+   "cat": "programme",
+   "domaine": "Armement",
+   "pays": [
+    376,
+    504
+   ],
+   "resume": "Les entreprises israéliennes Rafael, IAI et Elbit lancent des coentreprises de fabrication d'armement au Maroc en partenariat avec Al Nasr. Cette initiative marque une collaboration industrielle locale entre les deux pays.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Dealroom",
+   "lien": "https://app.dealroom.co/news/note/israel-s-rafael-iai-and-elbit-sign-morocco-arms-making-ventures",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Israël - Dévoilement d'un radar optique à IA contre les drones",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    376
+   ],
+   "resume": "Une startup israélienne a dévoilé un radar optique basé sur l'intelligence artificielle pour pister et suivre les drones capables d'échapper au brouillage électronique traditionnel. Ce système innovant vise à renforcer les capacités de lutte anti-drone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/02/ai-optical-radar-track-drones/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Australie et Royaume-Uni - MacTaggart Scott Australia remporte un contrat AUKUS",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    36,
+    826
+   ],
+   "resume": "L'entreprise MacTaggart Scott Australia a remporté son premier contrat de fourniture d'équipements pour les sous-marins britanniques dans le cadre du pacte de sécurité AUKUS.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Ocean News & Technology",
+   "lien": "https://oceannews.com/news/defense/mactaggart-scott-australia-wins-first-aukus-uk-submarine-supply-contract/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat de 1,8 milliard de dollars pour Lockheed Martin (hélicoptères)",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "Lockheed Martin a décroché un contrat d'une valeur de 1,8 milliard de dollars portant sur des hélicoptères de nouvelle génération. L'article ne précise pas le nombre d'appareils commandés ni la branche exacte destinatrice.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Homeland Preparedness News",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGFwTFBsRktDYU81RDQ2eGdXaFR5cEhURTk1WHFIZWJsdlFFdFpSZWJZRE9zeXR6a3hEQzh1SGRhVTJpSUcwWlhwWmo5aUZKbXVFaFBQQkJkRVBHdGE1clFmQ3RTNnlBWkJfbkgtY1hlMVpOaUFNVXBJbU5rWG5ocXcwSjZjQ05fQzJvaU1hTUNiZjA5bkJ3U2g0Z3BCYmdCemFCZ2UxNXVqMnY0cWJj?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Chine : dévoilement d'un hélicoptère sans pilote à rotors coaxiaux",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a dévoilé un nouvel hélicoptère sans pilote doté de rotors coaxiaux, conçu pour atteindre une vitesse supérieure à 248 mph.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Interesting Engineering",
+   "lien": "https://interestingengineering.com/military/china-unveils-coaxial-uncrewed-helicopter",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Pologne : accord d'achat du système Maven Smart System",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    616
+   ],
+   "resume": "La Pologne a signé un accord pour acquérir sa propre version du Maven Smart System.",
+   "incomplet": true,
+   "src": "B",
+   "media": "Janes Defence Intelligence",
+   "lien": "https://www.janes.com/defence-intelligence-insights/defence-news/security/poland-signs-agreement-to-buy-its-own-instance-of-maven-smart-system",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : contrat militaire d'intelligence artificielle attribué à Hanwha Systems",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    410
+   ],
+   "resume": "L'entreprise Hanwha Systems a remporté un contrat militaire portant sur l'intelligence artificielle auprès de l'armée sud-coréenne.",
+   "incomplet": true,
+   "src": "C",
+   "media": "upi",
+   "lien": "https://www.upi.com/Top_News/World-News/2026/12/01/hanwha-system-defense-ai-contract-won/1491796164234/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Ukraine : essais de drones intercepteurs lancés à la main par General Chereshnya",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    804
+   ],
+   "resume": "L'organisation General Chereshnya a réalisé des essais de drones intercepteurs pouvant être lancés à la main.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Оборонка",
+   "lien": "https://oboronka.mezha.ua/en/general-chereshnya-testuye-zapusk-perehoplyuvachiv-iz-ruki-317806/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Australie et Canada : contrat d'exportation de défense pour des radars arctiques",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    36,
+    124
+   ],
+   "resume": "Le Canada développe une capacité de radar par-delà l'horizon pour l'Arctique dans le cadre d'un accord de 2,5 milliards de dollars avec l'Australie, constituant le plus grand contrat d'exportation de défense de l'histoire australienne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/australias-record-2-5-billion-defence-export-deal-to-give-canada-arctic-radar-capability/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "États-Unis : attribution d'un contrat de maintenance informatique pour le NORAD à Amentum",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    840
+   ],
+   "resume": "Amentum a obtenu un contrat sans appel d'offres de 84,5 millions de dollars pour assurer la maintenance des systèmes informatiques utilisés par le NORAD au complexe de Cheyenne Mountain jusqu'au 20 décembre 2027.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/company-behind-norads-attack-warning-computers-gets-84-5-million/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  }
+ ]
 }
