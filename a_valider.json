@@ -41,24 +41,6 @@
   {
    "date": "2026-12-02",
    "date_incertaine": false,
-   "titre": "Israël - Dévoilement d'un radar optique à IA contre les drones",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    376
-   ],
-   "resume": "Une startup israélienne a dévoilé un radar optique basé sur l'intelligence artificielle pour pister et suivre les drones capables d'échapper au brouillage électronique traditionnel. Ce système innovant vise à renforcer les capacités de lutte anti-drone.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/02/ai-optical-radar-track-drones/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-03",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-02",
-   "date_incertaine": false,
    "titre": "Chine : dévoilement d'un hélicoptère sans pilote à rotors coaxiaux",
    "cat": "nouveau",
    "domaine": "Drones",

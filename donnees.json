@@ -1400,6 +1400,19 @@
    "summary": "L'entreprise MacTaggart Scott Australia a remporté son premier contrat de fourniture d'équipements pour les sous-marins britanniques dans le cadre du pacte de sécurité AUKUS.",
    "source": "Ocean News & Technology",
    "url": "https://oceannews.com/news/defense/mactaggart-scott-australia-wins-first-aukus-uk-submarine-supply-contract/"
+  },
+  {
+   "id": "a-106",
+   "date": "2026-12-02",
+   "pays": [
+    376
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Israël - Dévoilement d'un radar optique à IA contre les drones",
+   "summary": "Une startup israélienne a dévoilé un radar optique basé sur l'intelligence artificielle pour pister et suivre les drones capables d'échapper au brouillage électronique traditionnel. Ce système innovant vise à renforcer les capacités de lutte anti-drone.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/02/ai-optical-radar-track-drones/"
   }
  ]
 }
