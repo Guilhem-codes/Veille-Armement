@@ -23,25 +23,6 @@
   {
    "date": "2026-12-01",
    "date_incertaine": false,
-   "titre": "Pérou : Commande de 24 chasseurs Gripen suédois",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    604,
-    752
-   ],
-   "resume": "Le Pérou a décidé de commander 24 avions de combat Gripen suédois, écartant l'option du Rafale.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Paris Match",
-   "lien": "https://www.parismatch.com/defense-le-perou-tourne-le-dos-au-rafale-et-commande-24-gripen-suedois-5LPJniMrRMK7hJrF1INDBB",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-03",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
    "titre": "France - Essai d'un véhicule blindé pour la protection anti-drone de navires",
    "cat": "antidrone",
    "domaine": "Anti-drone",
