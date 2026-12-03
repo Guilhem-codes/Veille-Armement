@@ -41,42 +41,6 @@
   {
    "date": "2026-12-02",
    "date_incertaine": false,
-   "titre": "EDGE : Lancement de l'intercepteur de drone cinétique SHAHEEN C-UAS",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    784
-   ],
-   "resume": "Le groupe EDGE a lancé le SHAHEEN C-UAS, un intercepteur de drone cinétique destiné à la lutte anti-drone.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Unmanned airspace",
-   "lien": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/edge-launches-shaheen-c-uas-kinetic-drone-interceptor/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-03",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-02",
-   "date_incertaine": false,
-   "titre": "Rafael : Annonce de la maturité de son arme à micro-ondes anti-drone",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    376
-   ],
-   "resume": "Rafael déclare que son arme anti-drone à micro-ondes est désormais mature après 20 ans de développement.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Dealroom",
-   "lien": "https://app.dealroom.co/news/note/rafael-says-its-anti-drone-microwave-weapon-is-now-mature-after-20-years",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-03",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-02",
-   "date_incertaine": false,
    "titre": "Elbit : Dévoilement du drone intercepteur autonome Iron Hawk",
    "cat": "antidrone",
    "domaine": "Anti-drone",
