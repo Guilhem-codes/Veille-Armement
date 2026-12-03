@@ -1215,6 +1215,58 @@
    "summary": "L'entreprise Ptashka Drones a dévoilé le drone FPV Ptashka-17, doté d'un contrôle par satellite Starlink et d'une fonction de veille.",
    "source": "Мілітарний",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KSmNRTjBnSVZIS1JBNjhpYVQwclBjSGpZZzJIbGk5R0JGTjZOby1HbGo3VVQ0LWF6SzVTVENrTEE4ekp5MTktSHV0YWR0UTd5ajl0T0F1QWRyRm5KOTYtTm00bWZsdWducjVlLWNtYWJvR3FoeHd4MThWWkw1RjQ?oc=5"
+  },
+  {
+   "id": "a-092",
+   "date": "2026-12-02",
+   "pays": [
+    804
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Ukraine : essais réussis du missile balistique Sapsan",
+   "summary": "L'Ukraine teste son missile balistique national Sapsan en l'utilisant contre des cibles réelles en Russie. Les tests sont décrits comme réussis par le commandant des troupes de missiles et d'artillerie, et l'Ukraine prévoit d'adopter formellement le système en service.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/ukraine-confirms-sapsan-ballistic-missile-tested-on-russia/"
+  },
+  {
+   "id": "a-093",
+   "date": "2026-12-03",
+   "pays": [
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Chine : essai d'un drone tiré depuis un canon de char de 125 mm",
+   "summary": "La Chine a développé et testé un drone capable d'être lancé directement depuis le canon de 125 mm d'un char de combat. Le projectile déploie ses ailes en vol après sa sortie du tube.",
+   "source": "Interesting Engineering",
+   "url": "https://interestingengineering.com/military/china-folding-wing-tank-fired-drone"
+  },
+  {
+   "id": "a-094",
+   "date": "2026-12-02",
+   "pays": [
+    276
+   ],
+   "cat": "vente",
+   "domaine": "Drones",
+   "title": "Allemagne : Contrat de 25 millions d'euros pour 24 Industries et ses drones",
+   "summary": "L'entreprise 24 Industries a décroché un contrat de 25 millions d'euros pour fournir des drones à faible coût à la Bundeswehr allemande et assurer la formation associée.",
+   "source": "Resilience Media",
+   "url": "https://resiliencemedia.co/24-industries-snaps-up-e25m-deal-to-supply-and-train-germanys-bundeswehr-on-its-low-cost-drones/"
+  },
+  {
+   "id": "a-095",
+   "date": "2026-12-03",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Lockheed Martin : Dévoilement du missile JASSM ACE lancé depuis le sol",
+   "summary": "Lockheed Martin a dévoilé le JASSM ACE, une version de son missile lancée depuis le sol.",
+   "source": "kalkine.com",
+   "url": "https://kalkine.com/news/announcements/lockheed-martin-unveils-jassm-ace-ground-launched-missile"
   }
  ]
 }
