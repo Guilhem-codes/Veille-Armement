@@ -97,25 +97,6 @@
   {
    "date": "2026-12-02",
    "date_incertaine": false,
-   "titre": "Israël et Maroc - Lancement d'entreprises de fabrication d'armes avec Al Nasr",
-   "cat": "programme",
-   "domaine": "Armement",
-   "pays": [
-    376,
-    504
-   ],
-   "resume": "Les entreprises israéliennes Rafael, IAI et Elbit lancent des coentreprises de fabrication d'armement au Maroc en partenariat avec Al Nasr. Cette initiative marque une collaboration industrielle locale entre les deux pays.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Dealroom",
-   "lien": "https://app.dealroom.co/news/note/israel-s-rafael-iai-and-elbit-sign-morocco-arms-making-ventures",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-03",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-02",
-   "date_incertaine": false,
    "titre": "Israël - Dévoilement d'un radar optique à IA contre les drones",
    "cat": "antidrone",
    "domaine": "Anti-drone",
@@ -149,24 +130,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-03",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-02",
-   "date_incertaine": false,
-   "titre": "États-Unis - Contrat de 1,8 milliard de dollars pour Lockheed Martin (hélicoptères)",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin a décroché un contrat d'une valeur de 1,8 milliard de dollars portant sur des hélicoptères de nouvelle génération. L'article ne précise pas le nombre d'appareils commandés ni la branche exacte destinatrice.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Homeland Preparedness News",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGFwTFBsRktDYU81RDQ2eGdXaFR5cEhURTk1WHFIZWJsdlFFdFpSZWJZRE9zeXR6a3hEQzh1SGRhVTJpSUcwWlhwWmo5aUZKbXVFaFBQQkJkRVBHdGE1clFmQ3RTNnlBWkJfbkgtY1hlMVpOaUFNVXBJbU5rWG5ocXcwSjZjQ05fQzJvaU1hTUNiZjA5bkJ3U2g0Z3BCYmdCemFCZ2UxNXVqMnY0cWJj?oc=5",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-03",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-02",

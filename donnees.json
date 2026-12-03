@@ -1306,6 +1306,20 @@
    "summary": "L'entreprise AeroVironment a remporté un contrat d'une valeur de 99,8 millions de dollars auprès de l'US Air Force dans le cadre du programme spatial LOBO. Aucun détail supplémentaire sur la nature exacte des équipements n'est fourni.",
    "source": "Defensehere",
    "url": "https://defensehere.com/en/av-99-8m-air-force-contract-lobo-space/"
+  },
+  {
+   "id": "a-099",
+   "date": "2026-12-02",
+   "pays": [
+    376,
+    504
+   ],
+   "cat": "programme",
+   "domaine": "Armement",
+   "title": "Israël et Maroc - Lancement d'entreprises de fabrication d'armes avec Al Nasr",
+   "summary": "Les entreprises israéliennes Rafael, IAI et Elbit lancent des coentreprises de fabrication d'armement au Maroc en partenariat avec Al Nasr. Cette initiative marque une collaboration industrielle locale entre les deux pays.",
+   "source": "Dealroom",
+   "url": "https://app.dealroom.co/news/note/israel-s-rafael-iai-and-elbit-sign-morocco-arms-making-ventures"
   }
  ]
 }
