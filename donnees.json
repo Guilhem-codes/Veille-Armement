@@ -1347,6 +1347,45 @@
    "summary": "Le Pérou a décidé de commander 24 avions de combat Gripen suédois, écartant l'option du Rafale.",
    "source": "Paris Match",
    "url": "https://www.parismatch.com/defense-le-perou-tourne-le-dos-au-rafale-et-commande-24-gripen-suedois-5LPJniMrRMK7hJrF1INDBB"
+  },
+  {
+   "id": "a-102",
+   "date": "2026-12-01",
+   "pays": [
+    250
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "France - Essai d'un véhicule blindé pour la protection anti-drone de navires",
+   "summary": "L'armée française teste l'utilisation d'un véhicule blindé de 25 tonnes placé à bord d'un bateau afin d'assurer sa protection contre les drones. Cet essai inédit vise à évaluer la capacité d'un moyen terrestre à faire office de garde du corps anti-drone en mer.",
+   "source": "Forum Militaire",
+   "url": "https://www.forum-militaire.fr/larmee-francaise-teste-une-idee-folle-faire-dun-blinde-de-25-tonnes-le-garde-du-corps-du-bateau-qui-le-transporte-face-aux-drones/"
+  },
+  {
+   "id": "a-103",
+   "date": "2026-12-01",
+   "pays": [
+    616
+   ],
+   "cat": "vente",
+   "domaine": "Électronique",
+   "title": "Pologne : accord d'achat du système Maven Smart System",
+   "summary": "La Pologne a signé un accord pour acquérir sa propre version du Maven Smart System.",
+   "source": "Janes Defence Intelligence",
+   "url": "https://www.janes.com/defence-intelligence-insights/defence-news/security/poland-signs-agreement-to-buy-its-own-instance-of-maven-smart-system"
+  },
+  {
+   "id": "a-104",
+   "date": "2026-12-01",
+   "pays": [
+    410
+   ],
+   "cat": "vente",
+   "domaine": "Électronique",
+   "title": "Corée du Sud : contrat militaire d'intelligence artificielle attribué à Hanwha Systems",
+   "summary": "L'entreprise Hanwha Systems a remporté un contrat militaire portant sur l'intelligence artificielle auprès de l'armée sud-coréenne.",
+   "source": "upi",
+   "url": "https://www.upi.com/Top_News/World-News/2026/12/01/hanwha-system-defense-ai-contract-won/1491796164234/"
   }
  ]
 }

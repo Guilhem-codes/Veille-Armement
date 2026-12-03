@@ -21,24 +21,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "France - Essai d'un véhicule blindé pour la protection anti-drone de navires",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    250
-   ],
-   "resume": "L'armée française teste l'utilisation d'un véhicule blindé de 25 tonnes placé à bord d'un bateau afin d'assurer sa protection contre les drones. Cet essai inédit vise à évaluer la capacité d'un moyen terrestre à faire office de garde du corps anti-drone en mer.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Forum Militaire",
-   "lien": "https://www.forum-militaire.fr/larmee-francaise-teste-une-idee-folle-faire-dun-blinde-de-25-tonnes-le-garde-du-corps-du-bateau-qui-le-transporte-face-aux-drones/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-03",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-02",
    "date_incertaine": false,
    "titre": "Ukraine - Essais et calendrier du missile balistique Sapsan",
@@ -129,42 +111,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-03",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "Pologne : accord d'achat du système Maven Smart System",
-   "cat": "vente",
-   "domaine": "Électronique",
-   "pays": [
-    616
-   ],
-   "resume": "La Pologne a signé un accord pour acquérir sa propre version du Maven Smart System.",
-   "incomplet": true,
-   "src": "B",
-   "media": "Janes Defence Intelligence",
-   "lien": "https://www.janes.com/defence-intelligence-insights/defence-news/security/poland-signs-agreement-to-buy-its-own-instance-of-maven-smart-system",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-03",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "Corée du Sud : contrat militaire d'intelligence artificielle attribué à Hanwha Systems",
-   "cat": "vente",
-   "domaine": "Électronique",
-   "pays": [
-    410
-   ],
-   "resume": "L'entreprise Hanwha Systems a remporté un contrat militaire portant sur l'intelligence artificielle auprès de l'armée sud-coréenne.",
-   "incomplet": true,
-   "src": "C",
-   "media": "upi",
-   "lien": "https://www.upi.com/Top_News/World-News/2026/12/01/hanwha-system-defense-ai-contract-won/1491796164234/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-03",
-   "statut": "valide"
   },
   {
    "date": "2026-12-02",
