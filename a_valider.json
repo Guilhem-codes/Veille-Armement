@@ -188,24 +188,6 @@
   {
    "date": "2026-12-02",
    "date_incertaine": false,
-   "titre": "Ukraine : essais de drones intercepteurs lancés à la main par General Chereshnya",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    804
-   ],
-   "resume": "L'organisation General Chereshnya a réalisé des essais de drones intercepteurs pouvant être lancés à la main.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Оборонка",
-   "lien": "https://oboronka.mezha.ua/en/general-chereshnya-testuye-zapusk-perehoplyuvachiv-iz-ruki-317806/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-03",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-02",
-   "date_incertaine": false,
    "titre": "Australie et Canada : contrat d'exportation de défense pour des radars arctiques",
    "cat": "vente",
    "domaine": "Électronique",
