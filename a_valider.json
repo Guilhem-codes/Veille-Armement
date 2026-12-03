@@ -41,24 +41,6 @@
   {
    "date": "2026-12-02",
    "date_incertaine": false,
-   "titre": "Chine : dévoilement d'un hélicoptère sans pilote à rotors coaxiaux",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    156
-   ],
-   "resume": "La Chine a dévoilé un nouvel hélicoptère sans pilote doté de rotors coaxiaux, conçu pour atteindre une vitesse supérieure à 248 mph.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Interesting Engineering",
-   "lien": "https://interestingengineering.com/military/china-unveils-coaxial-uncrewed-helicopter",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-03",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-02",
-   "date_incertaine": false,
    "titre": "Australie et Canada : contrat d'exportation de défense pour des radars arctiques",
    "cat": "vente",
    "domaine": "Électronique",
