@@ -77,24 +77,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-02",
-   "date_incertaine": false,
-   "titre": "États-Unis - Contrat attribué à Asylon pour des logiciels de robots humanoïdes",
-   "cat": "vente",
-   "domaine": "Électronique",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Asylon a remporté un contrat de recherche et innovation de phase II d'un montant de 1 999 698 dollars auprès de l'US Air Force. Ce contrat, attribué par le centre de maintenance de Robins Air Force Base, porte sur le développement de logiciels destinés à gérer des flottes de robots humanoïdes pour la maintenance aéronautique.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/u-s-air-force-wants-humanoid-robots-for-aircraft-maintenance/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-03",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-01",
    "date_incertaine": false,
    "titre": "Chine - Dévoilement d'un hélicoptère sans pilote à rotors coaxiaux",
@@ -111,42 +93,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-03",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-02",
-   "date_incertaine": false,
-   "titre": "Chine - Drone tiré depuis un canon de char de 125 mm",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    156
-   ],
-   "resume": "La Chine a développé un drone capable d'être tiré depuis le canon principal de 125 mm d'un char. Ses ailes et ses hélices restent repliées à l'intérieur de la munition et se déploient après la sortie du tube. Ce nouveau modèle doit être présenté au public lors du salon Airshow China à Zhuhai.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/china-develops-drone-that-launches-from-a-tank-gun/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-03",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-02",
-   "date_incertaine": false,
-   "titre": "États-Unis - Contrat de 99,8 millions de dollars pour Aerovironment (programme LOBO)",
-   "cat": "vente",
-   "domaine": "Spatial",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise AeroVironment a remporté un contrat d'une valeur de 99,8 millions de dollars auprès de l'US Air Force dans le cadre du programme spatial LOBO. Aucun détail supplémentaire sur la nature exacte des équipements n'est fourni.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Defensehere",
-   "lien": "https://defensehere.com/en/av-99-8m-air-force-contract-lobo-space/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-03",
-   "statut": "valide"
   },
   {
    "date": "2026-12-02",
