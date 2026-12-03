@@ -76,25 +76,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-11-30",
-   "date_incertaine": false,
-   "titre": "Australie et Royaume-Uni - MacTaggart Scott Australia remporte un contrat AUKUS",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    36,
-    826
-   ],
-   "resume": "L'entreprise MacTaggart Scott Australia a remporté son premier contrat de fourniture d'équipements pour les sous-marins britanniques dans le cadre du pacte de sécurité AUKUS.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Ocean News & Technology",
-   "lien": "https://oceannews.com/news/defense/mactaggart-scott-australia-wins-first-aukus-uk-submarine-supply-contract/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-03",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-02",
    "date_incertaine": false,
    "titre": "Chine : dévoilement d'un hélicoptère sans pilote à rotors coaxiaux",
