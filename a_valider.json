@@ -21,42 +21,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-02",
-   "date_incertaine": false,
-   "titre": "Inde : Larsen & Toubro remporte une commande pour deux corvettes",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    356
-   ],
-   "resume": "L'entreprise Larsen & Toubro a remporté des contrats pour la construction de deux nouvelles corvettes destinées à l'Inde.",
-   "incomplet": true,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/02/larsen-toubro-wins-orders-to-build-two-corvettes-for-india/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-03",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-02",
-   "date_incertaine": false,
-   "titre": "Elbit : Dévoilement du drone intercepteur autonome Iron Hawk",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    376
-   ],
-   "resume": "Elbit a dévoilé l'Iron Hawk, un drone intercepteur autonome conçu pour la lutte anti-drone.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/02/elbit-iron-hawk-interceptor/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-03",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-01",
    "date_incertaine": false,
    "titre": "Pérou : Commande de 24 chasseurs Gripen suédois",
