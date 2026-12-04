@@ -23,25 +23,6 @@
   {
    "date": "2026-12-03",
    "date_incertaine": false,
-   "titre": "Taïwan : Essais en conditions réelles des munitions rôdeuses Anduril ALTIUS 600M",
-   "cat": "nouveau",
-   "domaine": "Munitions",
-   "pays": [
-    158,
-    840
-   ],
-   "resume": "Taïwan a testé lors d'un exercice à tir réel des munitions rôdeuses ALTIUS 600M de fabrication américaine développées par Anduril. Ces essais marquent une étape importante dans l'évaluation de ces systèmes par les forces taïwanaises.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Israel Defense",
-   "lien": "https://www.israeldefense.co.il/en/node/73604",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-03",
-   "date_incertaine": false,
    "titre": "États-Unis : Lockheed Martin dévoile un nouveau missile de croisière à bas coût",
    "cat": "nouveau",
    "domaine": "Missiles et défense aérienne",
