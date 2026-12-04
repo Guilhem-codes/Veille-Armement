@@ -1519,6 +1519,73 @@
    "summary": "La Chine a dévoilé un nouveau drone furtif mystérieux dépourvu de soute à armement en amont du salon aéronautique de Zhuhai. Aucun détail supplémentaire sur les performances ou les spécifications n'a été fourni.",
    "source": "The SOFX Report",
    "url": "https://www.sofx.com/china-unveils-mystery-stealth-drone-with-no-weapons-bay-ahead-of-zhuhai-airshow/"
+  },
+  {
+   "id": "a-115",
+   "date": "2026-12-03",
+   "pays": [
+    616,
+    840
+   ],
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Pologne et États-Unis : accord entre PGZ et Anduril pour la fabrication des missiles de croisière Barracuda-500",
+   "summary": "Le groupe d'armement polonais PGZ a signé un accord avec l'entreprise américaine Anduril pour fabriquer localement les missiles de croisière Barracuda-500.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/aerospace-defense/polish-arms-group-pgz-build-barracuda-500-cruise-missiles-under-deal-with-us-2026-12-03/"
+  },
+  {
+   "id": "a-116",
+   "date": "2026-12-03",
+   "pays": [
+    380
+   ],
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "title": "Leonardo dévoile l'hélicoptère AW109 Evo doté d'une avionique numérique modernisée",
+   "summary": "Leonardo a dévoilé le nouvel hélicoptère AW109 Evo, équipé d'une avionique numérique modernisée.",
+   "source": "Military Aerospace",
+   "url": "https://www.militaryaerospace.com/commercial-aerospace/news/55422588/leonardo-unveils-aw109-evo-helicopter-with-upgraded-digital-avionics"
+  },
+  {
+   "id": "a-117",
+   "date": "2026-12-03",
+   "pays": [
+    410
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Corée du Sud : SEC dévoile le système anti-drone MDC à micro-ondes de haute puissance",
+   "summary": "L'entreprise sud-coréenne SEC a dévoilé le système anti-drone à micro-ondes de haute puissance MDC (C-UAS). Aucun détail financier ou quantitatif n'est fourni dans l'article.",
+   "source": "Unmanned airspace",
+   "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/south-koreas-sec-unveils-mdc-high-power-microwave-c-uas-system/"
+  },
+  {
+   "id": "a-118",
+   "date": "2026-12-03",
+   "pays": [
+    826
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Royaume-Uni : Premier vol de pièces de drone en fibre de carbone recyclée",
+   "summary": "L'entreprise Uplift360 a annoncé qu'un cône de nez fabriqué à partir de chutes de matériaux recyclés de Leonardo a volé avec succès sur un drone Volander britannique. Ce vol a eu lieu lors de la dernière série d'essais du programme Sovereign Hunter de Leonardo dans le sud-ouest de l'Angleterre.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/uk-firm-turns-recycled-carbon-fiber-into-drone-parts/"
+  },
+  {
+   "id": "a-119",
+   "date": "2026-12-03",
+   "pays": [
+    498,
+    276
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Moldavie : Acquisition d'un système de défense anti-drone auprès de Quantum Systems",
+   "summary": "L'armée moldave s'apprête à acquérir un système de défense anti-drone (C-UAS) auprès de l'entreprise Quantum Systems. Aucun détail financier ou calendrier précis n'est mentionné dans cet article succinct.",
+   "source": "FW-MAG Future Warfare Magazine",
+   "url": "https://www.fw-mag.com/shownews/1394/moldova-military-to-acquire-c-uas-defense-system-from-quantum-systems"
   }
  ]
 }

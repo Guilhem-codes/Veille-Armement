@@ -2,43 +2,6 @@
  "mise_a_jour": "2026-12-04",
  "propositions": [
   {
-   "date": "2026-12-03",
-   "date_incertaine": false,
-   "titre": "Pologne et États-Unis : accord entre PGZ et Anduril pour la fabrication des missiles de croisière Barracuda-500",
-   "cat": "programme",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    616,
-    840
-   ],
-   "resume": "Le groupe d'armement polonais PGZ a signé un accord avec l'entreprise américaine Anduril pour fabriquer localement les missiles de croisière Barracuda-500.",
-   "incomplet": true,
-   "src": "A",
-   "media": "Reuters",
-   "lien": "https://www.reuters.com/business/aerospace-defense/polish-arms-group-pgz-build-barracuda-500-cruise-missiles-under-deal-with-us-2026-12-03/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-03",
-   "date_incertaine": false,
-   "titre": "Leonardo dévoile l'hélicoptère AW109 Evo doté d'une avionique numérique modernisée",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    380
-   ],
-   "resume": "Leonardo a dévoilé le nouvel hélicoptère AW109 Evo, équipé d'une avionique numérique modernisée.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Military Aerospace",
-   "lien": "https://www.militaryaerospace.com/commercial-aerospace/news/55422588/leonardo-unveils-aw109-evo-helicopter-with-upgraded-digital-avionics",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-02",
    "date_incertaine": false,
    "titre": "Corée du Sud et Norvège : Hanwha signe un accord avec Nammo pour un centre de test",
@@ -56,61 +19,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-04",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-03",
-   "date_incertaine": false,
-   "titre": "Corée du Sud : SEC dévoile le système anti-drone MDC à micro-ondes de haute puissance",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    410
-   ],
-   "resume": "L'entreprise sud-coréenne SEC a dévoilé le système anti-drone à micro-ondes de haute puissance MDC (C-UAS). Aucun détail financier ou quantitatif n'est fourni dans l'article.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Unmanned airspace",
-   "lien": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/south-koreas-sec-unveils-mdc-high-power-microwave-c-uas-system/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-03",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni : Premier vol de pièces de drone en fibre de carbone recyclée",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    826
-   ],
-   "resume": "L'entreprise Uplift360 a annoncé qu'un cône de nez fabriqué à partir de chutes de matériaux recyclés de Leonardo a volé avec succès sur un drone Volander britannique. Ce vol a eu lieu lors de la dernière série d'essais du programme Sovereign Hunter de Leonardo dans le sud-ouest de l'Angleterre.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/uk-firm-turns-recycled-carbon-fiber-into-drone-parts/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-03",
-   "date_incertaine": false,
-   "titre": "Moldavie : Acquisition d'un système de défense anti-drone auprès de Quantum Systems",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    498,
-    276
-   ],
-   "resume": "L'armée moldave s'apprête à acquérir un système de défense anti-drone (C-UAS) auprès de l'entreprise Quantum Systems. Aucun détail financier ou calendrier précis n'est mentionné dans cet article succinct.",
-   "incomplet": true,
-   "src": "C",
-   "media": "FW-MAG Future Warfare Magazine",
-   "lien": "https://www.fw-mag.com/shownews/1394/moldova-military-to-acquire-c-uas-defense-system-from-quantum-systems",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "valide"
   },
   {
    "date": "2026-12-03",
