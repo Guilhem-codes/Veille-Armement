@@ -77,24 +77,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-03",
-   "date_incertaine": false,
-   "titre": "États-Unis - Missile JASSM ACE de Lockheed Martin",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin a dévoilé le missile JASSM ACE tiré au sol, présenté comme une version multi-plateforme à moindre coût. Ce nouveau modèle élargit les options d'armement pour les forces terrestres.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Eurasia Review",
-   "lien": "https://www.eurasiareview.com/03122026-lockheed-unveils-lower-cost-multi-platform-jassm-ace-ground-launched-missile/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-02",
    "date_incertaine": false,
    "titre": "Colombie / Pays-Bas - Programme de frégates PES de Damen Naval",
