@@ -1626,6 +1626,32 @@
    "summary": "Le ministère indien de la Défense a signé un contrat d'une valeur de 767 crores de roupies avec l'entreprise BEML pour la fourniture de poseurs de mines automoteurs développés localement destinés à l'armée indienne.",
    "source": "Swarajya",
    "url": "https://swarajyamag.com/defence/indian-army-to-get-indigenously-developed-self-propelled-mine-buriers-as-defence-ministry-signs-rs-767-crore-deal-with-beml"
+  },
+  {
+   "id": "a-123",
+   "date": "2026-12-03",
+   "pays": [
+    246
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Finlande - Essaim de drones SWARMR de Patria",
+   "summary": "L'entreprise Patria a dévoilé un essaim de drones baptisé SWARMR et doté de capacités d'intelligence artificielle. Ce nouveau système vise à améliorer les opérations autonomes coordonnées.",
+   "source": "Defensehere",
+   "url": "https://defensehere.com/en/patria-unveils-ai-enabled-swarmr-drone-swarm/"
+  },
+  {
+   "id": "a-124",
+   "date": "2026-12-03",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Anduril choisit Ursa Major comme fournisseur de moteurs-fusées à propergol solde",
+   "summary": "Dans le cadre d'un contrat de plusieurs millions de dollars, l'entreprise Ursa Major va concevoir et développer un moteur-fusée à propergol solide de taille moyenne à partir de zéro pour un missile d'Anduril. Ce contrat fait d'Ursa Major la deuxième source pour ce composant.",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile/"
   }
  ]
 }

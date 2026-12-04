@@ -97,24 +97,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-03",
-   "date_incertaine": false,
-   "titre": "Finlande - Essaim de drones SWARMR de Patria",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    246
-   ],
-   "resume": "L'entreprise Patria a dévoilé un essaim de drones baptisé SWARMR et doté de capacités d'intelligence artificielle. Ce nouveau système vise à améliorer les opérations autonomes coordonnées.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defensehere",
-   "lien": "https://defensehere.com/en/patria-unveils-ai-enabled-swarmr-drone-swarm/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-02",
    "date_incertaine": false,
    "titre": "Israël - Drone intercepteur Iron Hawk d'Elbit",
@@ -131,24 +113,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-04",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-03",
-   "date_incertaine": false,
-   "titre": "Anduril choisit Ursa Major comme fournisseur de moteurs-fusées à propergol solde",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Dans le cadre d'un contrat de plusieurs millions de dollars, l'entreprise Ursa Major va concevoir et développer un moteur-fusée à propergol solide de taille moyenne à partir de zéro pour un missile d'Anduril. Ce contrat fait d'Ursa Major la deuxième source pour ce composant.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Breaking Defense",
-   "lien": "https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "valide"
   },
   {
    "date": "2026-12-03",
