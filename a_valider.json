@@ -2,24 +2,6 @@
  "mise_a_jour": "2026-12-04",
  "propositions": [
   {
-   "date": "2026-12-04",
-   "date_incertaine": false,
-   "titre": "Lockheed Martin triple la capacité de production des missiles PAC-3 MSE et annonce un vol pour 2027",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin investit pour tripler sa capacité de production des intercepteurs PAC-3 Missile Segment Enhancement (MSE) afin d'accélérer les livraisons. L'industriel prévoit également le premier vol du PAC-3 ACE en 2027.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/lockheed-martin-says-it-is-tripling-pac-3-mse-production-capacity-and-plans-first-pac-3-ace-flight-in-2027/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-03",
    "date_incertaine": false,
    "titre": "France : entrée en service des patrouilles de drones MQ-9 Reaper à Djibouti",
