@@ -23,42 +23,6 @@
   {
    "date": "2026-12-03",
    "date_incertaine": false,
-   "titre": "États-Unis : Lockheed Martin dévoile un nouveau missile de croisière à bas coût",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin dévoile un nouveau missile de croisière à longue portée dont le coût de production est annoncé comme étant inférieur de moitié par rapport aux standards actuels. Aucun client ni commande n'est encore associé à cette présentation.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Quartz",
-   "lien": "https://qz.com/lockheed-martin-jassm-ace-gl-cruise-missile-europe-120326",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-03",
-   "date_incertaine": false,
-   "titre": "Inde : Contrat de 767 crores de roupies avec BEML pour des poseurs de mines automoteurs",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    356
-   ],
-   "resume": "Le ministère indien de la Défense a signé un contrat d'une valeur de 767 crores de roupies avec l'entreprise BEML pour la fourniture de poseurs de mines automoteurs développés localement destinés à l'armée indienne.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Swarajya",
-   "lien": "https://swarajyamag.com/defence/indian-army-to-get-indigenously-developed-self-propelled-mine-buriers-as-defence-ministry-signs-rs-767-crore-deal-with-beml",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-03",
-   "date_incertaine": false,
    "titre": "États-Unis - Lockheed Martin F-35",
    "cat": "programme",
    "domaine": "Aéronautique",
