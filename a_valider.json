@@ -4,25 +4,6 @@
   {
    "date": "2026-12-03",
    "date_incertaine": false,
-   "titre": "France : entrée en service des patrouilles de drones MQ-9 Reaper à Djibouti",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    250,
-    262
-   ],
-   "resume": "L'Armée de l'air et de l'espace française a débuté les vols de patrouille de ses drones MQ-9 Reaper depuis Djibouti. Cet appareil offre une capacité de surveillance de 32 heures en vol dans la région de la Corne de l'Afrique.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/french-reaper-drone-starts-patrolling-the-red-sea-from-djibouti/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-03",
-   "date_incertaine": false,
    "titre": "Pologne et États-Unis : accord entre PGZ et Anduril pour la fabrication des missiles de croisière Barracuda-500",
    "cat": "programme",
    "domaine": "Missiles et défense aérienne",
@@ -56,24 +37,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-04",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
-   "titre": "États-Unis : L3Harris et l'US Navy étendent un accord pour les têtes de missiles Tomahawk",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "L3Harris Technologies et l'US Navy ont étendu un accord de fabrication pour inclure la production de charges and unitaired pour les missiles de croisière Tomahawk de Raytheon.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/l3harris-and-u-s-navy-expand-manufacturing-deal-to-cover-tomahawk-cruise-missile-warheads/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "valide"
   },
   {
    "date": "2026-12-02",
@@ -169,24 +132,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-04",
-   "date_incertaine": false,
-   "titre": "États-Unis : Contrat multi-millions de dollars attribué à Asylon par l'US Air Force",
-   "cat": "vente",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Asylon a remporté un contrat de plusieurs millions de dollars auprès de l'US Air Force. Ce contrat vise à intégrer le robot humanoïde d'Agility Robotics dans les procédures d'inspection des aéronefs.",
-   "incomplet": false,
-   "src": "C",
-   "media": "AI Insider",
-   "lien": "https://theaiinsider.tech/2026/12/04/asylon-wins-multi-million-dollar-air-force-contract-to-bring-agilitys-humanoid-robot-to-aircraft-inspections/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-03",
    "date_incertaine": false,
    "titre": "États-Unis : Lockheed Martin dévoile un nouveau missile de croisière à bas coût",
@@ -258,24 +203,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-04",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
-   "titre": "Chine - Nouveau drone furtif sans soute à armement",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    156
-   ],
-   "resume": "La Chine a dévoilé un nouveau drone furtif mystérieux dépourvu de soute à armement en amont du salon aéronautique de Zhuhai. Aucun détail supplémentaire sur les performances ou les spécifications n'a été fourni.",
-   "incomplet": true,
-   "src": "C",
-   "media": "The SOFX Report",
-   "lien": "https://www.sofx.com/china-unveils-mystery-stealth-drone-with-no-weapons-bay-ahead-of-zhuhai-airshow/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "valide"
   },
   {
    "date": "2026-12-01",

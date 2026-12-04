@@ -1479,6 +1479,46 @@
    "summary": "La Chine a dévoilé à l'occasion d'un salon aéronautique un nouveau concept de chasseur léger à double mode, conçu pour des opérations à la fois habitées et sans pilote.",
    "source": "Global Times",
    "url": "https://www.globaltimes.cn/page/202612/1375607.shtml"
+  },
+  {
+   "id": "a-112",
+   "date": "2026-12-03",
+   "pays": [
+    250,
+    262
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "France : entrée en service des patrouilles de drones MQ-9 Reaper à Djibouti",
+   "summary": "L'Armée de l'air et de l'espace française a débuté les vols de patrouille de ses drones MQ-9 Reaper depuis Djibouti. Cet appareil offre une capacité de surveillance de 32 heures en vol dans la région de la Corne de l'Afrique.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/french-reaper-drone-starts-patrolling-the-red-sea-from-djibouti/"
+  },
+  {
+   "id": "a-113",
+   "date": "2026-12-04",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "États-Unis : L3Harris et l'US Navy étendent un accord pour les têtes de missiles Tomahawk",
+   "summary": "L3Harris Technologies et l'US Navy ont étendu un accord de fabrication pour inclure la production de charges and unitaired pour les missiles de croisière Tomahawk de Raytheon.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/l3harris-and-u-s-navy-expand-manufacturing-deal-to-cover-tomahawk-cruise-missile-warheads/"
+  },
+  {
+   "id": "a-114",
+   "date": "2026-12-04",
+   "pays": [
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Chine - Nouveau drone furtif sans soute à armement",
+   "summary": "La Chine a dévoilé un nouveau drone furtif mystérieux dépourvu de soute à armement en amont du salon aéronautique de Zhuhai. Aucun détail supplémentaire sur les performances ou les spécifications n'a été fourni.",
+   "source": "The SOFX Report",
+   "url": "https://www.sofx.com/china-unveils-mystery-stealth-drone-with-no-weapons-bay-ahead-of-zhuhai-airshow/"
   }
  ]
 }
