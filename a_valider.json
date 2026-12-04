@@ -60,24 +60,6 @@
   {
    "date": "2026-12-04",
    "date_incertaine": false,
-   "titre": "Chine : dévoilement d'un concept de chasseur léger polyvalent habité et sans pilote",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    156
-   ],
-   "resume": "La Chine a dévoilé à l'occasion d'un salon aéronautique un nouveau concept de chasseur léger à double mode, conçu pour des opérations à la fois habitées et sans pilote.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Global Times",
-   "lien": "https://www.globaltimes.cn/page/202612/1375607.shtml",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
    "titre": "États-Unis : L3Harris et l'US Navy étendent un accord pour les têtes de missiles Tomahawk",
    "cat": "vente",
    "domaine": "Missiles et défense aérienne",
