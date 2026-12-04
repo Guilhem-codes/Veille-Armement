@@ -2,25 +2,6 @@
  "mise_a_jour": "2026-12-04",
  "propositions": [
   {
-   "date": "2026-12-02",
-   "date_incertaine": false,
-   "titre": "Corée du Sud et Norvège : Hanwha signe un accord avec Nammo pour un centre de test",
-   "cat": "programme",
-   "domaine": "Armement",
-   "pays": [
-    410,
-    578
-   ],
-   "resume": "Hanwha Aerospace va aider à moderniser le centre de test d'artillerie de Nammo à Raufoss en Norvège, dans le cadre d'un accord de coopération industrielle signé mardi. Les travaux doivent s'achever en 2028.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/south-koreas-hanwha-signs-artillery-test-deal-with-nammo/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-03",
    "date_incertaine": false,
    "titre": "États-Unis - Lockheed Martin F-35",
@@ -75,44 +56,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-04",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-02",
-   "date_incertaine": false,
-   "titre": "Colombie / Pays-Bas - Programme de frégates PES de Damen Naval",
-   "cat": "programme",
-   "domaine": "Naval",
-   "pays": [
-    528,
-    170,
-    724
-   ],
-   "resume": "Damen Naval a attribué un contrat à l'entreprise Ghenova dans le cadre du programme de frégates PES destiné à la marine colombienne. Aucun montant financier ou calendrier précis n'a été divulgué.",
-   "incomplet": true,
-   "src": "C",
-   "media": "DredgeWire",
-   "lien": "https://dredgewire.com/damen-naval-awards-ghenova-contract-for-colombian-pes-frigate-programme/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-02",
-   "date_incertaine": false,
-   "titre": "Israël - Drone intercepteur Iron Hawk d'Elbit",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    376
-   ],
-   "resume": "Elbit Systems a dévoilé l'Iron Hawk, un nouveau drone intercepteur autonome conçu pour la neutralisation de menaces aériennes. Ce système intègre des technologies de guidage avancées pour les missions de défense anti-drone.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/02/elbit-iron-hawk-interceptor/amp/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-03",
