@@ -154,25 +154,6 @@
   {
    "date": "2026-12-04",
    "date_incertaine": false,
-   "titre": "Chine : Test d'un intercepteur spatial",
-   "cat": "nouveau",
-   "domaine": "Spatial",
-   "pays": [
-    156,
-    840
-   ],
-   "resume": "La Chine a effectué un essai d'intercepteur basé dans l'espace. Un porte-parole du Pentagone a confirmé que le département de la Défense américain avait connaissance de ce test d'arme spatiale, sans fournir d'autres détails.",
-   "incomplet": true,
-   "src": "B",
-   "media": "Breaking Defense",
-   "lien": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
    "titre": "États-Unis : Livraison du 10 000e missile Tomahawk à l'US Navy",
    "cat": "nouveau",
    "domaine": "Missiles et défense aérienne",

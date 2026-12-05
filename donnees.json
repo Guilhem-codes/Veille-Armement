@@ -1815,6 +1815,20 @@
    "summary": "L'armée brésilienne a officialisé la signature d'un contrat portant sur l'acquisition de tourelles ou stations d'armes télécommandées.",
    "source": "Janes Defence Intelligence",
    "url": "https://www.janes.com/defence-intelligence-insights/defence-news/land/brazilian-army-signs-contract-for-remote-weapon-stations"
+  },
+  {
+   "id": "a-137",
+   "date": "2026-12-04",
+   "pays": [
+    156,
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Spatial",
+   "title": "Chine : Test d'un intercepteur spatial",
+   "summary": "La Chine a effectué un essai d'intercepteur basé dans l'espace. Un porte-parole du Pentagone a confirmé que le département de la Défense américain avait connaissance de ce test d'arme spatiale, sans fournir d'autres détails.",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/"
   }
  ]
 }
