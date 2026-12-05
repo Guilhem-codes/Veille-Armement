@@ -1,0 +1,2251 @@
+[
+{
+"id": "leclerc",
+"nom": "Leclerc",
+"type": "char",
+"archetype": "terre-char",
+"pays": 250,
+"fabricant": "KNDS France (ex-Nexter/GIAT)",
+"annee_service": 1992,
+"statut": "en service",
+"specs": {
+"longueur_m": 9.87,
+"largeur_m": 3.6,
+"hauteur_m": 2.53,
+"masse_kg": 57400,
+"equipage": 3,
+"armement_principal": "canon lisse GIAT CN120-26/52 de 120 mm",
+"vitesse_kmh": 71,
+"autonomie_km": 550,
+"propulsion": "moteur diesel V8X SACM (Wärtsilä), 1 100 kW"
+},
+"description": "Char de bataille français équipé d'un canon lisse de 120 mm et servi par trois hommes. Production de 1990 à 2008.",
+"utilisateurs": [
+250,
+784,
+400
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Leclerc_tank"
+],
+"fiabilite": "B",
+"note": "Masse selon la série : S1 54,5 t, S2 56,3 t, XXI 57,4 t (valeur retenue ; la source donne aussi 57,6 t et ~56 t). Longueur 9,87 m canon en avant (coque 6,88 m). Autonomie 550 km, 650 km avec réservoirs externes. Utilisateurs cités dans le texte : France, Jordanie, EAU. Statut : production terminée (dernier exemplaire 2007) ; Nexter conserve la capacité d'en produire.",
+"verifier": false
+},
+{
+"id": "leopard-2a4",
+"nom": "Leopard 2A4",
+"type": "char",
+"archetype": "terre-char",
+"pays": 276,
+"fabricant": "Krauss-Maffei Wegmann (KNDS Deutschland)",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"longueur_m": 7.7,
+"largeur_m": 3.7,
+"hauteur_m": 3.0,
+"masse_kg": 62000,
+"equipage": 4,
+"armement_principal": "canon lisse de 120 mm (longueur de tube non confirmée)",
+"vitesse_kmh": 72,
+"autonomie_km": null,
+"propulsion": "moteur diesel MTU MB 873, 1 103 kW"
+},
+"description": "Version de la famille Leopard 2 citée par les sources comme utilisée dans de nombreux pays européens et au-delà (Turquie, Ukraine, Pologne dans les fiches pays).",
+"utilisateurs": [
+276,
+40,
+124,
+152,
+203,
+208,
+246,
+300,
+360,
+578,
+616,
+620,
+702,
+703,
+724,
+752,
+756,
+792,
+804
+],
+"sources": [
+"https://www.armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/leopard-2a4-germany-uk",
+"https://wikiwand.com/EN/Leopard_2"
+],
+"fiabilite": "B",
+"note": "Année de service 2A4 non fournie (premier char de série remis en octobre 1979 pour le Leopard 2 en général). Longueur 7,70 m = valeur Army Recognition (probablement coque, non précisée). Autonomie : 500 km (tableau) contre 550 km (texte) -> null. Army Recognition cite un canon L55 pour le 2A4, point non repris. Liste d'utilisateurs = 'specifications list' de la page (Autriche, Canada, Chili, Tchéquie, Danemark, Finlande, Allemagne, Grèce, Indonésie, Norvège, Pologne, Portugal, Singapour, Suisse, Suède, Slovaquie, Espagne, Turquie, Ukraine) ; la description de la même page diffère (inclut les Pays-Bas) : liste non recoupée, certains pays peuvent l'avoir retiré.",
+"verifier": true
+},
+{
+"id": "leopard-2a5",
+"nom": "Leopard 2A5",
+"type": "char",
+"archetype": "terre-char",
+"pays": 276,
+"fabricant": "Krauss-Maffei Wegmann (KNDS Deutschland)",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"longueur_m": null,
+"largeur_m": null,
+"hauteur_m": null,
+"masse_kg": null,
+"equipage": null,
+"armement_principal": "canon lisse de 120 mm",
+"vitesse_kmh": null,
+"autonomie_km": null,
+"propulsion": null
+},
+"description": "Version du Leopard 2 dotée d'un blindage additionnel de tourelle en forme de flèche. Utilisée notamment par la Pologne.",
+"utilisateurs": [
+616
+],
+"sources": [
+"https://wikiwand.com/EN/Leopard_2"
+],
+"fiabilite": "C",
+"note": "La seule source consultée distingue seulement la tranche 'à partir du 2A5' (blindage de tourelle incliné en flèche) ; aucune spécification, année ni utilisateur propre à la version. L'utilisateur Pologne (116 M1A1 / 105 Leopard 2A5 dans la fiche pays) vient de la fiche pays Pologne, non recoupé dans la source du modèle. Fiche à compléter.",
+"verifier": true
+},
+{
+"id": "leopard-2a6",
+"nom": "Leopard 2A6",
+"type": "char",
+"archetype": "terre-char",
+"pays": 276,
+"fabricant": "Krauss-Maffei Wegmann (KNDS Deutschland) ; canon Rheinmetall",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"longueur_m": 9.97,
+"largeur_m": 3.75,
+"hauteur_m": 3.0,
+"masse_kg": 62300,
+"equipage": 4,
+"armement_principal": "canon lisse Rheinmetall Rh-120 de 120 mm, L/44 ou L/55",
+"vitesse_kmh": 70,
+"autonomie_km": null,
+"propulsion": "moteur diesel MTU MB 873 V12 biturbo, 1 100 kW"
+},
+"description": "Version du Leopard 2 (canon L/44 ou L/55 selon la source) utilisée par l'Allemagne ; l'une des versions du Leopard 2 recensées dans les fiches pays.",
+"utilisateurs": [
+276
+],
+"sources": [
+"https://wikiwand.com/EN/Leopard_2"
+],
+"fiabilite": "B",
+"note": "Longueur 9,97 m canon en avant. La source indique 'L/44 ou L/55' sans trancher. Année de service non fournie (Leopard 2 général : 1979). Utilisateurs non précisés par version dans la source (Allemagne et 13 autres pays européens pour la famille) : seule l'Allemagne retenue ; l'Ukraine (fiche pays) n'est pas documentée pour cette version.",
+"verifier": true
+},
+{
+"id": "leopard-2a7",
+"nom": "Leopard 2A7",
+"type": "char",
+"archetype": "terre-char",
+"pays": 276,
+"fabricant": "Krauss-Maffei Wegmann (KNDS Deutschland)",
+"annee_service": 2014,
+"statut": "en service",
+"specs": {
+"longueur_m": 10.97,
+"largeur_m": 3.81,
+"hauteur_m": null,
+"masse_kg": 64500,
+"equipage": 4,
+"armement_principal": "canon lisse de 120 mm L/55",
+"vitesse_kmh": 70,
+"autonomie_km": 450,
+"propulsion": "moteur diesel MTU MB 873 Ka-501 V12 biturbo, 1 479 ch"
+},
+"description": "Version modernisée du Leopard 2 pour les opérations urbaines et de haute intensité (2A7V pour la mise à niveau allemande). Premières livraisons à l'armée allemande en décembre 2014.",
+"utilisateurs": [
+276,
+208,
+578
+],
+"sources": [
+"https://www.armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/leopard-2a7-mbt-main-battle-tank-technical-data-pictures-video",
+"https://wikiwand.com/EN/Leopard_2"
+],
+"fiabilite": "B",
+"note": "Hauteur : 3,64 m (tableau) contre 3,03 m (toit de tourelle) -> null. Masse 64,5 t (Army Recognition) ; Wikipedia donne 66,5 t pour le 2A7V. Utilisateurs d'après le tableau Army Recognition (Allemagne, Danemark, Norvège) ; Army Recognition cite aussi un contrat hongrois de 44 chars 2A7+. La fiche pays Allemagne parle de 'Leopard 2A7V' (104). Le 2A8 n'est pas documenté dans les sources.",
+"verifier": false
+},
+{
+"id": "m1a1-abrams",
+"nom": "M1A1 Abrams",
+"type": "char",
+"archetype": "terre-char",
+"pays": 840,
+"fabricant": "General Dynamics Land Systems (conception Chrysler Defense) ; Lima Army Tank Plant",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"longueur_m": 9.77,
+"largeur_m": 3.66,
+"hauteur_m": 2.44,
+"masse_kg": 57000,
+"equipage": 4,
+"armement_principal": "canon lisse M256 de 120 mm L/44",
+"vitesse_kmh": 72,
+"autonomie_km": null,
+"propulsion": "turbine à gaz Honeywell AGT1500, 1 500 ch"
+},
+"description": "Version de l'Abrams à canon lisse de 120 mm, produite de 1985 à 1992. Exportée en Égypte, Koweït, Arabie saoudite, Australie, Pologne et Irak ; M1A1 cédés à l'Ukraine en 2023.",
+"utilisateurs": [
+840,
+818,
+414,
+682,
+36,
+616,
+368,
+804
+],
+"sources": [
+"https://wikiwand.com/en/M1A1_MBT",
+"https://wikiwand.com/EN/M1_Abrams"
+],
+"fiabilite": "B",
+"note": "Regroupe aussi les M1A1 SA / FEP / M1 Abrams des fiches pays (États-Unis, Ukraine, Pologne). Année de service du M1A1 non donnée (production 1985-1992 ; Abrams en service depuis 1980). Masse 63 tonnes courtes (57 t). Vitesse 72 km/h bridée. Hauteur 2,44 m (infobox ; un tableau donne une autre valeur pour le M1). Le Maroc n'est pas cité sur la page.",
+"verifier": false
+},
+{
+"id": "m1a2-sepv3",
+"nom": "M1A2 SEPv3 Abrams (M1A2C)",
+"type": "char",
+"archetype": "terre-char",
+"pays": 840,
+"fabricant": "General Dynamics Land Systems",
+"annee_service": 2020,
+"statut": "en service",
+"specs": {
+"longueur_m": 9.77,
+"largeur_m": 3.7,
+"hauteur_m": 2.4,
+"masse_kg": null,
+"equipage": 4,
+"armement_principal": "canon lisse M256 de 120 mm",
+"vitesse_kmh": null,
+"autonomie_km": 425,
+"propulsion": "turbine à gaz Honeywell AGT1500"
+},
+"description": "Version actuelle de l'Abrams de l'US Army (SEP v3, désignée M1A2C), avec cheminement numérique et blindage amélioré. Commandée par la Pologne et l'Australie.",
+"utilisateurs": [
+840,
+616,
+36
+],
+"sources": [
+"https://www.armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/m1a2-sep-v3-main-battle-tank-technical-data-sheet-specifications-pictures-video-11710154",
+"https://wikiwand.com/EN/M1_Abrams"
+],
+"fiabilite": "B",
+"note": "Masse : Army Recognition 73 600 kg contre Wikipedia 73,6 tonnes courtes (66,8 t) -> null. Vitesse : 68 km/h (Army Recognition) contre 67 km/h (Wikipedia, M1A2) -> null. Premières livraisons à l'unité en juillet 2020 (une date de 2017 avait été projetée). Pologne : acquisition de 250 chars, livraisons signalées depuis 2025 ; Australie : 75 chars, livraisons à partir de fin 2024.",
+"verifier": true
+},
+{
+"id": "m60a3-tts",
+"nom": "M60A3 TTS",
+"type": "char",
+"archetype": "terre-char",
+"pays": 840,
+"fabricant": "Chrysler (Detroit Arsenal Tank Plant)",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"longueur_m": 9.309,
+"largeur_m": 3.631,
+"hauteur_m": 3.27,
+"masse_kg": 49500,
+"equipage": 4,
+"armement_principal": "canon rayé M68E1 de 105 mm",
+"vitesse_kmh": 48,
+"autonomie_km": 500,
+"propulsion": "moteur diesel Continental AVDS-1790-2 V12, 750 bhp"
+},
+"description": "Char de bataille américain de la guerre froide, retiré de l'US Army en 1997 mais encore en service dans plusieurs pays. La Turquie exploite une flotte modernisée (M60A3 TTS, M60T Sabra).",
+"utilisateurs": [
+792,
+48,
+70,
+76,
+818,
+364,
+376,
+400,
+422,
+504,
+512
+],
+"sources": [
+"https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/M60_tank"
+],
+"fiabilite": "C",
+"note": "Spécifications = M60A3 de la page (pas spécifiques au standard TTS). Année : M60 en service depuis 1959 ; année du M60A3 non donnée. La page cite la Turquie comme deuxième utilisateur (866 chars modernisés en 2015). Liste d'utilisateurs = liste visible des opérateurs M60 (tronquée) : non spécifique au M60A3 TTS. Divergence Égypte (1 716 vs 1 600 M60A3).",
+"verifier": true
+},
+{
+"id": "altay",
+"nom": "Altay",
+"type": "char",
+"archetype": "terre-char",
+"pays": 792,
+"fabricant": "BMC (conception Otokar, assistance Hyundai Rotem)",
+"annee_service": 2025,
+"statut": "en service",
+"specs": {
+"longueur_m": 10.3,
+"largeur_m": 3.9,
+"hauteur_m": 2.6,
+"masse_kg": 65000,
+"equipage": 4,
+"armement_principal": "canon lisse MKE de 120 mm L/55",
+"vitesse_kmh": 65,
+"autonomie_km": 450,
+"propulsion": "HD Hyundai Infracore DV27K 1 500 ch (T1) ; BMC Power BATU V12 1 500 ch (T2)"
+},
+"description": "Char de bataille turc de conception nationale, entré officiellement en service le 28 octobre 2025. Production de série lancée le 5 septembre 2025.",
+"utilisateurs": [
+792
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Altay_(tank)"
+],
+"fiabilite": "B",
+"note": "Commande 250 chars (85 T1 + 165 T2) avec 750 en option ; la page note que ce chiffre ne cadre pas avec le calendrier de livraison (167). Qatar : 100 chars indiqués comme commandés dans l'infobox, mais non confirmés dans le texte -> non listé comme utilisateur. Cinq chars en service actif.",
+"verifier": false
+},
+{
+"id": "t-64",
+"nom": "T-64",
+"type": "char",
+"archetype": "terre-char",
+"pays": 804,
+"fabricant": "Usine Malyshev (Kharkiv)",
+"annee_service": 1966,
+"statut": "en service",
+"specs": {
+"longueur_m": 9.225,
+"largeur_m": 3.415,
+"hauteur_m": 2.172,
+"masse_kg": 38000,
+"equipage": 3,
+"armement_principal": "canon lisse de 125 mm (2A26 sur T-64A)",
+"vitesse_kmh": null,
+"autonomie_km": 500,
+"propulsion": "moteur diesel 5TDF 13,6 L, 700 ch"
+},
+"description": "Char de bataille soviétique conçu à Kharkiv, armé d'un canon de 125 mm et servi par trois hommes. Toujours utilisé en Ukraine et dans plusieurs autres pays.",
+"utilisateurs": [
+804,
+643,
+860,
+180
+],
+"sources": [
+"https://en.wikipedia.org/wiki/T-64"
+],
+"fiabilite": "B",
+"note": "Spécifications du T-64A. Vitesse : 45-60 km/h (infobox) contre 60,5 km/h (liste) -> null. Année : 1966 (infobox) ; texte : 30 déc. 1966 / acceptation formelle 1967. Autonomie 500 km, 700 km avec réservoirs externes. Utilisateurs actuels d'après la page : Ukraine (700+), Russie (50 en service, 449 en stock), Ouzbékistan (100), RD Congo, républiques séparatistes (hors ISO). Pays d'origine : URSS (conception Kharkiv, aujourd'hui Ukraine).",
+"verifier": false
+},
+{
+"id": "challenger-2",
+"nom": "Challenger 2",
+"type": "char",
+"archetype": "terre-char",
+"pays": 826,
+"fabricant": "Vickers Defence Systems / Alvis / BAE Systems (aujourd'hui Rheinmetall BAE Systems Land)",
+"annee_service": 1998,
+"statut": "en service",
+"specs": {
+"longueur_m": 13.5,
+"largeur_m": 3.5,
+"hauteur_m": 2.49,
+"masse_kg": 64000,
+"equipage": 4,
+"armement_principal": "canon rayé L30A1 de 120 mm",
+"vitesse_kmh": 59,
+"autonomie_km": 550,
+"propulsion": "moteur diesel Perkins CV12-6A V12, 1 200-1 500 bhp"
+},
+"description": "Char de bataille britannique, doté d'un canon rayé de 120 mm. Doit être remplacé par le Challenger 3 ; utilisé aussi à Oman et en Ukraine.",
+"utilisateurs": [
+826,
+512,
+804
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Challenger_2"
+],
+"fiabilite": "B",
+"note": "Longueur 13,5 m canon en avant (coque 8,3 m). Masse 64 t (75 t avec modules de blindage). Vitesse 59 km/h (une section donne 60). Autonomie 550 km sur route. Remplacement par le Challenger 3 prévu à partir de 2027.",
+"verifier": false
+},
+{
+"id": "challenger-3",
+"nom": "Challenger 3",
+"type": "char",
+"archetype": "terre-char",
+"pays": 826,
+"fabricant": "Rheinmetall BAE Systems Land (RBSL)",
+"annee_service": null,
+"statut": "développement",
+"specs": {
+"longueur_m": null,
+"largeur_m": null,
+"hauteur_m": null,
+"masse_kg": 66000,
+"equipage": 4,
+"armement_principal": "canon lisse Rheinmetall L55A1 de 120 mm",
+"vitesse_kmh": null,
+"autonomie_km": null,
+"propulsion": "moteur diesel Perkins CV12-9A V12, 1 200-1 500 bhp"
+},
+"description": "Conversion de chars Challenger 2 en Challenger 3, avec un canon lisse Rheinmetall L55A1 de 120 mm. Mise en service prévue en 2027.",
+"utilisateurs": [
+826
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Challenger_3"
+],
+"fiabilite": "B",
+"note": "Entrée en service prévue 2027 (ramenée un temps à 2025 puis rétablie) ; capacité opérationnelle complète attendue en 2030 ; retard signalé en juin 2026. Huit chars de pré-série livrés début 2024. Masse : environ 66 t de poids de base ; la masse en configuration déployée n'est pas publiée.",
+"verifier": false
+},
+{
+"id": "k2-black-panther",
+"nom": "K2 Black Panther",
+"type": "char",
+"archetype": "terre-char",
+"pays": 410,
+"fabricant": "Hyundai Rotem",
+"annee_service": 2014,
+"statut": "production",
+"specs": {
+"longueur_m": 10.8,
+"largeur_m": 3.6,
+"hauteur_m": 2.4,
+"masse_kg": 55000,
+"equipage": 3,
+"armement_principal": "canon lisse CN08 de 120 mm L/55",
+"vitesse_kmh": 70,
+"autonomie_km": 450,
+"propulsion": "moteur STX/MTU MT883 Ka-501 (lot I) ou Hyundai DV27K (lots II-IV), 1 500 ch"
+},
+"description": "Char sud-coréen à canon de 120 mm L/55 et chargeur automatique, produit depuis 2008 pour la Corée du Sud et la Pologne.",
+"utilisateurs": [
+410,
+616
+],
+"sources": [
+"https://en.wikipedia.org/wiki/K2_Black_Panther"
+],
+"fiabilite": "B",
+"note": "Longueur 10,8 m hors tout (châssis 7,5 m) ; les chiffres de longueur ne se recoupent pas. Masse 55 t à vide, 56 t au combat. Hauteur 2,4 m maxi. Pologne : 180 livrés fin 2025 selon le texte contre 208 en service en août 2026 dans le tableau ; seconde commande de 180 (K2GF/K2PL) en août 2025. Pérou : accord de novembre 2024 (~100) mais la page cite aussi 54 commandés en décembre 2025 : non retenu comme utilisateur.",
+"verifier": false
+},
+{
+"id": "pt-91-twardy",
+"nom": "PT-91 Twardy",
+"type": "char",
+"archetype": "terre-char",
+"pays": 616,
+"fabricant": "Bumar-Łabędy",
+"annee_service": 1995,
+"statut": "en service",
+"specs": {
+"longueur_m": 9.67,
+"largeur_m": 3.59,
+"hauteur_m": 2.19,
+"masse_kg": 45900,
+"equipage": 3,
+"armement_principal": "canon lisse 2A46 de 125 mm",
+"vitesse_kmh": 60,
+"autonomie_km": 650,
+"propulsion": "moteur diesel PZL-Wola S-12U, 850 ch"
+},
+"description": "Version polonaise modernisée du T-72M1, en service depuis 1995. Exportée en Malaisie (PT-91M) et fournie à l'Ukraine.",
+"utilisateurs": [
+616,
+458,
+804
+],
+"sources": [
+"https://en.wikipedia.org/wiki/PT-91_Twardy"
+],
+"fiabilite": "B",
+"note": "Longueur 9,67 m canon en avant (coque 6,95 m). Autonomie 650 km (700 km avec réservoirs supplémentaires). Premiers exemplaires livrés 1993-1994 d'après le texte ; infobox : 1995. Le PT-91M annonce 70 km/h et 1 000 ch. Ukraine : au moins 30 PT-91 reçus en avril 2023.",
+"verifier": false
+},
+{
+"id": "t-90m",
+"nom": "T-90M Proryv",
+"type": "char",
+"archetype": "terre-char",
+"pays": 643,
+"fabricant": "Uralvagonzavod",
+"annee_service": 2019,
+"statut": "production",
+"specs": {
+"longueur_m": null,
+"largeur_m": null,
+"hauteur_m": null,
+"masse_kg": null,
+"equipage": 3,
+"armement_principal": "canon lisse 2A46M-5 de 125 mm",
+"vitesse_kmh": null,
+"autonomie_km": null,
+"propulsion": "moteur diesel V-92S2F, 1 130 ch"
+},
+"description": "Version modernisée du T-90 produite en série pour l'armée russe. Wikipedia mentionne 620 T-90M en service en 2026.",
+"utilisateurs": [
+643
+],
+"sources": [
+"https://en.wikipedia.org/wiki/T-90"
+],
+"fiabilite": "B",
+"note": "Les dimensions de la page (9,63 x 3,78 x 2,22 m) valent pour la famille T-90, sans distinction de variante -> null. Masse 48 t listée pour le T-90SM, pas pour le T-90M. Service : 2019 (infobox) contre livraisons en avril 2020 (texte). Pertes en Ukraine : 100 au 16 juillet 2024 selon la fiche pays Russie.",
+"verifier": false
+},
+{
+"id": "t-90a",
+"nom": "T-90A",
+"type": "char",
+"archetype": "terre-char",
+"pays": 643,
+"fabricant": "Uralvagonzavod",
+"annee_service": 2004,
+"statut": "en service",
+"specs": {
+"longueur_m": null,
+"largeur_m": null,
+"hauteur_m": null,
+"masse_kg": 46500,
+"equipage": 3,
+"armement_principal": "canon lisse 2A46M-2 de 125 mm",
+"vitesse_kmh": 60,
+"autonomie_km": null,
+"propulsion": "moteur diesel V-92S2, 1 000 ch"
+},
+"description": "Version du T-90 entrée en service au milieu des années 2000. Utilisée par la Russie, l'Arménie et la Syrie.",
+"utilisateurs": [
+643,
+51
+],
+"sources": [
+"https://en.wikipedia.org/wiki/T-90"
+],
+"fiabilite": "B",
+"note": "Service : 2004 (infobox) contre livraisons 2005 (texte). Armée russe : 350 T-90A selon la fiche pays Russie. Syrie (inconnu, 2024) et Ukraine (exemplaires capturés) non listés comme utilisateurs. Dimensions de la famille T-90 non rattachables au T-90A.",
+"verifier": false
+},
+{
+"id": "t-90s-bhishma",
+"nom": "T-90S Bhishma",
+"type": "char",
+"archetype": "terre-char",
+"pays": 643,
+"fabricant": "Uralvagonzavod ; Heavy Vehicles Factory (Avadi, Inde) sous licence",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"longueur_m": null,
+"largeur_m": null,
+"hauteur_m": null,
+"masse_kg": null,
+"equipage": 3,
+"armement_principal": null,
+"vitesse_kmh": 60,
+"autonomie_km": null,
+"propulsion": "moteur diesel V-92S2, 1 000 ch"
+},
+"description": "Version export du T-90, exploitée en Inde sous le nom Bhishma. Utilisée aussi par l'Algérie, l'Azerbaïdjan, l'Irak, le Turkménistan, l'Ouganda et le Vietnam.",
+"utilisateurs": [
+356,
+12,
+31,
+368,
+795,
+800,
+704
+],
+"sources": [
+"https://en.wikipedia.org/wiki/T-90"
+],
+"fiabilite": "B",
+"note": "Année de service, dimensions, masse et armement propres au T-90S non fournis par la page. Inde : 1 200 T-90S (la page note que la livraison du 1 000e T-90IM en mai 2026 ne cadre pas forcément avec ce chiffre). Algérie : 600 T-90SA ; Azerbaïdjan 93 ; Irak 73 ; Turkménistan 4 ; Ouganda 44 ; Vietnam 64 (IISS 2025 selon la page).",
+"verifier": true
+},
+{
+"id": "t-80bvm",
+"nom": "T-80BVM",
+"type": "char",
+"archetype": "terre-char",
+"pays": 643,
+"fabricant": "Omsktransmash / usine Kirov (LKZ)",
+"annee_service": 2017,
+"statut": "en service",
+"specs": {
+"longueur_m": null,
+"largeur_m": null,
+"hauteur_m": null,
+"masse_kg": null,
+"equipage": 3,
+"armement_principal": "canon lisse 2A46M-4 de 125 mm ; missiles 9K119M Refleks-M",
+"vitesse_kmh": null,
+"autonomie_km": null,
+"propulsion": "turbine à gaz améliorée"
+},
+"description": "Modernisation de T-80BV sortis de réserve, avec blindage réactif Relikt et conduite de tir Irtych. Livraisons en cours à l'armée russe.",
+"utilisateurs": [
+643
+],
+"sources": [
+"https://en.wikipedia.org/wiki/T-80"
+],
+"fiabilite": "B",
+"note": "Aucune spécification propre au BVM dans la page (valeurs T-80U : 46 t, 9,654 x 3,603 x 2,202 m, vitesse 70 km/h, autonomie 335 km). Russie : 350 T-80BVM dans l'armée (2026) ; Ukraine détient aussi des T-80 de diverses versions (non rattaché au BVM).",
+"verifier": false
+},
+{
+"id": "t-72b3",
+"nom": "T-72B3",
+"type": "char",
+"archetype": "terre-char",
+"pays": 643,
+"fabricant": "Uralvagonzavod",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"longueur_m": null,
+"largeur_m": null,
+"hauteur_m": null,
+"masse_kg": null,
+"equipage": 3,
+"armement_principal": "canon lisse 2A46M-2 de 125 mm ; missiles 9K119 Refleks",
+"vitesse_kmh": null,
+"autonomie_km": null,
+"propulsion": null
+},
+"description": "Modernisation de T-72B de réserve (2010-2011), avec viseur Sosna-U et blindage réactif Kontakt-5. Principal char modernisé de l'armée russe.",
+"utilisateurs": [
+643,
+112
+],
+"sources": [
+"https://en.wikipedia.org/wiki/T-72"
+],
+"fiabilite": "B",
+"note": "Moteur : V-92S2 (liste des variantes) contre V-92S2F (infobox) -> null. Spécifications de la page = T-72A/T-72B. Russie : 470 T-72B3 en 2025 (autres chiffres : 1 100 en 2022, 850 selon la fiche pays) ; Biélorussie : 20 T-72B3 (2016) en 2025.",
+"verifier": true
+},
+{
+"id": "t-72m1-ajeya",
+"nom": "T-72M1 Ajeya",
+"type": "char",
+"archetype": "terre-char",
+"pays": 356,
+"fabricant": "Heavy Vehicles Factory (Avadi)",
+"annee_service": 1984,
+"statut": "en service",
+"specs": {
+"longueur_m": null,
+"largeur_m": null,
+"hauteur_m": null,
+"masse_kg": null,
+"equipage": 3,
+"armement_principal": "canon lisse de 125 mm",
+"vitesse_kmh": null,
+"autonomie_km": null,
+"propulsion": null
+},
+"description": "Version indienne du T-72M1, produite sous licence à Avadi depuis 1984. Environ 2 400 exemplaires en service, avec programmes de modernisation.",
+"utilisateurs": [
+356
+],
+"sources": [
+"https://en.wikipedia.org/wiki/T-72_operators_and_variants"
+],
+"fiabilite": "C",
+"note": "Spécifications propres non fournies. L'Inde comptait 2 418 T-72M1 en 2025. Modernisation : 1 500 chars (Operation Rhino), 1 800-2 000 ou ~1 000 selon les passages ; contrat de 1 000 moteurs en mars 2025. Pays d'origine du T-72M1 : URSS ; fiche indienne.",
+"verifier": false
+},
+{
+"id": "t-72s",
+"nom": "T-72S (Iran)",
+"type": "char",
+"archetype": "terre-char",
+"pays": 643,
+"fabricant": "Production sous licence en Iran",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"longueur_m": null,
+"largeur_m": null,
+"hauteur_m": null,
+"masse_kg": null,
+"equipage": 3,
+"armement_principal": "canon lisse de 125 mm",
+"vitesse_kmh": null,
+"autonomie_km": null,
+"propulsion": null
+},
+"description": "T-72S fabriqué sous licence russe en Iran et utilisé par l'armée iranienne. Source peu précise sur les caractéristiques.",
+"utilisateurs": [
+364
+],
+"sources": [
+"https://wikiwand.com/en/articles/Tanks_of_Iran",
+"https://en.wikipedia.org/wiki/T-72_operators_and_variants"
+],
+"fiabilite": "C",
+"note": "Effectifs divergents : 480 en 2025 (Military Balance 2025), 563 (tableau, 1994-1999), ~2 000 vers 2000 ; plus de 2 500 produits sous licence (2 538 en 1993-2012). Aucune spécification propre. Armement 125 mm supposé de la famille T-72 (page T-72).",
+"verifier": true
+},
+{
+"id": "safir-74",
+"nom": "Safir-74 (T-72Z)",
+"type": "char",
+"archetype": "terre-char",
+"pays": 364,
+"fabricant": null,
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"longueur_m": null,
+"largeur_m": null,
+"hauteur_m": null,
+"masse_kg": null,
+"equipage": null,
+"armement_principal": null,
+"vitesse_kmh": null,
+"autonomie_km": null,
+"propulsion": null
+},
+"description": "Char iranien présenté dans la fiche pays comme T-72Z Safir-74. Les sources consultées le décrivent comme un T-62 modernisé, en cours de remplacement.",
+"utilisateurs": [
+364
+],
+"sources": [
+"https://wikiwand.com/en/articles/Tanks_of_Iran"
+],
+"fiabilite": "C",
+"note": "La page Tanks of Iran indique environ 400 exemplaires dont ~10 encore en service et décrit le Safir-74 comme un T-62 modernisé, ce qui contredit l'appellation 'T-72Z' et les 540 chars de la fiche pays. Aucune spécification disponible. Fiche très incertaine.",
+"verifier": true
+},
+{
+"id": "m60a1-samsam",
+"nom": "M60A1 Samsam",
+"type": "char",
+"archetype": "terre-char",
+"pays": 364,
+"fabricant": "Modernisation iranienne du M60A1",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"longueur_m": null,
+"largeur_m": null,
+"hauteur_m": null,
+"masse_kg": null,
+"equipage": null,
+"armement_principal": null,
+"vitesse_kmh": null,
+"autonomie_km": null,
+"propulsion": null
+},
+"description": "M60A1 américain modernisé localement en Iran sous le nom de Samsam.",
+"utilisateurs": [
+364
+],
+"sources": [
+"https://wikiwand.com/en/articles/Tanks_of_Iran"
+],
+"fiabilite": "C",
+"note": "Effectifs : 200 (tableau) ou ~150 selon certaines sources. Masse, armement, équipage, moteur, vitesse non fournis. Origine du châssis : M60A1 américain (840).",
+"verifier": true
+},
+{
+"id": "karrar",
+"nom": "Karrar",
+"type": "char",
+"archetype": "terre-char",
+"pays": 364,
+"fabricant": "Bani Hashim Defense Industrial Complex",
+"annee_service": 2020,
+"statut": "en service",
+"specs": {
+"longueur_m": null,
+"largeur_m": null,
+"hauteur_m": null,
+"masse_kg": 51000,
+"equipage": 3,
+"armement_principal": "canon lisse de 125 mm (2A46M)",
+"vitesse_kmh": 70,
+"autonomie_km": null,
+"propulsion": "moteur diesel (puissance non confirmée officiellement)"
+},
+"description": "Char de bataille iranien annoncé en 2017, considéré comme un T-72S amélioré. Production depuis 2017 ; environ 800 commandés.",
+"utilisateurs": [
+364
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Karrar_(tank)"
+],
+"fiabilite": "B",
+"note": "Longueur (6,8 m coque / 9,5 / 9,78 m), largeur (3,68 / 3,5 / 3,7 m) et hauteur (2,5 / 2,3 m) contradictoires dans l'infobox -> null. Autonomie 500-550 km (+200-280 km avec bidons) : non retenue. Puissance de 1 000 ch non officielle. Mise en service : 20 novembre 2020 selon le texte.",
+"verifier": true
+},
+{
+"id": "merkava-4m",
+"nom": "Merkava Mk 4M",
+"type": "char",
+"archetype": "terre-char",
+"pays": 376,
+"fabricant": "Mantak (Merkava Tank Office) / Corps d'ordonnance de l'IDF (IMI selon le texte)",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"longueur_m": 9.04,
+"largeur_m": 3.72,
+"hauteur_m": 2.66,
+"masse_kg": 65000,
+"equipage": 4,
+"armement_principal": "canon lisse MG251-LR de 120 mm (tire le missile LAHAT)",
+"vitesse_kmh": 64,
+"autonomie_km": 500,
+"propulsion": "moteur diesel MTU 12V883 turbocompressé, 1 119 kW"
+},
+"description": "Char de bataille israélien Merkava Mk 4 (variante M selon la fiche pays). Seul Israël est un utilisateur confirmé par la source.",
+"utilisateurs": [
+376
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Merkava"
+],
+"fiabilite": "B",
+"note": "Spécifications du Merkava Mk 4 de la page (pas spécifiques à la variante M). Longueur 9,04 m canon compris. Début de production du Mk 4 : 2003 (infobox) ou 2004 (texte). Fabricant : Mantak (infobox) contre IMI/Corps d'ordonnance (texte). Mk 4 Barak en service en 2023.",
+"verifier": false
+},
+{
+"id": "arjun",
+"nom": "Arjun",
+"type": "char",
+"archetype": "terre-char",
+"pays": 356,
+"fabricant": "Heavy Vehicles Factory, Avadi (AVNL) ; conception CVRDE",
+"annee_service": 2004,
+"statut": "en service",
+"specs": {
+"longueur_m": null,
+"largeur_m": null,
+"hauteur_m": 2.32,
+"masse_kg": 58500,
+"equipage": 4,
+"armement_principal": "canon rayé de 120 mm",
+"vitesse_kmh": 70,
+"autonomie_km": 450,
+"propulsion": "moteur diesel MTU MB 838 Ka-501 V10, 1 400 ch (Mk1)"
+},
+"description": "Char de bataille indien de conception nationale (DRDO/CVRDE). 124 Mk1 en service, Mk1A en commande.",
+"utilisateurs": [
+356
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Arjun_(tank)"
+],
+"fiabilite": "B",
+"note": "Spécifications du Mk1. Longueur 10,19 m (infobox) contre 10,6 m (tableau), largeur 3,85 contre 3,9 m : divergents -> null. Mk1A : 68 t, moteur DATRAN V12 1 500 ch (le texte parle d'un moteur de 1 400 ch conservé), 118 en commande (contrat du 23 septembre 2021).",
+"verifier": false
+},
+{
+"id": "type-99a",
+"nom": "Type 99A (ZTZ-99A)",
+"type": "char",
+"archetype": "terre-char",
+"pays": 156,
+"fabricant": "NORINCO (déduit d'une section de la page, non confirmé)",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"longueur_m": null,
+"largeur_m": null,
+"hauteur_m": null,
+"masse_kg": null,
+"equipage": null,
+"armement_principal": "canon lisse de 125 mm à chargeur automatique",
+"vitesse_kmh": 80,
+"autonomie_km": 500,
+"propulsion": "moteur diesel HP150, 1 500 ch"
+},
+"description": "Char de bataille chinois de troisième génération, version améliorée du Type 99. Environ 700 Type 99A et 600 Type 99 dans l'Armée populaire de libération.",
+"utilisateurs": [
+156
+],
+"sources": [
+"https://wikiwand.com/en/articles/Type_99_tank"
+],
+"fiabilite": "C",
+"note": "Le Type 99 est en service depuis 2001 ; année du 99A non donnée. Vitesse (80 km/h) et autonomie (500 km) sont des valeurs générales de la page, non spécifiques au 99A. La puissance spécifique (27,78 ch/t) impliquerait environ 54 t mais la masse n'est pas indiquée. Type 99B dévoilé en 2025.",
+"verifier": true
+},
+{
+"id": "t-14-armata",
+"nom": "T-14 Armata",
+"type": "char",
+"archetype": "terre-char",
+"pays": 643,
+"fabricant": "Uralvagonzavod",
+"annee_service": null,
+"statut": "essais",
+"specs": {
+"longueur_m": 10.7,
+"largeur_m": 3.5,
+"hauteur_m": 3.3,
+"masse_kg": 55000,
+"equipage": 3,
+"armement_principal": "canon lisse 2A82-1M de 125 mm",
+"vitesse_kmh": null,
+"autonomie_km": null,
+"propulsion": "moteur diesel 12N360 biturbo, 1 100 kW (1 500 ch)"
+},
+"description": "Char russe à tourelle inhabitée et capsule blindée pour l'équipage, issu de la plateforme Armata. Les prototypes datent de 2014-2021 ; l'entrée en service revendiquée en 2024 n'est pas confirmée.",
+"utilisateurs": [],
+"sources": [
+"https://en.wikipedia.org/wiki/T-14_Armata"
+],
+"fiabilite": "B",
+"note": "Rostec a revendiqué l'entrée en service le 4 mars 2024 (non confirmée) et une production de série depuis décembre 2021 ; la page note aussi l'annulation de la série annoncée en 2018. Vitesse estimée 75-80 km/h (infobox) contre 80-90 km/h (texte) -> null. Autonomie opérationnelle minimale 500 km (constructeur) non retenue.",
+"verifier": true
+},
+{
+"id": "puma",
+"nom": "Puma",
+"type": "vci",
+"archetype": "terre-vci",
+"pays": 276,
+"fabricant": "PSM (KNDS Deutschland / Rheinmetall)",
+"annee_service": 2015,
+"statut": "en service",
+"specs": {
+"longueur_m": 7.4,
+"largeur_m": 3.7,
+"hauteur_m": 3.1,
+"masse_kg": 31400,
+"equipage": 3,
+"armement_principal": "canon de 30 mm MK 30-2/ABM",
+"vitesse_kmh": 70,
+"autonomie_km": 600,
+"propulsion": "moteur diesel MTU MT 892 V10, 800 kW"
+},
+"description": "Véhicule de combat d'infanterie allemand moderne, doté d'un canon de 30 mm et pouvant emporter six fantassins. Entré en service en juin 2015.",
+"utilisateurs": [
+276
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Puma_(German_infantry_fighting_vehicle)"
+],
+"fiabilite": "B",
+"note": "Masse de 31,4 t (niveau A) à 43,0 t (niveau C) ; valeur retenue : niveau A. Équipage 3 + 6 fantassins. Environ 350 en service, 200 supplémentaires commandés en décembre 2025. Aucun export à ce jour.",
+"verifier": false
+},
+{
+"id": "marder",
+"nom": "Marder",
+"type": "vci",
+"archetype": "terre-vci",
+"pays": 276,
+"fabricant": "Rheinmetall Landsysteme",
+"annee_service": 1971,
+"statut": "en service",
+"specs": {
+"longueur_m": 6.79,
+"largeur_m": 3.24,
+"hauteur_m": 2.98,
+"masse_kg": 28500,
+"equipage": 3,
+"armement_principal": "canon de 20 mm MK 20 Rh 202 et missile MILAN",
+"vitesse_kmh": null,
+"autonomie_km": null,
+"propulsion": "moteur diesel MTU MB 833 Ea-500, 441 kW"
+},
+"description": "Véhicule de combat d'infanterie allemand de la guerre froide, progressivement remplacé par le Puma. Fourni à l'Ukraine et exporté au Chili, en Indonésie, en Jordanie et en Grèce.",
+"utilisateurs": [
+276,
+804,
+152,
+360,
+400,
+300
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Marder_(infantry_fighting_vehicle)"
+],
+"fiabilite": "B",
+"note": "Masse 28,5 t (base), 33,5 t (A1/A2), 37,4 t (A5). Vitesse 75 km/h (early) puis ~65 km/h sur versions blindées -> null. Autonomie 520 km (infobox) contre ~500 km (texte) -> null. Équipage 3 + 6 fantassins. Ukraine : 140 livrés, 47 perdus (Oryx, 2025) ; la fiche pays donne 120.",
+"verifier": false
+},
+{
+"id": "cv90",
+"nom": "CV90",
+"type": "vci",
+"archetype": "terre-vci",
+"pays": 752,
+"fabricant": "BAE Systems Hägglunds (BAE Systems AB)",
+"annee_service": 1994,
+"statut": "en service",
+"specs": {
+"longueur_m": 6.8,
+"largeur_m": 3.2,
+"hauteur_m": 2.8,
+"masse_kg": null,
+"equipage": null,
+"armement_principal": "canon de 40 mm Bofors (version suédoise) ; 30 mm Mk44 ou 35 mm Bushmaster à l'export",
+"vitesse_kmh": 70,
+"autonomie_km": 900,
+"propulsion": "moteur diesel Scania DS14 (I6) ou DC16 (V8), 550-1 000 ch"
+},
+"description": "Famille suédoise de véhicules de combat d'infanterie chenillés, produite depuis 1993 à environ 1 400 exemplaires. Dix pays utilisateurs dont sept membres de l'OTAN.",
+"utilisateurs": [
+752,
+804
+],
+"sources": [
+"https://www.wikiwand.com/en/CV90"
+],
+"fiabilite": "B",
+"note": "Dimensions de la famille. Masse 23-38 t selon la série (Mk 0 à Mk IV). Autonomie 900 km sur route (320 km en tout-terrain). Équipage non renseigné (huit soldats transportés, puis six). La page ne liste aucun pays : Ukraine retenue d'après la fiche pays Ukraine (48 CV90), non recoupée dans cette source.",
+"verifier": true
+},
+{
+"id": "m2-bradley",
+"nom": "M2 Bradley",
+"type": "vci",
+"archetype": "terre-vci",
+"pays": 840,
+"fabricant": "BAE Systems (ex-United Defense)",
+"annee_service": 1981,
+"statut": "en service",
+"specs": {
+"longueur_m": null,
+"largeur_m": null,
+"hauteur_m": null,
+"masse_kg": null,
+"equipage": 3,
+"armement_principal": "canon automatique M242 de 25 mm et deux missiles TOW",
+"vitesse_kmh": 64,
+"autonomie_km": 483,
+"propulsion": "moteur diesel Cummins VTA-903T"
+},
+"description": "Véhicule de combat d'infanterie de l'US Army, transportant sept fantassins. Plus de 300 M2A2 ODS-SA livrés à l'Ukraine depuis 2023.",
+"utilisateurs": [
+840,
+682,
+804,
+191,
+422
+],
+"sources": [
+"https://en.wikipedia.org/wiki/M2_Bradley"
+],
+"fiabilite": "B",
+"note": "Masse : 25 t (infobox) contre 29,9 t (M2A3) et 35,9 t (M2A4) au combat -> null. Puissance : 600 ch (infobox) contre 675 ch (M2A4) ; moteur désigné Cummins VTA-903T. Vitesse 40 mph et autonomie 300 mi (infobox). Utilisateurs : États-Unis, Arabie saoudite (400), Ukraine (300+), Croatie (89), Liban (32) ; Grèce citée à titre d'offre.",
+"verifier": false
+},
+{
+"id": "warrior",
+"nom": "FV510 Warrior",
+"type": "vci",
+"archetype": "terre-vci",
+"pays": 826,
+"fabricant": "GKN Sankey / BAE Systems",
+"annee_service": 1987,
+"statut": "en service",
+"specs": {
+"longueur_m": 6.3,
+"largeur_m": 3.03,
+"hauteur_m": 2.8,
+"masse_kg": 25400,
+"equipage": 3,
+"armement_principal": "canon RARDEN L21A1 de 30 mm",
+"vitesse_kmh": 75,
+"autonomie_km": 660,
+"propulsion": "moteur diesel Perkins V-8 Condor, 550 ch"
+},
+"description": "Véhicule de combat d'infanterie britannique, dont le programme de modernisation a été annulé en mars 2021. Doit être remplacé par le Boxer.",
+"utilisateurs": [
+826,
+414
+],
+"sources": [
+"https://en.wikipedia.org/wiki/FV510_Warrior"
+],
+"fiabilite": "B",
+"note": "Équipage 3 + 7 fantassins. Vitesse 75 km/h (infobox) contre 74 km/h (texte). Réception pour service en novembre 1984 ; premières livraisons 1986-1987. 789 pour la British Army, 254 pour le Koweït.",
+"verifier": false
+},
+{
+"id": "bmp-1",
+"nom": "BMP-1",
+"type": "vci",
+"archetype": "terre-vci",
+"pays": 643,
+"fabricant": "Kurganmashzavod",
+"annee_service": 1966,
+"statut": "en service",
+"specs": {
+"longueur_m": 6.735,
+"largeur_m": 2.94,
+"hauteur_m": 2.068,
+"masse_kg": 13200,
+"equipage": 3,
+"armement_principal": "canon à âme lisse 2A28 Grom de 73 mm et missile 9M14 Malyutka",
+"vitesse_kmh": 65,
+"autonomie_km": 600,
+"propulsion": "moteur diesel UTD-20 V6, 300 ch"
+},
+"description": "Premier véhicule de combat d'infanterie moderne soviétique, produit jusqu'en 1982-1983. Encore utilisé en Russie, en Inde, en Pologne, en Chine et en Ukraine.",
+"utilisateurs": [
+643,
+356,
+616,
+156,
+804
+],
+"sources": [
+"https://en.wikipedia.org/wiki/BMP-1"
+],
+"fiabilite": "B",
+"note": "Spécifications de l'Ob'yekt 765Sp3. Équipage 3 + 8 fantassins. Les quatre principaux utilisateurs dépassent 1 000 véhicules selon le texte. Production relancée en Slovaquie en 2026-2027 d'après l'infobox. Pologne : 850 BMP-1 dans la fiche pays.",
+"verifier": false
+},
+{
+"id": "bmp-2",
+"nom": "BMP-2",
+"type": "vci",
+"archetype": "terre-vci",
+"pays": 643,
+"fabricant": "Kurganmashzavod ; Ordnance Factory Medak (Inde, Sarath)",
+"annee_service": 1980,
+"statut": "en service",
+"specs": {
+"longueur_m": 6.735,
+"largeur_m": 3.15,
+"hauteur_m": 2.45,
+"masse_kg": 14300,
+"equipage": 3,
+"armement_principal": "canon automatique 2A42 de 30 mm et missile 9M113 Konkurs",
+"vitesse_kmh": 65,
+"autonomie_km": 600,
+"propulsion": "moteur diesel UTD-20/3, 300 ch"
+},
+"description": "Véhicule de combat d'infanterie soviétique successeur du BMP-1, produit sous licence en Inde (Sarath). Très répandu, utilisé par plus de trente pays.",
+"utilisateurs": [
+643,
+804,
+356,
+364,
+112,
+398,
+860,
+12,
+414,
+703,
+203,
+246,
+31,
+795,
+417,
+144,
+268,
+800,
+762
+],
+"sources": [
+"https://en.wikipedia.org/wiki/BMP-2"
+],
+"fiabilite": "B",
+"note": "Inclut la version indienne BMP-2 Sarath (~2 400 en Inde). Équipage 3 + 7 fantassins. Effectifs russes divergents : 550 (édition 2026) contre 2 350 (édition 2023). Au moins 2 190 pertes russes au 2 août 2026 selon la page. Iran ~400, Biélorussie 906, Kazakhstan 280.",
+"verifier": false
+},
+{
+"id": "bmp-3",
+"nom": "BMP-3",
+"type": "vci",
+"archetype": "terre-vci",
+"pays": 643,
+"fabricant": "Kurganmashzavod",
+"annee_service": 1987,
+"statut": "en service",
+"specs": {
+"longueur_m": 7.14,
+"largeur_m": 3.2,
+"hauteur_m": 2.4,
+"masse_kg": 18700,
+"equipage": 3,
+"armement_principal": "canon de 100 mm 2A70 et canon automatique 2A72 de 30 mm",
+"vitesse_kmh": 72,
+"autonomie_km": 600,
+"propulsion": "moteur diesel UTD-29M, 500 ch"
+},
+"description": "Véhicule de combat d'infanterie russe armé d'un canon de 100 mm et d'un canon de 30 mm. Plus de 2 000 exemplaires construits.",
+"utilisateurs": [
+31,
+196,
+360,
+368,
+414,
+643,
+410,
+795,
+804,
+784,
+862
+],
+"sources": [
+"https://en.wikipedia.org/wiki/BMP-3"
+],
+"fiabilite": "B",
+"note": "Équipage 3 + 7 fantassins. Au moins 798 pertes russes confirmées par Oryx au 29 décembre 2025. Corée du Sud : 40 en 2022 mais la page note que Moscou a demandé leur restitution en 2016 (statut non précisé). Le moteur UTD-29 de 450 ch équipait les premières séries.",
+"verifier": false
+},
+{
+"id": "acv-15",
+"nom": "ACV-15 (FNSS)",
+"type": "vci",
+"archetype": "terre-vci",
+"pays": 792,
+"fabricant": "FNSS Defence Systems",
+"annee_service": 1992,
+"statut": "en service",
+"specs": {
+"longueur_m": 5.26,
+"largeur_m": 2.83,
+"hauteur_m": 2.88,
+"masse_kg": 14000,
+"equipage": 3,
+"armement_principal": "tourelle FNSS Sharpshooter de 25 mm et mitrailleuse de 7,62 mm",
+"vitesse_kmh": 65,
+"autonomie_km": 490,
+"propulsion": "moteur diesel Detroit Diesel 6V-53T, 300 ch"
+},
+"description": "Famille de véhicules chenillés produite par FNSS (Turquie, avec DefTech en Malaisie). Environ 2 945 construits ; 2 249 en service en Turquie.",
+"utilisateurs": [
+792,
+784,
+458,
+400,
+608
+],
+"sources": [
+"https://en.wikipedia.org/wiki/FNSS_ACV-15"
+],
+"fiabilite": "B",
+"note": "Spécifications de l'ACV-300 Adnan (infobox) ; l'ACV-S pèse 18 t et les moteurs varient (300 à 400 ch). Équipage 3 + 8 fantassins. Turquie 2 249, EAU 133 (136 livrés), Malaisie 267, Jordanie 100 (ACV-S), Philippines 6 ; Libye (GNA) et Syrie (1 capturé) cités mais non retenus.",
+"verifier": false
+},
+{
+"id": "namer",
+"nom": "Namer",
+"type": "vci",
+"archetype": "terre-vci",
+"pays": 376,
+"fabricant": "Corps d'ordonnance de l'IDF (conception IMI) ; coques GDLS",
+"annee_service": 2008,
+"statut": "en service",
+"specs": {
+"longueur_m": null,
+"largeur_m": null,
+"hauteur_m": null,
+"masse_kg": 60000,
+"equipage": 3,
+"armement_principal": "station télé-opérée Samson (M2 de 12,7 mm ou lance-grenades Mk 19), mitrailleuse FN MAG, mortier de 60 mm",
+"vitesse_kmh": 85.2,
+"autonomie_km": 500,
+"propulsion": "moteur diesel turbocompressé 1 200 ch (Teledyne Continental AVDS-1790-9AR V12)"
+},
+"description": "Transport de troupes lourd israélien (version IFV à tourelle de 30 mm et version génie citées). Seul Israël l'utilise.",
+"utilisateurs": [
+376
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Namer"
+],
+"fiabilite": "B",
+"note": "Masse : 60 tonnes et plus. Équipage 3 + 9. Environ 290 opérationnels, 531 prévus d'ici 2027 (le texte dit moins de 500). Azerbaïdjan et Colombie : ventes proposées mais non confirmées.",
+"verifier": false
+},
+{
+"id": "achzarit",
+"nom": "Achzarit",
+"type": "vci",
+"archetype": "terre-vci",
+"pays": 376,
+"fabricant": "NIMDA (Corps d'ordonnance de l'IDF)",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"longueur_m": 6.2,
+"largeur_m": 3.6,
+"hauteur_m": null,
+"masse_kg": 44000,
+"equipage": 3,
+"armement_principal": "station Rafael OWS avec mitrailleuse FN MAG de 7,62 mm",
+"vitesse_kmh": 65,
+"autonomie_km": 600,
+"propulsion": "moteur diesel Detroit Diesel 8V-71 TTA 650 ch (Achzarit 1) ; 8V-92TA 850 ch (Achzarit 2)"
+},
+"description": "Transport de troupes lourd israélien en production depuis 1988. Environ 100 en service selon la fiche pays.",
+"utilisateurs": [
+376
+],
+"sources": [
+"https://wikiwand.com/en/IDF_Achzarit"
+],
+"fiabilite": "C",
+"note": "Source unique, la page signale que ses références sont à vérifier. Production depuis 1988 ; année de service non donnée. Équipage 3 + 7. Vitesse de l'Achzarit 2. Aucun utilisateur listé dans la page : Israël retenu d'après la fiche pays.",
+"verifier": true
+},
+{
+"id": "borsuk",
+"nom": "Borsuk",
+"type": "vci",
+"archetype": "terre-vci",
+"pays": 616,
+"fabricant": "Huta Stalowa Wola (PGZ)",
+"annee_service": 2025,
+"statut": "en service",
+"specs": {
+"longueur_m": 7.6,
+"largeur_m": 3.4,
+"hauteur_m": 3.34,
+"masse_kg": null,
+"equipage": 3,
+"armement_principal": "canon Mk44S Bushmaster II de 30 mm (tourelle ZSSW-30) et deux missiles Spike-LR",
+"vitesse_kmh": 65,
+"autonomie_km": 550,
+"propulsion": "moteur diesel MTU 8V199 TE20, 720 ch"
+},
+"description": "Véhicule de combat d'infanterie chenillé amphibie polonais, destiné à remplacer le BWP-1. Les 15 premiers exemplaires de série ont été livrés fin 2025.",
+"utilisateurs": [
+616
+],
+"sources": [
+"https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/BWP_Borsuk"
+],
+"fiabilite": "B",
+"note": "Source : miroir de Wikipedia (édition mars 2026). Masse 28 t (infobox) contre 33-35 t (texte) -> null. Équipage 3 + 6. Contrat de 111 véhicules (mars 2025), accord-cadre de 2023 (1 000 ou 1 014 IFV selon les passages). Brésil et Roumanie : utilisateurs potentiels seulement.",
+"verifier": false
+},
+{
+"id": "ajax",
+"nom": "Ajax (ASCOD)",
+"type": "vci",
+"archetype": "terre-vci",
+"pays": 826,
+"fabricant": "General Dynamics UK",
+"annee_service": null,
+"statut": "essais",
+"specs": {
+"longueur_m": 7.62,
+"largeur_m": 3.35,
+"hauteur_m": 3.0,
+"masse_kg": 38000,
+"equipage": 3,
+"armement_principal": "canon CTAS40 de 40 mm",
+"vitesse_kmh": 70,
+"autonomie_km": null,
+"propulsion": "moteur diesel MTU V8, 600 kW"
+},
+"description": "Véhicule de reconnaissance et de combat chenillé britannique dérivé de l'ASCOD. Programme marqué par des retards et des suspensions d'essais.",
+"utilisateurs": [
+826
+],
+"sources": [
+"https://wikiwand.com/en/General_Dynamics_Ajax"
+],
+"fiabilite": "C",
+"note": "La page consultée est ancienne : essais suspendus en 2020 et 2021, reprise limitée en octobre 2022, capacité opérationnelle complète attendue d'octobre 2028 à septembre 2029. Elle ne mentionne ni la suspension de 2025 ni la situation actuelle : statut à vérifier. Fiche pays Royaume-Uni : 185 Ajax.",
+"verifier": true
+},
+{
+"id": "lynx-kf41",
+"nom": "Lynx KF41",
+"type": "vci",
+"archetype": "terre-vci",
+"pays": 276,
+"fabricant": "Rheinmetall Landsysteme",
+"annee_service": 2022,
+"statut": "production",
+"specs": {
+"longueur_m": 7.845,
+"largeur_m": 3.78,
+"hauteur_m": null,
+"masse_kg": 34000,
+"equipage": 3,
+"armement_principal": "canon automatique de 30 mm ou 35 mm (tourelle Lance 2.0)",
+"vitesse_kmh": null,
+"autonomie_km": 500,
+"propulsion": "moteur diesel Liebherr D976 de 18 L, 1 140 ch"
+},
+"description": "Véhicule de combat d'infanterie chenillé modulaire de Rheinmetall. Premier exemplaire de série remis à la Hongrie en octobre 2022 ; Roumanie et Italie ont passé commande.",
+"utilisateurs": [
+348
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Lynx_(Rheinmetall_armoured_fighting_vehicle)"
+],
+"fiabilite": "B",
+"note": "Largeur 3,78 m avec blindage additionnel. Hauteur non séparée du KF31 -> null. Vitesse 65 km/h (tableau) contre 70 km/h (texte) -> null. Équipage 3 + 8. Hongrie : 218 commandés (256 selon un autre document). Roumanie 298 (contrat du 29 mai 2026), Italie 69 fermes (date d'octobre 2026 inhabituelle pour la page), Ukraine : un KF41 livré fin 2024 pour essais.",
+"verifier": false
+},
+{
+"id": "vbci",
+"nom": "VBCI",
+"type": "blinde-roues",
+"archetype": "terre-blinde-roues",
+"pays": 250,
+"fabricant": "KNDS France et Arquus (ex-GIAT Industries et Renault Trucks Defense)",
+"annee_service": 2008,
+"statut": "en service",
+"specs": {
+"longueur_m": 7.6,
+"largeur_m": 2.98,
+"hauteur_m": 3.0,
+"masse_kg": 28500,
+"equipage": 2,
+"armement_principal": "canon de 25 mm M811",
+"vitesse_kmh": 100,
+"autonomie_km": 750,
+"propulsion": "moteur diesel Renault, 550 ch"
+},
+"description": "Véhicule blindé de combat d'infanterie à roues 8x8 de l'armée de terre française. 630 véhicules livrés de 2008 à 2018.",
+"utilisateurs": [
+250
+],
+"sources": [
+"https://en.wikipedia.org/wiki/VBCI"
+],
+"fiabilite": "B",
+"note": "Équipage 2 + 9 combattants. Masse 28,5-32 t selon la version (borne basse retenue). Seule la France est utilisatrice ; le VBCI-2 d'export est à 600 ch. Qatar : discussions pour 120 VBCI-2 en 2024. Effectif de la fiche pays : 627 (décembre 2025).",
+"verifier": false
+},
+{
+"id": "vbmr-griffon",
+"nom": "VBMR Griffon",
+"type": "blinde-roues",
+"archetype": "terre-blinde-roues",
+"pays": 250,
+"fabricant": "KNDS France, Arquus et Thales",
+"annee_service": 2019,
+"statut": "en service",
+"specs": {
+"longueur_m": 7.6,
+"largeur_m": 2.5,
+"hauteur_m": 3.7,
+"masse_kg": 25000,
+"equipage": 2,
+"armement_principal": "station Hornet T1 (mitrailleuse de 12,7 ou 7,62 mm, ou lance-grenades de 40 mm)",
+"vitesse_kmh": 90,
+"autonomie_km": 800,
+"propulsion": "moteur diesel Renault Trucks 6 cylindres turbocompressé, 400 ch"
+},
+"description": "Véhicule blindé multirôle 6x6 de l'armée française (programme Scorpion), pouvant emporter huit passagers.",
+"utilisateurs": [
+250
+],
+"sources": [
+"https://en.wikipedia.org/wiki/VBMR_Griffon"
+],
+"fiabilite": "B",
+"note": "Équipage 2 + 8. 575 livrés fin 2023 (infobox), 723 selon un tableau non daté ; fiche pays : 886 au 31 déc. 2025. Belgique (382 ou 498 selon les passages) et Luxembourg (16) : commandes, non listées comme utilisateurs.",
+"verifier": false
+},
+{
+"id": "ebrc-jaguar",
+"nom": "EBRC Jaguar",
+"type": "blinde-roues",
+"archetype": "terre-blinde-roues",
+"pays": 250,
+"fabricant": "KNDS France, Arquus et Thales",
+"annee_service": 2022,
+"statut": "en service",
+"specs": {
+"longueur_m": 7.8,
+"largeur_m": 2.99,
+"hauteur_m": 2.8,
+"masse_kg": 25000,
+"equipage": 3,
+"armement_principal": "canon télescopé de 40 mm 40CTAS et quatre missiles Akeron MP",
+"vitesse_kmh": 90,
+"autonomie_km": 800,
+"propulsion": "moteur diesel Volvo D11 militarisé, 500 ch"
+},
+"description": "Engin blindé de reconnaissance et de combat 6x6 qui remplace l'AMX-10 RC dans l'armée française.",
+"utilisateurs": [
+250
+],
+"sources": [
+"https://en.wikipedia.org/wiki/EBRC_Jaguar"
+],
+"fiabilite": "B",
+"note": "Longueur 7,1 m (châssis) ; 7,8 m avec le canon. 60 construits fin 2023 ; l'infobox classe la Belgique parmi les utilisateurs alors que le texte indique que ses livraisons n'ont pas commencé (60 commandés, 2025-2030). Luxembourg : 38 commandés.",
+"verifier": false
+},
+{
+"id": "amx-10rc",
+"nom": "AMX-10 RC",
+"type": "blinde-roues",
+"archetype": "terre-blinde-roues",
+"pays": 250,
+"fabricant": "Nexter",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"longueur_m": 9.15,
+"largeur_m": 2.78,
+"hauteur_m": 2.56,
+"masse_kg": 15800,
+"equipage": 4,
+"armement_principal": "canon F2 de 105 mm",
+"vitesse_kmh": 85,
+"autonomie_km": 800,
+"propulsion": "moteur diesel Baudouin 6F11 SRX (actuel)"
+},
+"description": "Char léger de reconnaissance à roues 6x6 français, progressivement remplacé par le Jaguar. Des exemplaires ont été fournis à l'Ukraine en 2023.",
+"utilisateurs": [
+250,
+504,
+634,
+804
+],
+"sources": [
+"https://en.wikipedia.org/wiki/AMX-10_RC"
+],
+"fiabilite": "B",
+"note": "Service : 1981 (infobox) contre première livraison en 1979 (texte) -> année null. Masse : 15,8 t (base), 17,2 t (AMX-10 RCR), 22 t avec kit SEPAR. Longueur 9,15 m canon en avant (coque 6,24 m). Plus de 240 en service français en 2021. Maroc 108, Qatar 12. Ukraine : 38 AMX-10 RCR en service (Oryx, 2025).",
+"verifier": false
+},
+{
+"id": "boxer",
+"nom": "Boxer",
+"type": "blinde-roues",
+"archetype": "terre-blinde-roues",
+"pays": 276,
+"fabricant": "ARTEC GmbH (Rheinmetall, KNDS/Krauss-Maffei Wegmann)",
+"annee_service": 2011,
+"statut": "en service",
+"specs": {
+"longueur_m": 7.9,
+"largeur_m": 2.99,
+"hauteur_m": 2.37,
+"masse_kg": null,
+"equipage": null,
+"armement_principal": null,
+"vitesse_kmh": 103,
+"autonomie_km": 1050,
+"propulsion": "moteur Rolls-Royce MTU 8V 199 TE21"
+},
+"description": "Véhicule blindé modulaire 8x8 multinational, produit à plus de 670 exemplaires. Utilisé par l'Allemagne, les Pays-Bas, la Lituanie, l'Australie et le Royaume-Uni.",
+"utilisateurs": [
+276,
+528,
+440,
+36,
+826
+],
+"sources": [
+"https://wikiwand.com/en/Boxer_(armoured_fighting_vehicle)",
+"https://www.army.mod.uk/learn-and-explore/equipment/combat-vehicles/boxer/"
+],
+"fiabilite": "A",
+"note": "Dimensions, moteur, vitesse et autonomie : page du Boxer de la British Army (toit bas pour la hauteur ; 3,82 m toit haut ambulance). Masse, équipage et armement non donnés selon la version. Wikipedia : 674 construits en novembre 2023. Fiche pays Allemagne : 403 ; Royaume-Uni : 100.",
+"verifier": false
+},
+{
+"id": "stryker",
+"nom": "Stryker",
+"type": "blinde-roues",
+"archetype": "terre-blinde-roues",
+"pays": 840,
+"fabricant": "General Dynamics Land Systems (GM-GDLS, dérivé du LAV III)",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"longueur_m": 6.99,
+"largeur_m": 2.72,
+"hauteur_m": 2.64,
+"masse_kg": null,
+"equipage": 2,
+"armement_principal": "une arme sur affût : mitrailleuse M2HB de 12,7 mm, lance-grenades Mk 19 de 40 mm ou mitrailleuse M240 de 7,62 mm",
+"vitesse_kmh": 97,
+"autonomie_km": 500,
+"propulsion": "moteur diesel Caterpillar, 350 ch"
+},
+"description": "Famille de véhicules blindés à roues 8x8 de l'US Army, dérivée du LAV III. Premier engagement en Irak en novembre 2003.",
+"utilisateurs": [
+840,
+124,
+807,
+764,
+804
+],
+"sources": [
+"https://www.globalmilitary.net/vehicles/iav-stryker",
+"https://wikiwand.com/en/Interim_Armored_Vehicle"
+],
+"fiabilite": "C",
+"note": "Source principale peu rigoureuse (globalmilitary.net) ; la page Wikipédia consultée n'a pas de spécifications. Masse '17,3 tons' sans unité claire -> null. Année de service non donnée (sélection 2000, dénomination 2002). Utilisateurs listés : Canada, Macédoine du Nord, Thaïlande, Ukraine, États-Unis ; Bulgarie et Argentine : ventes approuvées. Fiche pays États-Unis : 4 466.",
+"verifier": true
+},
+{
+"id": "tpz-fuchs",
+"nom": "TPz Fuchs",
+"type": "blinde-roues",
+"archetype": "terre-blinde-roues",
+"pays": 276,
+"fabricant": "Rheinstahl Wehrtechnik (licence Daimler-Benz) ; aujourd'hui Rheinmetall MAN Military Vehicles",
+"annee_service": 1979,
+"statut": "en service",
+"specs": {
+"longueur_m": 6.8,
+"largeur_m": 2.98,
+"hauteur_m": 2.5,
+"masse_kg": 23500,
+"equipage": 2,
+"armement_principal": "mitrailleuse MG3 de 7,62 mm",
+"vitesse_kmh": 105,
+"autonomie_km": 800,
+"propulsion": "moteur diesel Mercedes-Benz OM 402A V8, 320 ch"
+},
+"description": "Transport de troupes blindé 6x6 allemand, en service depuis 1979 et toujours produit en version Fuchs 2.",
+"utilisateurs": [
+276,
+12,
+414,
+784,
+578,
+528
+],
+"sources": [
+"https://en.wikipedia.org/wiki/TPz_Fuchs"
+],
+"fiabilite": "B",
+"note": "Spécifications du TPz 1A8 ; masse 17 t à vide, 23,5 t au combat. Équipage 2 + 10. Environ 1 000 (1 041) en Allemagne. Algérie (licence, 980), Koweït, EAU : Fuchs 2 commandés ; Norvège et Pays-Bas : variantes. Production Fuchs 1 : 1 236 (infobox) contre plus de 1 800 Fuchs 1 et 2 (Rheinmetall).",
+"verifier": false
+},
+{
+"id": "rosomak",
+"nom": "KTO Rosomak",
+"type": "blinde-roues",
+"archetype": "terre-blinde-roues",
+"pays": 616,
+"fabricant": "Rosomak S.A. (PGZ), dérivé du Patria AMV finlandais",
+"annee_service": 2004,
+"statut": "en service",
+"specs": {
+"longueur_m": 7.7,
+"largeur_m": 2.8,
+"hauteur_m": 2.3,
+"masse_kg": null,
+"equipage": 3,
+"armement_principal": "canon Mk44 Bushmaster II de 30 mm (tourelle ZSSW-30) et deux missiles Spike-LR ou Javelin",
+"vitesse_kmh": 100,
+"autonomie_km": 800,
+"propulsion": "moteur diesel Scania DI 12, 405 kW ou DC 13, 450 kW"
+},
+"description": "Véhicule blindé 8x8 polonais dérivé du Patria AMV, en 16 configurations. Environ 1 090 livrés ou commandés ; fourni aussi à l'Ukraine.",
+"utilisateurs": [
+616,
+804
+],
+"sources": [
+"https://en.wikipedia.org/wiki/KTO_Rosomak"
+],
+"fiabilite": "B",
+"note": "Année : premiers véhicules de série reçus le 31 mai 2004 ; la page ne donne pas d'année de service explicite. Longueur 7,7 m (infobox) contre 7,8 m (liste). Masse 22 t (infobox), ~21 t (texte), 25 t (Ukraine) -> null. Équipage 3 + 6-8. Vitesse 'plus de 100 km/h'. Ukraine : 200 annoncés (2023), ~100 ou 60 selon les passages.",
+"verifier": false
+},
+{
+"id": "kirpi",
+"nom": "BMC Kirpi",
+"type": "blinde-roues",
+"archetype": "terre-blinde-roues",
+"pays": 792,
+"fabricant": "BMC",
+"annee_service": 2014,
+"statut": "en service",
+"specs": {
+"longueur_m": null,
+"largeur_m": 2.51,
+"hauteur_m": 3.2,
+"masse_kg": 20000,
+"equipage": 13,
+"armement_principal": "mitrailleuse de 7,62 ou 12,7 mm, stations télé-opérées en option",
+"vitesse_kmh": null,
+"autonomie_km": 1000,
+"propulsion": "moteur BMC TUNA, 400 ch (un Cummins de 375 ch jusqu'en janvier 2025 selon le texte)"
+},
+"description": "Véhicule blindé protégé contre les mines (MRAP) 4x4 ou 6x6 de l'industrie turque. Exporté dans plusieurs pays et fourni à l'Ukraine.",
+"utilisateurs": [
+792,
+262,
+434,
+586,
+706,
+788,
+795,
+804
+],
+"sources": [
+"https://en.wikipedia.org/wiki/BMC_Kirpi"
+],
+"fiabilite": "B",
+"note": "Longueur 6,0 m (court) ou 7,075 m (long) -> null. Équipage 13 (3 + 10) en 4x4 ; 15 en 6x6. Masse brute 20 t. Autonomie 1 000 km à 60 km/h. Kirpi II : contrat turc de 529 véhicules en 2018. Utilisateurs retenus : livraisons cités (Djibouti, Libye 40+, Pakistan 100+, Somalie 12, Tunisie 233, Turkménistan 10). Ukraine : chiffres irréconciliables (50 à ~700). Qatar (50) et Bosnie : commandes/accord, non retenus.",
+"verifier": false
+},
+{
+"id": "jackal-2",
+"nom": "Jackal 2",
+"type": "blinde-roues",
+"archetype": "terre-blinde-roues",
+"pays": 826,
+"fabricant": "Supacat (assemblage en partie par DML)",
+"annee_service": 2008,
+"statut": "en service",
+"specs": {
+"longueur_m": 5.39,
+"largeur_m": 2.0,
+"hauteur_m": 1.97,
+"masse_kg": 6650,
+"equipage": null,
+"armement_principal": "mitrailleuse lourde de 12,7 mm ou lance-grenades HK GMG ; mitrailleuse GPMG de 7,62 mm",
+"vitesse_kmh": null,
+"autonomie_km": null,
+"propulsion": "moteur diesel Cummins"
+},
+"description": "Véhicule léger de patrouille et de reconnaissance à haute mobilité de l'armée britannique, déployé en Afghanistan dès 2008.",
+"utilisateurs": [
+826,
+233
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Jackal_(vehicle)"
+],
+"fiabilite": "B",
+"note": "Spécifications générales de l'infobox (variante non précisée). Équipage 3 (infobox) contre 4 (section Jackal 2) -> null. Moteur 5,9 L 185 bhp (infobox) contre 6,7 L (Jackal 2). Vitesse 130 km/h marquée 'citation nécessaire' -> null. Plus de 500 mi (800 km) d'autonomie pour le MWMIK en général. 480 (avril 2025) à 639 (juin 2026) en service britannique ; Estonie : 4 en prêt. Royal Marines : 61.",
+"verifier": true
+},
+{
+"id": "caesar",
+"nom": "CAESAR",
+"type": "artillerie",
+"archetype": "terre-artillerie-auto",
+"pays": 250,
+"fabricant": "Nexter Systems (KNDS France)",
+"annee_service": 2003,
+"statut": "en service",
+"specs": {
+"calibre_mm": 155,
+"portee_km": 42,
+"masse_kg": 17700,
+"equipage": 5,
+"cadence": null,
+"longueur_m": 10,
+"vitesse_kmh": 100
+},
+"description": "Obusier automoteur de 155 mm sur camion 6x6 ou 8x8, léger et rapide. Utilisé par la France et fourni à l'Ukraine.",
+"utilisateurs": [
+250,
+360,
+682,
+764,
+804
+],
+"sources": [
+"https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/CAESAR_self-propelled_howitzer"
+],
+"fiabilite": "B",
+"note": "Portée : environ 42 km avec obus ERFB, plus de 50 km avec obus à propulsion additionnelle. Masse 17,7 t (6x6) ; 28,7-30,2 t (8x8). Longueur 10 m (6x6) ; 12,3 m (8x8). Équipage 5-6. Première commande en septembre 2000, 5 premiers livrés en 2003. Utilisateurs de la page : France, Indonésie, Arabie saoudite, Thaïlande ; commandes : Danemark, Maroc, Tchéquie. L'Ukraine n'est pas citée sur la page (fiche pays Ukraine : 26 en 6x6, 17 en 8x8).",
+"verifier": false
+},
+{
+"id": "m777",
+"nom": "M777",
+"type": "artillerie",
+"archetype": "terre-obusier-tracte",
+"pays": 826,
+"fabricant": "BAE Systems (Global Combat Systems)",
+"annee_service": 2005,
+"statut": "en service",
+"specs": {
+"calibre_mm": 155,
+"portee_km": 40,
+"masse_kg": 4200,
+"equipage": 8,
+"cadence": "2-4 coups/min en cadence normale, 8 coups/min maximum pendant 2 minutes",
+"longueur_m": 10.7,
+"vitesse_kmh": null
+},
+"description": "Obusier tracté léger de 155 mm, utilisé par plusieurs armées et fourni à l'Ukraine en grand nombre.",
+"utilisateurs": [
+840,
+124,
+36,
+356,
+682,
+804,
+170
+],
+"sources": [
+"https://en.wikipedia.org/wiki/M777_howitzer"
+],
+"fiabilite": "B",
+"note": "Portée : M107 21 km ; M795 23,5 km ; ERFB M795E1 30 km ; Excalibur 40 km (valeur retenue : maximum). Longueur 10,7 m en position de combat. Équipage : 8 normal, 5 minimum, peut tirer à 3 (infobox 7+1). Masse 4,2 t (4,4 t dans un tableau). Ukraine : 170+ puis 198 systèmes ; fiche pays : 130+.",
+"verifier": false
+},
+{
+"id": "pzh-2000",
+"nom": "PzH 2000",
+"type": "artillerie",
+"archetype": "terre-artillerie-auto",
+"pays": 276,
+"fabricant": "KNDS Deutschland (ex-KMW) ; canon Rheinmetall",
+"annee_service": 1998,
+"statut": "en service",
+"specs": {
+"calibre_mm": 155,
+"portee_km": 54,
+"masse_kg": 55800,
+"equipage": 5,
+"cadence": "10 coups/min (rafale de 3 en 9 s)",
+"longueur_m": 11.7,
+"vitesse_kmh": 67
+},
+"description": "Obusier automoteur de 155 mm L/52 allemand, parmi les plus performants au monde. Utilisé par neuf pays dont l'Ukraine.",
+"utilisateurs": [
+276,
+380,
+528,
+300,
+348,
+440,
+804,
+634
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Panzerhaubitze_2000"
+],
+"fiabilite": "B",
+"note": "Portée : 30 km (DM121), 40 km (base bleed), 54 km (V-LAP, valeur retenue) avec charge standard DM92 ; 36/47/67 km avec charge ERC. Vitesse 67 km/h sur route. Allemagne 139 (le texte dit 134 + 12 commandés), Ukraine 39 (texte : 28), Croatie 16 (statut incertain, non retenue). 41 restaient à construire en juin 2024.",
+"verifier": false
+},
+{
+"id": "m270-mlrs",
+"nom": "M270 MLRS",
+"type": "artillerie",
+"archetype": "terre-lance-roquettes",
+"pays": 840,
+"fabricant": "Lockheed Martin (Vought à l'origine) ; Diehl BGT ; Aérospatiale",
+"annee_service": 1983,
+"statut": "en service",
+"specs": {
+"calibre_mm": 227,
+"portee_km": 70,
+"masse_kg": 24950,
+"equipage": 3,
+"cadence": "12 roquettes en moins de 40 secondes",
+"longueur_m": 6.85,
+"vitesse_kmh": 64.3
+},
+"description": "Lance-roquettes multiple chenillé de 227 mm, utilisé par de nombreuses armées, notamment sous le nom MARS II en Allemagne.",
+"utilisateurs": [
+840,
+818,
+48,
+246,
+250,
+276,
+300,
+376,
+380,
+392,
+682,
+410,
+792,
+826,
+804
+],
+"sources": [
+"https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/M270_Multiple_Launch_Rocket_System"
+],
+"fiabilite": "B",
+"note": "Portée : M26 32 km (45 km pour M26A1/A2), GMLRS 70 km (retenu), ATACMS 165 ou 300 km. Production 1980-2003. Mise en service 1983. Ukraine non citée dans la liste d'opérateurs de la page : 804 retenu d'après la fiche pays Ukraine (23 M270), à vérifier. Allemagne : MARS II (M270A1), 33 d'après la fiche pays.",
+"verifier": true
+},
+{
+"id": "m142-himars",
+"nom": "M142 HIMARS",
+"type": "artillerie",
+"archetype": "terre-lance-roquettes",
+"pays": 840,
+"fabricant": "Lockheed Martin Missiles and Fire Control",
+"annee_service": 2005,
+"statut": "en service",
+"specs": {
+"calibre_mm": 227,
+"portee_km": 70,
+"masse_kg": 16250,
+"equipage": 3,
+"cadence": null,
+"longueur_m": 6.94,
+"vitesse_kmh": 94
+},
+"description": "Lance-roquettes léger sur camion 6x6 FMTV, tirant six GMLRS ou un ATACMS. Fourni à l'Ukraine depuis juin 2022.",
+"utilisateurs": [
+840,
+804,
+158,
+702,
+400,
+233,
+48
+],
+"sources": [
+"https://en.wikipedia.org/wiki/M142_HIMARS"
+],
+"fiabilite": "B",
+"note": "Portée GMLRS : 70+ km (Lockheed/Army), 84, ~90 ou 92 km selon les sources ; ER GMLRS plus de 150 km ; ATACMS jusqu'à 300 km ; PrSM 60-499 km. Calibre 227 mm (ATACMS 610 mm). Masse 16,25 t au combat (13,5 t PTAC). Plus de 750 construits en novembre 2025. Pologne : programme Homar-A (livraisons à partir de 2026), non listée comme utilisateur dans la page ; fiche pays Pologne : 20 HIMARS (HOMAR-A). Cadence non indiquée.",
+"verifier": false
+},
+{
+"id": "archer",
+"nom": "Archer",
+"type": "artillerie",
+"archetype": "terre-artillerie-auto",
+"pays": 752,
+"fabricant": "BAE Systems Bofors",
+"annee_service": 2016,
+"statut": "en service",
+"specs": {
+"calibre_mm": 155,
+"portee_km": 50,
+"masse_kg": null,
+"equipage": null,
+"cadence": "jusqu'à 9 coups/min",
+"longueur_m": null,
+"vitesse_kmh": 90
+},
+"description": "Obusier automoteur suédois de 155 mm L/52 sur châssis de camion 6x6 Volvo, avec équipage protégé dans une cabine blindée.",
+"utilisateurs": [
+752,
+826
+],
+"sources": [
+"https://www.wikiwand.com/en/Archer_Artillery_System",
+"https://www.baesystems.com/en/product/archer"
+],
+"fiabilite": "A",
+"note": "Portée : 'plus de 50 km' (BAE). Masse, équipage et longueur non fournis. Variantes de châssis : 6x6 Volvo, 8x8 RMMV, 10x10 Oshkosh. 48 construits et 48 en commande (Wikipedia). Utilisateurs : Suède (2016) ; British Army (remplace les AS90) ; fiche pays Royaume-Uni : 14.",
+"verifier": false
+},
+{
+"id": "k9-thunder",
+"nom": "K9 Thunder",
+"type": "artillerie",
+"archetype": "terre-artillerie-auto",
+"pays": 410,
+"fabricant": "Hanwha Aerospace (Samsung Aerospace à l'origine)",
+"annee_service": 1999,
+"statut": "en service",
+"specs": {
+"calibre_mm": 155,
+"portee_km": 54,
+"masse_kg": 47000,
+"equipage": 5,
+"cadence": "3 coups en 15 s ; 6-8 coups/min maximum",
+"longueur_m": 12,
+"vitesse_kmh": 67
+},
+"description": "Obusier automoteur sud-coréen de 155 mm L/52, produit à environ 1 900 exemplaires. Base du Fırtına turc et du K9 Vajra-T indien.",
+"utilisateurs": [
+410,
+792,
+616,
+246,
+233,
+578,
+356,
+36,
+818
+],
+"sources": [
+"https://en.wikipedia.org/wiki/K9_Thunder"
+],
+"fiabilite": "B",
+"note": "Portée : 18 à 54 km selon munition (K315 LAP/HE : 54 km retenu) ; BB/DP-ICM 36 km (infobox) contre 45 km (texte). K9A2 : 48,5 t, équipage 3. Longueur 12 m hors tout. Section des opérateurs tronquée : liste potentiellement incomplète. Couvre le K9 Thunder polonais (218) et le K9 Vajra-T indien.",
+"verifier": false
+},
+{
+"id": "k239-chunmoo",
+"nom": "K239 Chunmoo",
+"type": "artillerie",
+"archetype": "terre-lance-roquettes",
+"pays": 410,
+"fabricant": "Hanwha (véhicule Doosan DST)",
+"annee_service": 2015,
+"statut": "en service",
+"specs": {
+"calibre_mm": 239,
+"portee_km": 80,
+"masse_kg": 31000,
+"equipage": 3,
+"cadence": "6 roquettes en 30 s par conteneur",
+"longueur_m": 9,
+"vitesse_kmh": 80
+},
+"description": "Lance-roquettes multiple sud-coréen 8x8 de 239 mm, utilisé en Corée du Sud, en Pologne (Homar-K), aux EAU et en Arabie saoudite.",
+"utilisateurs": [
+410,
+616,
+784,
+682
+],
+"sources": [
+"https://wikiwand.com/en/articles/K239_Chunmoo"
+],
+"fiabilite": "B",
+"note": "Portée par roquette : K33 36 km, KM26A2 45 km, CGR080 80 km (retenu), CTM290 290 km. Dimensions 9 x 2,9 x 3,3 m. Pologne : une unité livrée en août 2023 ; commande 72 ou 288 systèmes selon les passages. EAU : 12 systèmes (2021). Arabie saoudite : rapport de 2023, effectif inconnu. 218 construits.",
+"verifier": false
+},
+{
+"id": "plz-05",
+"nom": "PLZ-05",
+"type": "artillerie",
+"archetype": "terre-artillerie-auto",
+"pays": 156,
+"fabricant": "Norinco",
+"annee_service": 2008,
+"statut": "en service",
+"specs": {
+"calibre_mm": 155,
+"portee_km": 50,
+"masse_kg": null,
+"equipage": 4,
+"cadence": "8 à 10 coups/min ; rafale de 4 coups en 15 s",
+"longueur_m": 11.6,
+"vitesse_kmh": 56
+},
+"description": "Obusier automoteur chinois de 155 mm L/52, 320 exemplaires dans l'Armée populaire de libération d'après l'IISS (2022).",
+"utilisateurs": [
+156
+],
+"sources": [
+"https://en.wikipedia.org/wiki/PLZ-05"
+],
+"fiabilite": "B",
+"note": "Portée : 40 km (ERFB-BB), plus de 50 km (ERFB-BB-RA, retenu), ~70 km avec munitions à propulsion additionnelle ; infobox : 20 à 60 km. Masse 35 à 45 t selon la version -> null. Vitesse 56 km/h (infobox) ; 55 km/h dans le texte. Exportations : variante de 54 calibres signalée à destination du Koweït et de l'Arabie saoudite, non retenue. Production 2003-2025 selon l'infobox.",
+"verifier": false
+},
+{
+"id": "plz-07",
+"nom": "PLZ-07",
+"type": "artillerie",
+"archetype": "terre-artillerie-auto",
+"pays": 156,
+"fabricant": "Norinco",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"calibre_mm": 122,
+"portee_km": 27,
+"masse_kg": null,
+"equipage": 5,
+"cadence": "6 à 8 coups/min",
+"longueur_m": 6.6,
+"vitesse_kmh": 65
+},
+"description": "Obusier automoteur chinois de 122 mm, mis en service pour remplacer les Type 89, 85 et 70. Environ 700 à l'Armée de terre.",
+"utilisateurs": [
+156
+],
+"sources": [
+"https://en.wikipedia.org/wiki/PLZ-07"
+],
+"fiabilite": "B",
+"note": "Présenté au défilé du 1er octobre 2009. Portée : 18 km (standard), 22 km (base bleed), 27 km (propulsion additionnelle). Masse 24,5 t (tableau) contre 22,5 t en charge (texte) -> null. Effectifs : 550 PLZ-07A et 150 PLZ-07B (2021), 150 PLZ-07B à l'infanterie de marine (2022). Fiche pays : 450.",
+"verifier": false
+},
+{
+"id": "phl-03",
+"nom": "PHL-03",
+"type": "artillerie",
+"archetype": "terre-lance-roquettes",
+"pays": 156,
+"fabricant": "China Ordnance Industries Group / Norinco (Changchun)",
+"annee_service": 2004,
+"statut": "en service",
+"specs": {
+"calibre_mm": 300,
+"portee_km": 130,
+"masse_kg": 43000,
+"equipage": 4,
+"cadence": null,
+"longueur_m": 12,
+"vitesse_kmh": 60
+},
+"description": "Lance-roquettes multiple chinois de 300 mm à 12 tubes, en cours de remplacement par le PHL-16.",
+"utilisateurs": [
+156,
+116
+],
+"sources": [
+"https://en.wikipedia.org/wiki/PHL-03"
+],
+"fiabilite": "B",
+"note": "Portée : 70 à 130 km selon la roquette (130 km retenu), environ 160 km avec une roquette de 2020. Utilisateurs : PLA (175), Cambodge (6) ; l'infobox cite aussi l'Éthiopie et la Tanzanie, et le texte le Maroc (36, source ambiguë) : non retenus. Cadence non indiquée.",
+"verifier": true
+},
+{
+"id": "2s19-msta-s",
+"nom": "2S19 Msta-S",
+"type": "artillerie",
+"archetype": "terre-artillerie-auto",
+"pays": 643,
+"fabricant": "Uraltransmash",
+"annee_service": 1989,
+"statut": "en service",
+"specs": {
+"calibre_mm": 152,
+"portee_km": 36,
+"masse_kg": 42000,
+"equipage": 5,
+"cadence": "6 à 8 coups/min (2S19) ; 10 coups/min (2S19M2)",
+"longueur_m": 7.15,
+"vitesse_kmh": 60
+},
+"description": "Obusier automoteur russe de 152 mm sur châssis de char, produit en versions 2S19M1 et 2S19M2. Utilisé par la Russie et plusieurs autres pays.",
+"utilisateurs": [
+643,
+862,
+31,
+804,
+231,
+268
+],
+"sources": [
+"https://en.wikipedia.org/wiki/2S19_Msta-S"
+],
+"fiabilite": "B",
+"note": "Portée : 24,7 km (standard), 29 km (base bleed), 36 km (propulsion additionnelle, retenu). Russie : environ 300 2S19/M1 et 300 2S19M2/2S33 (IISS 2024) ; la fiche pays donne 600 actifs. Venezuela 48, Azerbaïdjan 18, Ukraine 35, Éthiopie 10, Géorgie 1. Pertes russes : 246 Msta-S et 54 Msta-SM2 (août 2025). Le 2S33 Msta-SM2 a un canon 2A79 L60 distinct.",
+"verifier": false
+},
+{
+"id": "m109",
+"nom": "M109 (Paladin)",
+"type": "artillerie",
+"archetype": "terre-artillerie-auto",
+"pays": 840,
+"fabricant": "BAE Systems (précédemment United Defense, Harsco/BMY)",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"calibre_mm": 155,
+"portee_km": 30,
+"masse_kg": 38000,
+"equipage": 4,
+"cadence": "4 coups/min maximum pendant 3 min ; 1 coup/min en cadence soutenue",
+"longueur_m": 9.75,
+"vitesse_kmh": 61
+},
+"description": "Obusier automoteur américain de 155 mm sur châssis chenillé, en service dans de nombreux pays sous diverses versions (Paladin M109A6/A7, M109 Doher israélien, Hoveyzeh iranien).",
+"utilisateurs": [
+840,
+682,
+158,
+376,
+364,
+400,
+804,
+818,
+504,
+586
+],
+"sources": [
+"https://en.wikipedia.org/wiki/M109_howitzer"
+],
+"fiabilite": "B",
+"note": "Spécifications du M109A7 (38 t, 38 mph = 61 km/h) ; M109A6 : 28,1-28,9 t. Portée : HE 21 km, RAP 30 km (retenu), 40 km Excalibur (la page lie ce chiffre à deux munitions différentes). M109A6 en service depuis 1994, A7 depuis 2015 ; 689 Paladin à moderniser. Israël 250 (A5), Iran 150+ (A1), Arabie saoudite 177 A6, Taïwan 60. La page ne mentionne ni le 'Doher' israélien ni le 'Hoveyzeh' iranien ; elle ne cite pas de service turc.",
+"verifier": true
+},
+{
+"id": "t-155-firtina",
+"nom": "T-155 Fırtına",
+"type": "artillerie",
+"archetype": "terre-artillerie-auto",
+"pays": 792,
+"fabricant": "MKEK puis BMC Defence (sous licence du K9 Thunder)",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"calibre_mm": 155,
+"portee_km": 40,
+"masse_kg": 47000,
+"equipage": 5,
+"cadence": null,
+"longueur_m": 12,
+"vitesse_kmh": 65
+},
+"description": "Obusier automoteur turc de 155 mm L/52 dérivé du K9 sud-coréen. 280 exemplaires de première série, Fırtına II en production depuis 2019.",
+"utilisateurs": [
+792,
+31,
+434
+],
+"sources": [
+"https://en.wikipedia.org/wiki/T-155_Firtina"
+],
+"fiabilite": "B",
+"note": "Livraisons : 281 de 2005 à 2010 (le texte dit aussi 280). Portée : 40 km (texte) ; 18-41 km selon munition (tableau). Turquie : 280 F1 et 40 F2 livrés, 140 F2 en commande. Azerbaïdjan : 36 commandés, 1 livré. Libye : 7+ transférés. Qatar, Ukraine, Arabie saoudite : clients potentiels seulement. Cadence non indiquée.",
+"verifier": false
+},
+{
+"id": "pinaka",
+"nom": "Pinaka",
+"type": "artillerie",
+"archetype": "terre-lance-roquettes",
+"pays": 356,
+"fabricant": "DRDO (ARDE) ; lanceurs Tata Advanced Systems et L&T ; roquettes Yantra India, Solar",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"calibre_mm": 214,
+"portee_km": 37.5,
+"masse_kg": null,
+"equipage": null,
+"cadence": null,
+"longueur_m": null,
+"vitesse_kmh": 80
+},
+"description": "Lance-roquettes multiple indien, en versions Mk-I (214 mm), Enhanced, guidée et nouvelles roquettes de 122 à 370 mm.",
+"utilisateurs": [
+356,
+51
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Pinaka_multi-barrel_rocket_launcher"
+],
+"fiabilite": "B",
+"note": "Portées : Mk-I 37,5 km (retenu), Enhanced 45 km, Mk-II 60 km, guidé 75-80 km, LRGR-120 120 km, Mk-IV 200-300 km. Premier régiment : février 2000 ; deux premiers régiments en 2010 d'après d'autres passages -> année null. Cadence : 8 roquettes en 44 s (infobox) contre 12 par lanceur (texte). Vitesse du lanceur 80 km/h. Arménie : trois variantes reçues (Shant). France : évaluation (nov. 2024).",
+"verifier": false
+}
+]

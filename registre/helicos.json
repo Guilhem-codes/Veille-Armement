@@ -1,0 +1,731 @@
+[
+{
+"id": "ah-64-apache",
+"nom": "Boeing AH-64 Apache (AH-64D/E)",
+"type": "attaque",
+"archetype": "helico-attaque",
+"pays": 840,
+"fabricant": "Boeing (ex-McDonnell Douglas)",
+"annee_service": 1986,
+"statut": "en service",
+"specs": {
+"diametre_rotor_m": 14.63,
+"longueur_m": 15.06,
+"masse_max_kg": 10433,
+"vitesse_kmh": 293,
+"rayon_km": 476,
+"plafond_m": 6100,
+"equipage": 2,
+"charge_utile_kg": null,
+"propulsion": "2 turbomoteurs General Electric T700-GE-701D (1 994 ch, AH-64E)",
+"armement": "Canon M230 de 30 mm (1 200 obus), 4 pylônes sous voilure, roquettes Hydra 70, CRV7 et APKWS, Stinger en bout d'aile (Longbow)"
+},
+"description": "Hélicoptère d'attaque biplace américain, standard AH-64E Guardian en cours de déploiement dans de nombreuses armées. L'AH-64D/E est le pilier des forces d'attaque occidentales.",
+"utilisateurs": [
+840,
+826,
+36,
+356,
+360,
+504,
+528,
+634,
+682,
+410,
+158,
+784,
+376,
+818,
+300,
+392,
+414,
+702,
+616
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Apache_Helicopter"
+],
+"fiabilite": "B",
+"note": "Année 1986 = entrée en service de la famille AH-64 à l'US Army (la page ne date pas l'AH-64E). Les caractéristiques de la page ne sont pas étiquetées AH-64E. Longueur fuselage 15,06 m (hors tout 17,73 m). Vitesse max 293 km/h (VNE 365 km/h). Utilisateurs en AH-64A/D seulement : Égypte, Grèce, Japon, Koweït, Singapour. Israël : A/D, 30 AH-64E en commande. Pologne : 96 AH-64E en commande, 8 AH-64D loués. Arabie saoudite : y compris la Garde nationale.",
+"verifier": true
+},
+{
+"id": "tigre",
+"nom": "Airbus Helicopters Tigre (Tiger HAP/HAD/UHT)",
+"type": "attaque",
+"archetype": "helico-attaque",
+"pays": 250,
+"fabricant": "Airbus Helicopters (Eurocopter)",
+"annee_service": 2003,
+"statut": "en service",
+"specs": {
+"diametre_rotor_m": 13,
+"longueur_m": 13.85,
+"masse_max_kg": 6600,
+"vitesse_kmh": 290,
+"rayon_km": 740,
+"plafond_m": 4000,
+"equipage": 2,
+"charge_utile_kg": null,
+"propulsion": "2 turbomoteurs MTR390-E (1 092 kW chacun)",
+"armement": "Canon GIAT 30 de 30 mm (450 obus max), roquettes, nacelles canon, missiles Hellfire, Spike-ER, PARS 3 LR, HOT-3"
+},
+"description": "Hélicoptère d'attaque franco-allemand biplace décliné en versions HAP, HAD et UHT. La France le modernise au standard HAD.",
+"utilisateurs": [
+250,
+724,
+276
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Eurocopter_Tiger"
+],
+"fiabilite": "B",
+"note": "Vitesse max : 290 km/h avec viseur sur mât, 315 km/h sans. Rayon = rayon d'action de combat armé (740 km). Allemagne : 68 UHT livrés (commandes 57 ou 51 selon les sections) ; retrait opérationnel prévu d'ici 2032. Espagne : 18 HAD-E livrés, HAP-E retirés fin 2020. Australie : Tiger ARH retirés le 30 septembre 2026 (non retenus).",
+"verifier": false
+},
+{
+"id": "ka-52",
+"nom": "Kamov Ka-52 Alligator",
+"type": "attaque",
+"archetype": "helico-attaque",
+"pays": 643,
+"fabricant": "Kamov (Russian Helicopters)",
+"annee_service": 2011,
+"statut": "production",
+"specs": {
+"diametre_rotor_m": 14.5,
+"longueur_m": 16,
+"masse_max_kg": 10800,
+"vitesse_kmh": 315,
+"rayon_km": 545,
+"plafond_m": 5500,
+"equipage": 2,
+"charge_utile_kg": null,
+"propulsion": "2 turbomoteurs Klimov VK-2500 (1 800 kW chacun)",
+"armement": "Canon 2A42 de 30 mm ; jusqu'à 12 missiles Vikhr ; roquettes S-8/S-13 ; 6 points sous voilure + 2 en bout d'aile"
+},
+"description": "Hélicoptère d'attaque russe biplace à rotors coaxiaux contrarotatifs, entré en service en mai 2011. Plus de 196 exemplaires construits selon la source.",
+"utilisateurs": [
+643,
+818
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Ka-52"
+],
+"fiabilite": "B",
+"note": "Le tableau de caractéristiques de la page est celui du Ka-50 monoplace (équipage 1) : les valeurs peuvent ne pas s'appliquer au Ka-52 biplace. Diamètre = chaque rotor (2 x 14,5 m, coaxiaux). 133 Ka-52 aux forces aérospatiales russes (2022) ; Égypte 46 (Ka-52E, 2022).",
+"verifier": true
+},
+{
+"id": "mi-28nm",
+"nom": "Mil Mi-28NM Havoc",
+"type": "attaque",
+"archetype": "helico-attaque",
+"pays": 643,
+"fabricant": "Mil (Russian Helicopters)",
+"annee_service": 2009,
+"statut": "production",
+"specs": {
+"diametre_rotor_m": 17.2,
+"longueur_m": 17.01,
+"masse_max_kg": 11500,
+"vitesse_kmh": 320,
+"rayon_km": 435,
+"plafond_m": 5700,
+"equipage": 2,
+"charge_utile_kg": null,
+"propulsion": "2 turbomoteurs Klimov VK-2500 (1 636 kW chacun)",
+"armement": "Canon 2A42 de 30 mm (250 obus), jusqu'à 16 missiles Ataka-V, roquettes ou nacelles canon sur 4 pylônes"
+},
+"description": "Hélicoptère d'attaque russe biplace, version modernisée NM de la lignée Mi-28N (acceptée en octobre 2009), dont le premier vol date d'octobre 2016.",
+"utilisateurs": [
+643,
+12,
+368,
+800
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Mil_Mi-28_Havoc"
+],
+"fiabilite": "B",
+"note": "Année 2009 = acceptation du Mi-28N ; la page ne date pas l'entrée en service du Mi-28NM. Caractéristiques non étiquetées par variante. Russie : 94 Mi-28N/NM, 98 en commande. Algérie 42 Mi-28NE, Irak 17, Ouganda 4. Iran (Corps des gardiens de la révolution) : 3 à 6 Mi-28NE 'selon des informations' en février 2026 (non retenu).",
+"verifier": false
+},
+{
+"id": "z-10",
+"nom": "Changhe Z-10",
+"type": "attaque",
+"archetype": "helico-attaque",
+"pays": 156,
+"fabricant": "Changhe Aircraft Industries (CAIC)",
+"annee_service": 2009,
+"statut": "production",
+"specs": {
+"diametre_rotor_m": 13,
+"longueur_m": 14.2,
+"masse_max_kg": 7200,
+"vitesse_kmh": 300,
+"rayon_km": null,
+"plafond_m": 6400,
+"equipage": 2,
+"charge_utile_kg": 1500,
+"propulsion": "2 turbomoteurs WZ-9C (1 200 kW chacun)",
+"armement": "Canon PX-10A de 23 mm ; 4 points d'emport (1 500 kg) pour missiles air-sol et air-air, roquettes"
+},
+"description": "Hélicoptère d'attaque chinois biplace, en service dans l'armée de terre chinoise. Une version d'exportation Z-10ME a été commandée par le Pakistan.",
+"utilisateurs": [
+156,
+586
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Changhe_Z-10"
+],
+"fiabilite": "B",
+"note": "Année : 2009 (infobox) ou 2010 selon la page. Rayon de combat 800-1 120 km (fourchette, non retenue). Charge utile = capacité des 4 points d'emport. Chine : 292 Z-10 (armée de terre) et 8 Z-10K ; environ 300 en 2022. Pakistan : 40 commandés ; nombre en service non précisé.",
+"verifier": false
+},
+{
+"id": "t129-atak",
+"nom": "TAI T129 ATAK",
+"type": "attaque",
+"archetype": "helico-attaque",
+"pays": 792,
+"fabricant": "Turkish Aerospace (TAI)",
+"annee_service": 2014,
+"statut": "production",
+"specs": {
+"diametre_rotor_m": 11.9,
+"longueur_m": 14.54,
+"masse_max_kg": 5056,
+"vitesse_kmh": 281,
+"rayon_km": 537,
+"plafond_m": 4572,
+"equipage": 2,
+"charge_utile_kg": null,
+"propulsion": "2 turbomoteurs LHTEC CTS800-4A (1 024 kW chacun)",
+"armement": "Canon M197 de 20 mm (500 obus), jusqu'à 8 UMTAS, 16 Cirit, 8 Stinger air-air, 76 roquettes de 70 mm"
+},
+"description": "Hélicoptère d'attaque turc dérivé de l'A129 italien, exporté aux Philippines, au Nigeria et en Somalie. La Turquie a reçu 58 appareils pour son armée de terre.",
+"utilisateurs": [
+792,
+608,
+566,
+706
+],
+"sources": [
+"https://en.wikipedia.org/wiki/TAI/AgustaWestland_T129_ATAK"
+],
+"fiabilite": "B",
+"note": "Vitesse = vitesse de croisière maximale. Rayon 537 km (convoyage 1 000 km). Turquie : armée de terre 58, gendarmerie 16 sur 23, direction de la sécurité 4. Bangladesh : 6 commandés en 2025 ; Pakistan, Irak, Maroc, Qatar : négociations ou affaire incertaine.",
+"verifier": false
+},
+{
+"id": "ah-1z-viper",
+"nom": "Bell AH-1Z Viper",
+"type": "attaque",
+"archetype": "helico-attaque",
+"pays": 840,
+"fabricant": "Bell Helicopter",
+"annee_service": 2010,
+"statut": "production",
+"specs": {
+"diametre_rotor_m": 15,
+"longueur_m": 17.75,
+"masse_max_kg": 8391,
+"vitesse_kmh": 411,
+"rayon_km": 690,
+"plafond_m": 6100,
+"equipage": 2,
+"charge_utile_kg": null,
+"propulsion": "2 turbomoteurs General Electric T700-GE-401C (1 800 ch chacun)",
+"armement": "Canon M197 de 20 mm (750 obus), 6 points sous voilure (5 764 lb) : Hellfire, JAGM, Sidewinder, roquettes Hydra 70"
+},
+"description": "Hélicoptère d'attaque biplace du corps des Marines américain, déclaré apte au combat en septembre 2010. Exporté à Bahreïn et en République tchèque.",
+"utilisateurs": [
+840,
+48,
+203
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Bell_AH-1Z_Viper"
+],
+"fiabilite": "B",
+"note": "Vitesse = VNE (411 km/h ; croisière 160 kn). Rayon 690 km ; rayon d'action de combat 232 km avec 2 500 lb. Longueur 17,75 m telle qu'écrite par la source. USMC : 189 livrés. Nigeria : 12 en commande ; Pakistan : commande suspendue ; Slovaquie : non cliente.",
+"verifier": false
+},
+{
+"id": "hal-prachand",
+"nom": "HAL Prachand (LCH)",
+"type": "attaque",
+"archetype": "helico-attaque",
+"pays": 356,
+"fabricant": "Hindustan Aeronautics Limited (HAL)",
+"annee_service": 2022,
+"statut": "production",
+"specs": {
+"diametre_rotor_m": 13.2,
+"longueur_m": 15.8,
+"masse_max_kg": 5800,
+"vitesse_kmh": 280,
+"rayon_km": 700,
+"plafond_m": 6500,
+"equipage": 2,
+"charge_utile_kg": null,
+"propulsion": "2 turbomoteurs HAL/Turbomeca Shakti-1H1 (1 032 kW chacun)",
+"armement": "Canon M621 de 20 mm (tourelle Nexter THL-20) ; 4 points d'emport pour roquettes et missiles"
+},
+"description": "Hélicoptère d'attaque léger indien, incorporé le 3 octobre 2022 à la Indian Air Force. 156 appareils supplémentaires sont commandés.",
+"utilisateurs": [
+356
+],
+"sources": [
+"https://en.wikipedia.org/wiki/HAL_Light_Combat_Helicopter"
+],
+"fiabilite": "B",
+"note": "Rayon 700 km avec armement. Indian Air Force : 10 en service, 66 en commande ; Indian Army : 5 en service, 90 en commande. Nigeria : 4 prévus, non confirmé.",
+"verifier": false
+},
+{
+"id": "uh-60m",
+"nom": "Sikorsky UH-60M Black Hawk (famille UH-60 / S-70 / T-70)",
+"type": "helico-transport",
+"archetype": "helico-transport",
+"pays": 840,
+"fabricant": "Sikorsky (Lockheed Martin)",
+"annee_service": 2006,
+"statut": "production",
+"specs": {
+"diametre_rotor_m": 16.36,
+"longueur_m": 15.27,
+"masse_max_kg": 9979,
+"vitesse_kmh": 294,
+"rayon_km": 590,
+"plafond_m": 5800,
+"equipage": 4,
+"charge_utile_kg": 1450,
+"propulsion": "2 turbomoteurs General Electric T700-GE-701C/D (1 902 ch chacun)",
+"armement": "2 mitrailleuses M240 ou M134 de 7,62 mm, ou 2 GAU-19 de 12,7 mm ; 4 points d'emport (roquettes, missiles, nacelles)"
+},
+"description": "Hélicoptère de transport tactique américain, standard UH-60M livré depuis juillet 2006. La famille est utilisée par 35 pays selon la source.",
+"utilisateurs": [
+840,
+8,
+76,
+170,
+392,
+428,
+440,
+458,
+608,
+616,
+620,
+410,
+764,
+792,
+804,
+376
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Blackhawk_helicopter"
+],
+"fiabilite": "B",
+"note": "Charge utile = 1 450 kg interne (11 soldats ; 4 100 kg en élingue). Vitesse max 294 km/h ; rayon = rayon de combat 590 km. Équipage : 2 pilotes + 2 chefs de bord. Turquie : T-70 (Air Force, Land Forces, Special Forces, Gendarmerie). Israël (Yanshuf) : 10 UH-60A surplus reçus en 1994, non listé dans la section opérateurs. Albanie, Pologne (S-70i), Ukraine (2 UH-60A) : effectifs réduits. En commande/acquisition non retenus : Croatie, Grèce, Indonésie.",
+"verifier": false
+},
+{
+"id": "ch-47f",
+"nom": "Boeing CH-47F Chinook",
+"type": "helico-transport",
+"archetype": "helico-transport",
+"pays": 840,
+"fabricant": "Boeing",
+"annee_service": null,
+"statut": "production",
+"specs": {
+"diametre_rotor_m": 18,
+"longueur_m": 15.6,
+"masse_max_kg": 24494,
+"vitesse_kmh": 310,
+"rayon_km": 740,
+"plafond_m": 6100,
+"equipage": 3,
+"charge_utile_kg": 10886,
+"propulsion": "2 turbomoteurs Lycoming T55-GA-714A (4 733 ch chacun)",
+"armement": null
+},
+"description": "Hélicoptère de transport lourd à rotors en tandem, standard F en service à l'US Army. Charge utile de 10,9 t selon la source.",
+"utilisateurs": [
+840,
+36,
+124,
+392,
+826
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Chinook_(helicopter)",
+"https://en.wikipedia.org/wiki/Boeing_Chinook_(UK_variants)",
+"https://en.wikipedia.org/wiki/Chinook_helicopter"
+],
+"fiabilite": "B",
+"note": "Année : la page indique 1962 pour le CH-47A ; premier vol du CH-47F en 2006 (aussi 2001 selon la page) ; entrée en service du F non datée. Diamètre = chaque rotor (2 x 18 m). Allemagne : 60 CH-47F commandés (non retenue). Royaume-Uni : 54 Chinook en 2025 (page UK) alors que la page principale le range parmi d'anciens utilisateurs. Arabie saoudite : indiquée en infobox seulement. Iran (CH-47C) : non documenté dans les sources lues.",
+"verifier": false
+},
+{
+"id": "nh90",
+"nom": "NHIndustries NH90 (TTH / NFH Caïman)",
+"type": "helico-transport",
+"archetype": "helico-transport",
+"pays": 250,
+"fabricant": "NHIndustries",
+"annee_service": 2007,
+"statut": "production",
+"specs": {
+"diametre_rotor_m": 16.3,
+"longueur_m": 16.13,
+"masse_max_kg": 10600,
+"vitesse_kmh": 300,
+"rayon_km": 800,
+"plafond_m": 6000,
+"equipage": 3,
+"charge_utile_kg": 4200,
+"propulsion": "2 turbomoteurs General Electric CT7-8E (1 845 kW) ou Rolls-Royce Turbomeca RTM322-1/9 (1 802 kW)",
+"armement": "2 mitrailleuses de porte ; missiles anti-sous-marins/air-surface (NFH) ; nacelle canon de 20 mm et roquettes (TTH)"
+},
+"description": "Hélicoptère de manoeuvre et de lutte anti-navire/sous-marine européen, en versions TTH (terrestre) et NFH (marine). Plusieurs forces européennes et du Golfe l'exploitent.",
+"utilisateurs": [
+246,
+250,
+276,
+300,
+380,
+528,
+554,
+512,
+634,
+724,
+56,
+752
+],
+"sources": [
+"https://en.wikipedia.org/wiki/NH-90"
+],
+"fiabilite": "B",
+"note": "Consortium européen (France, Italie, Allemagne, Pays-Bas) ; code pays 250 par convention. Rayon : 800 km (TTH) ; 1 000 km (NFH). Charge utile = élingue externe 4 200 kg (20 soldats ou 12 civières en cabine). Masse 10 600 kg (11 t en standard 3). Belgique : NFH ; TTH retiré. Suède : TTH/NFH en cours de retrait. Australie (retiré) et Norvège (annulé) exclus.",
+"verifier": false
+},
+{
+"id": "mi-17",
+"nom": "Mil Mi-8/Mi-17 (Mi-8MTV, Mi-17V-5, Mi-171)",
+"type": "helico-transport",
+"archetype": "helico-transport",
+"pays": 643,
+"fabricant": "Mil / Kazan Helicopters / Ulan-Ude (Russian Helicopters)",
+"annee_service": 1981,
+"statut": "production",
+"specs": {
+"diametre_rotor_m": 21.25,
+"longueur_m": 18.465,
+"masse_max_kg": 13000,
+"vitesse_kmh": 280,
+"rayon_km": 800,
+"plafond_m": 6000,
+"equipage": 3,
+"charge_utile_kg": 4000,
+"propulsion": "2 turbomoteurs Klimov VK-2500PS-03 (1 800 kW chacun)",
+"armement": "Selon variantes (Mi-8AMTSh, Mi-171Sh) : roquettes et nacelles sur 6 points ; parfois missiles antichars ; 1 à 2 mitrailleuses de hublot"
+},
+"description": "Famille d'hélicoptères de transport moyens russes, produite à grande échelle et utilisée par une soixantaine de pays. Les Mi-8MTV et Mi-17 sont les versions modernisées.",
+"utilisateurs": [
+643,
+356,
+156,
+804,
+364
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Mi-8MTV",
+"https://en.wikipedia.org/wiki/Mi-8_Hip"
+],
+"fiabilite": "B",
+"note": "Année : Mi-8MT 1977, Mi-17 1981 (infobox) ; Mi-8 d'origine 1967 ; 1975 pour le Mi-8M dans le texte. Pas de chiffres Mi-8MTV distincts. Charge = 4 000 kg interne (24 soldats ou 12 civières ; 5 000 kg en élingue). Aucune liste d'opérateurs à jour : Russie (principal), Inde (151 Mi-17V-5 livrés), Chine (Mi-171E, 100 Mi-171 commandés en 2019), Ukraine (16 Mi-17 américains en 2022 ; flotte incertaine) ; Iran figure dans la liste Mi-8 sans distinction actuel/ancien (commandes rapportées de Mi-171).",
+"verifier": false
+},
+{
+"id": "h225m-caracal",
+"nom": "Airbus Helicopters H225M Caracal (EC725)",
+"type": "helico-transport",
+"archetype": "helico-transport",
+"pays": 250,
+"fabricant": "Airbus Helicopters (Eurocopter)",
+"annee_service": 2005,
+"statut": "production",
+"specs": {
+"diametre_rotor_m": 16.2,
+"longueur_m": 19.5,
+"masse_max_kg": 11200,
+"vitesse_kmh": 324,
+"rayon_km": 920,
+"plafond_m": 6095,
+"equipage": 2,
+"charge_utile_kg": 5670,
+"propulsion": "2 turbomoteurs Turboméca Makila 2A1 (1 776 kW chacun)",
+"armement": "2 mitrailleuses FN MAG de 7,62 mm, ou 2 lance-roquettes de 68 mm, ou torpille MU90 ; nacelles et missiles Hellfire en option"
+},
+"description": "Hélicoptère de transport lourd et de recherche et sauvetage de combat, entré en service dans l'armée de l'Air française en février 2005. Environ 28 soldats embarqués.",
+"utilisateurs": [
+250,
+76,
+368,
+458,
+484,
+764
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Eurocopter_EC725"
+],
+"fiabilite": "B",
+"note": "Équipage 1 ou 2. Charge : 28 soldats ou 5 670 kg ; la page est incohérente sur les moteurs (Makila 1A4 vs 2A1) et le nombre de soldats (29 vs 28). Maroc, Pays-Bas et Roumanie : commandes sans effectif en service.",
+"verifier": false
+},
+{
+"id": "ch-53k",
+"nom": "Sikorsky CH-53K King Stallion",
+"type": "helico-transport",
+"archetype": "helico-transport",
+"pays": 840,
+"fabricant": "Sikorsky (Lockheed Martin)",
+"annee_service": 2018,
+"statut": "production",
+"specs": {
+"diametre_rotor_m": null,
+"longueur_m": 30,
+"masse_max_kg": 39916,
+"vitesse_kmh": 310,
+"rayon_km": 850,
+"plafond_m": 4900,
+"equipage": 4,
+"charge_utile_kg": 15876,
+"propulsion": "3 turbomoteurs General Electric T408 / GE38-1B (7 500 ch chacun)",
+"armement": null
+},
+"description": "Hélicoptère de transport lourd du corps des Marines, successeur du CH-53E. Première livraison le 16 mai 2018, capacité opérationnelle initiale en avril 2022.",
+"utilisateurs": [
+840
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Sikorsky_CH-53K_Super_Stallion"
+],
+"fiabilite": "B",
+"note": "Année : première livraison USMC (2018) ; la page ne donne pas d'année d'entrée en service unique. Longueur 30 m rotor et queue dépliés (hors tout). Vitesse = croisière (310 km/h). Masse max 39 916 kg avec charge externe (33 566 kg charge interne max). Charge = 15 876 kg externe. Israël : 12 commandés (livraisons attendues 2026). Allemagne a choisi le CH-47F.",
+"verifier": false
+},
+{
+"id": "ch-53e",
+"nom": "Sikorsky CH-53E Super Stallion",
+"type": "helico-transport",
+"archetype": "helico-transport",
+"pays": 840,
+"fabricant": "Sikorsky",
+"annee_service": 1981,
+"statut": "en service",
+"specs": {
+"diametre_rotor_m": 24.08,
+"longueur_m": 30.188,
+"masse_max_kg": 33339,
+"vitesse_kmh": 310,
+"rayon_km": 1000,
+"plafond_m": 5600,
+"equipage": 5,
+"charge_utile_kg": 14515,
+"propulsion": "3 turbomoteurs General Electric T64-GE-416/416A/419 (4 380 ch chacun)",
+"armement": null
+},
+"description": "Hélicoptère de transport lourd à trois moteurs du corps des Marines et de l'US Navy, introduit en 1981. Il doit être remplacé par le CH-53K.",
+"utilisateurs": [
+840
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Sikorsky_YCH-53E_Sea_Stallion"
+],
+"fiabilite": "B",
+"note": "Longueur 30,19 m telle qu'écrite par la source (hors tout). Charge : 14 515 kg interne, 16 329 kg externe. JMSDF : utilisateur historique uniquement.",
+"verifier": false
+},
+{
+"id": "ch-53-sea-stallion",
+"nom": "Sikorsky CH-53 Sea Stallion (CH-53D/G, Yas'ur)",
+"type": "helico-transport",
+"archetype": "helico-transport",
+"pays": 840,
+"fabricant": "Sikorsky",
+"annee_service": 1966,
+"statut": "en service",
+"specs": {
+"diametre_rotor_m": 22.017,
+"longueur_m": 20.57,
+"masse_max_kg": 19051,
+"vitesse_kmh": 310,
+"rayon_km": 1000,
+"plafond_m": 5110,
+"equipage": 3,
+"charge_utile_kg": 3629,
+"propulsion": "2 turbomoteurs General Electric T64-GE-413 (3 925 ch chacun)",
+"armement": null
+},
+"description": "Hélicoptère de transport lourd bimoteur dérivé du CH-53, en service dans la Luftwaffe (CH-53G) et dans l'armée de l'Air israélienne (Yas'ur, base CH-53D).",
+"utilisateurs": [
+276,
+376
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Sikorsky_S-65"
+],
+"fiabilite": "B",
+"note": "La page donne un seul jeu de caractéristiques pour la famille, pas pour le CH-53D ou CH-53G (masse max 42 000 lb, valeur modeste pour cette famille ; à vérifier). Charge = 8 000 lb interne (38 troupes ou 24 civières). Équipage : 2 pilotes + 1 loadmaster ou plus. Allemagne : remplacement par CH-47F annoncé en 2022 ; Israël : 21 appareils (nov. 2023), remplacement par CH-53K. Iran (RH-53D) : non confirmé.",
+"verifier": true
+},
+{
+"id": "aw101-merlin",
+"nom": "Leonardo AW101 Merlin",
+"type": "helico-transport",
+"archetype": "helico-transport",
+"pays": 826,
+"fabricant": "AgustaWestland / Leonardo",
+"annee_service": 1999,
+"statut": "production",
+"specs": {
+"diametre_rotor_m": 18.59,
+"longueur_m": 19.53,
+"masse_max_kg": 15600,
+"vitesse_kmh": 309,
+"rayon_km": 1389,
+"plafond_m": 4575,
+"equipage": 3,
+"charge_utile_kg": null,
+"propulsion": "3 turbomoteurs Rolls-Royce Turbomeca RTM322-01 (1 566 kW chacun)",
+"armement": null
+},
+"description": "Hélicoptère trimoteur de transport, de lutte anti-sous-marine et de sauvetage, en service depuis 1999. La Royal Navy exploite des Merlin HM2 (ASM) et HC4 (commando).",
+"utilisateurs": [
+826,
+380,
+616,
+578,
+208,
+620,
+124,
+392,
+12,
+682,
+566,
+795,
+360
+],
+"sources": [
+"https://en.wikipedia.org/wiki/AgustaWestland_AW101"
+],
+"fiabilite": "B",
+"note": "Vitesse = VNE (309 km/h ; croisière 278 km/h). Équipage 3 à 4. Charge utile non fournie (champ vide) : jusqu'à 24 passagers assis, 3 050 kg en rampe, 5 440 kg au crochet. Algérie, Arabie saoudite, Nigeria, Turkménistan : versions VIP ; Indonésie : un appareil entré en service en 2024.",
+"verifier": false
+},
+{
+"id": "aw149",
+"nom": "Leonardo AW149",
+"type": "helico-transport",
+"archetype": "helico-transport",
+"pays": 380,
+"fabricant": "Leonardo (AgustaWestland)",
+"annee_service": null,
+"statut": "production",
+"specs": {
+"diametre_rotor_m": null,
+"longueur_m": 17.57,
+"masse_max_kg": 8000,
+"vitesse_kmh": 315,
+"rayon_km": 849,
+"plafond_m": null,
+"equipage": null,
+"charge_utile_kg": null,
+"propulsion": "2 turbomoteurs General Electric CT7-2E1 ou Safran Aneto-1K",
+"armement": null
+},
+"description": "Hélicoptère de transport militaire moyen de 8 t pour 19 passagers, premier vol en 2009. Sélectionné en février 2026 pour le programme britannique New Medium Helicopter.",
+"utilisateurs": [
+764,
+818,
+616
+],
+"sources": [
+"https://en.wikipedia.org/wiki/New_Medium_Helicopter"
+],
+"fiabilite": "B",
+"note": "Données issues du tableau comparatif de la page 'New Medium Helicopter' (la page propre à l'AW149 n'a pas pu être ouverte). Vitesse = VNE de 170 kt (converti, 315 km/h) ; croisière 155 kt. Capacité 19 passagers. Opérateurs nommés : armée thaïlandaise, marine égyptienne, forces terrestres polonaises. Royaume-Uni : sélection pour 23 hélicoptères (environ 1 Md£).",
+"verifier": true
+},
+{
+"id": "z-20",
+"nom": "Harbin Z-20",
+"type": "helico-transport",
+"archetype": "helico-transport",
+"pays": 156,
+"fabricant": "Harbin Aircraft Industry Group",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"diametre_rotor_m": null,
+"longueur_m": null,
+"masse_max_kg": null,
+"vitesse_kmh": null,
+"rayon_km": null,
+"plafond_m": null,
+"equipage": null,
+"charge_utile_kg": null,
+"propulsion": null,
+"armement": null
+},
+"description": "Hélicoptère de transport utilitaire chinois d'environ 10 t aux caractéristiques proches de celles du UH-60 Black Hawk. Il est destiné aux forces aérienne, terrestre et navale chinoises.",
+"utilisateurs": [
+156
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Harbin_Aircraft_Industry_Group_Co.,_Ltd.",
+"https://en.wikipedia.org/wiki/Mi-8MTV"
+],
+"fiabilite": "C",
+"note": "La seule source ouverte indique 'environ 10 tonnes' et des caractéristiques 'similaires au UH-60' ; aucune valeur chiffrée ni date d'entrée en service. La page propre au Z-20 n'a pas pu être ouverte. Autre source : la page Mi-17 rapporte (2021) que la Chine remplace le Mi-17 par le Z-20.",
+"verifier": true
+},
+{
+"id": "mi-38",
+"nom": "Mil Mi-38",
+"type": "helico-transport",
+"archetype": "helico-transport",
+"pays": 643,
+"fabricant": "Mil / Kazan Helicopters (Russian Helicopters)",
+"annee_service": 2019,
+"statut": "en service",
+"specs": {
+"diametre_rotor_m": 21.1,
+"longueur_m": 20.282,
+"masse_max_kg": 15600,
+"vitesse_kmh": 300,
+"rayon_km": 880,
+"plafond_m": 6300,
+"equipage": 2,
+"charge_utile_kg": 6000,
+"propulsion": "2 turbomoteurs Klimov TV7-117V (2 100 kW chacun)",
+"armement": null
+},
+"description": "Hélicoptère de transport moyen russe de nouvelle génération, certifié dans sa version Mi-38T en décembre 2019. Il peut emporter jusqu'à 30 personnes.",
+"utilisateurs": [
+643,
+104
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Mil_Mi-38"
+],
+"fiabilite": "B",
+"note": "Diamètre rotor écrit '6 x 21,1 m' par la source (interprété comme 21,1 m ; à vérifier). Charge : 6 000 kg interne, 7 000 kg externe. Russie : forces aérospatiales, EMERCOM, service de protection fédéral ; Myanmar : 3 Mi-38T (2026). Zimbabwe : un appareil offert en 2023 puis retourné d'ici 2025.",
+"verifier": true
+}
+]

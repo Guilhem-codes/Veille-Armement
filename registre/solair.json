@@ -1,0 +1,1302 @@
+[
+{
+"id": "s-400",
+"nom": "S-400 Triumf",
+"type": "longue",
+"archetype": "solair-lanceur",
+"pays": 643,
+"fabricant": "Almaz-Antey / bureau Fakel",
+"annee_service": 2007,
+"statut": "en service",
+"specs": {
+"portee_km": 400,
+"altitude_max_m": 30000,
+"missile": "40N6E / 48N6 / 9M96E2 / 9M96E",
+"capteur": "radars 92N6E (conduite de tir) et 91N6E (veille)",
+"cibles": "aérodynamiques, missiles de croisière, missiles balistiques tactiques, avions de la taille d'un bombardier stratégique",
+"equipage": null
+},
+"description": "Système sol-air russe à très longue portée, en service depuis août 2007. Plusieurs missiles de portées échelonnées de 40 à 400 km.",
+"utilisateurs": [
+643,
+112,
+156,
+356,
+792
+],
+"sources": [
+"https://en.wikipedia.org/wiki/S-400_missile_system"
+],
+"fiabilite": "B",
+"note": "Portée : 400 km (infobox) contre 380 km (texte) pour le 40N6E ; altitude 30 km pour le 40N6E. Algérie : livraison signalée comme « alléguée », exclue. Inde : 3 escadrons livrés (5 autres en commande). Turquie : 4 batteries livrées en 2020.",
+"verifier": false
+},
+{
+"id": "s-300pmu",
+"nom": "S-300PMU / PMU-1 / PMU-2",
+"type": "longue",
+"archetype": "solair-lanceur",
+"pays": 643,
+"fabricant": "NPO Almaz / MZiK",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"portee_km": 200,
+"altitude_max_m": 27000,
+"missile": "5V55K, 5V55R (PMU)",
+"capteur": "PMU-2 : radar de conduite de tir 30N6E2 et radar de veille 64N6E2",
+"cibles": "aérodynamiques (jusqu'à 36 cibles simultanées pour la PMU-2)",
+"equipage": null
+},
+"description": "Famille de systèmes sol-air russes à longue portée dérivée du S-300. La variante PMU-2 est annoncée à 195-200 km.",
+"utilisateurs": [
+643,
+12,
+31,
+156,
+364,
+704,
+804
+],
+"sources": [
+"https://en.wikipedia.org/wiki/S-300_missile_system"
+],
+"fiabilite": "B",
+"note": "Portée : PMU 5-90 km, PMU-1 5-150 km, PMU-2 3-200 km (texte : 195 km). Introduction : PMU-1 en 1993, PMU-2 en 1997 ; année de service de la PMU non donnée. Arménie (50 systèmes) et Bulgarie (8 lanceurs) exclues car variante non précisée ; Vietnam : PMU-1 « probablement modernisés ». Slovaquie : batterie donnée à l'Ukraine en 2022.",
+"verifier": false
+},
+{
+"id": "s-500",
+"nom": "S-500 Prometheus (55R6M)",
+"type": "longue",
+"archetype": "solair-lanceur",
+"pays": 643,
+"fabricant": "Almaz-Antey",
+"annee_service": 2021,
+"statut": "en service",
+"specs": {
+"portee_km": 600,
+"altitude_max_m": 200000,
+"missile": null,
+"capteur": "radars 91N6A(M), 96L6-TsP, 76T6, 77T6",
+"cibles": "missiles balistiques, missiles de croisière hypersoniques, avions, drones, satellites en orbite basse",
+"equipage": null
+},
+"description": "Système antibalistique et antiaérien russe de nouvelle génération, dont un premier régiment est annoncé en service en 2021.",
+"utilisateurs": [
+643
+],
+"sources": [
+"https://en.wikipedia.org/wiki/S-500_missile_system"
+],
+"fiabilite": "B",
+"note": "Portée 600 km (antibalistique, prévue) et 500 km (antiaérien) ; altitude 180-200 km « revendiquée ». Date de service : 16 septembre 2021 (infobox) contre 13 octobre 2021 (texte). La page indique que le système ne répondait pas encore à toutes les spécifications requises et que l'interception hypersonique n'était pas testée en 2023.",
+"verifier": true
+},
+{
+"id": "patriot-pac3",
+"nom": "MIM-104 Patriot (PAC-2 GEM-T / PAC-3 MSE)",
+"type": "longue",
+"archetype": "solair-lanceur",
+"pays": 840,
+"fabricant": "Raytheon / Lockheed Martin",
+"annee_service": 1981,
+"statut": "en service",
+"specs": {
+"portee_km": 160,
+"altitude_max_m": null,
+"missile": "PAC-2 GEM-T / PAC-3 MSE",
+"capteur": "radar AN/MPQ-53 / AN/MPQ-65",
+"cibles": "missiles balistiques tactiques, missiles de croisière, munitions rôdeuses, avions",
+"equipage": null
+},
+"description": "Système sol-air américain en service depuis les années 1980, bouclier antiaérien et antimissile de nombreux pays de l'OTAN et du Golfe.",
+"utilisateurs": [
+840,
+528,
+276,
+392,
+376,
+682,
+414,
+158,
+300,
+724,
+410,
+784,
+804,
+634,
+642,
+752,
+616,
+48
+],
+"sources": [
+"https://missilethreat.csis.org/system/patriot/",
+"https://wikiwand.com/en/Patriot_PAC-3",
+"https://armyrecognition.com/9dr3"
+],
+"fiabilite": "B",
+"note": "Divergences : portée 160 km (wikiwand, max système) contre 70 km (Army Recognition) ; altitude « supérieure à 24 km » (Army Recognition, pas de chiffre exact). Service : 1981 (wikiwand), premier bataillon activé en mai 1982 (CSIS), mi-années 1980 (Army Recognition). Batterie : environ 90 soldats ; poste de commandement : 2 à 4 opérateurs. Liste des utilisateurs : 17 pays nommés par CSIS ; Army Recognition ajoute Jordanie, Maroc, Suisse (non retenus).",
+"verifier": false
+},
+{
+"id": "thaad",
+"nom": "THAAD (Terminal High Altitude Area Defense)",
+"type": "longue",
+"archetype": "solair-lanceur",
+"pays": 840,
+"fabricant": "Lockheed Martin",
+"annee_service": 2008,
+"statut": "en service",
+"specs": {
+"portee_km": 200,
+"altitude_max_m": 150000,
+"missile": "intercepteur THAAD",
+"capteur": "radar AN/TPY-2 (bande X, AESA)",
+"cibles": "missiles balistiques à courte, moyenne et intermédiaire portée en phase terminale",
+"equipage": null
+},
+"description": "Système antibalistique américain à haute altitude, premier tir réel en janvier 2022 aux Émirats arabes unis.",
+"utilisateurs": [
+840,
+682,
+784
+],
+"sources": [
+"https://www.wikiwand.com/en/articles/Terminal_High_Altitude_Area_Defense"
+],
+"fiabilite": "B",
+"note": "Portée « estimée » à 200 km, les chiffres réels étant classifiés selon la source. Qatar : acquisition annoncée, non retenue.",
+"verifier": false
+},
+{
+"id": "samp-t-ng",
+"nom": "SAMP/T NG (Aster 30)",
+"type": "longue",
+"archetype": "solair-lanceur",
+"pays": 250,
+"fabricant": "Eurosam (MBDA / Thales)",
+"annee_service": null,
+"statut": "production",
+"specs": {
+"portee_km": 150,
+"altitude_max_m": 25000,
+"missile": "Aster 30",
+"capteur": "radar Thales GF 300 ou radar italien Kronos GMHP",
+"cibles": "aériens, missiles de croisière, missiles balistiques (suivi de 1 000 cibles)",
+"equipage": 20
+},
+"description": "Version nouvelle génération du système franco-italien SAMP/T, disponible depuis 2025 avec premières livraisons en 2026.",
+"utilisateurs": [
+250,
+380
+],
+"sources": [
+"https://en.wikipedia.org/wiki/SAMP/T"
+],
+"fiabilite": "B",
+"note": "Portée « au-delà de 150 km » (SAMP/T d'origine : 120 km). Altitude 25 km : plafond d'engagement des cibles aérobies. Équipage de 20 par batterie. Utilisateurs de la famille SAMP/T : France, Italie, Singapour, Ukraine ; livraisons NG en 2026 (8 unités NG à donner à l'Ukraine). Statut précis par pays à confirmer.",
+"verifier": true
+},
+{
+"id": "arrow-2",
+"nom": "Arrow 2 (Hetz 2)",
+"type": "longue",
+"archetype": "solair-lanceur",
+"pays": 376,
+"fabricant": "Israel Aerospace Industries / Boeing",
+"annee_service": 2000,
+"statut": "en service",
+"specs": {
+"portee_km": 150,
+"altitude_max_m": null,
+"missile": "Arrow 2",
+"capteur": "radars Green Pine (EL/M-2080) et Great Pine",
+"cibles": "missiles balistiques",
+"equipage": null
+},
+"description": "Intercepteur antibalistique israélien en service depuis 2000, première utilisation en guerre le 31 octobre 2023 contre un missile houthi.",
+"utilisateurs": [
+376
+],
+"sources": [
+"https://wikiwand.com/EN/Arrow-2",
+"https://en.wikipedia.org/wiki/Arrow_3"
+],
+"fiabilite": "B",
+"note": "Portée 90 à 150 km (tableau de spécifications) ; altitude indiquée seulement comme « exo-atmosphérique » (pas de chiffre).",
+"verifier": false
+},
+{
+"id": "arrow-3",
+"nom": "Arrow 3 (Hetz 3)",
+"type": "longue",
+"archetype": "solair-lanceur",
+"pays": 376,
+"fabricant": "Israel Aerospace Industries / Boeing",
+"annee_service": 2017,
+"statut": "en service",
+"specs": {
+"portee_km": 2400,
+"altitude_max_m": 100000,
+"missile": "Arrow 3",
+"capteur": "radar Green Pine ou AN/TPY-2 (non attribué de façon exclusive par la source)",
+"cibles": "missiles balistiques exo-atmosphériques, ICBM",
+"equipage": null
+},
+"description": "Intercepteur exo-atmosphérique israélien déclaré opérationnel en janvier 2017 ; l'Allemagne a activé ses premiers éléments à Holzdorf le 3 décembre 2025.",
+"utilisateurs": [
+376,
+276
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Arrow_3"
+],
+"fiabilite": "B",
+"note": "Portée « signalée » jusqu'à 2 400 km (portée de vol, non portée d'interception). Plafond « supérieur à 100 km » (valeur plancher reprise ici). Azerbaïdjan : envisagé en 2021, non confirmé.",
+"verifier": false
+},
+{
+"id": "hq-9",
+"nom": "HQ-9 / HQ-9B",
+"type": "longue",
+"archetype": "solair-lanceur",
+"pays": 156,
+"fabricant": "CASIC",
+"annee_service": 2001,
+"statut": "en service",
+"specs": {
+"portee_km": 260,
+"altitude_max_m": 50000,
+"missile": "HQ-9, HQ-9B",
+"capteur": "radar HT-233 (probable pour le FD-2000 export)",
+"cibles": "aéronefs, missiles de croisière",
+"equipage": null
+},
+"description": "Système sol-air chinois à longue portée, exporté sous la désignation FD-2000. Le HQ-9B est annoncé à 260 km.",
+"utilisateurs": [
+156,
+31,
+504,
+795,
+860,
+586
+],
+"sources": [
+"https://en.wikipedia.org/wiki/HQ-9"
+],
+"fiabilite": "B",
+"note": "Portée : 120 km (HQ-9) et 260 km (HQ-9B) ; plafond de 50 km donné pour le HQ-9B seulement. Pakistan : entrée en service officielle le 14 octobre 2021. Égypte : acquisition fondée sur des rapports, exclue. HQ-9P : 125 km contre aéronefs, environ 25 km contre missiles de croisière.",
+"verifier": false
+},
+{
+"id": "bavar-373",
+"nom": "Bavar-373",
+"type": "longue",
+"archetype": "solair-lanceur",
+"pays": 364,
+"fabricant": "Ministère iranien de la Défense",
+"annee_service": 2019,
+"statut": "en service",
+"specs": {
+"portee_km": 300,
+"altitude_max_m": null,
+"missile": "Sayyad-4 / Sayyad-4B",
+"capteur": null,
+"cibles": "sol-air mobile longue portée / antibalistique (selon la source)",
+"equipage": null
+},
+"description": "Système sol-air iranien longue portée déclaré opérationnel le 22 août 2019, présenté comme concurrent du S-300 puis du S-400.",
+"utilisateurs": [
+364
+],
+"sources": [
+"https://wikiwand.com/en/Bavar-373"
+],
+"fiabilite": "C",
+"note": "Portées revendiquées : 200-230 km (Sayyad-4) et 300 km (Sayyad-4B). Date de dévoilement : 2016 (introduction) ou 22 août 2019 (corps du texte). Performances annoncées par l'Iran, non vérifiées.",
+"verifier": true
+},
+{
+"id": "barak-8-mx",
+"nom": "Barak 8 / Barak MX (MRSAM)",
+"type": "longue",
+"archetype": "solair-lanceur",
+"pays": 376,
+"fabricant": "Israel Aerospace Industries / DRDO",
+"annee_service": 2015,
+"statut": "en service",
+"specs": {
+"portee_km": 100,
+"altitude_max_m": null,
+"missile": "Barak 8 / Barak 8ER / Barak MX ER",
+"capteur": "radar EL/M-2084 (version terrestre) ; MF-STAR (navires)",
+"cibles": "avions, hélicoptères, missiles antinavires, drones, missiles balistiques et de croisière",
+"equipage": null
+},
+"description": "Famille de missiles sol-air israélo-indienne à moyenne et longue portée, naval et terrestre ; Barak MX est la version intégrée la plus récente.",
+"utilisateurs": [
+356,
+376,
+31,
+504,
+196
+],
+"sources": [
+"https://www.wikiwand.com/en/articles/MRSAM"
+],
+"fiabilite": "B",
+"note": "Portée : 70 km, puis 90, puis 100 km ; Barak 8ER / MX ER : 150 km. Altitude : seul chiffre, 30 km pour un essai MX ER de mars 2021 (non retenu). Service : déployé sur navires indiens en décembre 2015 ; première unité IAF le 9 septembre 2021. Slovaquie (560 M EUR) et Maroc (contrat 2022, livraisons mi-2023) : Maroc retenu, Slovaquie listée comme futur utilisateur.",
+"verifier": true
+},
+{
+"id": "iris-t-slx",
+"nom": "IRIS-T SLX",
+"type": "longue",
+"archetype": "solair-lanceur",
+"pays": 276,
+"fabricant": "Diehl Defence",
+"annee_service": null,
+"statut": "développement",
+"specs": {
+"portee_km": 80,
+"altitude_max_m": 30000,
+"missile": "IRIS-T SLX",
+"capteur": "autodirecteur combiné radar / infrarouge",
+"cibles": "missiles de croisière, armes à distance, hélicoptères",
+"equipage": null
+},
+"description": "Version longue portée de la famille IRIS-T SL, présentée au salon ILA 2024 et annoncée prête dans environ quatre ans.",
+"utilisateurs": [],
+"sources": [
+"https://en.wikipedia.org/wiki/IRIS-T_SL"
+],
+"fiabilite": "B",
+"note": "Fabricant non donné séparément par la source (Diehl Defence pour la famille). Allemagne, Égypte, Bulgarie, Suisse : intérêt ou option, aucun utilisateur en service.",
+"verifier": false
+},
+{
+"id": "l-sam",
+"nom": "L-SAM (Long-range Surface-to-Air Missile)",
+"type": "longue",
+"archetype": "solair-lanceur",
+"pays": 410,
+"fabricant": null,
+"annee_service": null,
+"statut": "développement",
+"specs": {
+"portee_km": null,
+"altitude_max_m": 60000,
+"missile": null,
+"capteur": null,
+"cibles": "cibles entrantes à 50-60 km d'altitude (types non précisés)",
+"equipage": null
+},
+"description": "Système antimissile sud-coréen à haute altitude, dont le développement a été annoncé achevé en mai 2024 par l'agence d'acquisition DAPA.",
+"utilisateurs": [],
+"sources": [
+"https://www.koreatimes.co.kr/southkorea/defense/20240526/koreas-l-sam-system-development-hits-finish-line"
+],
+"fiabilite": "B",
+"note": "Altitude d'interception « 50-60 km » ; déploiement opérationnel prévu d'ici 2028. Portée, radar et fabricant non donnés par la source.",
+"verifier": false
+},
+{
+"id": "gm400-alpha",
+"nom": "Thales Ground Master 400 (GM400 alpha)",
+"type": "longue",
+"archetype": "solair-radar",
+"pays": 250,
+"fabricant": "Thales",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"portee_km": 515,
+"altitude_max_m": 30500,
+"missile": null,
+"capteur": "radar 3D AESA bande S (GaN pour la version alpha)",
+"cibles": "aéronefs à voilure fixe et tournante, missiles de croisière, drones, missiles balistiques tactiques",
+"equipage": 4
+},
+"description": "Radar de veille longue portée employé dans de nombreux dispositifs de défense aérienne ; la version alpha, introduite en 2021, porte la portée de 470 à 515 km.",
+"utilisateurs": [
+8,
+50,
+68,
+152,
+818,
+233,
+246,
+250,
+268,
+276,
+360,
+368,
+398,
+458,
+504,
+528,
+686,
+688,
+705
+],
+"sources": [
+"https://www.wikiwand.com/en/articles/Ground_Master_400"
+],
+"fiabilite": "B",
+"note": "Portée instrumentée de 515 km (alpha) ; 30,5 km est l'altitude maximale de détection. Installation par 4 personnes en 60 minutes. Année de mise en service non donnée par la source.",
+"verifier": false
+},
+{
+"id": "km-sam",
+"nom": "KM-SAM Cheongung (M-SAM) Bloc I/II",
+"type": "moyenne",
+"archetype": "solair-lanceur",
+"pays": 410,
+"fabricant": "LIG Nex1 / Hanwha Aerospace",
+"annee_service": 2015,
+"statut": "en service",
+"specs": {
+"portee_km": 50,
+"altitude_max_m": 20000,
+"missile": "Cheongung Bloc I / Bloc II",
+"capteur": "radar multifonction PESA bande X, détection à 100 km",
+"cibles": "avions et cibles balistiques (Bloc II)",
+"equipage": null
+},
+"description": "Système sol-air sud-coréen à moyenne portée, avec une capacité antibalistique à environ 20 km pour le Bloc II.",
+"utilisateurs": [
+410,
+784,
+368,
+682
+],
+"sources": [
+"https://wikiwand.com/en/articles/KM-SAM"
+],
+"fiabilite": "B",
+"note": "Portée 40 km (Bloc I) et 50 km (Bloc II) ; altitude 15 et 20 km. Émirats : 12 batteries Bloc II commandées en janvier 2023 ; Arabie saoudite : 10 batteries commandées en février 2024 ; Irak : commande de septembre 2024 (nombre de batteries incohérent dans la source). Corée du Sud : 19 batteries.",
+"verifier": false
+},
+{
+"id": "nasams",
+"nom": "NASAMS (National Advanced Surface-to-Air Missile System)",
+"type": "moyenne",
+"archetype": "solair-lanceur",
+"pays": 578,
+"fabricant": "Kongsberg Defence & Aerospace / Raytheon",
+"annee_service": 1997,
+"statut": "en service",
+"specs": {
+"portee_km": 40,
+"altitude_max_m": 21000,
+"missile": "AIM-120 AMRAAM / AMRAAM-ER",
+"capteur": "radar AN/MPQ-64 Sentinel",
+"cibles": "drones, hélicoptères, missiles de croisière, UCAV, avions à voilure fixe",
+"equipage": 2
+},
+"description": "Système sol-air norvégo-américain à base de missiles AMRAAM, largement employé en Ukraine.",
+"utilisateurs": [
+36,
+152,
+208,
+246,
+348,
+360,
+440,
+528,
+578,
+512,
+634,
+724,
+804,
+840
+],
+"sources": [
+"https://en.wikipedia.org/wiki/NASAMS"
+],
+"fiabilite": "B",
+"note": "Portée 40 km (NASAMS 2, AMRAAM) et 60 km (AMRAAM-ER) ; autres chiffres du texte : 25 km et environ 50 km. Service : infobox 1997, texte capacité initiale 1994-95 et déploiement complet en 1998. Altitude 21 km (AMRAAM). Utilisateurs listés par sections nationales (13 officiels en septembre 2022).",
+"verifier": false
+},
+{
+"id": "iris-t-slm",
+"nom": "IRIS-T SLM",
+"type": "moyenne",
+"archetype": "solair-lanceur",
+"pays": 276,
+"fabricant": "Diehl Defence / Hensoldt / Saab",
+"annee_service": 2022,
+"statut": "en service",
+"specs": {
+"portee_km": 40,
+"altitude_max_m": 20000,
+"missile": "IRIS-T SLM",
+"capteur": "radar Hensoldt TRML-4D",
+"cibles": "avions, hélicoptères, missiles de croisière, drones",
+"equipage": null
+},
+"description": "Système sol-air allemand à moyenne portée, livré à l'Ukraine dès 2022 ; la Luftwaffe a activé sa première unité de tir en septembre 2024.",
+"utilisateurs": [
+276,
+818,
+804,
+233,
+208,
+752
+],
+"sources": [
+"https://en.wikipedia.org/wiki/IRIS-T_SL"
+],
+"fiabilite": "B",
+"note": "Année : 2020 pour la famille (infobox), SLM en service 2022 avec l'Ukraine selon le texte, premier SLM livré à l'Égypte en 2021. Suède : 7 unités commandées en juin 2025 (listée comme utilisateur par la source). Ukraine : 6 livrées sur 12 commandées. Cibles : liste de la famille IRIS-T SL.",
+"verifier": false
+},
+{
+"id": "crotale-ng",
+"nom": "Crotale NG",
+"type": "moyenne",
+"archetype": "solair-lanceur",
+"pays": 250,
+"fabricant": "Thales",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"portee_km": 11,
+"altitude_max_m": 6000,
+"missile": "VT-1 (Mk3 : 15 km)",
+"capteur": "radar S-bande Doppler (20 km) et radar de poursuite Ku (30 km)",
+"cibles": "non précisées (suit 8 cibles simultanément)",
+"equipage": null
+},
+"description": "Système sol-air français à courte et moyenne portée, monté sur véhicule ; la France en aligne 12 systèmes.",
+"utilisateurs": [
+250,
+246,
+300,
+512,
+586
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Crotale_(missile)"
+],
+"fiabilite": "B",
+"note": "Portée : VT-1 11 km, Mk3 15 km ; altitude 6 000 m (VT-1) et 9 000 m (Mk3). Production depuis 1990, année de service non donnée. Finlande : 21 systèmes sur Sisu XA-181 ; Grèce : 9 (armée de l'air). Autres utilisateurs de la famille Crotale non attribués à la version NG (Arabie saoudite, Émirats, Ukraine, etc.).",
+"verifier": false
+},
+{
+"id": "vl-mica",
+"nom": "VL MICA",
+"type": "moyenne",
+"archetype": "solair-lanceur",
+"pays": 250,
+"fabricant": "MBDA France",
+"annee_service": 2012,
+"statut": "en service",
+"specs": {
+"portee_km": 20,
+"altitude_max_m": 9000,
+"missile": "MICA RF / IR (lancement vertical)",
+"capteur": null,
+"cibles": "cibles aériennes multiples, tous temps, tir et oubli",
+"equipage": null
+},
+"description": "Version sol-air et navale du missile MICA, à lancement vertical ; premier client à batterie terrestre Oman, livrée en 2012.",
+"utilisateurs": [
+72,
+504,
+512,
+764,
+208,
+250
+],
+"sources": [
+"https://en.wikipedia.org/wiki/MICA_(missile)"
+],
+"fiabilite": "B",
+"note": "Année : 2012 correspond à la livraison de la première batterie (Oman) ; la page ne donne pas d'année de service. Danemark : 2 unités commandées en juillet 2025. Arabie saoudite : 5 batteries « citation nécessaire », exclue. Les performances sont « fortement dégradées » à 20 km.",
+"verifier": false
+},
+{
+"id": "pantsir-s1",
+"nom": "Pantsir-S1",
+"type": "moyenne",
+"archetype": "solair-lanceur",
+"pays": 643,
+"fabricant": "Ulyanovsk Mechanical Plant (conception KBP)",
+"annee_service": 2012,
+"statut": "en service",
+"specs": {
+"portee_km": 20,
+"altitude_max_m": 15000,
+"missile": "57E6-E (missile) + 2 canons de 30 mm",
+"capteur": "radar d'acquisition et radar de poursuite bi-bande 1RS2-1E",
+"cibles": "aéronefs, drones, missiles de croisière",
+"equipage": 3
+},
+"description": "Système mixte missiles et canons russe, adopté par l'armée russe en novembre 2012 ; au moins 24 exemplaires perdus en Ukraine selon Oryx.",
+"utilisateurs": [
+643,
+12,
+231,
+226,
+364,
+368,
+434,
+104,
+512,
+682,
+688,
+760,
+784
+],
+"sources": [
+"https://wikiwand.com/en/Pantsir"
+],
+"fiabilite": "B",
+"note": "Portée : 18 km (missile), 20 km (engagement) ; altitude 15 km (missiles), 3 km (canons). Liste des utilisateurs reprise de la page, sans confirmation qu'elle soit à jour.",
+"verifier": true
+},
+{
+"id": "buk-m3",
+"nom": "Buk-M3 (9K317M)",
+"type": "moyenne",
+"archetype": "solair-lanceur",
+"pays": 643,
+"fabricant": "Almaz-Antey / Tikhomirov NIIP",
+"annee_service": 2016,
+"statut": "en service",
+"specs": {
+"portee_km": 70,
+"altitude_max_m": 35000,
+"missile": "9M317M",
+"capteur": "non précisé par la source",
+"cibles": "non précisées (36 canaux de cible)",
+"equipage": null
+},
+"description": "Dernière évolution de la famille Buk, dont la première série de brigade a été livrée en 2016.",
+"utilisateurs": [
+643
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Buk_missile_system"
+],
+"fiabilite": "B",
+"note": "Portée 2,5-70 km, altitude 0,015-35 km. Fabricant exact du Buk-M3 non précisé (concepteur de la famille : Almaz-Antey / Tikhomirov NIIP). Des lanceurs détruits en 2024-2025 selon la source.",
+"verifier": false
+},
+{
+"id": "buk-m1",
+"nom": "Buk-M1 (9K37M1)",
+"type": "moyenne",
+"archetype": "solair-lanceur",
+"pays": 643,
+"fabricant": "Almaz-Antey / Tikhomirov NIIP",
+"annee_service": 1983,
+"statut": "en service",
+"specs": {
+"portee_km": 35,
+"altitude_max_m": 22000,
+"missile": "9M38M1",
+"capteur": "radar d'acquisition 9S18M1 Kupol-M1",
+"cibles": "non précisées",
+"equipage": 4
+},
+"description": "Version modernisée du Buk soviétique adoptée en 1983 ; l'Ukraine en possédait 72 en 2016.",
+"utilisateurs": [
+804
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Buk_missile_system"
+],
+"fiabilite": "B",
+"note": "Portée 3,3-35 km, altitude 15-22 000 m. Équipage : 4 par lanceur-radar (texte général sur la famille). La page présente le M1 comme une variante ancienne et ne liste pas d'utilisateur actuel clair ; Ukraine : 72 en 2016, modernisation prévue. La fiche pays indique 50 Buk-M1 pour l'Ukraine.",
+"verifier": true
+},
+{
+"id": "davids-sling",
+"nom": "David's Sling (Stunner)",
+"type": "moyenne",
+"archetype": "solair-lanceur",
+"pays": 376,
+"fabricant": "Rafael / Raytheon",
+"annee_service": 2017,
+"statut": "en service",
+"specs": {
+"portee_km": 300,
+"altitude_max_m": null,
+"missile": "Stunner",
+"capteur": "radar Elta EL/M-2084 multimode",
+"cibles": "avions, drones, missiles balistiques tactiques, roquettes moyennes à longue portée, missiles de croisière",
+"equipage": null
+},
+"description": "Système israélien comblant l'espace entre Iron Dome et Arrow, déclaré opérationnel le 2 avril 2017 et employé au combat le 23 juillet 2018.",
+"utilisateurs": [
+376
+],
+"sources": [
+"https://en.wikipedia.org/wiki/David%27s_Sling"
+],
+"fiabilite": "B",
+"note": "La page indique des cibles tirées à 40-300 km ; le Stunner est estimé à 180 km contre cibles aériennes et 75 km contre cibles balistiques. Altitude non donnée. Finlande : sélectionnée le 5 avril 2023, pas encore utilisateur.",
+"verifier": false
+},
+{
+"id": "iron-dome",
+"nom": "Iron Dome (Tamir)",
+"type": "moyenne",
+"archetype": "solair-lanceur",
+"pays": 376,
+"fabricant": "Rafael / Israel Aerospace Industries (radar)",
+"annee_service": 2011,
+"statut": "en service",
+"specs": {
+"portee_km": 70,
+"altitude_max_m": null,
+"missile": "Tamir",
+"capteur": "radar EL/M-2084 MMR (AESA bande S)",
+"cibles": "roquettes courte portée, artillerie, mortiers, drones",
+"equipage": null
+},
+"description": "Système israélien antiroquettes mis en service en 2011, avec 10 batteries opérationnelles en mai 2021.",
+"utilisateurs": [
+376,
+840
+],
+"sources": [
+"https://missilethreat.csis.org/defsys/iron-dome/"
+],
+"fiabilite": "B",
+"note": "Portée jusqu'à 70 km pour la détection et l'engagement. États-Unis : l'US Army a acheté deux systèmes à titre intérimaire pour le programme IFPC. Page sans liste formelle d'utilisateurs.",
+"verifier": false
+},
+{
+"id": "sky-sabre",
+"nom": "Sky Sabre (Land Ceptor, CAMM)",
+"type": "moyenne",
+"archetype": "solair-lanceur",
+"pays": 826,
+"fabricant": "MBDA UK / Rafael / Saab",
+"annee_service": 2022,
+"statut": "en service",
+"specs": {
+"portee_km": 25,
+"altitude_max_m": 10000,
+"missile": "CAMM",
+"capteur": "radar Saab Giraffe Agile Multi-Beam (GAMB)",
+"cibles": "aéronefs de combat et munitions larguées",
+"equipage": null
+},
+"description": "Système sol-air britannique à base de missiles CAMM, opérationnel en janvier 2022 au sein de la 16th Regiment Royal Artillery.",
+"utilisateurs": [
+826
+],
+"sources": [
+"https://www.army.mod.uk/equipment/land-ceptor/",
+"https://wikiwand.com/en/articles/CAMM_(missile_family)"
+],
+"fiabilite": "A",
+"note": "Capacité initiale déclarée le 8 octobre 2021, opérationnel en janvier 2022. Portée 25 km et altitude de vol 10 000 m selon l'armée britannique ; radar jusqu'à 120 km.",
+"verifier": false
+},
+{
+"id": "narew-camm-er",
+"nom": "Narew (CAMM-ER)",
+"type": "moyenne",
+"archetype": "solair-lanceur",
+"pays": 616,
+"fabricant": "MBDA / PGZ",
+"annee_service": null,
+"statut": "production",
+"specs": {
+"portee_km": 45,
+"altitude_max_m": 10000,
+"missile": "CAMM-ER",
+"capteur": "radars P-18PL (mentionnés pour Narew et Wisła)",
+"cibles": "non précisées",
+"equipage": null
+},
+"description": "Programme polonais de défense aérienne à moyenne portée fondé sur le CAMM-ER ; contrat pour plus de 1 000 missiles signé en novembre 2023.",
+"utilisateurs": [
+616
+],
+"sources": [
+"https://wikiwand.com/en/articles/CAMM_(missile_family)"
+],
+"fiabilite": "B",
+"note": "Portée CAMM-ER « supérieure à 45 km » (texte : 40-45 km) ; altitude 10 km. Année de service non donnée ; la fiche pays indique 6 lanceurs en service et 23 batteries commandées (livraisons 2027-2035). Intégration à l'IBCS américain prévue.",
+"verifier": true
+},
+{
+"id": "hq-16",
+"nom": "HQ-16 / HQ-16B (LY-80)",
+"type": "moyenne",
+"archetype": "solair-lanceur",
+"pays": 156,
+"fabricant": "Shanghai Academy of Spaceflight Technology (CASC)",
+"annee_service": 2011,
+"statut": "en service",
+"specs": {
+"portee_km": 40,
+"altitude_max_m": null,
+"missile": "HQ-16A / HQ-16B / HQ-16FE",
+"capteur": "deux radars multifonctions par batterie (modèle non donné)",
+"cibles": "avions, missiles balistiques tactiques",
+"equipage": null
+},
+"description": "Système sol-air chinois à moyenne portée, exporté sous la désignation LY-80 ; l'armée de terre chinoise en aligne 250.",
+"utilisateurs": [
+156,
+586
+],
+"sources": [
+"https://en.wikipedia.org/wiki/HQ-16"
+],
+"fiabilite": "B",
+"note": "Portée : 40 km (HQ-16/16A), 70 km (HQ-16B), 160 km (HQ-16FE) ; altitude 15 m-27 km pour le FE uniquement. Service : HQ-16A en 2011 ; l'infobox donne 2008-présent (date de la frégate 054A). LY-80 : 40 km, LY-80EV 70 km, service pakistanais depuis mars 2017.",
+"verifier": false
+},
+{
+"id": "akash",
+"nom": "Akash",
+"type": "moyenne",
+"archetype": "solair-lanceur",
+"pays": 356,
+"fabricant": "Bharat Dynamics Limited",
+"annee_service": 2009,
+"statut": "en service",
+"specs": {
+"portee_km": 30,
+"altitude_max_m": 20000,
+"missile": "Akash",
+"capteur": "radar Rajendra 3D PESA",
+"cibles": "avions (suit 64 cibles, en engage 12 par batterie)",
+"equipage": null
+},
+"description": "Système sol-air indien à moyenne portée en service depuis 2009 dans l'armée de terre et l'armée de l'air.",
+"utilisateurs": [
+356,
+51
+],
+"sources": [
+"https://www.wikiwand.com/en/Akash_missile"
+],
+"fiabilite": "B",
+"note": "Portée opérationnelle 25-30 km, jusqu'à 45 km contre aéronefs selon la page ; plafond 20 km.",
+"verifier": false
+},
+{
+"id": "stinger",
+"nom": "FIM-92 Stinger",
+"type": "courte",
+"archetype": "solair-manpads",
+"pays": 840,
+"fabricant": "Raytheon Missiles & Defense",
+"annee_service": 1981,
+"statut": "en service",
+"specs": {
+"portee_km": 4.8,
+"altitude_max_m": 3800,
+"missile": "FIM-92 (variantes POST, RMP)",
+"capteur": "autodirecteur infrarouge (IR/UV pour POST et RMP)",
+"cibles": "aéronefs à basse altitude, hélicoptères, drones, missiles de croisière",
+"equipage": null
+},
+"description": "Missile portable à l'épaule américain à guidage infrarouge, fabriqué aussi sous licence par Airbus (Allemagne) et Roketsan (Turquie).",
+"utilisateurs": [
+840,
+8,
+24,
+48,
+70,
+152,
+170,
+191,
+208,
+818,
+246,
+250,
+276,
+300,
+356,
+364,
+368,
+376,
+380,
+392,
+414,
+428,
+440,
+504,
+528,
+408,
+578,
+586,
+620,
+634,
+682,
+705,
+410,
+756,
+158,
+792,
+804,
+826
+],
+"sources": [
+"https://en.wikipedia.org/wiki/FIM-92_Stinger"
+],
+"fiabilite": "B",
+"note": "Portée 0,16-4,83 km, altitude 3 800 m. Équipage : 1 (infobox), 2 en procédure standard. La page liste les pays de la section opérateurs sans distinguer actuels et historiques ; Australie (ancien) et Tchad (usage limité) exclus. Liste à ne pas considérer comme vérifiée.",
+"verifier": true
+},
+{
+"id": "mistral-3",
+"nom": "Mistral 3",
+"type": "courte",
+"archetype": "solair-manpads",
+"pays": 250,
+"fabricant": "MBDA France",
+"annee_service": 1990,
+"statut": "en service",
+"specs": {
+"portee_km": 8,
+"altitude_max_m": 6000,
+"missile": "Mistral 3",
+"capteur": "autodirecteur infrarouge bi-bande tout aspect",
+"cibles": "drones, missiles à turboréacteur, embarcations rapides, aéronefs basse altitude",
+"equipage": null
+},
+"description": "Missile portable ou monté sur affût français de très courte portée ; la production a été portée à 40 missiles par mois fin 2023.",
+"utilisateurs": [
+250,
+40,
+76,
+152,
+170,
+196,
+218,
+233,
+348,
+360,
+504,
+512,
+586,
+608,
+410,
+702,
+724,
+862,
+804
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Mistral_(missile)"
+],
+"fiabilite": "B",
+"note": "Année 1990 = Mistral 1 (pas d'année donnée pour le Mistral 3). Équipage : 1 (infobox), couple commandant-tireur (texte). Norvège a donné tout son stock à l'Ukraine en 2022 ; Finlande et Nouvelle-Zélande ne sont plus utilisateurs. La page cite 20 pays dont ceux listés.",
+"verifier": false
+},
+{
+"id": "igla-s",
+"nom": "9K338 Igla-S",
+"type": "courte",
+"archetype": "solair-manpads",
+"pays": 643,
+"fabricant": "KB Mashinostroyeniya",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"portee_km": 6,
+"altitude_max_m": 3500,
+"missile": "9M342 (Igla-S)",
+"capteur": "autodirecteur infrarouge",
+"cibles": "aéronefs, hélicoptères",
+"equipage": null
+},
+"description": "Missile portable russe de très courte portée, version modernisée de l'Igla, employée par de nombreux pays.",
+"utilisateurs": [
+643,
+51,
+31,
+48,
+76,
+818,
+356,
+364,
+368,
+400,
+434,
+104,
+634,
+705,
+729,
+760,
+764,
+862,
+704
+],
+"sources": [
+"https://en.wikipedia.org/wiki/9K38_Igla"
+],
+"fiabilite": "B",
+"note": "Année : 2004 (texte) ou 2002 (essais achevés en décembre 2001, entrée en service 2002) ; Igla : 1983. Les listes d'opérateurs de la page ne sont pas étiquetées par variante : liste à vérifier. Nom du missile (9M342) non donné par la source.",
+"verifier": true
+},
+{
+"id": "piorun",
+"nom": "Piorun (GROM-M)",
+"type": "courte",
+"archetype": "solair-manpads",
+"pays": 616,
+"fabricant": "Mesko",
+"annee_service": 2019,
+"statut": "en service",
+"specs": {
+"portee_km": 6.5,
+"altitude_max_m": 4000,
+"missile": "Piorun",
+"capteur": "autodirecteur infrarouge à refroidissement à l'argon",
+"cibles": "avions volant bas, hélicoptères, drones",
+"equipage": 1
+},
+"description": "Missile portable polonais d'une portée de 6,5 km, livré à l'Ukraine et exporté vers plusieurs pays.",
+"utilisateurs": [
+616,
+804,
+233,
+428,
+578,
+752,
+840,
+268,
+498
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Piorun_(missile)"
+],
+"fiabilite": "B",
+"note": "Portée 0,4-6,5 km, altitude 10-4 000 m. Norvège (commande 2022), États-Unis (commande 2022), Géorgie (commande 2024), Suède (livraison déc. 2025), Moldavie (44 unités prévues en 2026) : commandes ou livraisons. Lituanie : export non annoncé officiellement, exclue ; Belgique : sélectionnée en mai 2025, exclue.",
+"verifier": false
+},
+{
+"id": "starstreak",
+"nom": "Starstreak (SP HVM / LML / épaule)",
+"type": "courte",
+"archetype": "solair-manpads",
+"pays": 826,
+"fabricant": "Thales Air Defence",
+"annee_service": 1997,
+"statut": "en service",
+"specs": {
+"portee_km": 7,
+"altitude_max_m": 7000,
+"missile": "Starstreak / Starstreak II (fléchettes à guidage laser)",
+"capteur": "guidage SACLOS par faisceau laser",
+"cibles": "aéronefs, hélicoptères (cible russe Mi-28N citée), drones",
+"equipage": null
+},
+"description": "Missile à très grande vitesse britannique à trois fléchettes, mis en œuvre à l'épaule, en lanceur léger LML ou sur véhicule Stormer (SP HVM).",
+"utilisateurs": [
+826,
+360,
+764,
+804,
+710
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Starstreak"
+],
+"fiabilite": "B",
+"note": "Portée 0,3-7 km (Starstreak II : plus de 7 km), plafond 7 km. Acceptation en service en septembre 1997. Portugal (programme 2024) et Inde (livraisons attendues dès 2025) : exclus. Afrique du Sud : 8 systèmes LML.",
+"verifier": false
+},
+{
+"id": "qw-18",
+"nom": "QW-18 (Qianwei-18)",
+"type": "courte",
+"archetype": "solair-manpads",
+"pays": 156,
+"fabricant": "CASIC (Liuzhou Changhong)",
+"annee_service": 2006,
+"statut": "en service",
+"specs": {
+"portee_km": null,
+"altitude_max_m": 4000,
+"missile": null,
+"capteur": "autodirecteur infrarouge bi-bande passif",
+"cibles": null,
+"equipage": null
+},
+"description": "Missile portable chinois de la famille QW, présenté en 2006 ; l'Iran le produit sous le nom de Misagh-3.",
+"utilisateurs": [
+364
+],
+"sources": [
+"https://en.wikipedia.org/wiki/QW_missile"
+],
+"fiabilite": "C",
+"note": "Altitude 15-4 000 m ; portée absente pour le QW-18 dans la source. La page ne liste pas d'utilisateur spécifique : l'Iran est cité comme producteur local (Misagh-3). QW-1 : 0,5-5 km ; QW-2 : 0,5-6 km. Fabricant donné pour la série.",
+"verifier": true
+},
+{
+"id": "verba",
+"nom": "9K333 Verba",
+"type": "courte",
+"archetype": "solair-manpads",
+"pays": 643,
+"fabricant": "KB Mashinostroyeniya",
+"annee_service": 2015,
+"statut": "en service",
+"specs": {
+"portee_km": 6.5,
+"altitude_max_m": 4500,
+"missile": "Verba",
+"capteur": "autodirecteur optique à trois canaux (UV, proche IR, IR moyen)",
+"cibles": "aéronefs à voilure fixe et tournante, drones, missiles de croisière",
+"equipage": null
+},
+"description": "Missile portable russe de nouvelle génération à autodirecteur multispectral, officiellement en service en 2015.",
+"utilisateurs": [
+643,
+51
+],
+"sources": [
+"https://en.wikipedia.org/wiki/9K333_Verba"
+],
+"fiabilite": "B",
+"note": "Service : 2015 (texte) ou 2014 (infobox). Arménie : quantité inconnue. Iran (livraisons prévues 2027-2029) et Inde (contrat « en phase finale ») : non retenus.",
+"verifier": false
+},
+{
+"id": "rbs-70",
+"nom": "RBS 70 (Bolide / NG)",
+"type": "courte",
+"archetype": "solair-manpads",
+"pays": 752,
+"fabricant": "Saab Bofors Dynamics",
+"annee_service": 1977,
+"statut": "en service",
+"specs": {
+"portee_km": 9,
+"altitude_max_m": 5000,
+"missile": "RBS 70 / Bolide / NG",
+"capteur": "guidage par faisceau laser",
+"cibles": "aéronefs bas, drones (non détaillé par la source)",
+"equipage": null
+},
+"description": "Missile portable suédois à guidage par faisceau laser, décliné en versions Bolide et NG, fourni à l'Ukraine par la Suède et d'autres pays.",
+"utilisateurs": [
+32,
+76,
+203,
+246,
+360,
+372,
+428,
+440,
+586,
+752,
+764,
+788,
+804
+],
+"sources": [
+"https://wikiwand.com/en/RBS_70",
+"https://www.wikiwand.com/en/articles/List_of_operators_of_the_RBS_70"
+],
+"fiabilite": "B",
+"note": "Portée 250 m-9 km, altitude 5 000 m (une valeur pour l'ensemble de la famille). Australie (retirée en 2023) et Norvège (retirée en 2004) exclues ; Canada (commandes), Singapour (statut flou) et Iran (statut incertain) exclus ; Bahreïn et Émirats cités comme utilisateurs illégaux. Ukraine : au moins 100 lanceurs et plus de 500 missiles fournis ou promis en juillet 2025.",
+"verifier": false
+},
+{
+"id": "skyranger-30",
+"nom": "Skyranger 30",
+"type": "courte",
+"archetype": "solair-canon",
+"pays": 276,
+"fabricant": "Rheinmetall Air Defence",
+"annee_service": null,
+"statut": "production",
+"specs": {
+"portee_km": 3,
+"altitude_max_m": null,
+"missile": "canon revolver de 30 mm Oerlikon KCE-ABM",
+"capteur": "radar de veille AESA 360 degrés, option IRST FIRST et radar Ku",
+"cibles": "drones, munitions rôdeuses, hélicoptères, missiles de croisière, roquettes, avions volant bas",
+"equipage": null
+},
+"description": "Système automoteur à canon de 30 mm sur Boxer ou autre châssis, première commande de production en 2024.",
+"utilisateurs": [
+276,
+348,
+40,
+208,
+528
+],
+"sources": [
+"https://thedefensepost.com/2026/08/10/skyranger-30-guide/"
+],
+"fiabilite": "C",
+"note": "Portée du canon 3 km (3 km / 1,8 mi / 1,9 mi selon les passages). Année de service et statut non donnés : Allemagne « déploie », Hongrie « premier client », Autriche « achète », Danemark et Pays-Bas « ont sélectionné ». La page ne sépare pas commandes et unités en service.",
+"verifier": true
+},
+{
+"id": "gepard",
+"nom": "Flakpanzer Gepard",
+"type": "courte",
+"archetype": "solair-canon",
+"pays": 276,
+"fabricant": "Krauss-Maffei Wegmann (Wegmann / Krauss-Maffei) / Oerlikon",
+"annee_service": null,
+"statut": "en service",
+"specs": {
+"portee_km": null,
+"altitude_max_m": null,
+"missile": "deux canons Oerlikon de 35 mm (550 coups/min chacun)",
+"capteur": "radar de veille MPDR-12 ou MPDR-18 et radar de guidage Albis",
+"cibles": "cibles aériennes, drones de type Shahed, missiles de croisière (Ukraine)",
+"equipage": null
+},
+"description": "Automoteur antiaérien allemand à deux canons de 35 mm, produit dès 1973 et utilisé en Ukraine contre drones et missiles de croisière.",
+"utilisateurs": [
+804,
+642,
+400
+],
+"sources": [
+"https://militarnyi.com/en/articles/gepard-predator-of-the-ukrainian-air-defense/"
+],
+"fiabilite": "C",
+"note": "Production à partir de 1973, première série à la Bundeswehr environ trois ans plus tard. Allemagne : 420 exemplaires, retrait non mentionné par la source ; Belgique 55, Pays-Bas 95 construits, statut actuel non donné. Ukraine : 40 Gepard un an après la livraison, 12 autres prévus. Roumanie : 18 acquis en 2004. Portée efficace non donnée (seulement portée radar 15 à 18 km).",
+"verifier": true
+},
+{
+"id": "korkut",
+"nom": "Korkut (ACV-30 SPAAG)",
+"type": "courte",
+"archetype": "solair-canon",
+"pays": 792,
+"fabricant": "ASELSAN / FNSS",
+"annee_service": 2016,
+"statut": "en service",
+"specs": {
+"portee_km": 4,
+"altitude_max_m": null,
+"missile": "deux canons Oerlikon KDC-02 de 35 mm sous licence MKEK",
+"capteur": "véhicule de commandement avec radar de portée efficace 70 km",
+"cibles": "aéronefs et munitions (obus à explosion aérienne ATOM)",
+"equipage": null
+},
+"description": "Automoteur antiaérien turc à deux canons de 35 mm sur châssis FNSS ACV-30 ; la Turquie en a commandé 40 systèmes.",
+"utilisateurs": [
+792
+],
+"sources": [
+"https://en.wikipedia.org/wiki/KORKUT"
+],
+"fiabilite": "B",
+"note": "Portée de tir maximale 4 km ; altitude non donnée. La fiche pays indique 14 batteries. Commande de 40 systèmes avec livraisons prévues pour 2022. Variante antidrone 2025 (KORKUT 100/25 SB) mentionnée.",
+"verifier": false
+}
+]
