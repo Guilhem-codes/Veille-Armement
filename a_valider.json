@@ -283,24 +283,6 @@
   {
    "date": "2026-12-04",
    "date_incertaine": false,
-   "titre": "Union européenne et Ukraine - Versement de près de 1,8 milliard d'euros pour l'équipement militaire",
-   "cat": "programme",
-   "domaine": "Armement",
-   "pays": [
-    804
-   ],
-   "resume": "La Commission européenne a décaissé près de 1,8 milliard d'euros en faveur de l'Ukraine. Ces fonds sont alloués à l'acquisition de drones, de munitions ainsi que de systèmes de défense aérienne et antimissile.",
-   "incomplet": false,
-   "src": "C",
-   "media": "https://defence-industry-space.ec.europa.eu/",
-   "lien": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur18-billion-ukraine-drones-ammunition-and-air-and-anti-missile-defence-2026-12-04_en",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
    "titre": "Canada - Contrat de 17 millions de dollars pour des navires anti-mines non habités",
    "cat": "vente",
    "domaine": "Naval",
