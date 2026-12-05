@@ -60,25 +60,6 @@
   {
    "date": "2026-12-04",
    "date_incertaine": false,
-   "titre": "Lituanie : Signature du contrat d'acquisition du système de défense aérienne PIORUN",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    440,
-    616
-   ],
-   "resume": "La Lituanie a signé un contrat pour l'acquisition du système de défense aérienne à très courte portée PIORUN. Les livraisons doivent débuter au début de l'année 2027.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Krašto apsaugos ministerija",
-   "lien": "https://kam.lt/en/lithuania-signs-piorun-very-short-range-air-defence-system-acquisition-contract-deliveries-starting-in-early-2027/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
    "titre": "Norvège : Ostnes signe une commande record d'hélicoptères Airbus",
    "cat": "vente",
    "domaine": "Aéronautique",
