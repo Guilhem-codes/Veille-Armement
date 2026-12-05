@@ -78,65 +78,6 @@
   {
    "date": "2026-12-04",
    "date_incertaine": false,
-   "titre": "États-Unis : Nouvelle usine de robotique par Machina pour le missile JASSM",
-   "cat": "programme",
-   "domaine": "Munitions",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Machina prévoit la construction d'une nouvelle usine de robotique propulsée par l'intelligence artificielle à Huntsville, en Alabama. Le site se concentrera initialement sur la production de composants pour le missile de croisière JASSM.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Breaking Defense",
-   "lien": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
-   "titre": "Canada : Contrat de drone chasseur de mines attribué à Dominion Dynamics",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    124
-   ],
-   "resume": "La jeune entreprise Dominion Dynamics a décroché son premier contrat majeur d'une valeur de 17 millions de dollars canadiens auprès de la Marine royale canadienne. L'accord porte sur la construction d'un navire de guerre des mines sans équipage.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/dominion-dynamics-to-build-drone-minehunter-for-royal-canadian-navy-citing-lessons-from-ukraine-and-iran/",
-   "autres_liens": [
-    {
-     "media": "Canadian Defence Review",
-     "lien": "https://canadiandefencereview.com/dominion-dynamics-awarded-17m-for-rcn-marine-drone/"
-    }
-   ],
-   "ajoute_le": "2026-12-05",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
-   "titre": "États-Unis : Lockheed Martin remporte un contrat eCASS pour la Marine",
-   "cat": "vente",
-   "domaine": "Électronique",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin s'est vu attribuer un contrat de 827 millions de dollars par la Marine américaine concernant le système eCASS.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defensehere",
-   "lien": "https://defensehere.com/en/lockheed-martin-827m-navy-ecass-contract/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
    "titre": "États-Unis et Australie : Commandes du Pentagone pour une entreprise de défense anti-drone",
    "cat": "antidrone",
    "domaine": "Anti-drone",
@@ -175,24 +116,6 @@
   {
    "date": "2026-12-04",
    "date_incertaine": false,
-   "titre": "Brésil : Signature d'un contrat pour des stations d'armes télécommandées par l'armée brésilienne",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    76
-   ],
-   "resume": "L'armée brésilienne a officialisé la signature d'un contrat portant sur l'acquisition de tourelles ou stations d'armes télécommandées.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Janes Defence Intelligence",
-   "lien": "https://www.janes.com/defence-intelligence-insights/defence-news/land/brazilian-army-signs-contract-for-remote-weapon-stations",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
    "titre": "Norvège : Ostnes signe une commande record d'hélicoptères Airbus",
    "cat": "vente",
    "domaine": "Aéronautique",
@@ -208,24 +131,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-05",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
-   "titre": "Allemagne : Commande de munitions d'entraînement de 30mm à Rheinmetall par la Bundeswehr",
-   "cat": "vente",
-   "domaine": "Munitions",
-   "pays": [
-    276
-   ],
-   "resume": "La Bundeswehr a passé une commande auprès de l'industriel Rheinmetall pour des munitions d'entraînement de 30 mm. Aucun détail supplémentaire sur les volumes ou le montant n'est fourni.",
-   "incomplet": true,
-   "src": "A",
-   "media": "Rheinmetall",
-   "lien": "https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-04-the-bundeswehr-have-placed-an-order-with-rheinmetall-for-30mm-training-ammunition",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-04",

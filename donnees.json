@@ -1763,6 +1763,58 @@
    "summary": "Le Luxembourg envisage l'acquisition du système de défense aérienne SAMP/T NG dans le cadre d'un projet de contrat record estimé à 3 milliards d'euros.",
    "source": "La Tribune",
    "url": "https://www.latribune.fr/article/defense-aerospatiale/defense/1663094691426514/le-luxembourg"
+  },
+  {
+   "id": "a-133",
+   "date": "2026-12-04",
+   "pays": [
+    840
+   ],
+   "cat": "programme",
+   "domaine": "Munitions",
+   "title": "États-Unis : Nouvelle usine de robotique par Machina pour le missile JASSM",
+   "summary": "L'entreprise Machina prévoit la construction d'une nouvelle usine de robotique propulsée par l'intelligence artificielle à Huntsville, en Alabama. Le site se concentrera initialement sur la production de composants pour le missile de croisière JASSM.",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/"
+  },
+  {
+   "id": "a-134",
+   "date": "2026-12-04",
+   "pays": [
+    124
+   ],
+   "cat": "vente",
+   "domaine": "Naval",
+   "title": "Canada : Contrat de drone chasseur de mines attribué à Dominion Dynamics",
+   "summary": "La jeune entreprise Dominion Dynamics a décroché son premier contrat majeur d'une valeur de 17 millions de dollars canadiens auprès de la Marine royale canadienne. L'accord porte sur la construction d'un navire de guerre des mines sans équipage.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/dominion-dynamics-to-build-drone-minehunter-for-royal-canadian-navy-citing-lessons-from-ukraine-and-iran/"
+  },
+  {
+   "id": "a-135",
+   "date": "2026-12-04",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Électronique",
+   "title": "États-Unis : Lockheed Martin remporte un contrat eCASS pour la Marine",
+   "summary": "Lockheed Martin s'est vu attribuer un contrat de 827 millions de dollars par la Marine américaine concernant le système eCASS.",
+   "source": "Defensehere",
+   "url": "https://defensehere.com/en/lockheed-martin-827m-navy-ecass-contract/"
+  },
+  {
+   "id": "a-136",
+   "date": "2026-12-04",
+   "pays": [
+    76
+   ],
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "title": "Brésil : Signature d'un contrat pour des stations d'armes télécommandées par l'armée brésilienne",
+   "summary": "L'armée brésilienne a officialisé la signature d'un contrat portant sur l'acquisition de tourelles ou stations d'armes télécommandées.",
+   "source": "Janes Defence Intelligence",
+   "url": "https://www.janes.com/defence-intelligence-insights/defence-news/land/brazilian-army-signs-contract-for-remote-weapon-stations"
   }
  ]
 }
