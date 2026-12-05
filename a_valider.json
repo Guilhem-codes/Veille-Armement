@@ -60,25 +60,6 @@
   {
    "date": "2026-12-04",
    "date_incertaine": false,
-   "titre": "États-Unis et Australie : Commandes du Pentagone pour une entreprise de défense anti-drone",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    36,
-    840
-   ],
-   "resume": "Une entreprise australienne spécialisée dans la défense anti-drone a remporté des commandes de plusieurs millions de dollars sur la place de marché du Pentagone.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Streetwise Reports",
-   "lien": "https://www.streetwisereports.com/article/2026/12/04/australian-drone-defense-firm-wins-multimillion-dollar-pentagon-marketplace-orders.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
    "titre": "Lituanie : Signature du contrat d'acquisition du système de défense aérienne PIORUN",
    "cat": "vente",
    "domaine": "Missiles et défense aérienne",
