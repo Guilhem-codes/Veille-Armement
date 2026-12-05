@@ -2,24 +2,6 @@
  "mise_a_jour": "2026-12-05",
  "propositions": [
   {
-   "date": "2026-12-03",
-   "date_incertaine": false,
-   "titre": "États-Unis - Lockheed Martin F-35",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin discute avec le gouvernement américain d'un nouveau cadre pluriannuel. Les pourparlers portent sur un engagement potentiel d'achat de 850 chasseurs F-35 sur une période de 10 ans.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/lockheed-martin-says-u-s-could-commit-to-850-f-35-fighters-over-10-years-under-new-framework/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-02",
    "date_incertaine": false,
    "titre": "Canada - Équipements de protection NBC pour l'Ukraine",
