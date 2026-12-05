@@ -319,24 +319,6 @@
   {
    "date": "2026-12-04",
    "date_incertaine": false,
-   "titre": "Allemagne - Rheinmetall fournira des munitions d'entraînement DM58 de 30 mm à la Bundeswehr",
-   "cat": "vente",
-   "domaine": "Munitions",
-   "pays": [
-    276
-   ],
-   "resume": "Rheinmetall a conclu un nouveau contrat-cadre avec la Bundeswehr pour la fourniture de munitions d'entraînement DM58 de 30 mm.",
-   "incomplet": false,
-   "src": "A",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/rheinmetall-to-supply-bundeswehr-with-30mm-dm58-training-ammunition-under-new-framework-contract/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
    "titre": "États-Unis : Lockheed Martin dévoile le missile de croisière JASSM ACE pour les lanceurs HIMARS FLEX",
    "cat": "nouveau",
    "domaine": "Missiles et défense aérienne",
