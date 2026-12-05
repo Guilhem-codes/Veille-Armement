@@ -1,23 +1,4 @@
 {
  "mise_a_jour": "2026-12-05",
- "propositions": [
-  {
-   "date": "2026-12-02",
-   "date_incertaine": false,
-   "titre": "Israël : Dévoilement d'un radar optique à IA pour le suivi des drones",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    376
-   ],
-   "resume": "Une startup israélienne a dévoilé un radar optique basé sur l'intelligence artificielle destiné à suivre les drones capables d'éluder le brouillage électronique.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/02/ai-optical-radar-track-drones/amp/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "rejete"
-  }
- ]
+ "propositions": []
 }
