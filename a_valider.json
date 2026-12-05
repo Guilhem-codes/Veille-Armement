@@ -78,44 +78,6 @@
   {
    "date": "2026-12-04",
    "date_incertaine": false,
-   "titre": "Inde : Commande de huit avions Dornier pour les garde-côtes auprès de HAL",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    356
-   ],
-   "resume": "L'Inde a signé un contrat de 2,312 milliards de roupies avec l'entreprise HAL pour l'acquisition de huit avions Dornier destinés aux garde-côtes indiens.",
-   "incomplet": false,
-   "src": "A",
-   "media": "DD News",
-   "lien": "https://ddnews.gov.in/en/india-signs-%E2%82%B92312-crore-deal-with-hal-for-eight-dornier-aircraft-for-coast-guard/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
-   "titre": "Luxembourg : Visée du système SAMP/T NG pour un contrat de 3 milliards d'euros",
-   "cat": "programme",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    442,
-    250,
-    380
-   ],
-   "resume": "Le Luxembourg envisage l'acquisition du système de défense aérienne SAMP/T NG dans le cadre d'un projet de contrat record estimé à 3 milliards d'euros.",
-   "incomplet": false,
-   "src": "C",
-   "media": "La Tribune",
-   "lien": "https://www.latribune.fr/article/defense-aerospatiale/defense/1663094691426514/le-luxembourg",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
    "titre": "États-Unis : Nouvelle usine de robotique par Machina pour le missile JASSM",
    "cat": "programme",
    "domaine": "Munitions",

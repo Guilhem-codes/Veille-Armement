@@ -1735,6 +1735,34 @@
    "summary": "L'entreprise Rheinmetall s'est vu attribuer un nouveau contrat de munitions par la Bundeswehr allemande. Les détails précis sur les volumes et les types de munitions ne sont pas spécifiés dans ce compte rendu.",
    "source": "Breakingthenews.net",
    "url": "https://breakingthenews.net/Article/Rheinmetall-awarded-Bundeswehr-ammunition-contract/67700482"
+  },
+  {
+   "id": "a-131",
+   "date": "2026-12-04",
+   "pays": [
+    356
+   ],
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "title": "Inde : Commande de huit avions Dornier pour les garde-côtes auprès de HAL",
+   "summary": "L'Inde a signé un contrat de 2,312 milliards de roupies avec l'entreprise HAL pour l'acquisition de huit avions Dornier destinés aux garde-côtes indiens.",
+   "source": "DD News",
+   "url": "https://ddnews.gov.in/en/india-signs-%E2%82%B92312-crore-deal-with-hal-for-eight-dornier-aircraft-for-coast-guard/"
+  },
+  {
+   "id": "a-132",
+   "date": "2026-12-04",
+   "pays": [
+    442,
+    250,
+    380
+   ],
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Luxembourg : Visée du système SAMP/T NG pour un contrat de 3 milliards d'euros",
+   "summary": "Le Luxembourg envisage l'acquisition du système de défense aérienne SAMP/T NG dans le cadre d'un projet de contrat record estimé à 3 milliards d'euros.",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/defense-aerospatiale/defense/1663094691426514/le-luxembourg"
   }
  ]
 }
