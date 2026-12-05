@@ -60,25 +60,6 @@
   {
    "date": "2026-12-04",
    "date_incertaine": false,
-   "titre": "Japon : Un fabricant de drones d'origine ukrainienne prévoit une base de production",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    804,
-    392
-   ],
-   "resume": "Un fabricant de drones fondé en Ukraine prévoit d'implanter une base de production au Japon. Ce projet marque une nouvelle étape dans la coopération industrielle entre les deux pays dans le secteur des drones.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Mezha.net",
-   "lien": "https://mezha.net/eng/news/mezha-5866fad5b7d774cc255c12b5_ukraine-founded_drone_maker/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
    "titre": "États-Unis : Livraison du 10 000e missile Tomahawk à l'US Navy",
    "cat": "nouveau",
    "domaine": "Missiles et défense aérienne",
