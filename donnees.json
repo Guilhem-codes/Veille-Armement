@@ -1842,6 +1842,46 @@
    "summary": "L'Union européenne a décaissé 1,79 milliard d'euros pour aider l'Ukraine à acquérir des drones, des munitions et des systèmes de défense aérienne.",
    "source": "Defence Industry Europe",
    "url": "https://defence-industry.eu/eu-pays-out-e1-79-billion-to-help-ukraine-buy-drones-ammunition-and-air-defence-systems/"
+  },
+  {
+   "id": "a-139",
+   "date": "2026-12-04",
+   "pays": [
+    804
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Ukraine - Lancement de la production des premiers lots du drone intercepteur Sting S",
+   "summary": "Le groupe Wild Hornets a lancé la production des premiers lots de son nouveau modèle de drone intercepteur, baptisé Sting S. Ce système est conçu pour contrer la menace aérienne des drones.",
+   "source": "Українська правда",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066070/"
+  },
+  {
+   "id": "a-140",
+   "date": "2026-12-04",
+   "pays": [
+    826
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Royaume-Uni : Leonardo UK teste le système MIPS contre des drones et des RPG sur des véhicules Ajax et Jackal",
+   "summary": "Leonardo UK a annoncé que son système de protection de véhicules MIPS, développé pour le ministère de la Défense britannique, a neutralisé des drones et des grenades propulsées par roquette lors d'essais à tir réel sur des véhicules Ajax et Jackal.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/leonardo-uk-demonstrates-mips-defeating-drones-and-rpgs-in-ajax-and-jackal-live-fire-trials/"
+  },
+  {
+   "id": "a-141",
+   "date": "2026-12-04",
+   "pays": [
+    360,
+    756
+   ],
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "title": "Indonésie : Premier acheteur des avions d'entraînement PC-21 de nouvelle génération de Pilatus",
+   "summary": "L'Indonésie est devenue le tout premier acheteur des avions d'entraînement de nouvelle génération PC-21 construits par le fabricant suisse Pilatus.",
+   "source": "Defense Mirror",
+   "url": "https://www.defensemirror.com/news/42489"
   }
  ]
 }

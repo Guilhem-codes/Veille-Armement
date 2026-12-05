@@ -337,61 +337,6 @@
   {
    "date": "2026-12-04",
    "date_incertaine": false,
-   "titre": "Ukraine - Lancement de la production des premiers lots du drone intercepteur Sting S",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    804
-   ],
-   "resume": "Le groupe Wild Hornets a lancé la production des premiers lots de son nouveau modèle de drone intercepteur, baptisé Sting S. Ce système est conçu pour contrer la menace aérienne des drones.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Українська правда",
-   "lien": "https://www.pravda.com.ua/eng/news/2026/12/04/8066070/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni : Leonardo UK teste le système MIPS contre des drones et des RPG sur des véhicules Ajax et Jackal",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    826
-   ],
-   "resume": "Leonardo UK a annoncé que son système de protection de véhicules MIPS, développé pour le ministère de la Défense britannique, a neutralisé des drones et des grenades propulsées par roquette lors d'essais à tir réel sur des véhicules Ajax et Jackal.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/leonardo-uk-demonstrates-mips-defeating-drones-and-rpgs-in-ajax-and-jackal-live-fire-trials/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
-   "titre": "Indonésie : Premier acheteur des avions d'entraînement PC-21 de nouvelle génération de Pilatus",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    360,
-    756
-   ],
-   "resume": "L'Indonésie est devenue le tout premier acheteur des avions d'entraînement de nouvelle génération PC-21 construits par le fabricant suisse Pilatus.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Defense Mirror",
-   "lien": "https://www.defensemirror.com/news/42489",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
    "titre": "États-Unis : Lockheed Martin dévoile le missile de croisière JASSM ACE pour les lanceurs HIMARS FLEX",
    "cat": "nouveau",
    "domaine": "Missiles et défense aérienne",
