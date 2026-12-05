@@ -264,25 +264,6 @@
   {
    "date": "2026-12-04",
    "date_incertaine": false,
-   "titre": "Allemagne - Déploiement d'unités Patriot connectées via l'Integrated Battle Command System",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    276,
-    840
-   ],
-   "resume": "Le commandement de la défense aérienne et antimissile de l'armée américaine en Europe déploie des unités Patriot reliées par son nouveau système de commandement intégré (Integrated Battle Command System). Cette initiative vise à renforcer l'interopérabilité avec les défenses aériennes alliées.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/u-s-army-air-defense-chiefs-in-europe-stress-ally-links/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
    "titre": "Canada - Contrat de 17 millions de dollars pour des navires anti-mines non habités",
    "cat": "vente",
    "domaine": "Naval",
