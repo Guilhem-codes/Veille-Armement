@@ -78,24 +78,6 @@
   {
    "date": "2026-12-04",
    "date_incertaine": false,
-   "titre": "États-Unis - Contrat de 2,5 milliards de dollars pour les moteurs F135 des F-35",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    840
-   ],
-   "resume": "La filiale Pratt & Whitney de RTX a obtenu un contrat de 2,5 milliards de dollars destiné à assurer le soutien et la maintenance des moteurs F135 qui équipent la flotte mondiale d'avions de chasse F-35.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/rtxs-pratt-whitney-gets-2-5-billion-to-support-f135-engines-powering-global-f-35-fleet/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
    "titre": "Canada - Contrat de 17 millions de dollars pour des navires anti-mines non habités",
    "cat": "vente",
    "domaine": "Naval",
