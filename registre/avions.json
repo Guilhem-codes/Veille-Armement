@@ -1,2455 +1,2490 @@
 [
-{
-"id": "rafale",
-"nom": "Dassault Rafale (B/C/M)",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 250,
-"fabricant": "Dassault Aviation",
-"annee_service": 2001,
-"statut": "production",
-"specs": {
-"envergure_m": 10.9,
-"longueur_m": 15.3,
-"masse_max_kg": 24500,
-"charge_utile_kg": 9500,
-"vitesse_kmh": null,
-"rayon_km": null,
-"plafond_m": 15240,
-"equipage": 1,
-"propulsion": "2 turboréacteurs Snecma M88"
-},
-"description": "Multirôle bimoteur à aile delta et canards, décliné en versions Rafale C (monoplace), B (biplace) et M (Marine). Il est entré en service dans la Marine française en mai 2001.",
-"utilisateurs": [
-250,
-818,
-356
-],
-"sources": [
-"https://www.dassault-aviation.com/en/defense/rafale/specifications-and-performance-data/",
-"https://en.wikipedia.org/wiki/Rafale_M"
-],
-"fiabilite": "A",
-"note": "Specs constructeur (Dassault) : vitesse max Mach 1,8 (pas de km/h donné, donc null), plafond 50 000 ft (=15 240 m, converti). Equipage : monoplace (C et M), biplace (B). Wikipédia ne cite comme opérateurs que France, Egypte, Inde ; Qatar, Grèce, Croatie, Indonésie, EAU, Serbie y figurent comme acheteurs/sélectionnés (non retenus ici). Dates de mise en service : Rafale M 2001.",
-"verifier": false
-},
-{
-"id": "mirage-2000d",
-"nom": "Dassault Mirage 2000D",
-"type": "bombardier",
-"archetype": "avion-chasseur",
-"pays": 250,
-"fabricant": "Dassault Aviation",
-"annee_service": 1995,
-"statut": "en service",
-"specs": {
-"envergure_m": 9.13,
-"longueur_m": 14.55,
-"masse_max_kg": 17000,
-"charge_utile_kg": null,
-"vitesse_kmh": 1728,
-"rayon_km": null,
-"plafond_m": 18000,
-"equipage": 2,
-"propulsion": "1 turboréacteur SNECMA M53-P2"
-},
-"description": "Version d'attaque conventionnelle biplace du Mirage 2000, dérivée du 2000N. Environ 55 appareils sont modernisés au standard RMV et le service français est prévu jusqu'en 2035 au moins.",
-"utilisateurs": [
-250
-],
-"sources": [
-"https://en.wikipedia.org/wiki/Mirage_2000D"
-],
-"fiabilite": "B",
-"note": "Bloc de specs unique pour 2000N/2000D sur Wikipédia ; portée au combat 1 480 km citée mais pas un rayon d'action (rayon null). Contradictions internes de la page (premier vol 2000N 1983/1986 ; 74/75 construits). Mach 1,4 également indiqué.",
-"verifier": false
-},
-{
-"id": "mirage-2000-5",
-"nom": "Dassault Mirage 2000-5 (2000-5F / -9)",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 250,
-"fabricant": "Dassault Aviation",
-"annee_service": null,
-"statut": "en service",
-"specs": {
-"envergure_m": 9.13,
-"longueur_m": 14.36,
-"masse_max_kg": 17000,
-"charge_utile_kg": 6300,
-"vitesse_kmh": 2336,
-"rayon_km": null,
-"plafond_m": 17060,
-"equipage": 1,
-"propulsion": "1 turboréacteur SNECMA M53-P2"
-},
-"description": "Version de défense aérienne et multirôle améliorée du Mirage 2000 (radar RDY, missiles MICA). Exploitée par la France, la Grèce, Taïwan, les EAU, l'Inde (2000I/TI) et l'Ukraine (ex-français).",
-"utilisateurs": [
-250,
-300,
-356,
-158,
-804,
-784
-],
-"sources": [
-"https://en.wikipedia.org/wiki/M2000"
-],
-"fiabilite": "B",
-"note": "Les specs sont le bloc général du Mirage 2000 (pas spécifique au -5). Le premier Mirage 2000 est entré en service en juillet 1984 (date du -5 non donnée -> null). Charge = 6 300 kg capacité des 9 points d'emport. Qatar : ancien utilisateur (retiré). Contradictions : thrust 64,3 vs 65 kN ; effectifs par pays discordants ; Mk2 grec appelé -9 ou -5 Mk2.",
-"verifier": true
-},
-{
-"id": "f-16-fighting-falcon",
-"nom": "General Dynamics / Lockheed Martin F-16 Fighting Falcon (C/D)",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 840,
-"fabricant": "Lockheed Martin (General Dynamics à l'origine)",
-"annee_service": 1979,
-"statut": "production",
-"specs": {
-"envergure_m": 9.96,
-"longueur_m": 15.06,
-"masse_max_kg": 17010,
-"charge_utile_kg": null,
-"vitesse_kmh": 2414,
-"rayon_km": null,
-"plafond_m": 15240,
-"equipage": 1,
-"propulsion": "1 turboréacteur Pratt & Whitney F100 ou General Electric F110 (environ 27 000 lbf)"
-},
-"description": "Chasseur léger multirôle monomoteur monoplace, l'un des avions de combat les plus répandus au monde. Utilisé par plus de 25 pays selon Airforce Technology.",
-"utilisateurs": [
-840,
-586,
-56,
-208,
-528,
-300,
-616,
-620,
-642,
-703,
-792,
-804,
-100,
-48,
-818,
-376,
-368,
-400,
-512,
-784,
-504,
-360,
-702,
-410,
-158,
-764,
-32,
-152,
-862
-],
-"sources": [
-"https://www.169fw.ang.af.mil/About-Us/Fact-Sheets/Article/454065/f-16-fighting-falcon/",
-"https://www.airforce-technology.com/projects/f-16-fighting-falcon-multirole-fighter/",
-"https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operators"
-],
-"fiabilite": "A",
-"note": "Valeurs USAF en unités impériales converties (32 ft 8 in ; 49 ft 5 in ; 37 500 lb ; 1 500 mph/Mach 2 ; plafond 'above 50 000 ft'). Date 1979 = IOC du F-16A ; blocs C/D : 1981/1989/1994. Liste d'utilisateurs : page Wikipédia 'operators' (tronquée, peut être incomplète) ; Norvège retirée en 2022.",
-"verifier": false
-},
-{
-"id": "f-16i-sufa",
-"nom": "Lockheed Martin F-16I Sufa",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 840,
-"fabricant": "Lockheed Martin",
-"annee_service": 2004,
-"statut": "en service",
-"specs": {
-"envergure_m": 9.45,
-"longueur_m": 15.03,
-"masse_max_kg": 23582,
-"charge_utile_kg": null,
-"vitesse_kmh": null,
-"rayon_km": 2100,
-"plafond_m": null,
-"equipage": 2,
-"propulsion": "1 turboréacteur Pratt & Whitney F100-PW-229 (129,4 kN)"
-},
-"description": "Version biplace du F-16 Block 52 dédiée à Israël, livrée entre 2004 et 2009. Armée notamment de Python 4/5 et Derby.",
-"utilisateurs": [
-376
-],
-"sources": [
-"https://www.airforce-technology.com/projects/f-16i-soufa/"
-],
-"fiabilite": "B",
-"note": "Vitesse 'over Mach 2' (pas de km/h). Légende de photo '102 appareils en commande' jugée obsolète par rapport au texte (livraisons terminées en 2009). Constructeur d'origine du F-16 : General Dynamics puis Lockheed Martin.",
-"verifier": false
-},
-{
-"id": "f-4e-phantom-ii",
-"nom": "McDonnell Douglas F-4E Phantom II",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 840,
-"fabricant": "McDonnell Douglas",
-"annee_service": 1960,
-"statut": "en service",
-"specs": {
-"envergure_m": 11.73,
-"longueur_m": 17.77,
-"masse_max_kg": 27000,
-"charge_utile_kg": 8480,
-"vitesse_kmh": 2309,
-"rayon_km": null,
-"plafond_m": 17099,
-"equipage": 2,
-"propulsion": "2 turboréacteurs General Electric J79-GE-17"
-},
-"description": "Chasseur-bombardier biplace bimoteur de la Guerre froide, encore en service limité (Turquie, Grèce, Iran). La Turquie prévoit de le faire voler jusqu'en 2030 au moins.",
-"utilisateurs": [
-792,
-300,
-364
-],
-"sources": [
-"https://en.wikipedia.org/wiki/F4_Phantom",
-"https://www.airforce-technology.com/projects/f-4-phantom-fighter-bomber/"
-],
-"fiabilite": "B",
-"note": "1960 = mise en service de la famille F-4 (F-4A) selon Wikipédia, pas du F-4E. Specs Airforce Technology (impériales converties : 38,5 ft ; 58,3 ft ; 56 100 ft ; vitesse 2 309 km/h = Mach 2,2 ; Wikipédia : Mach 2,23). Japon (2021) et Corée du Sud (2024) ont retiré leurs F-4. Etat des F-4 iraniens incertain (frappes israéliennes 2026 selon Wikipédia). Turquie : F-4E Terminator 2020.",
-"verifier": true
-},
-{
-"id": "su-27",
-"nom": "Soukhoï Su-27 (Flanker)",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 643,
-"fabricant": "Sukhoi",
-"annee_service": 1985,
-"statut": "en service",
-"specs": {
-"envergure_m": 14.7,
-"longueur_m": 21.9,
-"masse_max_kg": 33000,
-"charge_utile_kg": 4430,
-"vitesse_kmh": 2500,
-"rayon_km": null,
-"plafond_m": 18500,
-"equipage": 1,
-"propulsion": "2 turboréacteurs Saturn AL-31F"
-},
-"description": "Chasseur de supériorité aérienne bimoteur soviétique, entré en service en 1985. Il est à l'origine de toute la famille Flanker (Su-30, Su-35, J-11).",
-"utilisateurs": [
-24,
-156,
-232,
-231,
-360,
-398,
-643,
-804,
-840,
-860,
-704
-],
-"sources": [
-"https://en.wikipedia.org/wiki/Sukhoi_Su-27"
-],
-"fiabilite": "B",
-"note": "Données du Su-27SK. Charge 4 430 kg = capacité des 10 pylônes. Les rubriques 'actuel/ancien' de la page sont confuses ; Biélorussie retirée en 2012. Etats-Unis : quelques exemplaires pour évaluation. Effectifs russes et ukrainiens très variables selon les dates.",
-"verifier": false
-},
-{
-"id": "mig-29",
-"nom": "Mikoyan MiG-29 (Fulcrum)",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 643,
-"fabricant": "Mikoyan (RSK MiG)",
-"annee_service": 1983,
-"statut": "en service",
-"specs": {
-"envergure_m": 11.36,
-"longueur_m": 17.32,
-"masse_max_kg": 18500,
-"charge_utile_kg": 3000,
-"vitesse_kmh": 2445,
-"rayon_km": null,
-"plafond_m": 17000,
-"equipage": null,
-"propulsion": "2 turboréacteurs Klimov RD-33"
-},
-"description": "Chasseur de supériorité aérienne bimoteur soviétique mis en service en 1983, largement exporté. Environ 728 MiG-29/35 seraient en service dans le monde en 2026 selon Wikipédia.",
-"utilisateurs": [
-643,
-356,
-12,
-804,
-364,
-760,
-688,
-616,
-604,
-729,
-232,
-408,
-398,
-795,
-860
-],
-"sources": [
-"https://en.wikipedia.org/wiki/MiG-29_Fulcrum",
-"https://www.milavia.net/aircraft/mig-29/mig-29_specs.htm"
-],
-"fiabilite": "B",
-"note": "Specs de Milavia pour le Fulcrum-A (MiG-29 d'origine), pas des versions 9-13/9-13S ; équipage non indiqué par les sources. Infobox : Russie, Inde, Algérie, Ukraine ; autres pays cités dans le corps du texte. Situation de la Syrie incertaine après la chute du régime ; Malaisie (retrait 2017) et Allemagne anciens utilisateurs. Pertes ukrainiennes : 35 détruits en août 2026 selon Wikipédia.",
-"verifier": false
-},
-{
-"id": "su-24-fencer",
-"nom": "Soukhoï Su-24M (Fencer)",
-"type": "bombardier",
-"archetype": "avion-chasseur",
-"pays": 643,
-"fabricant": "Sukhoi",
-"annee_service": 1983,
-"statut": "en service",
-"specs": {
-"envergure_m": 17.63,
-"longueur_m": 22.67,
-"masse_max_kg": 39700,
-"charge_utile_kg": 8000,
-"vitesse_kmh": 1550,
-"rayon_km": null,
-"plafond_m": 11000,
-"equipage": 2,
-"propulsion": "2 turboréacteurs (désignés 'A-F' par la source), 11 200 kgf chacun"
-},
-"description": "Bombardier tactique biplace à géométrie variable. Utilisé par la Russie et plusieurs pays exportateurs ; il est en cours de remplacement par le Su-34.",
-"utilisateurs": [
-643,
-31,
-12,
-112,
-398,
-434,
-760,
-729,
-804
-],
-"sources": [
-"https://www.airforce-technology.com/projects/su24/"
-],
-"fiabilite": "B",
-"note": "Envergure 17,63 m ailes déployées (10,36 m ailes en flèche). Charge 8 000 kg = charge de combat max (3 000 kg normale). Vitesse 1 550 km/h à 11 km (1 340 km/h au sol). La liste d'utilisateurs couvre 'plus de 900 Su-24' toutes versions. Iran (Su-24MK) cité dans le fichier pays mais absent de cette source.",
-"verifier": false
-},
-{
-"id": "su-25-frogfoot",
-"nom": "Soukhoï Su-25 (Frogfoot)",
-"type": "bombardier",
-"archetype": "avion-chasseur",
-"pays": 643,
-"fabricant": "Sukhoi",
-"annee_service": 1981,
-"statut": "en service",
-"specs": {
-"envergure_m": 14.36,
-"longueur_m": 15.53,
-"masse_max_kg": 17600,
-"charge_utile_kg": null,
-"vitesse_kmh": 950,
-"rayon_km": 375,
-"plafond_m": 7000,
-"equipage": 1,
-"propulsion": "2 turboréacteurs Soyuz/Gavrilov R-195 (44,18 kN chacun)"
-},
-"description": "Avion d'appui rapproché monoplace blindé, en service depuis 1981. Il a été largement exporté et engagé dans de nombreux conflits.",
-"utilisateurs": [
-643,
-112,
-804
-],
-"sources": [
-"https://www.airforce-technology.com/projects/su25/"
-],
-"fiabilite": "B",
-"note": "Avion d'attaque au sol classé 'bombardier' faute de catégorie dédiée. Vitesse 950 km/h au niveau de la mer ; plafond 7 000 m (5 000 m en pleine charge). Le champ 'opérateurs' cite 3 pays mais la section variantes en liste une vingtaine (Afghanistan, Angola, Iran, Irak, Corée du Nord, Pérou...) : non retenus.",
-"verifier": false
-},
-{
-"id": "su-35s",
-"nom": "Soukhoï Su-35S (Flanker-E)",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 643,
-"fabricant": "Sukhoi",
-"annee_service": null,
-"statut": "production",
-"specs": {
-"envergure_m": 15.3,
-"longueur_m": 21.9,
-"masse_max_kg": 34500,
-"charge_utile_kg": 8000,
-"vitesse_kmh": 2390,
-"rayon_km": null,
-"plafond_m": 18000,
-"equipage": 1,
-"propulsion": "2 turboréacteurs Saturn AL-31F 117S (142,2 kN postcombustion)"
-},
-"description": "Chasseur multirôle bimoteur de génération 4++, à poussée vectorielle, évolution de la famille Flanker. En production depuis 2010 pour les forces aériennes russes.",
-"utilisateurs": [
-643
-],
-"sources": [
-"https://www.airforce-technology.com/projects/su-35/"
-],
-"fiabilite": "B",
-"note": "Date de mise en service non donnée par la source (production série 2010). Portée : 3 600/4 200 km (encadré) vs 1 580 km sur réservoirs internes (texte) : contradictoire, donc rayon null. La Chine a commandé 24 Su-35S en 2015 et l'Indonésie 11 en 2018 selon la source, mais livraison/service non confirmés ici.",
-"verifier": false
-},
-{
-"id": "su-30sm",
-"nom": "Soukhoï Su-30SM (Flanker-H)",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 643,
-"fabricant": "Irkut (bureau d'études Sukhoi)",
-"annee_service": 2012,
-"statut": "production",
-"specs": {
-"envergure_m": null,
-"longueur_m": null,
-"masse_max_kg": null,
-"charge_utile_kg": 8000,
-"vitesse_kmh": null,
-"rayon_km": null,
-"plafond_m": null,
-"equipage": 2,
-"propulsion": "2 turboréacteurs AL-31FP"
-},
-"description": "Version biplace multirôle du Su-30 à poussée vectorielle, produite pour la Russie. Elle est entrée en service en novembre 2012.",
-"utilisateurs": [
-643,
-398,
-112
-],
-"sources": [
-"https://www.airforce-technology.com/projects/su-30sm-multirole-fighter-aircraft/"
-],
-"fiabilite": "B",
-"note": "La page ne donne ni dimensions, ni masse, ni plafond ; vitesse Mach 2 seulement ; portée 3 000 km (pas un rayon). Biélorussie : première livraison novembre 2019 (absente de l'encadré opérateurs). La page se contredit sur la base (Su-30MK vs MKI).",
-"verifier": false
-},
-{
-"id": "su-30mki",
-"nom": "Soukhoï Su-30MKI (Flanker-H)",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 643,
-"fabricant": "Hindustan Aeronautics Limited (HAL) avec Sukhoi",
-"annee_service": 2002,
-"statut": "production",
-"specs": {
-"envergure_m": 14.7,
-"longueur_m": 21.9,
-"masse_max_kg": 38800,
-"charge_utile_kg": 8000,
-"vitesse_kmh": null,
-"rayon_km": null,
-"plafond_m": null,
-"equipage": 2,
-"propulsion": "2 turboréacteurs AL-31FP"
-},
-"description": "Version indienne biplace du Su-30, à poussée vectorielle, assemblée sous licence par HAL. Elle forme l'ossature de la flotte de chasse de l'Indian Air Force.",
-"utilisateurs": [
-356
-],
-"sources": [
-"https://www.airforce-technology.com/projects/su-30mki-multirole-fighter-aircraft-india/"
-],
-"fiabilite": "B",
-"note": "Pays d'origine : Russie (conception Sukhoi), assemblage indien. Vitesse Mach 1,9 (pas de km/h). Commandes contradictoires (222, 260 en service en janvier 2020, 272 sur légende). 3 000 km sans ravitaillement ; 8 000 km avec deux ravitaillements.",
-"verifier": false
-},
-{
-"id": "su-34",
-"nom": "Soukhoï Su-34 (Fullback)",
-"type": "bombardier",
-"archetype": "avion-chasseur",
-"pays": 643,
-"fabricant": "Sukhoi",
-"annee_service": null,
-"statut": "production",
-"specs": {
-"envergure_m": 14.05,
-"longueur_m": 23.34,
-"masse_max_kg": 45100,
-"charge_utile_kg": 8000,
-"vitesse_kmh": 1900,
-"rayon_km": 600,
-"plafond_m": 14000,
-"equipage": 2,
-"propulsion": "2 turboréacteurs NPO Saturn AL-31F"
-},
-"description": "Chasseur-bombardier biplace à cockpit côte à côte, destiné à remplacer le Su-24. Il est exclusivement utilisé par les forces armées russes.",
-"utilisateurs": [
-643
-],
-"sources": [
-"https://www.airforce-technology.com/projects/su34/"
-],
-"fiabilite": "B",
-"note": "Date de service : la page indique 2014 mais les premières livraisons de série datent de décembre 2006 : contradictoire, donc null. Charge '8 000 lg' (faute de frappe probable pour kg). Rayon 600 km (réservoirs internes), 1 130 km (réservoirs externes). Vitesse 1 900 km/h en altitude (1 300 au sol). Aucun client export nommé.",
-"verifier": false
-},
-{
-"id": "su-57",
-"nom": "Soukhoï Su-57 (Felon)",
-"type": "chasse",
-"archetype": "avion-chasseur-furtif",
-"pays": 643,
-"fabricant": "Sukhoi",
-"annee_service": 2020,
-"statut": "production",
-"specs": {
-"envergure_m": 14.1,
-"longueur_m": 20.1,
-"masse_max_kg": 35000,
-"charge_utile_kg": 10000,
-"vitesse_kmh": 2135,
-"rayon_km": 1250,
-"plafond_m": 20000,
-"equipage": 1,
-"propulsion": "2 turboréacteurs Saturn AL-41F1 (142,2 kN postcombustion) ; Izdelie 117 selon Airforce Technology"
-},
-"description": "Chasseur furtif monoplace bimoteur russe, doté de soutes internes. Le premier exemplaire a été livré aux forces aériennes russes en décembre 2020.",
-"utilisateurs": [
-643
-],
-"sources": [
-"https://www.armyrecognition.com/military-products/air/fighter/su-57",
-"https://www.airforce-technology.com/projects/sukhoi-su-57-felon-fighter-jet-russia/"
-],
-"fiabilite": "B",
-"note": "Specs : Army Recognition (Airforce Technology ne donne que Mach 2 et 3 500 km). Algérie : achat confirmé en février 2025, livraisons attendues (non retenue comme utilisatrice). Airforce Technology contient des dates de premier vol/production incohérentes.",
-"verifier": false
-},
-{
-"id": "mig-31",
-"nom": "Mikoyan MiG-31 (Foxhound)",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 643,
-"fabricant": "Mikoyan",
-"annee_service": 1982,
-"statut": "en service",
-"specs": {
-"envergure_m": 14.0,
-"longueur_m": 21.5,
-"masse_max_kg": 46200,
-"charge_utile_kg": null,
-"vitesse_kmh": 3000,
-"rayon_km": 720,
-"plafond_m": 20600,
-"equipage": 2,
-"propulsion": "2 turboréacteurs D-30F6 (15 500 kgf chacun)"
-},
-"description": "Intercepteur biplace à très haute vitesse destiné à la défense aérienne. Il est utilisé par la Russie et le Kazakhstan.",
-"utilisateurs": [
-643,
-398
-],
-"sources": [
-"https://www.airforce-technology.com/projects/mig-31/"
-],
-"fiabilite": "B",
-"note": "Date : infobox 1982 (opérationnel dans la PVO), mais le texte dit service en septembre 1975 : contradictoire. Envergure 14 m (13,45 m pour la variante MiG-31E). Vitesse 3 000 km/h en altitude (1 500 au sol). Rayon 720 km à Mach 2,35.",
-"verifier": true
-},
-{
-"id": "tu-95ms",
-"nom": "Tupolev Tu-95MS (Bear-H)",
-"type": "bombardier",
-"archetype": "avion-bombardier",
-"pays": 643,
-"fabricant": "Tupolev",
-"annee_service": null,
-"statut": "en service",
-"specs": {
-"envergure_m": 50.05,
-"longueur_m": 49.6,
-"masse_max_kg": 185000,
-"charge_utile_kg": 20000,
-"vitesse_kmh": 830,
-"rayon_km": null,
-"plafond_m": 10500,
-"equipage": 7,
-"propulsion": "4 turbopropulseurs Kouznetsov NK-12MP (15 000 ch chacun)"
-},
-"description": "Bombardier stratégique à turbopropulseurs lanceur de missiles de croisière, produit de 1981 à 1992. Plusieurs appareils ont été détruits ou endommagés par des frappes ukrainiennes.",
-"utilisateurs": [
-643
-],
-"sources": [
-"https://www.airforce-technology.com/projects/tu-95ms-strategic-bomber/"
-],
-"fiabilite": "B",
-"note": "Date de service non indiquée par la source (production série 1981-1992). Portée 10 500 km, identique au plafond 10 500 m : possible erreur de copie. Vitesse 830 km/h (croisière 550).",
-"verifier": true
-},
-{
-"id": "tu-160",
-"nom": "Tupolev Tu-160 (Blackjack)",
-"type": "bombardier",
-"archetype": "avion-bombardier",
-"pays": 643,
-"fabricant": "Tupolev",
-"annee_service": 1987,
-"statut": "production",
-"specs": {
-"envergure_m": 55.7,
-"longueur_m": 54.1,
-"masse_max_kg": 275000,
-"charge_utile_kg": 40000,
-"vitesse_kmh": 2220,
-"rayon_km": 7300,
-"plafond_m": 16000,
-"equipage": 4,
-"propulsion": "4 turboréacteurs Samara NK-321"
-},
-"description": "Bombardier stratégique supersonique à géométrie variable, le plus lourd et le plus rapide du genre. Il est entré en service en avril 1987 en Ukraine, puis a été repris par la Russie.",
-"utilisateurs": [
-643
-],
-"sources": [
-"https://www.airforce-technology.com/projects/tu-160-blackjack/",
-"https://www.armyrecognition.com/military-products/air/bomber/tu-160-blackjack-tupolev"
-],
-"fiabilite": "B",
-"note": "Envergure 55,7 m à 20° de flèche (35,6 m à 65°, AFT donne 35,6). Charge 40 000 kg = charge max de combat (9 000 normale). Contradictions : 35/36 construits ; carburant 148/160 t. Ukraine est citée comme premier utilisateur (ancien).",
-"verifier": false
-},
-{
-"id": "tu-22m3",
-"nom": "Tupolev Tu-22M3 (Backfire-C)",
-"type": "bombardier",
-"archetype": "avion-bombardier",
-"pays": 643,
-"fabricant": "Tupolev",
-"annee_service": 1983,
-"statut": "en service",
-"specs": {
-"envergure_m": null,
-"longueur_m": 42.4,
-"masse_max_kg": 126400,
-"charge_utile_kg": 24000,
-"vitesse_kmh": null,
-"rayon_km": null,
-"plafond_m": 14000,
-"equipage": 4,
-"propulsion": "2 turboréacteurs Kouznetsov NK-25"
-},
-"description": "Bombardier à géométrie variable porteur de missiles anti-navires Kh-22, mis en service en 1983 dans sa version M3. Il est utilisé par l'aviation à long rayon d'action et l'aviation navale russes.",
-"utilisateurs": [
-643
-],
-"sources": [
-"https://www.airforce-technology.com/projects/tupolev-tu-22m-strategic-bomber/",
-"https://www.armyrecognition.com/military-products/air/bomber/tu-22m3-backfire-c"
-],
-"fiabilite": "B",
-"note": "Divergences : envergure 34,2 m (AFT) vs 23,3 m (Army Recognition, probablement ailes en flèche) ; vitesse 2 300 (AFT) vs 2 000 km/h (AR) ; donc null. Date : infobox AFT 1972 (début Tu-22M2), texte 1983. Army Recognition cite aussi Inde et Ukraine comme utilisateurs (anciens/non confirmés, non retenus). Plafond 14 000 m = altitude max AFT.",
-"verifier": true
-},
-{
-"id": "f-35a",
-"nom": "Lockheed Martin F-35A Lightning II",
-"type": "chasse",
-"archetype": "avion-chasseur-furtif",
-"pays": 840,
-"fabricant": "Lockheed Martin",
-"annee_service": null,
-"statut": "production",
-"specs": {
-"envergure_m": 10.7,
-"longueur_m": 15.7,
-"masse_max_kg": null,
-"charge_utile_kg": 8160,
-"vitesse_kmh": null,
-"rayon_km": 1093,
-"plafond_m": 15000,
-"equipage": 1,
-"propulsion": "1 turboréacteur Pratt & Whitney F135-PW-100"
-},
-"description": "Version à décollage conventionnel du chasseur furtif F-35, la plus répandue du programme. Elle est utilisée par l'US Air Force et de nombreux pays partenaires.",
-"utilisateurs": [
-840,
-392,
-410,
-528,
-36,
-376
-],
-"sources": [
-"https://www.f35.com/content/dam/lockheed-martin/aero/f35/documents/FG21-00000_001F35FastFactsV2_2021.pdf",
-"https://www.airforce-technology.com/projects/jsf/"
-],
-"fiabilite": "A",
-"note": "Constructeur : masse 'maximum weight 70 000 lb class' (pas explicitement MTOW -> null). Vitesse Mach 1,6 (pas de km/h). Rayon d'action 1 093 km (profil USAF). Plafond : 'above 50 000 ft (15 km)' selon Airforce Technology (général). Date d'entrée en service non donnée. Utilisateurs retenus : ceux ayant des appareils reçus/en service d'après les sources (US, Japon, Corée du Sud (40 reçus), Pays-Bas (IOC janv. 2022), Australie, Israël) ; Royaume-Uni, Italie, Norvège, Danemark etc. sont aussi cités avec commandes mais sans précision de variante.",
-"verifier": false
-},
-{
-"id": "f-35b",
-"nom": "Lockheed Martin F-35B Lightning II",
-"type": "chasse",
-"archetype": "avion-chasseur-furtif",
-"pays": 840,
-"fabricant": "Lockheed Martin",
-"annee_service": null,
-"statut": "production",
-"specs": {
-"envergure_m": 10.7,
-"longueur_m": 15.6,
-"masse_max_kg": null,
-"charge_utile_kg": 6800,
-"vitesse_kmh": null,
-"rayon_km": 833,
-"plafond_m": 15000,
-"equipage": 1,
-"propulsion": "1 turboréacteur Pratt & Whitney F135-PW-600 avec ventilateur de sustentation"
-},
-"description": "Version à décollage court et atterrissage vertical (STOVL) du F-35, premier chasseur furtif supersonique de ce type. Elle est utilisée par l'US Marine Corps, le Royaume-Uni et l'Italie.",
-"utilisateurs": [
-840,
-826,
-380
-],
-"sources": [
-"https://www.f35.com/content/dam/lockheed-martin/aero/f35/documents/fg15-1280_002_f-35b_pc.pdf",
-"https://www.f35.com/f35/news-and-features/The-ABCs-of-F-35.html"
-],
-"fiabilite": "A",
-"note": "Masse 'maximum weight 60 000 lb class' (non MTOW -> null). Vitesse Mach 1,6. Rayon 833 km (profil USMC), portée > 1 667 km. Plafond générique F-35 (>15 km, Airforce Technology). Japon : jusqu'à 42 F-35B commandés (non utilisateur). Date de service non donnée.",
-"verifier": false
-},
-{
-"id": "f-35c",
-"nom": "Lockheed Martin F-35C Lightning II",
-"type": "chasse",
-"archetype": "avion-chasseur-furtif",
-"pays": 840,
-"fabricant": "Lockheed Martin",
-"annee_service": null,
-"statut": "production",
-"specs": {
-"envergure_m": 13.1,
-"longueur_m": 15.7,
-"masse_max_kg": null,
-"charge_utile_kg": 8160,
-"vitesse_kmh": null,
-"rayon_km": 1100,
-"plafond_m": 15000,
-"equipage": 1,
-"propulsion": "1 turboréacteur Pratt & Whitney F135-PW-100"
-},
-"description": "Version embarquée sur porte-avions du F-35, à voilure agrandie et train renforcé. Elle est utilisée par l'US Navy et l'US Marine Corps.",
-"utilisateurs": [
-840
-],
-"sources": [
-"https://www.f35.com/content/dam/lockheed-martin/aero/f35/documents/FG21-00000_001F35FastFactsV2_2021.pdf",
-"https://www.f35.com/f35/news-and-features/everything-you-need-to-know-about-the-f-35c.html"
-],
-"fiabilite": "A",
-"note": "Masse 'maximum weight 70 000 lb class' (non MTOW -> null). Vitesse Mach 1,6. Rayon 1 100 km (profil USN). Plafond générique F-35. US Navy prévoit 273 F-35C.",
-"verifier": false
-},
-{
-"id": "f-35i-adir",
-"nom": "Lockheed Martin F-35I Adir",
-"type": "chasse",
-"archetype": "avion-chasseur-furtif",
-"pays": 840,
-"fabricant": "Lockheed Martin",
-"annee_service": 2017,
-"statut": "en service",
-"specs": {
-"envergure_m": 10.7,
-"longueur_m": 15.7,
-"masse_max_kg": 31800,
-"charge_utile_kg": 8160,
-"vitesse_kmh": null,
-"rayon_km": 1000,
-"plafond_m": 18300,
-"equipage": 1,
-"propulsion": "1 turboréacteur Pratt & Whitney F135 (191,27 kN avec postcombustion)"
-},
-"description": "Variante israélienne du F-35A, déclarée opérationnelle en décembre 2017. La flotte compte 48 appareils en janvier 2026, avec un objectif de 75.",
-"utilisateurs": [
-376
-],
-"sources": [
-"https://www.armyrecognition.com/news/aerospace-news/2026/israel-deploys-three-new-f-35i-adir-fighter-jets-in-combat-as-fleet-reaches-48-units",
-"https://www.airforce-technology.com/projects/jsf/"
-],
-"fiabilite": "B",
-"note": "Plafond 18 300 m selon Army Recognition contre 'above 50 000 ft (15 km)' pour le F-35 en général : divergence. La source ne nomme pas le constructeur de la cellule (Lockheed Martin déduit de la famille F-35A). Vitesse Mach 1,6 sans km/h. Rayon 'over 1 000 km'.",
-"verifier": true
-},
-{
-"id": "f-22a-raptor",
-"nom": "Lockheed Martin / Boeing F-22A Raptor",
-"type": "chasse",
-"archetype": "avion-chasseur-furtif",
-"pays": 840,
-"fabricant": "Lockheed Martin et Boeing",
-"annee_service": 2005,
-"statut": "en service",
-"specs": {
-"envergure_m": 13.6,
-"longueur_m": 18.9,
-"masse_max_kg": 38000,
-"charge_utile_kg": null,
-"vitesse_kmh": null,
-"rayon_km": null,
-"plafond_m": 15000,
-"equipage": 1,
-"propulsion": "2 turboréacteurs Pratt & Whitney F119-PW-100 avec tuyères à poussée vectorielle"
-},
-"description": "Chasseur de supériorité aérienne furtif, capable de supercroisière. Il est exclusivement utilisé par l'US Air Force, qui en aligne 183.",
-"utilisateurs": [
-840
-],
-"sources": [
-"https://www.wads.ang.af.mil/About-Us/Fact-Sheets/Article/1175462/f-22-factsheet/",
-"https://www.airforce-technology.com/projects/f22a-raptor/"
-],
-"fiabilite": "A",
-"note": "Vitesse 'Mach 2 class' (pas de km/h). Portée 1 600 nm (>2 960 km) en convoyage, pas un rayon. Plafond 'above 50 000 ft (15 km)'. IOC décembre 2005. Production terminée (183 en service décembre 2014).",
-"verifier": false
-},
-{
-"id": "f-15e-strike-eagle",
-"nom": "McDonnell Douglas (Boeing) F-15E Strike Eagle",
-"type": "bombardier",
-"archetype": "avion-chasseur",
-"pays": 840,
-"fabricant": "McDonnell Douglas (Boeing)",
-"annee_service": 1989,
-"statut": "en service",
-"specs": {
-"envergure_m": 13.0,
-"longueur_m": 19.44,
-"masse_max_kg": 36450,
-"charge_utile_kg": null,
-"vitesse_kmh": null,
-"rayon_km": null,
-"plafond_m": 18288,
-"equipage": 2,
-"propulsion": "2 turboréacteurs Pratt & Whitney F100-PW-220 ou 229"
-},
-"description": "Chasseur-bombardier biplace tous temps, version d'attaque de l'F-15. Il est utilisé aux États-Unis et par plusieurs clients de variantes dérivées.",
-"utilisateurs": [
-840,
-376,
-682,
-410,
-702
-],
-"sources": [
-"https://www.seymourjohnson.af.mil/About-Us/Fact-Sheets/F-15E-Strike-Eagle/",
-"https://www.airforce-technology.com/projects/f15/"
-],
-"fiabilite": "A",
-"note": "Date = IOC septembre 1989 (premier exemplaire livré avril 1988). Masse 36 450 kg (USAF) ; AFT donne 36 700 kg. Vitesse : USAF 1 875 mph (Mach 2,5+) vs AFT 2 660 km/h : discordant, donc null. Utilisateurs via variantes (F-15I Israël, F-15S/SA Arabie saoudite, F-15K Corée du Sud, F-15SG Singapour) : Airforce Technology cite Israël, Arabie saoudite, Japon (F-15J, hors E), et mentionne F-15K/SG ; Qatar non cité par les sources.",
-"verifier": false
-},
-{
-"id": "f-15i-raam",
-"nom": "Boeing F-15I Ra'am",
-"type": "bombardier",
-"archetype": "avion-chasseur",
-"pays": 840,
-"fabricant": "McDonnell Douglas (Boeing)",
-"annee_service": 1998,
-"statut": "en service",
-"specs": {
-"envergure_m": 13.5,
-"longueur_m": 19.43,
-"masse_max_kg": 36750,
-"charge_utile_kg": 11000,
-"vitesse_kmh": null,
-"rayon_km": null,
-"plafond_m": null,
-"equipage": null,
-"propulsion": "2 turboréacteurs Pratt & Whitney F100-PW-229 (29 000 lbf chacun)"
-},
-"description": "Variante israélienne biplace du F-15E, en service depuis 1998 dans l'Israeli Air Force. Elle emporte jusqu'à 11 tonnes d'armement.",
-"utilisateurs": [
-376
-],
-"sources": [
-"https://www.iaf.org.il/187-en/IAF.aspx"
-],
-"fiabilite": "B",
-"note": "Source unique : Israeli Air Force. Envergure donnée comme 13,5 m (le F-15E est à 13,0 m : à vérifier). Vitesse Mach 2,5 en altitude, 1 482 km/h à basse altitude. Portée 4 450 km (pas un rayon). Appareil biplace ('tandem seat') sans nombre d'équipage explicite.",
-"verifier": true
-},
-{
-"id": "f-15c-eagle",
-"nom": "McDonnell Douglas F-15C Eagle",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 840,
-"fabricant": "McDonnell Douglas (Boeing)",
-"annee_service": 1972,
-"statut": "en service",
-"specs": {
-"envergure_m": 13.0,
-"longueur_m": 19.44,
-"masse_max_kg": 30844,
-"charge_utile_kg": null,
-"vitesse_kmh": null,
-"rayon_km": null,
-"plafond_m": 19812,
-"equipage": 1,
-"propulsion": "2 turboréacteurs Pratt & Whitney F100-PW-100, 220 ou 229"
-},
-"description": "Chasseur de supériorité aérienne bimoteur. La version C est monoplace et la D biplace ; la fiche USAF compte 235 appareils en 2023-2025.",
-"utilisateurs": [
-840
-],
-"sources": [
-"https://www.104fw.ang.af.mil/About/Fact-Sheets/Article/3409364/f-15-eagle/"
-],
-"fiabilite": "B",
-"note": "Date 'July 1972' = début de déploiement de la famille F-15 (fiche USAF). Vitesse : fiche USAF 1 875 mph (Mach 2,5+), non convertie car AFT donne un autre chiffre pour l'F-15E. Israël (F-15 Baz) et autres utilisateurs d'F-15A/C non confirmés dans les sources lues.",
-"verifier": false
-},
-{
-"id": "fa-18e-f-super-hornet",
-"nom": "Boeing F/A-18E/F Super Hornet",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 840,
-"fabricant": "Boeing (McDonnell Douglas)",
-"annee_service": null,
-"statut": "production",
-"specs": {
-"envergure_m": 13.61,
-"longueur_m": 18.31,
-"masse_max_kg": 29937,
-"charge_utile_kg": null,
-"vitesse_kmh": null,
-"rayon_km": 741,
-"plafond_m": 15240,
-"equipage": 1,
-"propulsion": "2 turboréacteurs General Electric F414-GE-400 (22 000 lbf chacun)"
-},
-"description": "Chasseur embarqué multirôle, version plus grande du F/A-18. L'E est monoplace et le F biplace.",
-"utilisateurs": [
-840,
-36,
-414
-],
-"sources": [
-"https://www.airforce-technology.com/projects/fa18/"
-],
-"fiabilite": "B",
-"note": "Source en unités impériales converties (44 ft 8 in ; 60 ft 1 in ; 66 000 lb ; 400 nm ; 50 000 ft). Date de service non donnée (premières livraisons décembre 1998, première mission en 2002). Vitesse 'plus de Mach 1,8'. Equipage 1 (E) ou 2 (F).",
-"verifier": false
-},
-{
-"id": "b-52h-stratofortress",
-"nom": "Boeing B-52H Stratofortress",
-"type": "bombardier",
-"archetype": "avion-bombardier",
-"pays": 840,
-"fabricant": "Boeing",
-"annee_service": 1961,
-"statut": "en service",
-"specs": {
-"envergure_m": 56.4,
-"longueur_m": 48.5,
-"masse_max_kg": 219600,
-"charge_utile_kg": 31500,
-"vitesse_kmh": 1046,
-"rayon_km": null,
-"plafond_m": 15240,
-"equipage": 5,
-"propulsion": "8 turboréacteurs Pratt & Whitney TF33-P-3/103"
-},
-"description": "Bombardier stratégique subsonique à huit réacteurs, en service depuis 1961 dans sa version H. Il est en cours de remotorisation (Rolls-Royce F130).",
-"utilisateurs": [
-840
-],
-"sources": [
-"https://www.afgsc.af.mil/About/Fact-Sheets/Article/630716/b-52-stratofortress/",
-"https://www.airforce-technology.com/projects/b52/"
-],
-"fiabilite": "A",
-"note": "Fiche USAF : 650 mph (Mach 0,84, converti 1 046 km/h) ; plafond 50 000 ft = 15 240 m (USAF donne 15 151,5 m). 1961 = date AFT pour le B-52H (IOC USAF d'avril 1952 pour le B-52 d'origine). Inventaire USAF : 58 actifs et 18 réserve ; AFT donne 76 en service (donnée incohérente).",
-"verifier": false
-},
-{
-"id": "b-1b-lancer",
-"nom": "Rockwell (Boeing) B-1B Lancer",
-"type": "bombardier",
-"archetype": "avion-bombardier",
-"pays": 840,
-"fabricant": "Rockwell International (Boeing)",
-"annee_service": 1986,
-"statut": "en service",
-"specs": {
-"envergure_m": 41.8,
-"longueur_m": 44.5,
-"masse_max_kg": 216634,
-"charge_utile_kg": 34019,
-"vitesse_kmh": 1448,
-"rayon_km": null,
-"plafond_m": 9144,
-"equipage": 4,
-"propulsion": "4 turboréacteurs General Electric F101-GE-102"
-},
-"description": "Bombardier stratégique supersonique à géométrie variable, destiné à la pénétration à basse altitude. Il est exclusivement utilisé par l'US Air Force.",
-"utilisateurs": [
-840
-],
-"sources": [
-"https://www.afgsc.af.mil/About/Fact-Sheets/Article/630718/b-1b-lancer/",
-"https://www.airforce-technology.com/projects/b-1b/"
-],
-"fiabilite": "A",
-"note": "Envergure 41,8 m ailes avancées (24,1 m ailes en flèche). Masse max 216 634 kg (USAF) contre 216 363 kg (AFT). Vitesse 1 448 km/h (900 mph, AFT). Plafond 'more than 30 000 ft'. IOC octobre 1986 ; inventaire actif 44.",
-"verifier": false
-},
-{
-"id": "b-2-spirit",
-"nom": "Northrop Grumman B-2 Spirit",
-"type": "bombardier",
-"archetype": "avion-bombardier",
-"pays": 840,
-"fabricant": "Northrop Grumman",
-"annee_service": 1997,
-"statut": "en service",
-"specs": {
-"envergure_m": 52.12,
-"longueur_m": 20.9,
-"masse_max_kg": 152634,
-"charge_utile_kg": null,
-"vitesse_kmh": 1192,
-"rayon_km": null,
-"plafond_m": 15240,
-"equipage": 2,
-"propulsion": "4 turboréacteurs General Electric F118-GE-100"
-},
-"description": "Bombardier stratégique furtif en aile volante, en service depuis 1997. Il est exclusivement utilisé par l'US Air Force, qui en aligne 19-20.",
-"utilisateurs": [
-840
-],
-"sources": [
-"https://www.afgsc.af.mil/About/Fact-Sheets/Article/630717/b-2-spirit/",
-"https://www.airforce-technology.com/projects/b2/"
-],
-"fiabilite": "A",
-"note": "Charge : USAF 60 000 lb (27 216 kg) vs AFT 40 000 lb : divergent, donc null. Vitesse 'high subsonic' ; 331 m/s (AFT) converti = 1 192 km/h. IOC avril 1997 (FOC décembre 2003 selon AFT). Masse max 152 634 kg (USAF) vs 336 000/336 500 lb (AFT).",
-"verifier": false
-},
-{
-"id": "b-21-raider",
-"nom": "Northrop Grumman B-21 Raider",
-"type": "bombardier",
-"archetype": "avion-bombardier",
-"pays": 840,
-"fabricant": "Northrop Grumman",
-"annee_service": null,
-"statut": "essais",
-"specs": {
-"envergure_m": null,
-"longueur_m": null,
-"masse_max_kg": null,
-"charge_utile_kg": null,
-"vitesse_kmh": null,
-"rayon_km": null,
-"plafond_m": null,
-"equipage": null,
-"propulsion": null
-},
-"description": "Futur bombardier stratégique furtif de l'US Air Force, dévoilé en décembre 2022. Plusieurs appareils sont en essais en vol et la production s'accélère.",
-"utilisateurs": [],
-"sources": [
-"https://www.northropgrumman.com/what-we-do/aircraft/b-21-raider/10-facts",
-"https://www.airforce-technology.com/projects/b-21-raider-stealth-bomber-usa/"
-],
-"fiabilite": "B",
-"note": "Aucune caractéristique chiffrée publiée dans les sources consultées. L'USAF prévoit au moins 100 appareils ; Ellsworth AFB est la première base. Fiche af.mil non lisible. Aucun utilisateur opérationnel à ce stade.",
-"verifier": false
-},
-{
-"id": "eurofighter-typhoon",
-"nom": "Eurofighter Typhoon",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 826,
-"fabricant": "Eurofighter GmbH (BAE Systems, Airbus, Leonardo)",
-"annee_service": 2003,
-"statut": "production",
-"specs": {
-"envergure_m": 10.95,
-"longueur_m": 15.96,
-"masse_max_kg": null,
-"charge_utile_kg": null,
-"vitesse_kmh": 2495,
-"rayon_km": null,
-"plafond_m": null,
-"equipage": null,
-"propulsion": "2 turboréacteurs Eurojet EJ200 (90 kN avec postcombustion)"
-},
-"description": "Chasseur multirôle bimoteur à aile delta et canards, issu d'un programme multinational. Il est utilisé par le Royaume-Uni, l'Allemagne, l'Italie, l'Espagne, l'Autriche, l'Arabie saoudite et Oman.",
-"utilisateurs": [
-826,
-276,
-380,
-724,
-40,
-682,
-512
-],
-"sources": [
-"https://www.eurofighter.com/the-aircraft/performance",
-"https://www.airforce-technology.com/projects/ef2000/"
-],
-"fiabilite": "B",
-"note": "Programme multinational (Royaume-Uni, Allemagne, Italie, Espagne) : pays principal Royaume-Uni retenu. Date 2003 = homologation (30 juin 2003) et premières livraisons à la Luftwaffe (août 2003). Vitesse 2 495 km/h à Mach 2,0 en altitude (constructeur). Portée 2 900 km (pas un rayon). La page AFT contient des incohérences sur les quantités de commande.",
-"verifier": false
-},
-{
-"id": "tornado-ids",
-"nom": "Panavia Tornado IDS",
-"type": "bombardier",
-"archetype": "avion-chasseur",
-"pays": 826,
-"fabricant": "Panavia Aircraft GmbH (BAE Systems, MBB, Aeritalia)",
-"annee_service": null,
-"statut": "en service",
-"specs": {
-"envergure_m": 13.9,
-"longueur_m": 17.2,
-"masse_max_kg": null,
-"charge_utile_kg": null,
-"vitesse_kmh": 1482,
-"rayon_km": null,
-"plafond_m": null,
-"equipage": null,
-"propulsion": "2 turboréacteurs Turbo-Union RB199 Mk103"
-},
-"description": "Avion d'attaque biplace à géométrie variable, issu d'un programme trinational. Il a été utilisé par l'Allemagne, l'Italie, le Royaume-Uni et l'Arabie saoudite.",
-"utilisateurs": [
-276,
-380,
-826,
-682
-],
-"sources": [
-"https://www.airforce-technology.com/projects/tornado/"
-],
-"fiabilite": "C",
-"note": "Programme multinational ; pays principal Royaume-Uni retenu. Date : encadré janvier 1982 vs texte 1980 : null. Envergure 13,9 m ailes dépliées ; la page donne la même valeur 'en flèche' (incohérent). Vitesse 800 kt (converti 1 482 km/h). Page ancienne ; statut actuel des flottes (retraits) non précisé par la source.",
-"verifier": true
-},
-{
-"id": "fa-50",
-"nom": "KAI FA-50 Golden Eagle",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 410,
-"fabricant": "Korea Aerospace Industries (KAI)",
-"annee_service": 2013,
-"statut": "production",
-"specs": {
-"envergure_m": null,
-"longueur_m": 13.14,
-"masse_max_kg": 12300,
-"charge_utile_kg": 4500,
-"vitesse_kmh": 1838,
-"rayon_km": null,
-"plafond_m": null,
-"equipage": 2,
-"propulsion": "1 turboréacteur General Electric F404-GE-102 (17 700 lbf)"
-},
-"description": "Avion d'entraînement avancé et de combat léger biplace dérivé du T-50. Il équipe la Corée du Sud, avec des clients à l'export (Indonésie, Philippines, Thaïlande ; commandes Pologne et Malaisie).",
-"utilisateurs": [
-410,
-608,
-360,
-764
-],
-"sources": [
-"https://www.airforce-technology.com/projects/fa-50-light-combat-aircraft-south-korea/"
-],
-"fiabilite": "B",
-"note": "Date : livraisons à la ROKAF depuis 2013 (FOC 2016). Envergure non étiquetée (9,45 m 'in width' -> null). Vitesse Mach 1,5 = 1 837,5 km/h (arrondi 1 838). Pologne (48 FA-50, contrat 2022) et Malaisie (18, 2023) sont des commandes. Irak non mentionné. Fiche Pologne FA-50GF.",
-"verifier": false
-},
-{
-"id": "tejas-mk1",
-"nom": "HAL Tejas Mk1",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 356,
-"fabricant": "Hindustan Aeronautics Limited (HAL)",
-"annee_service": null,
-"statut": "production",
-"specs": {
-"envergure_m": null,
-"longueur_m": 13.2,
-"masse_max_kg": 13500,
-"charge_utile_kg": null,
-"vitesse_kmh": 1975,
-"rayon_km": null,
-"plafond_m": 15240,
-"equipage": 1,
-"propulsion": "1 turboréacteur General Electric F404-IN20"
-},
-"description": "Chasseur léger monomoteur à aile delta conçu en Inde, successeur partiel du MiG-21. La version Mk1A est en cours de commande par l'Indian Air Force.",
-"utilisateurs": [
-356
-],
-"sources": [
-"https://www.airforce-technology.com/projects/tejas/"
-],
-"fiabilite": "B",
-"note": "Date contradictoire (en-tête juillet 2016 ; texte mise en service mai 2020 ; FOC février 2019) : null. Envergure non étiquetée ('8,2 m width'). Vitesse Mach 1,6 = 1 975 km/h. Altitude max 15 240 m (non étiquetée plafond). Commandes Mk1A : 83 (2021) ou 97 (2025).",
-"verifier": false
-},
-{
-"id": "j-20",
-"nom": "Chengdu J-20 (Mighty Dragon)",
-"type": "chasse",
-"archetype": "avion-chasseur-furtif",
-"pays": 156,
-"fabricant": "Chengdu Aircraft Corporation (AVIC)",
-"annee_service": null,
-"statut": "en service",
-"specs": {
-"envergure_m": 15.0,
-"longueur_m": 23.0,
-"masse_max_kg": 35000,
-"charge_utile_kg": null,
-"vitesse_kmh": 2100,
-"rayon_km": null,
-"plafond_m": 18000,
-"equipage": 1,
-"propulsion": "2 turboréacteurs Shenyang WS-10G (prototype : Saturn 117S)"
-},
-"description": "Chasseur furtif lourd bimoteur de l'armée de l'air chinoise. Le fichier pays évoque plus de 330 exemplaires (IISS) en service.",
-"utilisateurs": [
-156
-],
-"sources": [
-"https://www.airforce-technology.com/projects/chengdu-j20/"
-],
-"fiabilite": "C",
-"note": "La fiche Airforce Technology date de 2011 et parle d'entrée en service 'attendue 2018-2020' : valeurs de projet, donc date null. Statut 'en service' tiré du fichier pays (330+ selon IISS) et non de cette source. Moteurs : WS-10G (tableau) vs Saturn 117S (prototype).",
-"verifier": true
-},
-{
-"id": "j-10c",
-"nom": "Chengdu J-10C (Vigorous Dragon)",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 156,
-"fabricant": "Chengdu Aircraft Corporation (AVIC)",
-"annee_service": 2018,
-"statut": "production",
-"specs": {
-"envergure_m": 8.78,
-"longueur_m": 14.57,
-"masse_max_kg": 19277,
-"charge_utile_kg": 4500,
-"vitesse_kmh": 2327,
-"rayon_km": 550,
-"plafond_m": 18000,
-"equipage": null,
-"propulsion": "1 turboréacteur Saturn AL-31FN ou Shenyang WS-10 (selon la variante)"
-},
-"description": "Variante la plus récente du J-10 (radar AESA), mise en service dans l'armée de l'air chinoise en avril 2018. Le Pakistan l'a officiellement mise en service.",
-"utilisateurs": [
-156,
-586
-],
-"sources": [
-"https://www.airforce-technology.com/projects/j-10/",
-"https://www.airforce-technology.com/news/pakistan-inducts-j-10c-fighter-jets/"
-],
-"fiabilite": "C",
-"note": "Les specs sont celles du J-10 de base (page AFT 2020) et non spécifiques au J-10C. Vitesse Mach 1,9 = 2 327 km/h ; rayon 550 km ; portée max 1 850 km. Pakistan : titre d'article AFT ('inducts J-10C'). Egypte : choix annoncé mais pas confirmé ici.",
-"verifier": true
-},
-{
-"id": "j-10a",
-"nom": "Chengdu J-10A (Vigorous Dragon)",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 156,
-"fabricant": "Chengdu Aircraft Corporation (AVIC)",
-"annee_service": null,
-"statut": "en service",
-"specs": {
-"envergure_m": null,
-"longueur_m": null,
-"masse_max_kg": 19277,
-"charge_utile_kg": null,
-"vitesse_kmh": null,
-"rayon_km": 550,
-"plafond_m": 18000,
-"equipage": null,
-"propulsion": "1 turboréacteur Saturn AL-31FN"
-},
-"description": "Première version de série du chasseur monomoteur à aile delta et canards chinois, monoplace. Une variante d'exportation (FC-20) a été conçue pour le Pakistan.",
-"utilisateurs": [
-156
-],
-"sources": [
-"https://www.airforce-technology.com/projects/j-10/",
-"https://www.armyrecognition.com/military-products/air/fighter/chengdu-j-10"
-],
-"fiabilite": "C",
-"note": "Divergences entre sources : envergure/longueur 8,78/14,57 m (AFT) vs 9,75/16,4 m (Army Recognition) ; vitesse 2 327 vs 2 200 km/h ; date 2005 (AFT, 'rapports') vs 2003 (AR) : null. Pakistan : AR le liste, AFT non (FC-20 : livraisons 2014-2015 selon AR).",
-"verifier": true
-},
-{
-"id": "j-11",
-"nom": "Shenyang J-11 (Flanker L)",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 156,
-"fabricant": "Shenyang Aircraft Corporation (AVIC)",
-"annee_service": null,
-"statut": "en service",
-"specs": {
-"envergure_m": 14.7,
-"longueur_m": 21.9,
-"masse_max_kg": 33000,
-"charge_utile_kg": null,
-"vitesse_kmh": null,
-"rayon_km": null,
-"plafond_m": 19000,
-"equipage": 1,
-"propulsion": "2 turboréacteurs Lyulka AL-31F ou WS-10A Taihang"
-},
-"description": "Version chinoise du Su-27 produite sous licence puis localisée. Premier appareil assemblé à Shenyang testé en décembre 1998.",
-"utilisateurs": [
-156
-],
-"sources": [
-"https://www.airforce-technology.com/projects/shenyang-j11-multirole-fighter-aircraft-china/"
-],
-"fiabilite": "B",
-"note": "Vitesse Mach 2,35 (pas de km/h). Pays d'origine du design : Russie (Su-27) ; programme de production chinois. 'Altitude max 19 000 m' non étiquetée plafond. Aucune date formelle de service ; ~100 construits en 2003 (source 2013).",
-"verifier": false
-},
-{
-"id": "j-16",
-"nom": "Shenyang J-16 (Flanker N)",
-"type": "bombardier",
-"archetype": "avion-chasseur",
-"pays": 156,
-"fabricant": "Shenyang Aircraft Corporation (AVIC)",
-"annee_service": 2013,
-"statut": "en service",
-"specs": {
-"envergure_m": 14.7,
-"longueur_m": 21.9,
-"masse_max_kg": 35000,
-"charge_utile_kg": null,
-"vitesse_kmh": 2900,
-"rayon_km": null,
-"plafond_m": 20000,
-"equipage": 2,
-"propulsion": "2 turboréacteurs Shenyang WS-10B"
-},
-"description": "Chasseur-bombardier biplace dérivé du Su-30MK2, en service dans l'armée de l'air chinoise. Plus de 128 appareils selon Army Recognition.",
-"utilisateurs": [
-156
-],
-"sources": [
-"https://armyrecognition.com/military-products/air/fighter/shenyang-j-16-fighter-jet-data-pictures-video",
-"https://www.mitchellaerospacepower.org/?p=14802"
-],
-"fiabilite": "B",
-"note": "Specs principalement Army Recognition ; Mitchell Institute : vitesse Mach 2,4 ; portée max 1 620 nm ; 'combat range' 810 nm (non rayon) ; plafond 65 617 ft = 20 000 m ; IOC 2013-2014. Aucune charge donnée.",
-"verifier": false
-},
-{
-"id": "j-15",
-"nom": "Shenyang J-15 (Flying Shark)",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 156,
-"fabricant": "Shenyang Aircraft Corporation (AVIC)",
-"annee_service": 2013,
-"statut": "en service",
-"specs": {
-"envergure_m": 14.7,
-"longueur_m": 21.9,
-"masse_max_kg": 33000,
-"charge_utile_kg": null,
-"vitesse_kmh": 2940,
-"rayon_km": null,
-"plafond_m": null,
-"equipage": null,
-"propulsion": "2 turboréacteurs Shenyang WS-10 (132 kN chacun)"
-},
-"description": "Chasseur embarqué lourd dérivé du Su-33, mis en service sur les porte-avions chinois. Il est exclusivement utilisé par la Chine.",
-"utilisateurs": [
-156
-],
-"sources": [
-"https://armyrecognition.com/military-products/air/fighter/shenyang-j-15-flanker-x2-flying-shark-fighter-jet-data-pictures-video"
-],
-"fiabilite": "C",
-"note": "Source unique (Army Recognition) ; équipage '1 ou 2' donc null ; portée 3 500 km. Vitesse 2 940 km/h (Mach 2,38). Fiche pays évoque 59 appareils (tableau naval).",
-"verifier": true
-},
-{
-"id": "j-35a",
-"nom": "Shenyang J-35A",
-"type": "chasse",
-"archetype": "avion-chasseur-furtif",
-"pays": 156,
-"fabricant": "Shenyang Aircraft Corporation (AVIC)",
-"annee_service": null,
-"statut": "essais",
-"specs": {
-"envergure_m": 11.5,
-"longueur_m": 17.3,
-"masse_max_kg": 28000,
-"charge_utile_kg": null,
-"vitesse_kmh": null,
-"rayon_km": 1200,
-"plafond_m": null,
-"equipage": null,
-"propulsion": "2 turboréacteurs Guizhou WS-19"
-},
-"description": "Chasseur furtif bimoteur chinois dérivé du FC-31/J-31, présenté en 2024. Armé de PL-15E en soutes internes selon la source.",
-"utilisateurs": [
-156
-],
-"sources": [
-"https://armyrecognition.com/military-products/air/fighter/j-35a",
-"https://www.airforce-technology.com/projects/shenyang-j-31-stealth-fighter/"
-],
-"fiabilite": "C",
-"note": "Army Recognition (début 2026) : prototypes et unités de production à faible cadence en essais, production en série attendue fin 2026/début 2027 ; mais le fichier pays (IISS) cite '54+' J-35A : contradiction sur le statut. Valeurs 'environ'. Vitesse Mach 1,8 (pas de km/h). Pakistan : intérêt non confirmé (jusqu'à 50, après 2029).",
-"verifier": true
-},
-{
-"id": "h-6k",
-"nom": "Xi'an H-6K",
-"type": "bombardier",
-"archetype": "avion-bombardier",
-"pays": 156,
-"fabricant": "Xi'an Aircraft Industrial Corporation (AVIC)",
-"annee_service": null,
-"statut": "en service",
-"specs": {
-"envergure_m": null,
-"longueur_m": null,
-"masse_max_kg": null,
-"charge_utile_kg": 12000,
-"vitesse_kmh": null,
-"rayon_km": 3541,
-"plafond_m": null,
-"equipage": 2,
-"propulsion": "Moteurs D-30 d'origine russe (nombre non précisé par la source)"
-},
-"description": "Version modernisée du bombardier H-6 (dérivé du Tu-16), porteur de missiles de croisière. Au moins deux régiments de l'armée de l'air chinoise l'exploitaient en 2015.",
-"utilisateurs": [
-156
-],
-"sources": [
-"https://www.armyrecognition.com/archives/archives-aerospace-defense/aerospace-defense-2015/china-unveils-details-on-h-6k-bomber-long-range-precision-strike-capabilities"
-],
-"fiabilite": "C",
-"note": "Source journalistique Army Recognition (2015) : rayon 'près de 2 200 miles' (converti en 3 541 km) ; charge 12 t ; équipage de deux d'après la source. Dimensions, masse, vitesse et plafond non donnés. Date de service non indiquée.",
-"verifier": true
-},
-{
-"id": "jh-7a",
-"nom": "Xi'an JH-7A (Flounder)",
-"type": "bombardier",
-"archetype": "avion-chasseur",
-"pays": 156,
-"fabricant": "Xi'an Aircraft Industrial Corporation (AVIC)",
-"annee_service": 1992,
-"statut": "en service",
-"specs": {
-"envergure_m": 12.8,
-"longueur_m": 21.0,
-"masse_max_kg": 28475,
-"charge_utile_kg": 9000,
-"vitesse_kmh": 1808,
-"rayon_km": null,
-"plafond_m": 16000,
-"equipage": 2,
-"propulsion": "2 turboréacteurs Xi'an WS-9 (Spey Mk202 sous licence), 91,26 kN chacun"
-},
-"description": "Chasseur-bombardier biplace chinois destiné à l'armée de l'air et à l'aéronavale. La version JH-7A en porte le nombre de points d'emport à 11.",
-"utilisateurs": [
-156
-],
-"sources": [
-"https://www.airforce-technology.com/projects/xianjh7fighterbomber/"
-],
-"fiabilite": "B",
-"note": "Les valeurs concernent JH-7/JH-7A (page 2010, 1992 = JH-7). Portée 1 759 km (normale), 3 700 km (convoyage). Contradictions : origine du moteur ; date 1990/1992 ; effectifs. Pas de client export.",
-"verifier": false
-},
-{
-"id": "f-14a-tomcat",
-"nom": "Grumman F-14A Tomcat",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 840,
-"fabricant": "Grumman",
-"annee_service": 1972,
-"statut": "en service",
-"specs": {
-"envergure_m": 19.55,
-"longueur_m": 19.1,
-"masse_max_kg": 33700,
-"charge_utile_kg": null,
-"vitesse_kmh": 2485,
-"rayon_km": null,
-"plafond_m": 15200,
-"equipage": 2,
-"propulsion": "2 turboréacteurs General Electric F110-GE-400 (72 kN / 120 kN avec postcombustion)"
-},
-"description": "Chasseur embarqué à géométrie variable, retiré de l'US Navy en 2006. L'Iran est son seul utilisateur actuel.",
-"utilisateurs": [
-364
-],
-"sources": [
-"https://www.airforce-technology.com/projects/f14/"
-],
-"fiabilite": "C",
-"note": "Envergure 19,55 m ailes déployées (11,58 m en flèche). Vitesse 1 544 mph converti 2 485 km/h. Les moteurs F110 cités sont ceux des F-14B/D ; les F-14A iraniens ont d'autres moteurs d'origine (non précisé par la source). Statut des F-14 iraniens incertain (frappes israéliennes 2026 selon le fichier pays).",
-"verifier": true
-},
-{
-"id": "f-5e-tiger-ii",
-"nom": "Northrop F-5E/F Tiger II",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 840,
-"fabricant": "Northrop",
-"annee_service": 1975,
-"statut": "en service",
-"specs": {
-"envergure_m": 8.13,
-"longueur_m": 14.45,
-"masse_max_kg": 11187,
-"charge_utile_kg": null,
-"vitesse_kmh": 1700,
-"rayon_km": null,
-"plafond_m": 15800,
-"equipage": 1,
-"propulsion": "2 turboréacteurs General Electric J85-GE-21B (22,2 kN chacun avec postcombustion)"
-},
-"description": "Chasseur léger supersonique, bimoteur, de conception américaine, largement exporté. Il reste utilisé comme avion d'entraînement adverse et dans plusieurs forces aériennes.",
-"utilisateurs": [
-840,
-608,
-76
-],
-"sources": [
-"https://www.airforce-technology.com/projects/f-5tiger2/"
-],
-"fiabilite": "B",
-"note": "Date : 1975 (introduction) ; premier F-5E livré en avril 1973. L'Iran est absent de cette source (le fichier pays le cite pour 50 appareils). Portée 1 405 km (pas un rayon).",
-"verifier": true
-},
-{
-"id": "su-22-fitter",
-"nom": "Soukhoï Su-22 (Fitter)",
-"type": "bombardier",
-"archetype": "avion-chasseur",
-"pays": 643,
-"fabricant": "Sukhoi",
-"annee_service": null,
-"statut": "en service",
-"specs": {
-"envergure_m": null,
-"longueur_m": null,
-"masse_max_kg": null,
-"charge_utile_kg": 4250,
-"vitesse_kmh": 2494,
-"rayon_km": null,
-"plafond_m": null,
-"equipage": 1,
-"propulsion": "1 turboréacteur Lyul'ka AL-21F-3 (24 700 lbf avec postcombustion)"
-},
-"description": "Chasseur-bombardier monoplace à géométrie variable, version d'exportation de la famille Su-17. Il a été exporté en Irak, en Afghanistan, en Syrie et en Pologne.",
-"utilisateurs": [],
-"sources": [
-"https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197989/sukhoi-su-22m4/"
-],
-"fiabilite": "C",
-"note": "Fiche du musée de l'USAF pour le Su-22M4 : charge 9 370 lb (4 250 kg) sur huit pylônes ; vitesse 1 550 mph (Mach 2,09) convertie. Dimensions, masse, plafond non donnés. Utilisateurs actuels non établis (liste exportée historique). Iran (Su-22 dans le fichier pays) absent de la source.",
-"verifier": true
-},
-{
-"id": "mirage-f1",
-"nom": "Dassault Mirage F1",
-"type": "chasse",
-"archetype": "avion-chasseur",
-"pays": 250,
-"fabricant": "Dassault Aviation",
-"annee_service": null,
-"statut": "en service",
-"specs": {
-"envergure_m": 8.4,
-"longueur_m": null,
-"masse_max_kg": 15200,
-"charge_utile_kg": null,
-"vitesse_kmh": null,
-"rayon_km": null,
-"plafond_m": null,
-"equipage": 1,
-"propulsion": "1 turboréacteur SNECMA Atar 9K50 (68 kN avec postcombustion)"
-},
-"description": "Chasseur monomoteur à aile haute en flèche, successeur du Mirage III. Il a été largement exporté ; le fichier pays le cite encore en Iran.",
-"utilisateurs": [
-250,
-300,
-364,
-368,
-400,
-414,
-434,
-504,
-634,
-710,
-724
-],
-"sources": [
-"https://www.globalsecurity.org/military/world/europe/mirage-f1-specs.htm"
-],
-"fiabilite": "C",
-"note": "Source GlobalSecurity : longueur donnée en deux valeurs conflictuelles (14,94 m / 15,33 m) : null ; plafond '52 000 ft [20 000 m ?]' douteux : null ; vitesse Mach 2,2 (pas de km/h) ; portée de croisière 1 160 nm. Liste d'utilisateurs 'User Country' historique, statut actuel par pays non précisé.",
-"verifier": true
-},
-{
-"id": "a400m",
-"nom": "Airbus A400M Atlas",
-"type": "transport",
-"archetype": "avion-transport",
-"pays": 250,
-"fabricant": "Airbus Defence and Space",
-"annee_service": 2013,
-"statut": "production",
-"specs": {
-"envergure_m": 42.4,
-"longueur_m": 45.1,
-"masse_max_kg": 141000,
-"charge_utile_kg": 37000,
-"vitesse_kmh": 781,
-"rayon_km": 3300,
-"plafond_m": 12200,
-"equipage": 3,
-"propulsion": "4 turbopropulseurs Europrop TP400-D6 (8 200 kW chacun)"
-},
-"description": "Transporteur tactique et stratégique européen à quatre turbopropulseurs, capable d'emporter 37 t et d'opérer sur pistes sommaires. Premier appareil livré à l'armée de l'Air française en août 2013.",
-"utilisateurs": [
-56,
-250,
-276,
-442,
-724,
-792,
-826,
-360,
-398,
-458
-],
-"sources": [
-"https://en.wikipedia.org/wiki/A-400M",
-"https://www.occar.int/resources/site1/General/Work/programmes/A400M-datasheet_eng.pdf"
-],
-"fiabilite": "A",
-"note": "Vitesse = croisière (781 km/h à 9 450 m) ; Mach 0,72 en vitesse max selon Wikipédia. Rayon = portée à charge max (3 300 km) ; 4 500 km avec 30 t, 8 700 km en convoyage. Équipage : 3 ou 4 selon Wikipédia (OCCAR ne le précise pas). Puissance moteur 8 200 kW (fiche) vs 8 250 kW (texte Wikipédia). Utilisateurs = pays ayant reçu des appareils (Wikipédia) ; autres pays seulement envisagés.",
-"verifier": false
-},
-{
-"id": "a330-mrtt",
-"nom": "Airbus A330 MRTT (Voyager KC2/KC3 au Royaume-Uni)",
-"type": "transport",
-"archetype": "avion-transport",
-"pays": 250,
-"fabricant": "Airbus Defence and Space",
-"annee_service": 2011,
-"statut": "production",
-"specs": {
-"envergure_m": 60.3,
-"longueur_m": 58.8,
-"masse_max_kg": 233000,
-"charge_utile_kg": 45000,
-"vitesse_kmh": 870,
-"rayon_km": 16100,
-"plafond_m": 12500,
-"equipage": 3,
-"propulsion": "2 turboréacteurs Rolls-Royce Trent 772B (316 kN chacun)"
-},
-"description": "Ravitailleur et transporteur multirôle dérivé de l'A330-200, avec 111 t de carburant. Le Voyager de la RAF est sa version britannique exploitée via AirTanker.",
-"utilisateurs": [
-36,
-250,
-528,
-682,
-702,
-410,
-724,
-784,
-826
-],
-"sources": [
-"https://en.wikipedia.org/wiki/KC-30"
-],
-"fiabilite": "B",
-"note": "Charge utile = 45 t hors carburant (dont 37 t en soute). Vitesse = croisière ; rayon = portée de convoyage (16 100 km). Équipage : 2 pilotes + 1 opérateur de ravitaillement. Moteurs CF6-80 ou PW4168A pour d'autres clients. Commandes non livrées (non listées en utilisateurs) : Canada (CC-330 Husky), Italie, Pologne, Brésil, Thaïlande. Pays-Bas : flotte partagée (MMF) au bénéfice de plusieurs pays. Fiche constructeur Airbus non accessible.",
-"verifier": false
-},
-{
-"id": "kc-135",
-"nom": "Boeing KC-135 Stratotanker (KC-135R/T)",
-"type": "transport",
-"archetype": "avion-transport",
-"pays": 840,
-"fabricant": "Boeing",
-"annee_service": 1957,
-"statut": "en service",
-"specs": {
-"envergure_m": 39.88,
-"longueur_m": 41.53,
-"masse_max_kg": 146285,
-"charge_utile_kg": 37648,
-"vitesse_kmh": 853,
-"rayon_km": 2419,
-"plafond_m": 15240,
-"equipage": 3,
-"propulsion": "4 turbofans CFM International CFM56 (F108), 21 634 lbf chacun"
-},
-"description": "Ravitailleur en vol de l'US Air Force en service depuis la fin des années 1950, modernisé en KC-135R/T. Constitue encore l'ossature de la flotte de ravitaillement américaine.",
-"utilisateurs": [
-840,
-792,
-152
-],
-"sources": [
-"https://www.af.mil/About-Us/Fact-Sheets/Display/Article/1338706/kc-135-fact-sheet/",
-"https://en.wikipedia.org/wiki/KC-135Q_Stratotanker"
-],
-"fiabilite": "A",
-"note": "Année : af.mil indique août 1956 comme date de déploiement, Wikipédia une entrée en service USAF en juin 1957 (retenu). Vitesse : af.mil 530 mph (converti en 853 km/h) ; Wikipédia 580 mph (Mach 0,9) en vitesse max. Rayon = 2 419 km avec 68 t de carburant transférable (ferry 17 766 km). Charge = fret max. Utilisateurs : Inde = un appareil loué pour l'entraînement (non retenu) ; France et Singapour = anciens utilisateurs.",
-"verifier": false
-},
-{
-"id": "c-130j",
-"nom": "Lockheed Martin C-130J Super Hercules (C-130J-30)",
-"type": "transport",
-"archetype": "avion-transport",
-"pays": 840,
-"fabricant": "Lockheed Martin",
-"annee_service": 1999,
-"statut": "production",
-"specs": {
-"envergure_m": 40.41,
-"longueur_m": 29.79,
-"masse_max_kg": 74389,
-"charge_utile_kg": 21319,
-"vitesse_kmh": 670,
-"rayon_km": 3300,
-"plafond_m": 8534,
-"equipage": 3,
-"propulsion": "4 turbopropulseurs Rolls-Royce AE 2100D3 (4 637 ch chacun)"
-},
-"description": "Version modernisée du Hercules, seule variante C-130 encore produite. La version allongée C-130J-30 transporte davantage de personnel et de fret.",
-"utilisateurs": [
-840,
-356,
-124,
-36,
-208,
-578,
-376,
-380,
-250,
-12,
-48,
-50,
-360,
-368,
-414,
-554,
-512,
-682,
-410,
-788,
-634
-],
-"sources": [
-"https://en.wikipedia.org/wiki/Lockheed_Martin_C-130J_Super_Hercules",
-"https://www.lockheedmartin.com/content/dam/lockheed-martin/aero/documents/C-130FastFacts/May2023C130JFastFacts.pdf"
-],
-"fiabilite": "A",
-"note": "Longueur 29,79 m pour le C-130J standard (34,37 m pour le C-130J-30). Charge utile : 21 319 kg (Lockheed Martin, colonnes non étiquetées) vs 42 000 lb (Wikipédia, soit environ 19 050 kg). Rayon : 3 300 km à 34 000 lb (Wikipédia) vs 4 000 km à 40 000 lb (Lockheed Martin). Plafond : 28 000 ft à 42 000 lb de charge (converti ; plafond absolu 40 386 ft). Vitesse max Wikipédia 670 km/h. Utilisateurs d'après la liste Wikipédia (RAF retirée en juin 2023, non retenue) ; Allemagne, Égypte, Philippines, Turquie, Vietnam, etc. seulement en commande/projet.",
-"verifier": false
-},
-{
-"id": "c-130h",
-"nom": "Lockheed C-130H Hercules",
-"type": "transport",
-"archetype": "avion-transport",
-"pays": 840,
-"fabricant": "Lockheed",
-"annee_service": 1964,
-"statut": "en service",
-"specs": {
-"envergure_m": 40.41,
-"longueur_m": 29.79,
-"masse_max_kg": 70307,
-"charge_utile_kg": 19000,
-"vitesse_kmh": 590,
-"rayon_km": 3800,
-"plafond_m": 10000,
-"equipage": 5,
-"propulsion": "4 turbopropulseurs Allison T56-A-15 (4 590 ch chacun)"
-},
-"description": "Version de série du Hercules des années 1960-1990, encore largement employée par de nombreuses forces aériennes. La production de cette variante s'est achevée en 1996.",
-"utilisateurs": [
-364,
-792
-],
-"sources": [
-"https://en.wikipedia.org/wiki/C130_Hercules"
-],
-"fiabilite": "B",
-"note": "Les caractéristiques de la page ne sont pas étiquetées C-130H (moteurs T56-A-15 de la variante H). La page ne donne pas de liste claire d'opérateurs C-130H : Iran et Turquie figurent dans une liste de pays, mais la Turquie modernise surtout des C-130B/E (programme Erciyes). Plafond : 33 000 ft à vide. Famille C-130 de la fiche pays Turquie (C-130) et Iran (C-130E/H) rattachée ici.",
-"verifier": true
-},
-{
-"id": "c-17",
-"nom": "Boeing C-17 Globemaster III",
-"type": "transport",
-"archetype": "avion-transport",
-"pays": 840,
-"fabricant": "McDonnell Douglas / Boeing",
-"annee_service": 1995,
-"statut": "en service",
-"specs": {
-"envergure_m": 51.755,
-"longueur_m": 53,
-"masse_max_kg": 265352,
-"charge_utile_kg": 77519,
-"vitesse_kmh": 830,
-"rayon_km": 4480,
-"plafond_m": 14000,
-"equipage": 3,
-"propulsion": "4 turbofans Pratt & Whitney F117-PW-100 (PW2000), 40 440 lbf chacun"
-},
-"description": "Gros transporteur stratégique capable d'emporter 77 t de fret et d'opérer sur pistes courtes. Entré en service à l'USAF en janvier 1995.",
-"utilisateurs": [
-840,
-356,
-826,
-36,
-124,
-634,
-784,
-414
-],
-"sources": [
-"https://en.wikipedia.org/wiki/C-17"
-],
-"fiabilite": "B",
-"note": "Vitesse = croisière (830 km/h, Mach 0,74-0,79) ; max non donnée. Rayon = 4 480 km avec 157 000 lb de charge (convoyage 11 540 km). Équipage 3 (2 pilotes + 1 loadmaster). Un opérateur multinational : le NATO Heavy Airlift Wing (Hongrie), sans code ISO propre.",
-"verifier": false
-},
-{
-"id": "kc-46a",
-"nom": "Boeing KC-46A Pegasus",
-"type": "transport",
-"archetype": "avion-transport",
-"pays": 840,
-"fabricant": "Boeing",
-"annee_service": 2019,
-"statut": "production",
-"specs": {
-"envergure_m": 47.5,
-"longueur_m": 48.5,
-"masse_max_kg": 188240,
-"charge_utile_kg": 29484,
-"vitesse_kmh": 850,
-"rayon_km": 11830,
-"plafond_m": 12200,
-"equipage": 3,
-"propulsion": "2 turbofans Pratt & Whitney PW4062 (62 000 lbf chacun)"
-},
-"description": "Ravitailleur dérivé du Boeing 767, livré à l'USAF depuis janvier 2019 et exporté vers le Japon et Israël. Peut emporter 29,5 t de fret et 96 t de carburant.",
-"utilisateurs": [
-840,
-392,
-376
-],
-"sources": [
-"https://www.amc.af.mil/About-Us/Fact-Sheets/Display/Article/1738527/kc-46a-pegasus/",
-"https://en.wikipedia.org/wiki/Boeing_KC-46_Pegasus"
-],
-"fiabilite": "A",
-"note": "Dimensions : USAF 47,5 m x 48,5 m ; Wikipédia 48,1 m x 50,5 m (valeurs USAF retenues). Vitesse : USAF 850 km/h ; Wikipédia 851 km/h croisière, 914 km/h max. Rayon 11 830 km (Wikipédia, mention 'citation needed' ; USAF 6 385 nmi). Équipage de base 3, 15 sièges supplémentaires. Qatar : vente approuvée par le Département d'État (août 2026), pas de commande indiquée.",
-"verifier": false
-},
-{
-"id": "il-76md-90a",
-"nom": "Iliouchine Il-76MD-90A (Il-476)",
-"type": "transport",
-"archetype": "avion-transport",
-"pays": 643,
-"fabricant": "Ilyushin (usine Aviastar-SP, Oulianovsk)",
-"annee_service": 2019,
-"statut": "production",
-"specs": {
-"envergure_m": 50.5,
-"longueur_m": 46.6,
-"masse_max_kg": 210000,
-"charge_utile_kg": 60000,
-"vitesse_kmh": null,
-"rayon_km": 5000,
-"plafond_m": 12200,
-"equipage": 5,
-"propulsion": "4 turboréacteurs Aviadvigatel PS-90A-76 (156,9 kN chacun)"
-},
-"description": "Version modernisée du Il-76 aux moteurs PS-90A-76, produite à Oulianovsk pour les forces aérospatiales russes. Une cadence de 7 appareils par an est indiquée pour 2025.",
-"utilisateurs": [
-643
-],
-"sources": [
-"https://en.wikipedia.org/wiki/Il-76"
-],
-"fiabilite": "B",
-"note": "Masse max 210 000 kg : la mise en page de la source rend l'attribution ambiguë. Vitesse max non donnée (croisière 750-800 km/h). Rayon = 5 000 km avec 52 t. Année : 2019 = premier appareil de série reçu par le MoD russe ; un exemplaire précoce livré en 2015. 27 appareils livrés fin 2025 et 27 commandés jusqu'en 2028 selon la source.",
-"verifier": false
-},
-{
-"id": "il-76md",
-"nom": "Iliouchine Il-76MD/TD",
-"type": "transport",
-"archetype": "avion-transport",
-"pays": 643,
-"fabricant": "Ilyushin",
-"annee_service": null,
-"statut": "en service",
-"specs": {
-"envergure_m": 50.5,
-"longueur_m": 46.6,
-"masse_max_kg": null,
-"charge_utile_kg": 48000,
-"vitesse_kmh": null,
-"rayon_km": null,
-"plafond_m": null,
-"equipage": null,
-"propulsion": null
-},
-"description": "Version de série du transporteur lourd Il-76, très répandue dans les forces aériennes de l'ex-bloc soviétique et ses clients. Ce fichier correspond aux Il-76MD/TD, distincts de la version modernisée MD-90A.",
-"utilisateurs": [
-643,
-356,
-364,
-804,
-12,
-818,
-24,
-51,
-31,
-112,
-860,
-180,
-400,
-226
-],
-"sources": [
-"https://en.wikipedia.org/wiki/Il-76",
-"https://en.wikipedia.org/wiki/List_of_Ilyushin_Il-76_operators"
-],
-"fiabilite": "B",
-"note": "La source donne la charge utile de l'Il-76MD (48 000 kg) ; les dimensions sont celles de la famille Il-76. Autres caractéristiques non documentées pour la variante MD. Année de service non indiquée. Utilisateurs : liste Wikipédia des Il-76 en service (variantes MD/TD/MF/TD-90 mêlées) ; Soudan (statut inconnu), Chine et Corée du Nord (variantes spéciales) non retenus.",
-"verifier": true
-},
-{
-"id": "il-78",
-"nom": "Iliouchine Il-78MKI / Il-78M Midas",
-"type": "transport",
-"archetype": "avion-transport",
-"pays": 643,
-"fabricant": "Ilyushin",
-"annee_service": 1984,
-"statut": "en service",
-"specs": {
-"envergure_m": 50.5,
-"longueur_m": 46.59,
-"masse_max_kg": 210000,
-"charge_utile_kg": 105700,
-"vitesse_kmh": 850,
-"rayon_km": 7300,
-"plafond_m": 12000,
-"equipage": 6,
-"propulsion": "4 turbofans Aviadvigatel D-30KP (118 kN chacun)"
-},
-"description": "Ravitailleur en vol dérivé de l'Il-76, utilisé par la Russie et plusieurs clients à l'export. La version Il-78MKI équipe l'Inde.",
-"utilisateurs": [
-643,
-356,
-586,
-12,
-156
-],
-"sources": [
-"https://en.wikipedia.org/wiki/Ilyushin_Il-78"
-],
-"fiabilite": "B",
-"note": "Année : 1984 (infobox) ; le texte indique juin 1987. Charge utile = carburant transférable de l'Il-78M (105,7 t sur 138 t). Aucune donnée distincte pour l'Il-78MKI. Pakistan : Il-78/Il-78MP ; Chine : 3 Il-78 livrés 2014-2016.",
-"verifier": false
-},
-{
-"id": "y-20",
-"nom": "Xi'an Y-20 Kunpeng",
-"type": "transport",
-"archetype": "avion-transport",
-"pays": 156,
-"fabricant": "Xi'an Aircraft Industrial Corporation",
-"annee_service": 2016,
-"statut": "production",
-"specs": {
-"envergure_m": 50,
-"longueur_m": 47,
-"masse_max_kg": 220000,
-"charge_utile_kg": 66000,
-"vitesse_kmh": 926,
-"rayon_km": 7800,
-"plafond_m": 13000,
-"equipage": 3,
-"propulsion": "4 turboréacteurs Shenyang WS-20 (140 kN chacun)"
-},
-"description": "Gros transporteur stratégique chinois entré en service dans l'armée de l'Air populaire de libération en 2016. Capacité de 66 t selon la source.",
-"utilisateurs": [
-156
-],
-"sources": [
-"https://en.wikipedia.org/wiki/Xi%27an_Y-20",
-"https://www.globalsecurity.org/military/world/china/y-20-specs.htm"
-],
-"fiabilite": "B",
-"note": "Envergure : Wikipédia 50 m vs GlobalSecurity 45 m (50,5 m marqué incertain). Moteurs : Wikipédia WS-20 (140 kN) vs GlobalSecurity WS-18/D-30KU (125 kN). Rayon 7 800 km avec deux réservoirs Type 15 (convoyage 10 000 km). Première livraison de série le 6 juillet 2016. Données officielles chinoises non disponibles.",
-"verifier": false
-},
-{
-"id": "c-390",
-"nom": "Embraer C-390 Millennium",
-"type": "transport",
-"archetype": "avion-transport",
-"pays": 76,
-"fabricant": "Embraer",
-"annee_service": 2019,
-"statut": "production",
-"specs": {
-"envergure_m": 35.05,
-"longueur_m": 35.2,
-"masse_max_kg": 86999,
-"charge_utile_kg": 26000,
-"vitesse_kmh": 988,
-"rayon_km": 5020,
-"plafond_m": 11000,
-"equipage": 3,
-"propulsion": "2 turbofans IAE V2500-E5 (139,4 kN chacun)"
-},
-"description": "Transporteur à réaction brésilien de 26 t de charge utile, livré à la force aérienne brésilienne depuis septembre 2019. Il a séduit plusieurs forces aériennes européennes.",
-"utilisateurs": [
-76,
-348,
-620,
-203
-],
-"sources": [
-"https://en.wikipedia.org/wiki/Embraer_C-390_Millennium"
-],
-"fiabilite": "B",
-"note": "Rayon 5 020 km avec 14 t (2 000 km avec 26 t). Vitesse max Mach 0,93 ; croisière 870 km/h. Livrés : Brésil, Hongrie, Portugal, République tchèque (premier appareil juin 2026). Commandés non livrés : Autriche, Pays-Bas, Suède, Corée du Sud, Grèce, Colombie, Émirats arabes unis.",
-"verifier": false
-},
-{
-"id": "c-295",
-"nom": "Airbus C295",
-"type": "transport",
-"archetype": "avion-transport",
-"pays": 724,
-"fabricant": "Airbus Defence and Space",
-"annee_service": 2001,
-"statut": "production",
-"specs": {
-"envergure_m": 27.59,
-"longueur_m": 24.5,
-"masse_max_kg": 23200,
-"charge_utile_kg": 9000,
-"vitesse_kmh": 482,
-"rayon_km": 5000,
-"plafond_m": 7620,
-"equipage": 2,
-"propulsion": "2 turbopropulseurs Pratt & Whitney Canada PW127G (2 645 ch chacun)"
-},
-"description": "Transporteur tactique bimoteur d'environ 9 t de charge utile, décliné en versions transport, patrouille maritime et recherche et sauvetage. La source compte 238 appareils en service dans 38 pays fin novembre 2025.",
-"utilisateurs": [
-12,
-50,
-76,
-854,
-124,
-152,
-170,
-203,
-218,
-818,
-246,
-288,
-356,
-360,
-372,
-400,
-398,
-466,
-484,
-512,
-608,
-616,
-620,
-686,
-688,
-724,
-764,
-840,
-704
-],
-"sources": [
-"https://en.wikipedia.org/wiki/EADS_CASA_C-295"
-],
-"fiabilite": "B",
-"note": "Vitesse = croisière (260 kn) ; max non donnée. Rayon 5 000 km avec 3 t (convoyage 5 750 km). Équipage non chiffré (pilote et copilote décrits). Égypte : 24 (2018) vs 21 (2021) selon la page. Utilisateurs listés comme en service par Wikipédia ; commandes non livrées (Angola, Brunei, Émirats, Ouzbékistan, etc.) exclues. Le fabricant n'est pas cité dans l'extrait lu (titre de page Airbus C295).",
-"verifier": false
-},
-{
-"id": "p-8-poseidon",
-"nom": "Boeing P-8 Poseidon (P-8A / P-8I)",
-"type": "surveillance",
-"archetype": "avion-awacs",
-"pays": 840,
-"fabricant": "Boeing",
-"annee_service": 2013,
-"statut": "production",
-"specs": {
-"envergure_m": 37.64,
-"longueur_m": 39.47,
-"masse_max_kg": 85820,
-"charge_utile_kg": null,
-"vitesse_kmh": 907,
-"rayon_km": 2225,
-"plafond_m": 12500,
-"equipage": 9,
-"propulsion": "2 turbofans CFM56-7B27A (121 kN chacun)"
-},
-"description": "Avion de patrouille maritime et de lutte anti-sous-marine dérivé du Boeing 737-800, doté de 11 points d'emport. La version P-8I équipe la marine indienne ; la RAF désigne le sien Poseidon MRA.1.",
-"utilisateurs": [
-840,
-36,
-356,
-826,
-410,
-578,
-554,
-276
-],
-"sources": [
-"https://en.wikipedia.org/wiki/P-8I"
-],
-"fiabilite": "B",
-"note": "Rayon = rayon d'action de combat (2 225 km, 4 h sur zone, mission ASM). Équipage : 2 navigants + 7 opérateurs de mission. Vitesse max 907 km/h ; croisière 815 km/h. Canada (14) et Singapour (4) en commande ; Danemark envisagé.",
-"verifier": false
-},
-{
-"id": "e-3-sentry",
-"nom": "Boeing E-3 Sentry AWACS",
-"type": "surveillance",
-"archetype": "avion-awacs",
-"pays": 840,
-"fabricant": "Boeing",
-"annee_service": 1977,
-"statut": "en service",
-"specs": {
-"envergure_m": 44.42,
-"longueur_m": 46.61,
-"masse_max_kg": 157397,
-"charge_utile_kg": null,
-"vitesse_kmh": 854,
-"rayon_km": 7400,
-"plafond_m": 8800,
-"equipage": 4,
-"propulsion": "4 turbofans Pratt & Whitney TF33-PW-100A (96 kN chacun)"
-},
-"description": "Avion de détection et de commandement aéroporté à disque radar dorsal, en service depuis 1977. L'US Air Force en aligne 14 en mars 2026 selon la source.",
-"utilisateurs": [
-840,
-250,
-682,
-152
-],
-"sources": [
-"https://en.wikipedia.org/wiki/AWACS"
-],
-"fiabilite": "B",
-"note": "Données de l'infobox marquées 'citation needed'. Équipage : 4 navigants + 13 à 19 opérateurs de mission. Plafond = minimum 29 000 ft. Utilisateurs : aussi la composante OTAN E-3A (sans code ISO propre). RAF retirée (dernier vol opérationnel juillet 2021) ; Chili reçoit trois E-3D ex-RAF.",
-"verifier": false
-},
-{
-"id": "e-7-wedgetail",
-"nom": "Boeing E-7 Wedgetail",
-"type": "surveillance",
-"archetype": "avion-awacs",
-"pays": 840,
-"fabricant": "Boeing",
-"annee_service": 2012,
-"statut": "production",
-"specs": {
-"envergure_m": 35.8,
-"longueur_m": 33.6,
-"masse_max_kg": 77600,
-"charge_utile_kg": null,
-"vitesse_kmh": 853,
-"rayon_km": 6500,
-"plafond_m": 12500,
-"equipage": 21,
-"propulsion": "2 turbofans CFM56-7B27A (121 kN chacun)"
-},
-"description": "Avion de détection aéroporté dérivé du Boeing 737 à antenne radar dorsale MESA. Quinze appareils construits selon la source, en service en Australie, Corée du Sud, Turquie et Royaume-Uni.",
-"utilisateurs": [
-36,
-410,
-792,
-826
-],
-"sources": [
-"https://en.wikipedia.org/wiki/Boeing_E-7_Wedgetail"
-],
-"fiabilite": "B",
-"note": "Année : capacité opérationnelle initiale en novembre 2012. Vitesse = croisière (853 km/h) ; max non donnée. Équipage : 2 navigants + 19 opérateurs de mission. Royaume-Uni : 1 en service, 3 en commande. États-Unis : 2 prototypes financés, programme de 26 appareils annulé en juin 2025.",
-"verifier": false
-},
-{
-"id": "e-2d-hawkeye",
-"nom": "Northrop Grumman E-2D Advanced Hawkeye",
-"type": "surveillance",
-"archetype": "avion-awacs",
-"pays": 840,
-"fabricant": "Northrop Grumman",
-"annee_service": 2014,
-"statut": "production",
-"specs": {
-"envergure_m": 24.56,
-"longueur_m": 17.596,
-"masse_max_kg": 26082,
-"charge_utile_kg": null,
-"vitesse_kmh": 650,
-"rayon_km": 2708,
-"plafond_m": 10600,
-"equipage": 5,
-"propulsion": "2 turbopropulseurs Allison/Rolls-Royce T56-A-427A"
-},
-"description": "Avion de guet aérien embarqué à radar AESA, capable d'opérer depuis un porte-avions. Premier vol en 2007, capacité opérationnelle initiale en octobre 2014.",
-"utilisateurs": [
-840,
-392
-],
-"sources": [
-"https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye"
-],
-"fiabilite": "B",
-"note": "Les caractéristiques de la page décrivent la famille E-2 et ne sont pas spécifiques à l'E-2D. Rayon = portée de convoyage (2 708 km). Puissance T56 : 5 100 ou 5 250 ch selon les passages de la page. France : commande de 3 E-2D (livraison 2027), exploite des E-2C. Années : livraisons de série dès 2010, IOC 2014.",
-"verifier": true
-},
-{
-"id": "a-50u",
-"nom": "Beriev A-50U (Mainstay)",
-"type": "surveillance",
-"archetype": "avion-awacs",
-"pays": 643,
-"fabricant": "Beriev",
-"annee_service": 2011,
-"statut": "en service",
-"specs": {
-"envergure_m": 50.6,
-"longueur_m": 46.6,
-"masse_max_kg": null,
-"charge_utile_kg": null,
-"vitesse_kmh": 850,
-"rayon_km": 7500,
-"plafond_m": 15500,
-"equipage": 15,
-"propulsion": "4 turbofans Soloviev D-30KP (117,68 kN chacun)"
-},
-"description": "Avion russe de détection et de commandement aéroporté sur base Il-76, version modernisée A-50U livrée à partir d'octobre 2011. L'A-100 à radar AESA en est dérivé.",
-"utilisateurs": [
-643
-],
-"sources": [
-"https://en.wikipedia.org/wiki/Beriev_A-50"
-],
-"fiabilite": "B",
-"note": "Caractéristiques de la famille A-50 (pas de chiffres propres à l'A-50U). Masse max 170 000 ou 190 000 kg selon la base Il-76M ou MD (donc non retenue). Équipage : 5 navigants + 10 opérateurs. L'Inde exploite l'A-50EI (variante distincte, non rattachée ici). Huit A-50U livrés en septembre 2023.",
-"verifier": true
-},
-{
-"id": "kj-500",
-"nom": "Shaanxi KJ-500",
-"type": "surveillance",
-"archetype": "avion-awacs",
-"pays": 156,
-"fabricant": "Shaanxi Aircraft Corporation",
-"annee_service": 2020,
-"statut": "production",
-"specs": {
-"envergure_m": null,
-"longueur_m": null,
-"masse_max_kg": 77000,
-"charge_utile_kg": null,
-"vitesse_kmh": 550,
-"rayon_km": 5700,
-"plafond_m": null,
-"equipage": null,
-"propulsion": null
-},
-"description": "Avion chinois de détection aéroporté à radar à antennes fixes AESA en radôme dorsal, fabriqué depuis 2018. Il équipe l'armée de l'Air et l'aéronavale chinoises.",
-"utilisateurs": [
-156
-],
-"sources": [
-"https://en.wikipedia.org/wiki/Shaanxi_KJ-500"
-],
-"fiabilite": "C",
-"note": "Seules quelques valeurs 'publiées' sont données (vitesse 550 km/h, portée 5 700 km, autonomie 12 h, masse 77 t, 470 km contre cibles de taille chasseur). Entrée en service : KJ-500A fin 2020 selon la source (rapportée). Pakistan : 4 en commande. Dimensions, plafond, équipage et motorisation non documentés.",
-"verifier": true
-},
-{
-"id": "globaleye",
-"nom": "Saab GlobalEye",
-"type": "surveillance",
-"archetype": "avion-awacs",
-"pays": 752,
-"fabricant": "Saab",
-"annee_service": 2020,
-"statut": "production",
-"specs": {
-"envergure_m": 28.7,
-"longueur_m": 30.3,
-"masse_max_kg": 45132,
-"charge_utile_kg": null,
-"vitesse_kmh": null,
-"rayon_km": 11112,
-"plafond_m": 15545,
-"equipage": 7,
-"propulsion": "2 turbofans Rolls-Royce BR710A2-20 (65,6 kN chacun ; Global 6000) ou Rolls-Royce Pearl (Global 6500)"
-},
-"description": "Avion de surveillance multi-rôle (air, mer, sol) sur jet d'affaires Bombardier Global 6000/6500, avec radar Erieye ER. En service aux Émirats arabes unis depuis avril 2020.",
-"utilisateurs": [
-784
-],
-"sources": [
-"https://en.wikipedia.org/wiki/GlobalEye",
-"https://www.armyrecognition.com/military-products/air/other/command-and-control/saab-globaleye-aewc-specifications",
-"https://saab.com/newsroom/press-kits/globaleye"
-],
-"fiabilite": "B",
-"note": "Dimensions et performances : Army Recognition (Saab ne les donne pas). Vitesse : Mach 0,85 à 0,90 (non converti). Rayon 11 112 km (Global 6000 ; 12 200 km Global 6500). Plafond 15 545 m = famille Global ; altitude de surveillance 9 000-11 000 m. Équipage 2 pilotes + 5 opérateurs (jusqu'à 7 postes C2). Cinq appareils livrés aux Émirats 2020-2024. Commandes : Suède (3), France (2, livraison 2029-2032), pays du Moyen-Orient non nommé (2) ; OTAN, Canada, Pays-Bas non contractualisés.",
-"verifier": false
-},
-{
-"id": "atlantique-2",
-"nom": "Dassault Atlantique 2 (ATL2)",
-"type": "surveillance",
-"archetype": "avion-awacs",
-"pays": 250,
-"fabricant": "Dassault Aviation",
-"annee_service": 1989,
-"statut": "en service",
-"specs": {
-"envergure_m": 37.42,
-"longueur_m": 31.62,
-"masse_max_kg": 46200,
-"charge_utile_kg": null,
-"vitesse_kmh": 644,
-"rayon_km": 9069,
-"plafond_m": 9144,
-"equipage": 12,
-"propulsion": "2 turbopropulseurs Rolls-Royce Tyne RTy.20 Mk 21 (6 100 ch chacun)"
-},
-"description": "Avion de patrouille maritime et de lutte anti-sous-marine de la Marine nationale, armé d'Exocet AM-39 et de torpilles MU90. Le dernier appareil modernisé a été livré en février 2026.",
-"utilisateurs": [
-250
-],
-"sources": [
-"https://en.wikipedia.org/wiki/Dassault_Atlantique_2"
-],
-"fiabilite": "B",
-"note": "Dimensions, masse et équipage proviennent de la fiche générale de la page, attribuée à l'Atlantic d'origine, pas à l'ATL2. Vitesse : 400 mph (converti) ; rayon = portée de convoyage 5 635 miles (converti) ; plafond 30 000 ft (converti). Autonomie jusqu'à 18 h. 18 appareils modernisés à la Marine ; remplacement prévu par l'A321MPA. Pakistan : retiré en 2012.",
-"verifier": true
-},
-{
-"id": "saab-340-aewc",
-"nom": "Saab 340 AEW&C (ASC 890 / S 100D)",
-"type": "surveillance",
-"archetype": "avion-awacs",
-"pays": 752,
-"fabricant": "Saab",
-"annee_service": 1997,
-"statut": "en service",
-"specs": {
-"envergure_m": 21.44,
-"longueur_m": 20.57,
-"masse_max_kg": null,
-"charge_utile_kg": null,
-"vitesse_kmh": null,
-"rayon_km": null,
-"plafond_m": 7620,
-"equipage": 6,
-"propulsion": "2 turbopropulseurs General Electric CT7-9B (1 390 kW chacun)"
-},
-"description": "Avion de guet aérien léger à radar Erieye, produit de 1994 à 1999 sur base Saab 340. Exploité notamment par la Thaïlande, la Pologne et l'Ukraine.",
-"utilisateurs": [
-764,
-616,
-804
-],
-"sources": [
-"https://en.wikipedia.org/wiki/Saab_340_AEW%26C"
-],
-"fiabilite": "B",
-"note": "Masse max non donnée (poids brut 13 155 kg listé). Autonomie 5 h et plus. Utilisateurs en service : Thaïlande (2), Pologne (2 ex-Émirats, 2024), Ukraine (2). Suède et Émirats : anciens utilisateurs ; Pakistan et Arabie saoudite apparaissent dans la section Saab 2000 (non retenus).",
-"verifier": false
-}
+ {
+  "id": "rafale",
+  "nom": "Dassault Rafale (B/C/M)",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 250,
+  "fabricant": "Dassault Aviation",
+  "annee_service": 2001,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 10.9,
+   "longueur_m": 15.3,
+   "masse_max_kg": 24500,
+   "charge_utile_kg": 9500,
+   "vitesse_kmh": null,
+   "rayon_km": null,
+   "plafond_m": 15240,
+   "equipage": 1,
+   "propulsion": "2 turboréacteurs Snecma M88"
+  },
+  "description": "Multirôle bimoteur à aile delta et canards, décliné en versions Rafale C (monoplace), B (biplace) et M (Marine). Il est entré en service dans la Marine française en mai 2001.",
+  "utilisateurs": [
+   250,
+   818,
+   356
+  ],
+  "sources": [
+   "https://www.dassault-aviation.com/en/defense/rafale/specifications-and-performance-data/",
+   "https://en.wikipedia.org/wiki/Rafale_M"
+  ],
+  "fiabilite": "A",
+  "note": "Specs constructeur (Dassault) : vitesse max Mach 1,8 (pas de km/h donné, donc null), plafond 50 000 ft (=15 240 m, converti). Equipage : monoplace (C et M), biplace (B). Wikipédia ne cite comme opérateurs que France, Egypte, Inde ; Qatar, Grèce, Croatie, Indonésie, EAU, Serbie y figurent comme acheteurs/sélectionnés (non retenus ici). Dates de mise en service : Rafale M 2001.",
+  "verifier": false,
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rafale_USS_Dwight_D._Eisenhower.jpg",
+   "auteur": "MC3 Jon Dasbach, U.S. Navy",
+   "licence": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafale_USS_Dwight_D._Eisenhower.jpg",
+   "verifie_modele": "oui"
+  }
+ },
+ {
+  "id": "mirage-2000d",
+  "nom": "Dassault Mirage 2000D",
+  "type": "bombardier",
+  "archetype": "avion-chasseur",
+  "pays": 250,
+  "fabricant": "Dassault Aviation",
+  "annee_service": 1995,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 9.13,
+   "longueur_m": 14.55,
+   "masse_max_kg": 17000,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 1728,
+   "rayon_km": null,
+   "plafond_m": 18000,
+   "equipage": 2,
+   "propulsion": "1 turboréacteur SNECMA M53-P2"
+  },
+  "description": "Version d'attaque conventionnelle biplace du Mirage 2000, dérivée du 2000N. Environ 55 appareils sont modernisés au standard RMV et le service français est prévu jusqu'en 2035 au moins.",
+  "utilisateurs": [
+   250
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mirage_2000D"
+  ],
+  "fiabilite": "B",
+  "note": "Bloc de specs unique pour 2000N/2000D sur Wikipédia ; portée au combat 1 480 km citée mais pas un rayon d'action (rayon null). Contradictions internes de la page (premier vol 2000N 1983/1986 ; 74/75 construits). Mach 1,4 également indiqué.",
+  "verifier": false
+ },
+ {
+  "id": "mirage-2000-5",
+  "nom": "Dassault Mirage 2000-5 (2000-5F / -9)",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 250,
+  "fabricant": "Dassault Aviation",
+  "annee_service": null,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 9.13,
+   "longueur_m": 14.36,
+   "masse_max_kg": 17000,
+   "charge_utile_kg": 6300,
+   "vitesse_kmh": 2336,
+   "rayon_km": null,
+   "plafond_m": 17060,
+   "equipage": 1,
+   "propulsion": "1 turboréacteur SNECMA M53-P2"
+  },
+  "description": "Version de défense aérienne et multirôle améliorée du Mirage 2000 (radar RDY, missiles MICA). Exploitée par la France, la Grèce, Taïwan, les EAU, l'Inde (2000I/TI) et l'Ukraine (ex-français).",
+  "utilisateurs": [
+   250,
+   300,
+   356,
+   158,
+   804,
+   784
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/M2000"
+  ],
+  "fiabilite": "B",
+  "note": "Les specs sont le bloc général du Mirage 2000 (pas spécifique au -5). Le premier Mirage 2000 est entré en service en juillet 1984 (date du -5 non donnée -> null). Charge = 6 300 kg capacité des 9 points d'emport. Qatar : ancien utilisateur (retiré). Contradictions : thrust 64,3 vs 65 kN ; effectifs par pays discordants ; Mk2 grec appelé -9 ou -5 Mk2.",
+  "verifier": true
+ },
+ {
+  "id": "f-16-fighting-falcon",
+  "nom": "General Dynamics / Lockheed Martin F-16 Fighting Falcon (C/D)",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 840,
+  "fabricant": "Lockheed Martin (General Dynamics à l'origine)",
+  "annee_service": 1979,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 9.96,
+   "longueur_m": 15.06,
+   "masse_max_kg": 17010,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 2414,
+   "rayon_km": null,
+   "plafond_m": 15240,
+   "equipage": 1,
+   "propulsion": "1 turboréacteur Pratt & Whitney F100 ou General Electric F110 (environ 27 000 lbf)"
+  },
+  "description": "Chasseur léger multirôle monomoteur monoplace, l'un des avions de combat les plus répandus au monde. Utilisé par plus de 25 pays selon Airforce Technology.",
+  "utilisateurs": [
+   840,
+   586,
+   56,
+   208,
+   528,
+   300,
+   616,
+   620,
+   642,
+   703,
+   792,
+   804,
+   100,
+   48,
+   818,
+   376,
+   368,
+   400,
+   512,
+   784,
+   504,
+   360,
+   702,
+   410,
+   158,
+   764,
+   32,
+   152,
+   862
+  ],
+  "sources": [
+   "https://www.169fw.ang.af.mil/About-Us/Fact-Sheets/Article/454065/f-16-fighting-falcon/",
+   "https://www.airforce-technology.com/projects/f-16-fighting-falcon-multirole-fighter/",
+   "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operators"
+  ],
+  "fiabilite": "A",
+  "note": "Valeurs USAF en unités impériales converties (32 ft 8 in ; 49 ft 5 in ; 37 500 lb ; 1 500 mph/Mach 2 ; plafond 'above 50 000 ft'). Date 1979 = IOC du F-16A ; blocs C/D : 1981/1989/1994. Liste d'utilisateurs : page Wikipédia 'operators' (tronquée, peut être incomplète) ; Norvège retirée en 2022.",
+  "verifier": false,
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/F-16_Fighting_Falcon.jpg",
+   "auteur": "Staff Sgt. Cherie A. Thurlby, U.S. Air Force",
+   "licence": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:F-16_Fighting_Falcon.jpg",
+   "verifie_modele": "incertain"
+  }
+ },
+ {
+  "id": "f-16i-sufa",
+  "nom": "Lockheed Martin F-16I Sufa",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 840,
+  "fabricant": "Lockheed Martin",
+  "annee_service": 2004,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 9.45,
+   "longueur_m": 15.03,
+   "masse_max_kg": 23582,
+   "charge_utile_kg": null,
+   "vitesse_kmh": null,
+   "rayon_km": 2100,
+   "plafond_m": null,
+   "equipage": 2,
+   "propulsion": "1 turboréacteur Pratt & Whitney F100-PW-229 (129,4 kN)"
+  },
+  "description": "Version biplace du F-16 Block 52 dédiée à Israël, livrée entre 2004 et 2009. Armée notamment de Python 4/5 et Derby.",
+  "utilisateurs": [
+   376
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/f-16i-soufa/"
+  ],
+  "fiabilite": "B",
+  "note": "Vitesse 'over Mach 2' (pas de km/h). Légende de photo '102 appareils en commande' jugée obsolète par rapport au texte (livraisons terminées en 2009). Constructeur d'origine du F-16 : General Dynamics puis Lockheed Martin.",
+  "verifier": false
+ },
+ {
+  "id": "f-4e-phantom-ii",
+  "nom": "McDonnell Douglas F-4E Phantom II",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 840,
+  "fabricant": "McDonnell Douglas",
+  "annee_service": 1960,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 11.73,
+   "longueur_m": 17.77,
+   "masse_max_kg": 27000,
+   "charge_utile_kg": 8480,
+   "vitesse_kmh": 2309,
+   "rayon_km": null,
+   "plafond_m": 17099,
+   "equipage": 2,
+   "propulsion": "2 turboréacteurs General Electric J79-GE-17"
+  },
+  "description": "Chasseur-bombardier biplace bimoteur de la Guerre froide, encore en service limité (Turquie, Grèce, Iran). La Turquie prévoit de le faire voler jusqu'en 2030 au moins.",
+  "utilisateurs": [
+   792,
+   300,
+   364
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/F4_Phantom",
+   "https://www.airforce-technology.com/projects/f-4-phantom-fighter-bomber/"
+  ],
+  "fiabilite": "B",
+  "note": "1960 = mise en service de la famille F-4 (F-4A) selon Wikipédia, pas du F-4E. Specs Airforce Technology (impériales converties : 38,5 ft ; 58,3 ft ; 56 100 ft ; vitesse 2 309 km/h = Mach 2,2 ; Wikipédia : Mach 2,23). Japon (2021) et Corée du Sud (2024) ont retiré leurs F-4. Etat des F-4 iraniens incertain (frappes israéliennes 2026 selon Wikipédia). Turquie : F-4E Terminator 2020.",
+  "verifier": true
+ },
+ {
+  "id": "su-27",
+  "nom": "Soukhoï Su-27 (Flanker)",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 643,
+  "fabricant": "Sukhoi",
+  "annee_service": 1985,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 14.7,
+   "longueur_m": 21.9,
+   "masse_max_kg": 33000,
+   "charge_utile_kg": 4430,
+   "vitesse_kmh": 2500,
+   "rayon_km": null,
+   "plafond_m": 18500,
+   "equipage": 1,
+   "propulsion": "2 turboréacteurs Saturn AL-31F"
+  },
+  "description": "Chasseur de supériorité aérienne bimoteur soviétique, entré en service en 1985. Il est à l'origine de toute la famille Flanker (Su-30, Su-35, J-11).",
+  "utilisateurs": [
+   24,
+   156,
+   232,
+   231,
+   360,
+   398,
+   643,
+   804,
+   840,
+   860,
+   704
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sukhoi_Su-27"
+  ],
+  "fiabilite": "B",
+  "note": "Données du Su-27SK. Charge 4 430 kg = capacité des 10 pylônes. Les rubriques 'actuel/ancien' de la page sont confuses ; Biélorussie retirée en 2012. Etats-Unis : quelques exemplaires pour évaluation. Effectifs russes et ukrainiens très variables selon les dates.",
+  "verifier": false
+ },
+ {
+  "id": "mig-29",
+  "nom": "Mikoyan MiG-29 (Fulcrum)",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 643,
+  "fabricant": "Mikoyan (RSK MiG)",
+  "annee_service": 1983,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 11.36,
+   "longueur_m": 17.32,
+   "masse_max_kg": 18500,
+   "charge_utile_kg": 3000,
+   "vitesse_kmh": 2445,
+   "rayon_km": null,
+   "plafond_m": 17000,
+   "equipage": null,
+   "propulsion": "2 turboréacteurs Klimov RD-33"
+  },
+  "description": "Chasseur de supériorité aérienne bimoteur soviétique mis en service en 1983, largement exporté. Environ 728 MiG-29/35 seraient en service dans le monde en 2026 selon Wikipédia.",
+  "utilisateurs": [
+   643,
+   356,
+   12,
+   804,
+   364,
+   760,
+   688,
+   616,
+   604,
+   729,
+   232,
+   408,
+   398,
+   795,
+   860
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/MiG-29_Fulcrum",
+   "https://www.milavia.net/aircraft/mig-29/mig-29_specs.htm"
+  ],
+  "fiabilite": "B",
+  "note": "Specs de Milavia pour le Fulcrum-A (MiG-29 d'origine), pas des versions 9-13/9-13S ; équipage non indiqué par les sources. Infobox : Russie, Inde, Algérie, Ukraine ; autres pays cités dans le corps du texte. Situation de la Syrie incertaine après la chute du régime ; Malaisie (retrait 2017) et Allemagne anciens utilisateurs. Pertes ukrainiennes : 35 détruits en août 2026 selon Wikipédia.",
+  "verifier": false
+ },
+ {
+  "id": "su-24-fencer",
+  "nom": "Soukhoï Su-24M (Fencer)",
+  "type": "bombardier",
+  "archetype": "avion-chasseur",
+  "pays": 643,
+  "fabricant": "Sukhoi",
+  "annee_service": 1983,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 17.63,
+   "longueur_m": 22.67,
+   "masse_max_kg": 39700,
+   "charge_utile_kg": 8000,
+   "vitesse_kmh": 1550,
+   "rayon_km": null,
+   "plafond_m": 11000,
+   "equipage": 2,
+   "propulsion": "2 turboréacteurs (désignés 'A-F' par la source), 11 200 kgf chacun"
+  },
+  "description": "Bombardier tactique biplace à géométrie variable. Utilisé par la Russie et plusieurs pays exportateurs ; il est en cours de remplacement par le Su-34.",
+  "utilisateurs": [
+   643,
+   31,
+   12,
+   112,
+   398,
+   434,
+   760,
+   729,
+   804
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/su24/"
+  ],
+  "fiabilite": "B",
+  "note": "Envergure 17,63 m ailes déployées (10,36 m ailes en flèche). Charge 8 000 kg = charge de combat max (3 000 kg normale). Vitesse 1 550 km/h à 11 km (1 340 km/h au sol). La liste d'utilisateurs couvre 'plus de 900 Su-24' toutes versions. Iran (Su-24MK) cité dans le fichier pays mais absent de cette source.",
+  "verifier": false
+ },
+ {
+  "id": "su-25-frogfoot",
+  "nom": "Soukhoï Su-25 (Frogfoot)",
+  "type": "bombardier",
+  "archetype": "avion-chasseur",
+  "pays": 643,
+  "fabricant": "Sukhoi",
+  "annee_service": 1981,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 14.36,
+   "longueur_m": 15.53,
+   "masse_max_kg": 17600,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 950,
+   "rayon_km": 375,
+   "plafond_m": 7000,
+   "equipage": 1,
+   "propulsion": "2 turboréacteurs Soyuz/Gavrilov R-195 (44,18 kN chacun)"
+  },
+  "description": "Avion d'appui rapproché monoplace blindé, en service depuis 1981. Il a été largement exporté et engagé dans de nombreux conflits.",
+  "utilisateurs": [
+   643,
+   112,
+   804
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/su25/"
+  ],
+  "fiabilite": "B",
+  "note": "Avion d'attaque au sol classé 'bombardier' faute de catégorie dédiée. Vitesse 950 km/h au niveau de la mer ; plafond 7 000 m (5 000 m en pleine charge). Le champ 'opérateurs' cite 3 pays mais la section variantes en liste une vingtaine (Afghanistan, Angola, Iran, Irak, Corée du Nord, Pérou...) : non retenus.",
+  "verifier": false
+ },
+ {
+  "id": "su-35s",
+  "nom": "Soukhoï Su-35S (Flanker-E)",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 643,
+  "fabricant": "Sukhoi",
+  "annee_service": null,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 15.3,
+   "longueur_m": 21.9,
+   "masse_max_kg": 34500,
+   "charge_utile_kg": 8000,
+   "vitesse_kmh": 2390,
+   "rayon_km": null,
+   "plafond_m": 18000,
+   "equipage": 1,
+   "propulsion": "2 turboréacteurs Saturn AL-31F 117S (142,2 kN postcombustion)"
+  },
+  "description": "Chasseur multirôle bimoteur de génération 4++, à poussée vectorielle, évolution de la famille Flanker. En production depuis 2010 pour les forces aériennes russes.",
+  "utilisateurs": [
+   643
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/su-35/"
+  ],
+  "fiabilite": "B",
+  "note": "Date de mise en service non donnée par la source (production série 2010). Portée : 3 600/4 200 km (encadré) vs 1 580 km sur réservoirs internes (texte) : contradictoire, donc rayon null. La Chine a commandé 24 Su-35S en 2015 et l'Indonésie 11 en 2018 selon la source, mais livraison/service non confirmés ici.",
+  "verifier": false
+ },
+ {
+  "id": "su-30sm",
+  "nom": "Soukhoï Su-30SM (Flanker-H)",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 643,
+  "fabricant": "Irkut (bureau d'études Sukhoi)",
+  "annee_service": 2012,
+  "statut": "production",
+  "specs": {
+   "envergure_m": null,
+   "longueur_m": null,
+   "masse_max_kg": null,
+   "charge_utile_kg": 8000,
+   "vitesse_kmh": null,
+   "rayon_km": null,
+   "plafond_m": null,
+   "equipage": 2,
+   "propulsion": "2 turboréacteurs AL-31FP"
+  },
+  "description": "Version biplace multirôle du Su-30 à poussée vectorielle, produite pour la Russie. Elle est entrée en service en novembre 2012.",
+  "utilisateurs": [
+   643,
+   398,
+   112
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/su-30sm-multirole-fighter-aircraft/"
+  ],
+  "fiabilite": "B",
+  "note": "La page ne donne ni dimensions, ni masse, ni plafond ; vitesse Mach 2 seulement ; portée 3 000 km (pas un rayon). Biélorussie : première livraison novembre 2019 (absente de l'encadré opérateurs). La page se contredit sur la base (Su-30MK vs MKI).",
+  "verifier": false
+ },
+ {
+  "id": "su-30mki",
+  "nom": "Soukhoï Su-30MKI (Flanker-H)",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 643,
+  "fabricant": "Hindustan Aeronautics Limited (HAL) avec Sukhoi",
+  "annee_service": 2002,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 14.7,
+   "longueur_m": 21.9,
+   "masse_max_kg": 38800,
+   "charge_utile_kg": 8000,
+   "vitesse_kmh": null,
+   "rayon_km": null,
+   "plafond_m": null,
+   "equipage": 2,
+   "propulsion": "2 turboréacteurs AL-31FP"
+  },
+  "description": "Version indienne biplace du Su-30, à poussée vectorielle, assemblée sous licence par HAL. Elle forme l'ossature de la flotte de chasse de l'Indian Air Force.",
+  "utilisateurs": [
+   356
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/su-30mki-multirole-fighter-aircraft-india/"
+  ],
+  "fiabilite": "B",
+  "note": "Pays d'origine : Russie (conception Sukhoi), assemblage indien. Vitesse Mach 1,9 (pas de km/h). Commandes contradictoires (222, 260 en service en janvier 2020, 272 sur légende). 3 000 km sans ravitaillement ; 8 000 km avec deux ravitaillements.",
+  "verifier": false
+ },
+ {
+  "id": "su-34",
+  "nom": "Soukhoï Su-34 (Fullback)",
+  "type": "bombardier",
+  "archetype": "avion-chasseur",
+  "pays": 643,
+  "fabricant": "Sukhoi",
+  "annee_service": null,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 14.05,
+   "longueur_m": 23.34,
+   "masse_max_kg": 45100,
+   "charge_utile_kg": 8000,
+   "vitesse_kmh": 1900,
+   "rayon_km": 600,
+   "plafond_m": 14000,
+   "equipage": 2,
+   "propulsion": "2 turboréacteurs NPO Saturn AL-31F"
+  },
+  "description": "Chasseur-bombardier biplace à cockpit côte à côte, destiné à remplacer le Su-24. Il est exclusivement utilisé par les forces armées russes.",
+  "utilisateurs": [
+   643
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/su34/"
+  ],
+  "fiabilite": "B",
+  "note": "Date de service : la page indique 2014 mais les premières livraisons de série datent de décembre 2006 : contradictoire, donc null. Charge '8 000 lg' (faute de frappe probable pour kg). Rayon 600 km (réservoirs internes), 1 130 km (réservoirs externes). Vitesse 1 900 km/h en altitude (1 300 au sol). Aucun client export nommé.",
+  "verifier": false
+ },
+ {
+  "id": "su-57",
+  "nom": "Soukhoï Su-57 (Felon)",
+  "type": "chasse",
+  "archetype": "avion-chasseur-furtif",
+  "pays": 643,
+  "fabricant": "Sukhoi",
+  "annee_service": 2020,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 14.1,
+   "longueur_m": 20.1,
+   "masse_max_kg": 35000,
+   "charge_utile_kg": 10000,
+   "vitesse_kmh": 2135,
+   "rayon_km": 1250,
+   "plafond_m": 20000,
+   "equipage": 1,
+   "propulsion": "2 turboréacteurs Saturn AL-41F1 (142,2 kN postcombustion) ; Izdelie 117 selon Airforce Technology"
+  },
+  "description": "Chasseur furtif monoplace bimoteur russe, doté de soutes internes. Le premier exemplaire a été livré aux forces aériennes russes en décembre 2020.",
+  "utilisateurs": [
+   643
+  ],
+  "sources": [
+   "https://www.armyrecognition.com/military-products/air/fighter/su-57",
+   "https://www.airforce-technology.com/projects/sukhoi-su-57-felon-fighter-jet-russia/"
+  ],
+  "fiabilite": "B",
+  "note": "Specs : Army Recognition (Airforce Technology ne donne que Mach 2 et 3 500 km). Algérie : achat confirmé en février 2025, livraisons attendues (non retenue comme utilisatrice). Airforce Technology contient des dates de premier vol/production incohérentes.",
+  "verifier": false,
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sukhoi_T-50_in_2011.jpg",
+   "auteur": "Dmitry Zherdin",
+   "licence": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sukhoi_T-50_in_2011.jpg",
+   "verifie_modele": "incertain"
+  }
+ },
+ {
+  "id": "mig-31",
+  "nom": "Mikoyan MiG-31 (Foxhound)",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 643,
+  "fabricant": "Mikoyan",
+  "annee_service": 1982,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 14.0,
+   "longueur_m": 21.5,
+   "masse_max_kg": 46200,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 3000,
+   "rayon_km": 720,
+   "plafond_m": 20600,
+   "equipage": 2,
+   "propulsion": "2 turboréacteurs D-30F6 (15 500 kgf chacun)"
+  },
+  "description": "Intercepteur biplace à très haute vitesse destiné à la défense aérienne. Il est utilisé par la Russie et le Kazakhstan.",
+  "utilisateurs": [
+   643,
+   398
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/mig-31/"
+  ],
+  "fiabilite": "B",
+  "note": "Date : infobox 1982 (opérationnel dans la PVO), mais le texte dit service en septembre 1975 : contradictoire. Envergure 14 m (13,45 m pour la variante MiG-31E). Vitesse 3 000 km/h en altitude (1 500 au sol). Rayon 720 km à Mach 2,35.",
+  "verifier": true
+ },
+ {
+  "id": "tu-95ms",
+  "nom": "Tupolev Tu-95MS (Bear-H)",
+  "type": "bombardier",
+  "archetype": "avion-bombardier",
+  "pays": 643,
+  "fabricant": "Tupolev",
+  "annee_service": null,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 50.05,
+   "longueur_m": 49.6,
+   "masse_max_kg": 185000,
+   "charge_utile_kg": 20000,
+   "vitesse_kmh": 830,
+   "rayon_km": null,
+   "plafond_m": 10500,
+   "equipage": 7,
+   "propulsion": "4 turbopropulseurs Kouznetsov NK-12MP (15 000 ch chacun)"
+  },
+  "description": "Bombardier stratégique à turbopropulseurs lanceur de missiles de croisière, produit de 1981 à 1992. Plusieurs appareils ont été détruits ou endommagés par des frappes ukrainiennes.",
+  "utilisateurs": [
+   643
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/tu-95ms-strategic-bomber/"
+  ],
+  "fiabilite": "B",
+  "note": "Date de service non indiquée par la source (production série 1981-1992). Portée 10 500 km, identique au plafond 10 500 m : possible erreur de copie. Vitesse 830 km/h (croisière 550).",
+  "verifier": true
+ },
+ {
+  "id": "tu-160",
+  "nom": "Tupolev Tu-160 (Blackjack)",
+  "type": "bombardier",
+  "archetype": "avion-bombardier",
+  "pays": 643,
+  "fabricant": "Tupolev",
+  "annee_service": 1987,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 55.7,
+   "longueur_m": 54.1,
+   "masse_max_kg": 275000,
+   "charge_utile_kg": 40000,
+   "vitesse_kmh": 2220,
+   "rayon_km": 7300,
+   "plafond_m": 16000,
+   "equipage": 4,
+   "propulsion": "4 turboréacteurs Samara NK-321"
+  },
+  "description": "Bombardier stratégique supersonique à géométrie variable, le plus lourd et le plus rapide du genre. Il est entré en service en avril 1987 en Ukraine, puis a été repris par la Russie.",
+  "utilisateurs": [
+   643
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/tu-160-blackjack/",
+   "https://www.armyrecognition.com/military-products/air/bomber/tu-160-blackjack-tupolev"
+  ],
+  "fiabilite": "B",
+  "note": "Envergure 55,7 m à 20° de flèche (35,6 m à 65°, AFT donne 35,6). Charge 40 000 kg = charge max de combat (9 000 normale). Contradictions : 35/36 construits ; carburant 148/160 t. Ukraine est citée comme premier utilisateur (ancien).",
+  "verifier": false
+ },
+ {
+  "id": "tu-22m3",
+  "nom": "Tupolev Tu-22M3 (Backfire-C)",
+  "type": "bombardier",
+  "archetype": "avion-bombardier",
+  "pays": 643,
+  "fabricant": "Tupolev",
+  "annee_service": 1983,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": null,
+   "longueur_m": 42.4,
+   "masse_max_kg": 126400,
+   "charge_utile_kg": 24000,
+   "vitesse_kmh": null,
+   "rayon_km": null,
+   "plafond_m": 14000,
+   "equipage": 4,
+   "propulsion": "2 turboréacteurs Kouznetsov NK-25"
+  },
+  "description": "Bombardier à géométrie variable porteur de missiles anti-navires Kh-22, mis en service en 1983 dans sa version M3. Il est utilisé par l'aviation à long rayon d'action et l'aviation navale russes.",
+  "utilisateurs": [
+   643
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/tupolev-tu-22m-strategic-bomber/",
+   "https://www.armyrecognition.com/military-products/air/bomber/tu-22m3-backfire-c"
+  ],
+  "fiabilite": "B",
+  "note": "Divergences : envergure 34,2 m (AFT) vs 23,3 m (Army Recognition, probablement ailes en flèche) ; vitesse 2 300 (AFT) vs 2 000 km/h (AR) ; donc null. Date : infobox AFT 1972 (début Tu-22M2), texte 1983. Army Recognition cite aussi Inde et Ukraine comme utilisateurs (anciens/non confirmés, non retenus). Plafond 14 000 m = altitude max AFT.",
+  "verifier": true
+ },
+ {
+  "id": "f-35a",
+  "nom": "Lockheed Martin F-35A Lightning II",
+  "type": "chasse",
+  "archetype": "avion-chasseur-furtif",
+  "pays": 840,
+  "fabricant": "Lockheed Martin",
+  "annee_service": null,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 10.7,
+   "longueur_m": 15.7,
+   "masse_max_kg": null,
+   "charge_utile_kg": 8160,
+   "vitesse_kmh": null,
+   "rayon_km": 1093,
+   "plafond_m": 15000,
+   "equipage": 1,
+   "propulsion": "1 turboréacteur Pratt & Whitney F135-PW-100"
+  },
+  "description": "Version à décollage conventionnel du chasseur furtif F-35, la plus répandue du programme. Elle est utilisée par l'US Air Force et de nombreux pays partenaires.",
+  "utilisateurs": [
+   840,
+   392,
+   410,
+   528,
+   36,
+   376
+  ],
+  "sources": [
+   "https://www.f35.com/content/dam/lockheed-martin/aero/f35/documents/FG21-00000_001F35FastFactsV2_2021.pdf",
+   "https://www.airforce-technology.com/projects/jsf/"
+  ],
+  "fiabilite": "A",
+  "note": "Constructeur : masse 'maximum weight 70 000 lb class' (pas explicitement MTOW -> null). Vitesse Mach 1,6 (pas de km/h). Rayon d'action 1 093 km (profil USAF). Plafond : 'above 50 000 ft (15 km)' selon Airforce Technology (général). Date d'entrée en service non donnée. Utilisateurs retenus : ceux ayant des appareils reçus/en service d'après les sources (US, Japon, Corée du Sud (40 reçus), Pays-Bas (IOC janv. 2022), Australie, Israël) ; Royaume-Uni, Italie, Norvège, Danemark etc. sont aussi cités avec commandes mais sans précision de variante.",
+  "verifier": false,
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/F-35A_Lightning_II_140310-F-NG006-007.JPG",
+   "auteur": "Staff Sgt. Darlene Seltmann, U.S. Air Force",
+   "licence": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:F-35A_Lightning_II_140310-F-NG006-007.JPG",
+   "verifie_modele": "oui"
+  }
+ },
+ {
+  "id": "f-35b",
+  "nom": "Lockheed Martin F-35B Lightning II",
+  "type": "chasse",
+  "archetype": "avion-chasseur-furtif",
+  "pays": 840,
+  "fabricant": "Lockheed Martin",
+  "annee_service": null,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 10.7,
+   "longueur_m": 15.6,
+   "masse_max_kg": null,
+   "charge_utile_kg": 6800,
+   "vitesse_kmh": null,
+   "rayon_km": 833,
+   "plafond_m": 15000,
+   "equipage": 1,
+   "propulsion": "1 turboréacteur Pratt & Whitney F135-PW-600 avec ventilateur de sustentation"
+  },
+  "description": "Version à décollage court et atterrissage vertical (STOVL) du F-35, premier chasseur furtif supersonique de ce type. Elle est utilisée par l'US Marine Corps, le Royaume-Uni et l'Italie.",
+  "utilisateurs": [
+   840,
+   826,
+   380
+  ],
+  "sources": [
+   "https://www.f35.com/content/dam/lockheed-martin/aero/f35/documents/fg15-1280_002_f-35b_pc.pdf",
+   "https://www.f35.com/f35/news-and-features/The-ABCs-of-F-35.html"
+  ],
+  "fiabilite": "A",
+  "note": "Masse 'maximum weight 60 000 lb class' (non MTOW -> null). Vitesse Mach 1,6. Rayon 833 km (profil USMC), portée > 1 667 km. Plafond générique F-35 (>15 km, Airforce Technology). Japon : jusqu'à 42 F-35B commandés (non utilisateur). Date de service non donnée.",
+  "verifier": false
+ },
+ {
+  "id": "f-35c",
+  "nom": "Lockheed Martin F-35C Lightning II",
+  "type": "chasse",
+  "archetype": "avion-chasseur-furtif",
+  "pays": 840,
+  "fabricant": "Lockheed Martin",
+  "annee_service": null,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 13.1,
+   "longueur_m": 15.7,
+   "masse_max_kg": null,
+   "charge_utile_kg": 8160,
+   "vitesse_kmh": null,
+   "rayon_km": 1100,
+   "plafond_m": 15000,
+   "equipage": 1,
+   "propulsion": "1 turboréacteur Pratt & Whitney F135-PW-100"
+  },
+  "description": "Version embarquée sur porte-avions du F-35, à voilure agrandie et train renforcé. Elle est utilisée par l'US Navy et l'US Marine Corps.",
+  "utilisateurs": [
+   840
+  ],
+  "sources": [
+   "https://www.f35.com/content/dam/lockheed-martin/aero/f35/documents/FG21-00000_001F35FastFactsV2_2021.pdf",
+   "https://www.f35.com/f35/news-and-features/everything-you-need-to-know-about-the-f-35c.html"
+  ],
+  "fiabilite": "A",
+  "note": "Masse 'maximum weight 70 000 lb class' (non MTOW -> null). Vitesse Mach 1,6. Rayon 1 100 km (profil USN). Plafond générique F-35. US Navy prévoit 273 F-35C.",
+  "verifier": false
+ },
+ {
+  "id": "f-35i-adir",
+  "nom": "Lockheed Martin F-35I Adir",
+  "type": "chasse",
+  "archetype": "avion-chasseur-furtif",
+  "pays": 840,
+  "fabricant": "Lockheed Martin",
+  "annee_service": 2017,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 10.7,
+   "longueur_m": 15.7,
+   "masse_max_kg": 31800,
+   "charge_utile_kg": 8160,
+   "vitesse_kmh": null,
+   "rayon_km": 1000,
+   "plafond_m": 18300,
+   "equipage": 1,
+   "propulsion": "1 turboréacteur Pratt & Whitney F135 (191,27 kN avec postcombustion)"
+  },
+  "description": "Variante israélienne du F-35A, déclarée opérationnelle en décembre 2017. La flotte compte 48 appareils en janvier 2026, avec un objectif de 75.",
+  "utilisateurs": [
+   376
+  ],
+  "sources": [
+   "https://www.armyrecognition.com/news/aerospace-news/2026/israel-deploys-three-new-f-35i-adir-fighter-jets-in-combat-as-fleet-reaches-48-units",
+   "https://www.airforce-technology.com/projects/jsf/"
+  ],
+  "fiabilite": "B",
+  "note": "Plafond 18 300 m selon Army Recognition contre 'above 50 000 ft (15 km)' pour le F-35 en général : divergence. La source ne nomme pas le constructeur de la cellule (Lockheed Martin déduit de la famille F-35A). Vitesse Mach 1,6 sans km/h. Rayon 'over 1 000 km'.",
+  "verifier": true
+ },
+ {
+  "id": "f-22a-raptor",
+  "nom": "Lockheed Martin / Boeing F-22A Raptor",
+  "type": "chasse",
+  "archetype": "avion-chasseur-furtif",
+  "pays": 840,
+  "fabricant": "Lockheed Martin et Boeing",
+  "annee_service": 2005,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 13.6,
+   "longueur_m": 18.9,
+   "masse_max_kg": 38000,
+   "charge_utile_kg": null,
+   "vitesse_kmh": null,
+   "rayon_km": null,
+   "plafond_m": 15000,
+   "equipage": 1,
+   "propulsion": "2 turboréacteurs Pratt & Whitney F119-PW-100 avec tuyères à poussée vectorielle"
+  },
+  "description": "Chasseur de supériorité aérienne furtif, capable de supercroisière. Il est exclusivement utilisé par l'US Air Force, qui en aligne 183.",
+  "utilisateurs": [
+   840
+  ],
+  "sources": [
+   "https://www.wads.ang.af.mil/About-Us/Fact-Sheets/Article/1175462/f-22-factsheet/",
+   "https://www.airforce-technology.com/projects/f22a-raptor/"
+  ],
+  "fiabilite": "A",
+  "note": "Vitesse 'Mach 2 class' (pas de km/h). Portée 1 600 nm (>2 960 km) en convoyage, pas un rayon. Plafond 'above 50 000 ft (15 km)'. IOC décembre 2005. Production terminée (183 en service décembre 2014).",
+  "verifier": false
+ },
+ {
+  "id": "f-15e-strike-eagle",
+  "nom": "McDonnell Douglas (Boeing) F-15E Strike Eagle",
+  "type": "bombardier",
+  "archetype": "avion-chasseur",
+  "pays": 840,
+  "fabricant": "McDonnell Douglas (Boeing)",
+  "annee_service": 1989,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 13.0,
+   "longueur_m": 19.44,
+   "masse_max_kg": 36450,
+   "charge_utile_kg": null,
+   "vitesse_kmh": null,
+   "rayon_km": null,
+   "plafond_m": 18288,
+   "equipage": 2,
+   "propulsion": "2 turboréacteurs Pratt & Whitney F100-PW-220 ou 229"
+  },
+  "description": "Chasseur-bombardier biplace tous temps, version d'attaque de l'F-15. Il est utilisé aux États-Unis et par plusieurs clients de variantes dérivées.",
+  "utilisateurs": [
+   840,
+   376,
+   682,
+   410,
+   702
+  ],
+  "sources": [
+   "https://www.seymourjohnson.af.mil/About-Us/Fact-Sheets/F-15E-Strike-Eagle/",
+   "https://www.airforce-technology.com/projects/f15/"
+  ],
+  "fiabilite": "A",
+  "note": "Date = IOC septembre 1989 (premier exemplaire livré avril 1988). Masse 36 450 kg (USAF) ; AFT donne 36 700 kg. Vitesse : USAF 1 875 mph (Mach 2,5+) vs AFT 2 660 km/h : discordant, donc null. Utilisateurs via variantes (F-15I Israël, F-15S/SA Arabie saoudite, F-15K Corée du Sud, F-15SG Singapour) : Airforce Technology cite Israël, Arabie saoudite, Japon (F-15J, hors E), et mentionne F-15K/SG ; Qatar non cité par les sources.",
+  "verifier": false
+ },
+ {
+  "id": "f-15i-raam",
+  "nom": "Boeing F-15I Ra'am",
+  "type": "bombardier",
+  "archetype": "avion-chasseur",
+  "pays": 840,
+  "fabricant": "McDonnell Douglas (Boeing)",
+  "annee_service": 1998,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 13.5,
+   "longueur_m": 19.43,
+   "masse_max_kg": 36750,
+   "charge_utile_kg": 11000,
+   "vitesse_kmh": null,
+   "rayon_km": null,
+   "plafond_m": null,
+   "equipage": null,
+   "propulsion": "2 turboréacteurs Pratt & Whitney F100-PW-229 (29 000 lbf chacun)"
+  },
+  "description": "Variante israélienne biplace du F-15E, en service depuis 1998 dans l'Israeli Air Force. Elle emporte jusqu'à 11 tonnes d'armement.",
+  "utilisateurs": [
+   376
+  ],
+  "sources": [
+   "https://www.iaf.org.il/187-en/IAF.aspx"
+  ],
+  "fiabilite": "B",
+  "note": "Source unique : Israeli Air Force. Envergure donnée comme 13,5 m (le F-15E est à 13,0 m : à vérifier). Vitesse Mach 2,5 en altitude, 1 482 km/h à basse altitude. Portée 4 450 km (pas un rayon). Appareil biplace ('tandem seat') sans nombre d'équipage explicite.",
+  "verifier": true
+ },
+ {
+  "id": "f-15c-eagle",
+  "nom": "McDonnell Douglas F-15C Eagle",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 840,
+  "fabricant": "McDonnell Douglas (Boeing)",
+  "annee_service": 1972,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 13.0,
+   "longueur_m": 19.44,
+   "masse_max_kg": 30844,
+   "charge_utile_kg": null,
+   "vitesse_kmh": null,
+   "rayon_km": null,
+   "plafond_m": 19812,
+   "equipage": 1,
+   "propulsion": "2 turboréacteurs Pratt & Whitney F100-PW-100, 220 ou 229"
+  },
+  "description": "Chasseur de supériorité aérienne bimoteur. La version C est monoplace et la D biplace ; la fiche USAF compte 235 appareils en 2023-2025.",
+  "utilisateurs": [
+   840
+  ],
+  "sources": [
+   "https://www.104fw.ang.af.mil/About/Fact-Sheets/Article/3409364/f-15-eagle/"
+  ],
+  "fiabilite": "B",
+  "note": "Date 'July 1972' = début de déploiement de la famille F-15 (fiche USAF). Vitesse : fiche USAF 1 875 mph (Mach 2,5+), non convertie car AFT donne un autre chiffre pour l'F-15E. Israël (F-15 Baz) et autres utilisateurs d'F-15A/C non confirmés dans les sources lues.",
+  "verifier": false
+ },
+ {
+  "id": "fa-18e-f-super-hornet",
+  "nom": "Boeing F/A-18E/F Super Hornet",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 840,
+  "fabricant": "Boeing (McDonnell Douglas)",
+  "annee_service": null,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 13.61,
+   "longueur_m": 18.31,
+   "masse_max_kg": 29937,
+   "charge_utile_kg": null,
+   "vitesse_kmh": null,
+   "rayon_km": 741,
+   "plafond_m": 15240,
+   "equipage": 1,
+   "propulsion": "2 turboréacteurs General Electric F414-GE-400 (22 000 lbf chacun)"
+  },
+  "description": "Chasseur embarqué multirôle, version plus grande du F/A-18. L'E est monoplace et le F biplace.",
+  "utilisateurs": [
+   840,
+   36,
+   414
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/fa18/"
+  ],
+  "fiabilite": "B",
+  "note": "Source en unités impériales converties (44 ft 8 in ; 60 ft 1 in ; 66 000 lb ; 400 nm ; 50 000 ft). Date de service non donnée (premières livraisons décembre 1998, première mission en 2002). Vitesse 'plus de Mach 1,8'. Equipage 1 (E) ou 2 (F).",
+  "verifier": false
+ },
+ {
+  "id": "b-52h-stratofortress",
+  "nom": "Boeing B-52H Stratofortress",
+  "type": "bombardier",
+  "archetype": "avion-bombardier",
+  "pays": 840,
+  "fabricant": "Boeing",
+  "annee_service": 1961,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 56.4,
+   "longueur_m": 48.5,
+   "masse_max_kg": 219600,
+   "charge_utile_kg": 31500,
+   "vitesse_kmh": 1046,
+   "rayon_km": null,
+   "plafond_m": 15240,
+   "equipage": 5,
+   "propulsion": "8 turboréacteurs Pratt & Whitney TF33-P-3/103"
+  },
+  "description": "Bombardier stratégique subsonique à huit réacteurs, en service depuis 1961 dans sa version H. Il est en cours de remotorisation (Rolls-Royce F130).",
+  "utilisateurs": [
+   840
+  ],
+  "sources": [
+   "https://www.afgsc.af.mil/About/Fact-Sheets/Article/630716/b-52-stratofortress/",
+   "https://www.airforce-technology.com/projects/b52/"
+  ],
+  "fiabilite": "A",
+  "note": "Fiche USAF : 650 mph (Mach 0,84, converti 1 046 km/h) ; plafond 50 000 ft = 15 240 m (USAF donne 15 151,5 m). 1961 = date AFT pour le B-52H (IOC USAF d'avril 1952 pour le B-52 d'origine). Inventaire USAF : 58 actifs et 18 réserve ; AFT donne 76 en service (donnée incohérente).",
+  "verifier": false
+ },
+ {
+  "id": "b-1b-lancer",
+  "nom": "Rockwell (Boeing) B-1B Lancer",
+  "type": "bombardier",
+  "archetype": "avion-bombardier",
+  "pays": 840,
+  "fabricant": "Rockwell International (Boeing)",
+  "annee_service": 1986,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 41.8,
+   "longueur_m": 44.5,
+   "masse_max_kg": 216634,
+   "charge_utile_kg": 34019,
+   "vitesse_kmh": 1448,
+   "rayon_km": null,
+   "plafond_m": 9144,
+   "equipage": 4,
+   "propulsion": "4 turboréacteurs General Electric F101-GE-102"
+  },
+  "description": "Bombardier stratégique supersonique à géométrie variable, destiné à la pénétration à basse altitude. Il est exclusivement utilisé par l'US Air Force.",
+  "utilisateurs": [
+   840
+  ],
+  "sources": [
+   "https://www.afgsc.af.mil/About/Fact-Sheets/Article/630718/b-1b-lancer/",
+   "https://www.airforce-technology.com/projects/b-1b/"
+  ],
+  "fiabilite": "A",
+  "note": "Envergure 41,8 m ailes avancées (24,1 m ailes en flèche). Masse max 216 634 kg (USAF) contre 216 363 kg (AFT). Vitesse 1 448 km/h (900 mph, AFT). Plafond 'more than 30 000 ft'. IOC octobre 1986 ; inventaire actif 44.",
+  "verifier": false
+ },
+ {
+  "id": "b-2-spirit",
+  "nom": "Northrop Grumman B-2 Spirit",
+  "type": "bombardier",
+  "archetype": "avion-bombardier",
+  "pays": 840,
+  "fabricant": "Northrop Grumman",
+  "annee_service": 1997,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 52.12,
+   "longueur_m": 20.9,
+   "masse_max_kg": 152634,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 1192,
+   "rayon_km": null,
+   "plafond_m": 15240,
+   "equipage": 2,
+   "propulsion": "4 turboréacteurs General Electric F118-GE-100"
+  },
+  "description": "Bombardier stratégique furtif en aile volante, en service depuis 1997. Il est exclusivement utilisé par l'US Air Force, qui en aligne 19-20.",
+  "utilisateurs": [
+   840
+  ],
+  "sources": [
+   "https://www.afgsc.af.mil/About/Fact-Sheets/Article/630717/b-2-spirit/",
+   "https://www.airforce-technology.com/projects/b2/"
+  ],
+  "fiabilite": "A",
+  "note": "Charge : USAF 60 000 lb (27 216 kg) vs AFT 40 000 lb : divergent, donc null. Vitesse 'high subsonic' ; 331 m/s (AFT) converti = 1 192 km/h. IOC avril 1997 (FOC décembre 2003 selon AFT). Masse max 152 634 kg (USAF) vs 336 000/336 500 lb (AFT).",
+  "verifier": false
+ },
+ {
+  "id": "b-21-raider",
+  "nom": "Northrop Grumman B-21 Raider",
+  "type": "bombardier",
+  "archetype": "avion-bombardier",
+  "pays": 840,
+  "fabricant": "Northrop Grumman",
+  "annee_service": null,
+  "statut": "essais",
+  "specs": {
+   "envergure_m": null,
+   "longueur_m": null,
+   "masse_max_kg": null,
+   "charge_utile_kg": null,
+   "vitesse_kmh": null,
+   "rayon_km": null,
+   "plafond_m": null,
+   "equipage": null,
+   "propulsion": null
+  },
+  "description": "Futur bombardier stratégique furtif de l'US Air Force, dévoilé en décembre 2022. Plusieurs appareils sont en essais en vol et la production s'accélère.",
+  "utilisateurs": [],
+  "sources": [
+   "https://www.northropgrumman.com/what-we-do/aircraft/b-21-raider/10-facts",
+   "https://www.airforce-technology.com/projects/b-21-raider-stealth-bomber-usa/"
+  ],
+  "fiabilite": "B",
+  "note": "Aucune caractéristique chiffrée publiée dans les sources consultées. L'USAF prévoit au moins 100 appareils ; Ellsworth AFB est la première base. Fiche af.mil non lisible. Aucun utilisateur opérationnel à ce stade.",
+  "verifier": false
+ },
+ {
+  "id": "eurofighter-typhoon",
+  "nom": "Eurofighter Typhoon",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 826,
+  "fabricant": "Eurofighter GmbH (BAE Systems, Airbus, Leonardo)",
+  "annee_service": 2003,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 10.95,
+   "longueur_m": 15.96,
+   "masse_max_kg": null,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 2495,
+   "rayon_km": null,
+   "plafond_m": null,
+   "equipage": null,
+   "propulsion": "2 turboréacteurs Eurojet EJ200 (90 kN avec postcombustion)"
+  },
+  "description": "Chasseur multirôle bimoteur à aile delta et canards, issu d'un programme multinational. Il est utilisé par le Royaume-Uni, l'Allemagne, l'Italie, l'Espagne, l'Autriche, l'Arabie saoudite et Oman.",
+  "utilisateurs": [
+   826,
+   276,
+   380,
+   724,
+   40,
+   682,
+   512
+  ],
+  "sources": [
+   "https://www.eurofighter.com/the-aircraft/performance",
+   "https://www.airforce-technology.com/projects/ef2000/"
+  ],
+  "fiabilite": "B",
+  "note": "Programme multinational (Royaume-Uni, Allemagne, Italie, Espagne) : pays principal Royaume-Uni retenu. Date 2003 = homologation (30 juin 2003) et premières livraisons à la Luftwaffe (août 2003). Vitesse 2 495 km/h à Mach 2,0 en altitude (constructeur). Portée 2 900 km (pas un rayon). La page AFT contient des incohérences sur les quantités de commande.",
+  "verifier": false,
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Royal_Air_Force_Eurofighter_Typhoon_FGR4_MOD_45160574.jpg",
+   "auteur": "LAC Horgan / MoD (Crown copyright)",
+   "licence": "Open Government Licence v1.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Air_Force_Eurofighter_Typhoon_FGR4_MOD_45160574.jpg",
+   "verifie_modele": "oui"
+  }
+ },
+ {
+  "id": "tornado-ids",
+  "nom": "Panavia Tornado IDS",
+  "type": "bombardier",
+  "archetype": "avion-chasseur",
+  "pays": 826,
+  "fabricant": "Panavia Aircraft GmbH (BAE Systems, MBB, Aeritalia)",
+  "annee_service": null,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 13.9,
+   "longueur_m": 17.2,
+   "masse_max_kg": null,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 1482,
+   "rayon_km": null,
+   "plafond_m": null,
+   "equipage": null,
+   "propulsion": "2 turboréacteurs Turbo-Union RB199 Mk103"
+  },
+  "description": "Avion d'attaque biplace à géométrie variable, issu d'un programme trinational. Il a été utilisé par l'Allemagne, l'Italie, le Royaume-Uni et l'Arabie saoudite.",
+  "utilisateurs": [
+   276,
+   380,
+   826,
+   682
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/tornado/"
+  ],
+  "fiabilite": "C",
+  "note": "Programme multinational ; pays principal Royaume-Uni retenu. Date : encadré janvier 1982 vs texte 1980 : null. Envergure 13,9 m ailes dépliées ; la page donne la même valeur 'en flèche' (incohérent). Vitesse 800 kt (converti 1 482 km/h). Page ancienne ; statut actuel des flottes (retraits) non précisé par la source.",
+  "verifier": true
+ },
+ {
+  "id": "fa-50",
+  "nom": "KAI FA-50 Golden Eagle",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 410,
+  "fabricant": "Korea Aerospace Industries (KAI)",
+  "annee_service": 2013,
+  "statut": "production",
+  "specs": {
+   "envergure_m": null,
+   "longueur_m": 13.14,
+   "masse_max_kg": 12300,
+   "charge_utile_kg": 4500,
+   "vitesse_kmh": 1838,
+   "rayon_km": null,
+   "plafond_m": null,
+   "equipage": 2,
+   "propulsion": "1 turboréacteur General Electric F404-GE-102 (17 700 lbf)"
+  },
+  "description": "Avion d'entraînement avancé et de combat léger biplace dérivé du T-50. Il équipe la Corée du Sud, avec des clients à l'export (Indonésie, Philippines, Thaïlande ; commandes Pologne et Malaisie).",
+  "utilisateurs": [
+   410,
+   608,
+   360,
+   764
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/fa-50-light-combat-aircraft-south-korea/"
+  ],
+  "fiabilite": "B",
+  "note": "Date : livraisons à la ROKAF depuis 2013 (FOC 2016). Envergure non étiquetée (9,45 m 'in width' -> null). Vitesse Mach 1,5 = 1 837,5 km/h (arrondi 1 838). Pologne (48 FA-50, contrat 2022) et Malaisie (18, 2023) sont des commandes. Irak non mentionné. Fiche Pologne FA-50GF.",
+  "verifier": false
+ },
+ {
+  "id": "tejas-mk1",
+  "nom": "HAL Tejas Mk1",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 356,
+  "fabricant": "Hindustan Aeronautics Limited (HAL)",
+  "annee_service": null,
+  "statut": "production",
+  "specs": {
+   "envergure_m": null,
+   "longueur_m": 13.2,
+   "masse_max_kg": 13500,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 1975,
+   "rayon_km": null,
+   "plafond_m": 15240,
+   "equipage": 1,
+   "propulsion": "1 turboréacteur General Electric F404-IN20"
+  },
+  "description": "Chasseur léger monomoteur à aile delta conçu en Inde, successeur partiel du MiG-21. La version Mk1A est en cours de commande par l'Indian Air Force.",
+  "utilisateurs": [
+   356
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/tejas/"
+  ],
+  "fiabilite": "B",
+  "note": "Date contradictoire (en-tête juillet 2016 ; texte mise en service mai 2020 ; FOC février 2019) : null. Envergure non étiquetée ('8,2 m width'). Vitesse Mach 1,6 = 1 975 km/h. Altitude max 15 240 m (non étiquetée plafond). Commandes Mk1A : 83 (2021) ou 97 (2025).",
+  "verifier": false
+ },
+ {
+  "id": "j-20",
+  "nom": "Chengdu J-20 (Mighty Dragon)",
+  "type": "chasse",
+  "archetype": "avion-chasseur-furtif",
+  "pays": 156,
+  "fabricant": "Chengdu Aircraft Corporation (AVIC)",
+  "annee_service": null,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 15.0,
+   "longueur_m": 23.0,
+   "masse_max_kg": 35000,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 2100,
+   "rayon_km": null,
+   "plafond_m": 18000,
+   "equipage": 1,
+   "propulsion": "2 turboréacteurs Shenyang WS-10G (prototype : Saturn 117S)"
+  },
+  "description": "Chasseur furtif lourd bimoteur de l'armée de l'air chinoise. Le fichier pays évoque plus de 330 exemplaires (IISS) en service.",
+  "utilisateurs": [
+   156
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/chengdu-j20/"
+  ],
+  "fiabilite": "C",
+  "note": "La fiche Airforce Technology date de 2011 et parle d'entrée en service 'attendue 2018-2020' : valeurs de projet, donc date null. Statut 'en service' tiré du fichier pays (330+ selon IISS) et non de cette source. Moteurs : WS-10G (tableau) vs Saturn 117S (prototype).",
+  "verifier": true
+ },
+ {
+  "id": "j-10c",
+  "nom": "Chengdu J-10C (Vigorous Dragon)",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 156,
+  "fabricant": "Chengdu Aircraft Corporation (AVIC)",
+  "annee_service": 2018,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 8.78,
+   "longueur_m": 14.57,
+   "masse_max_kg": 19277,
+   "charge_utile_kg": 4500,
+   "vitesse_kmh": 2327,
+   "rayon_km": 550,
+   "plafond_m": 18000,
+   "equipage": null,
+   "propulsion": "1 turboréacteur Saturn AL-31FN ou Shenyang WS-10 (selon la variante)"
+  },
+  "description": "Variante la plus récente du J-10 (radar AESA), mise en service dans l'armée de l'air chinoise en avril 2018. Le Pakistan l'a officiellement mise en service.",
+  "utilisateurs": [
+   156,
+   586
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/j-10/",
+   "https://www.airforce-technology.com/news/pakistan-inducts-j-10c-fighter-jets/"
+  ],
+  "fiabilite": "C",
+  "note": "Les specs sont celles du J-10 de base (page AFT 2020) et non spécifiques au J-10C. Vitesse Mach 1,9 = 2 327 km/h ; rayon 550 km ; portée max 1 850 km. Pakistan : titre d'article AFT ('inducts J-10C'). Egypte : choix annoncé mais pas confirmé ici.",
+  "verifier": true
+ },
+ {
+  "id": "j-10a",
+  "nom": "Chengdu J-10A (Vigorous Dragon)",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 156,
+  "fabricant": "Chengdu Aircraft Corporation (AVIC)",
+  "annee_service": null,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": null,
+   "longueur_m": null,
+   "masse_max_kg": 19277,
+   "charge_utile_kg": null,
+   "vitesse_kmh": null,
+   "rayon_km": 550,
+   "plafond_m": 18000,
+   "equipage": null,
+   "propulsion": "1 turboréacteur Saturn AL-31FN"
+  },
+  "description": "Première version de série du chasseur monomoteur à aile delta et canards chinois, monoplace. Une variante d'exportation (FC-20) a été conçue pour le Pakistan.",
+  "utilisateurs": [
+   156
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/j-10/",
+   "https://www.armyrecognition.com/military-products/air/fighter/chengdu-j-10"
+  ],
+  "fiabilite": "C",
+  "note": "Divergences entre sources : envergure/longueur 8,78/14,57 m (AFT) vs 9,75/16,4 m (Army Recognition) ; vitesse 2 327 vs 2 200 km/h ; date 2005 (AFT, 'rapports') vs 2003 (AR) : null. Pakistan : AR le liste, AFT non (FC-20 : livraisons 2014-2015 selon AR).",
+  "verifier": true
+ },
+ {
+  "id": "j-11",
+  "nom": "Shenyang J-11 (Flanker L)",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 156,
+  "fabricant": "Shenyang Aircraft Corporation (AVIC)",
+  "annee_service": null,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 14.7,
+   "longueur_m": 21.9,
+   "masse_max_kg": 33000,
+   "charge_utile_kg": null,
+   "vitesse_kmh": null,
+   "rayon_km": null,
+   "plafond_m": 19000,
+   "equipage": 1,
+   "propulsion": "2 turboréacteurs Lyulka AL-31F ou WS-10A Taihang"
+  },
+  "description": "Version chinoise du Su-27 produite sous licence puis localisée. Premier appareil assemblé à Shenyang testé en décembre 1998.",
+  "utilisateurs": [
+   156
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/shenyang-j11-multirole-fighter-aircraft-china/"
+  ],
+  "fiabilite": "B",
+  "note": "Vitesse Mach 2,35 (pas de km/h). Pays d'origine du design : Russie (Su-27) ; programme de production chinois. 'Altitude max 19 000 m' non étiquetée plafond. Aucune date formelle de service ; ~100 construits en 2003 (source 2013).",
+  "verifier": false
+ },
+ {
+  "id": "j-16",
+  "nom": "Shenyang J-16 (Flanker N)",
+  "type": "bombardier",
+  "archetype": "avion-chasseur",
+  "pays": 156,
+  "fabricant": "Shenyang Aircraft Corporation (AVIC)",
+  "annee_service": 2013,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 14.7,
+   "longueur_m": 21.9,
+   "masse_max_kg": 35000,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 2900,
+   "rayon_km": null,
+   "plafond_m": 20000,
+   "equipage": 2,
+   "propulsion": "2 turboréacteurs Shenyang WS-10B"
+  },
+  "description": "Chasseur-bombardier biplace dérivé du Su-30MK2, en service dans l'armée de l'air chinoise. Plus de 128 appareils selon Army Recognition.",
+  "utilisateurs": [
+   156
+  ],
+  "sources": [
+   "https://armyrecognition.com/military-products/air/fighter/shenyang-j-16-fighter-jet-data-pictures-video",
+   "https://www.mitchellaerospacepower.org/?p=14802"
+  ],
+  "fiabilite": "B",
+  "note": "Specs principalement Army Recognition ; Mitchell Institute : vitesse Mach 2,4 ; portée max 1 620 nm ; 'combat range' 810 nm (non rayon) ; plafond 65 617 ft = 20 000 m ; IOC 2013-2014. Aucune charge donnée.",
+  "verifier": false
+ },
+ {
+  "id": "j-15",
+  "nom": "Shenyang J-15 (Flying Shark)",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 156,
+  "fabricant": "Shenyang Aircraft Corporation (AVIC)",
+  "annee_service": 2013,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 14.7,
+   "longueur_m": 21.9,
+   "masse_max_kg": 33000,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 2940,
+   "rayon_km": null,
+   "plafond_m": null,
+   "equipage": null,
+   "propulsion": "2 turboréacteurs Shenyang WS-10 (132 kN chacun)"
+  },
+  "description": "Chasseur embarqué lourd dérivé du Su-33, mis en service sur les porte-avions chinois. Il est exclusivement utilisé par la Chine.",
+  "utilisateurs": [
+   156
+  ],
+  "sources": [
+   "https://armyrecognition.com/military-products/air/fighter/shenyang-j-15-flanker-x2-flying-shark-fighter-jet-data-pictures-video"
+  ],
+  "fiabilite": "C",
+  "note": "Source unique (Army Recognition) ; équipage '1 ou 2' donc null ; portée 3 500 km. Vitesse 2 940 km/h (Mach 2,38). Fiche pays évoque 59 appareils (tableau naval).",
+  "verifier": true
+ },
+ {
+  "id": "j-35a",
+  "nom": "Shenyang J-35A",
+  "type": "chasse",
+  "archetype": "avion-chasseur-furtif",
+  "pays": 156,
+  "fabricant": "Shenyang Aircraft Corporation (AVIC)",
+  "annee_service": null,
+  "statut": "essais",
+  "specs": {
+   "envergure_m": 11.5,
+   "longueur_m": 17.3,
+   "masse_max_kg": 28000,
+   "charge_utile_kg": null,
+   "vitesse_kmh": null,
+   "rayon_km": 1200,
+   "plafond_m": null,
+   "equipage": null,
+   "propulsion": "2 turboréacteurs Guizhou WS-19"
+  },
+  "description": "Chasseur furtif bimoteur chinois dérivé du FC-31/J-31, présenté en 2024. Armé de PL-15E en soutes internes selon la source.",
+  "utilisateurs": [
+   156
+  ],
+  "sources": [
+   "https://armyrecognition.com/military-products/air/fighter/j-35a",
+   "https://www.airforce-technology.com/projects/shenyang-j-31-stealth-fighter/"
+  ],
+  "fiabilite": "C",
+  "note": "Army Recognition (début 2026) : prototypes et unités de production à faible cadence en essais, production en série attendue fin 2026/début 2027 ; mais le fichier pays (IISS) cite '54+' J-35A : contradiction sur le statut. Valeurs 'environ'. Vitesse Mach 1,8 (pas de km/h). Pakistan : intérêt non confirmé (jusqu'à 50, après 2029).",
+  "verifier": true
+ },
+ {
+  "id": "h-6k",
+  "nom": "Xi'an H-6K",
+  "type": "bombardier",
+  "archetype": "avion-bombardier",
+  "pays": 156,
+  "fabricant": "Xi'an Aircraft Industrial Corporation (AVIC)",
+  "annee_service": null,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": null,
+   "longueur_m": null,
+   "masse_max_kg": null,
+   "charge_utile_kg": 12000,
+   "vitesse_kmh": null,
+   "rayon_km": 3541,
+   "plafond_m": null,
+   "equipage": 2,
+   "propulsion": "Moteurs D-30 d'origine russe (nombre non précisé par la source)"
+  },
+  "description": "Version modernisée du bombardier H-6 (dérivé du Tu-16), porteur de missiles de croisière. Au moins deux régiments de l'armée de l'air chinoise l'exploitaient en 2015.",
+  "utilisateurs": [
+   156
+  ],
+  "sources": [
+   "https://www.armyrecognition.com/archives/archives-aerospace-defense/aerospace-defense-2015/china-unveils-details-on-h-6k-bomber-long-range-precision-strike-capabilities"
+  ],
+  "fiabilite": "C",
+  "note": "Source journalistique Army Recognition (2015) : rayon 'près de 2 200 miles' (converti en 3 541 km) ; charge 12 t ; équipage de deux d'après la source. Dimensions, masse, vitesse et plafond non donnés. Date de service non indiquée.",
+  "verifier": true
+ },
+ {
+  "id": "jh-7a",
+  "nom": "Xi'an JH-7A (Flounder)",
+  "type": "bombardier",
+  "archetype": "avion-chasseur",
+  "pays": 156,
+  "fabricant": "Xi'an Aircraft Industrial Corporation (AVIC)",
+  "annee_service": 1992,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 12.8,
+   "longueur_m": 21.0,
+   "masse_max_kg": 28475,
+   "charge_utile_kg": 9000,
+   "vitesse_kmh": 1808,
+   "rayon_km": null,
+   "plafond_m": 16000,
+   "equipage": 2,
+   "propulsion": "2 turboréacteurs Xi'an WS-9 (Spey Mk202 sous licence), 91,26 kN chacun"
+  },
+  "description": "Chasseur-bombardier biplace chinois destiné à l'armée de l'air et à l'aéronavale. La version JH-7A en porte le nombre de points d'emport à 11.",
+  "utilisateurs": [
+   156
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/xianjh7fighterbomber/"
+  ],
+  "fiabilite": "B",
+  "note": "Les valeurs concernent JH-7/JH-7A (page 2010, 1992 = JH-7). Portée 1 759 km (normale), 3 700 km (convoyage). Contradictions : origine du moteur ; date 1990/1992 ; effectifs. Pas de client export.",
+  "verifier": false
+ },
+ {
+  "id": "f-14a-tomcat",
+  "nom": "Grumman F-14A Tomcat",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 840,
+  "fabricant": "Grumman",
+  "annee_service": 1972,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 19.55,
+   "longueur_m": 19.1,
+   "masse_max_kg": 33700,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 2485,
+   "rayon_km": null,
+   "plafond_m": 15200,
+   "equipage": 2,
+   "propulsion": "2 turboréacteurs General Electric F110-GE-400 (72 kN / 120 kN avec postcombustion)"
+  },
+  "description": "Chasseur embarqué à géométrie variable, retiré de l'US Navy en 2006. L'Iran est son seul utilisateur actuel.",
+  "utilisateurs": [
+   364
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/f14/"
+  ],
+  "fiabilite": "C",
+  "note": "Envergure 19,55 m ailes déployées (11,58 m en flèche). Vitesse 1 544 mph converti 2 485 km/h. Les moteurs F110 cités sont ceux des F-14B/D ; les F-14A iraniens ont d'autres moteurs d'origine (non précisé par la source). Statut des F-14 iraniens incertain (frappes israéliennes 2026 selon le fichier pays).",
+  "verifier": true
+ },
+ {
+  "id": "f-5e-tiger-ii",
+  "nom": "Northrop F-5E/F Tiger II",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 840,
+  "fabricant": "Northrop",
+  "annee_service": 1975,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 8.13,
+   "longueur_m": 14.45,
+   "masse_max_kg": 11187,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 1700,
+   "rayon_km": null,
+   "plafond_m": 15800,
+   "equipage": 1,
+   "propulsion": "2 turboréacteurs General Electric J85-GE-21B (22,2 kN chacun avec postcombustion)"
+  },
+  "description": "Chasseur léger supersonique, bimoteur, de conception américaine, largement exporté. Il reste utilisé comme avion d'entraînement adverse et dans plusieurs forces aériennes.",
+  "utilisateurs": [
+   840,
+   608,
+   76
+  ],
+  "sources": [
+   "https://www.airforce-technology.com/projects/f-5tiger2/"
+  ],
+  "fiabilite": "B",
+  "note": "Date : 1975 (introduction) ; premier F-5E livré en avril 1973. L'Iran est absent de cette source (le fichier pays le cite pour 50 appareils). Portée 1 405 km (pas un rayon).",
+  "verifier": true
+ },
+ {
+  "id": "su-22-fitter",
+  "nom": "Soukhoï Su-22 (Fitter)",
+  "type": "bombardier",
+  "archetype": "avion-chasseur",
+  "pays": 643,
+  "fabricant": "Sukhoi",
+  "annee_service": null,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": null,
+   "longueur_m": null,
+   "masse_max_kg": null,
+   "charge_utile_kg": 4250,
+   "vitesse_kmh": 2494,
+   "rayon_km": null,
+   "plafond_m": null,
+   "equipage": 1,
+   "propulsion": "1 turboréacteur Lyul'ka AL-21F-3 (24 700 lbf avec postcombustion)"
+  },
+  "description": "Chasseur-bombardier monoplace à géométrie variable, version d'exportation de la famille Su-17. Il a été exporté en Irak, en Afghanistan, en Syrie et en Pologne.",
+  "utilisateurs": [],
+  "sources": [
+   "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197989/sukhoi-su-22m4/"
+  ],
+  "fiabilite": "C",
+  "note": "Fiche du musée de l'USAF pour le Su-22M4 : charge 9 370 lb (4 250 kg) sur huit pylônes ; vitesse 1 550 mph (Mach 2,09) convertie. Dimensions, masse, plafond non donnés. Utilisateurs actuels non établis (liste exportée historique). Iran (Su-22 dans le fichier pays) absent de la source.",
+  "verifier": true
+ },
+ {
+  "id": "mirage-f1",
+  "nom": "Dassault Mirage F1",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 250,
+  "fabricant": "Dassault Aviation",
+  "annee_service": null,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 8.4,
+   "longueur_m": null,
+   "masse_max_kg": 15200,
+   "charge_utile_kg": null,
+   "vitesse_kmh": null,
+   "rayon_km": null,
+   "plafond_m": null,
+   "equipage": 1,
+   "propulsion": "1 turboréacteur SNECMA Atar 9K50 (68 kN avec postcombustion)"
+  },
+  "description": "Chasseur monomoteur à aile haute en flèche, successeur du Mirage III. Il a été largement exporté ; le fichier pays le cite encore en Iran.",
+  "utilisateurs": [
+   250,
+   300,
+   364,
+   368,
+   400,
+   414,
+   434,
+   504,
+   634,
+   710,
+   724
+  ],
+  "sources": [
+   "https://www.globalsecurity.org/military/world/europe/mirage-f1-specs.htm"
+  ],
+  "fiabilite": "C",
+  "note": "Source GlobalSecurity : longueur donnée en deux valeurs conflictuelles (14,94 m / 15,33 m) : null ; plafond '52 000 ft [20 000 m ?]' douteux : null ; vitesse Mach 2,2 (pas de km/h) ; portée de croisière 1 160 nm. Liste d'utilisateurs 'User Country' historique, statut actuel par pays non précisé.",
+  "verifier": true
+ },
+ {
+  "id": "a400m",
+  "nom": "Airbus A400M Atlas",
+  "type": "transport",
+  "archetype": "avion-transport",
+  "pays": 250,
+  "fabricant": "Airbus Defence and Space",
+  "annee_service": 2013,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 42.4,
+   "longueur_m": 45.1,
+   "masse_max_kg": 141000,
+   "charge_utile_kg": 37000,
+   "vitesse_kmh": 781,
+   "rayon_km": 3300,
+   "plafond_m": 12200,
+   "equipage": 3,
+   "propulsion": "4 turbopropulseurs Europrop TP400-D6 (8 200 kW chacun)"
+  },
+  "description": "Transporteur tactique et stratégique européen à quatre turbopropulseurs, capable d'emporter 37 t et d'opérer sur pistes sommaires. Premier appareil livré à l'armée de l'Air française en août 2013.",
+  "utilisateurs": [
+   56,
+   250,
+   276,
+   442,
+   724,
+   792,
+   826,
+   360,
+   398,
+   458
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/A-400M",
+   "https://www.occar.int/resources/site1/General/Work/programmes/A400M-datasheet_eng.pdf"
+  ],
+  "fiabilite": "A",
+  "note": "Vitesse = croisière (781 km/h à 9 450 m) ; Mach 0,72 en vitesse max selon Wikipédia. Rayon = portée à charge max (3 300 km) ; 4 500 km avec 30 t, 8 700 km en convoyage. Équipage : 3 ou 4 selon Wikipédia (OCCAR ne le précise pas). Puissance moteur 8 200 kW (fiche) vs 8 250 kW (texte Wikipédia). Utilisateurs = pays ayant reçu des appareils (Wikipédia) ; autres pays seulement envisagés.",
+  "verifier": false
+ },
+ {
+  "id": "a330-mrtt",
+  "nom": "Airbus A330 MRTT (Voyager KC2/KC3 au Royaume-Uni)",
+  "type": "transport",
+  "archetype": "avion-transport",
+  "pays": 250,
+  "fabricant": "Airbus Defence and Space",
+  "annee_service": 2011,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 60.3,
+   "longueur_m": 58.8,
+   "masse_max_kg": 233000,
+   "charge_utile_kg": 45000,
+   "vitesse_kmh": 870,
+   "rayon_km": 16100,
+   "plafond_m": 12500,
+   "equipage": 3,
+   "propulsion": "2 turboréacteurs Rolls-Royce Trent 772B (316 kN chacun)"
+  },
+  "description": "Ravitailleur et transporteur multirôle dérivé de l'A330-200, avec 111 t de carburant. Le Voyager de la RAF est sa version britannique exploitée via AirTanker.",
+  "utilisateurs": [
+   36,
+   250,
+   528,
+   682,
+   702,
+   410,
+   724,
+   784,
+   826
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/KC-30"
+  ],
+  "fiabilite": "B",
+  "note": "Charge utile = 45 t hors carburant (dont 37 t en soute). Vitesse = croisière ; rayon = portée de convoyage (16 100 km). Équipage : 2 pilotes + 1 opérateur de ravitaillement. Moteurs CF6-80 ou PW4168A pour d'autres clients. Commandes non livrées (non listées en utilisateurs) : Canada (CC-330 Husky), Italie, Pologne, Brésil, Thaïlande. Pays-Bas : flotte partagée (MMF) au bénéfice de plusieurs pays. Fiche constructeur Airbus non accessible.",
+  "verifier": false
+ },
+ {
+  "id": "kc-135",
+  "nom": "Boeing KC-135 Stratotanker (KC-135R/T)",
+  "type": "transport",
+  "archetype": "avion-transport",
+  "pays": 840,
+  "fabricant": "Boeing",
+  "annee_service": 1957,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 39.88,
+   "longueur_m": 41.53,
+   "masse_max_kg": 146285,
+   "charge_utile_kg": 37648,
+   "vitesse_kmh": 853,
+   "rayon_km": 2419,
+   "plafond_m": 15240,
+   "equipage": 3,
+   "propulsion": "4 turbofans CFM International CFM56 (F108), 21 634 lbf chacun"
+  },
+  "description": "Ravitailleur en vol de l'US Air Force en service depuis la fin des années 1950, modernisé en KC-135R/T. Constitue encore l'ossature de la flotte de ravitaillement américaine.",
+  "utilisateurs": [
+   840,
+   792,
+   152
+  ],
+  "sources": [
+   "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/1338706/kc-135-fact-sheet/",
+   "https://en.wikipedia.org/wiki/KC-135Q_Stratotanker"
+  ],
+  "fiabilite": "A",
+  "note": "Année : af.mil indique août 1956 comme date de déploiement, Wikipédia une entrée en service USAF en juin 1957 (retenu). Vitesse : af.mil 530 mph (converti en 853 km/h) ; Wikipédia 580 mph (Mach 0,9) en vitesse max. Rayon = 2 419 km avec 68 t de carburant transférable (ferry 17 766 km). Charge = fret max. Utilisateurs : Inde = un appareil loué pour l'entraînement (non retenu) ; France et Singapour = anciens utilisateurs.",
+  "verifier": false
+ },
+ {
+  "id": "c-130j",
+  "nom": "Lockheed Martin C-130J Super Hercules (C-130J-30)",
+  "type": "transport",
+  "archetype": "avion-transport",
+  "pays": 840,
+  "fabricant": "Lockheed Martin",
+  "annee_service": 1999,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 40.41,
+   "longueur_m": 29.79,
+   "masse_max_kg": 74389,
+   "charge_utile_kg": 21319,
+   "vitesse_kmh": 670,
+   "rayon_km": 3300,
+   "plafond_m": 8534,
+   "equipage": 3,
+   "propulsion": "4 turbopropulseurs Rolls-Royce AE 2100D3 (4 637 ch chacun)"
+  },
+  "description": "Version modernisée du Hercules, seule variante C-130 encore produite. La version allongée C-130J-30 transporte davantage de personnel et de fret.",
+  "utilisateurs": [
+   840,
+   356,
+   124,
+   36,
+   208,
+   578,
+   376,
+   380,
+   250,
+   12,
+   48,
+   50,
+   360,
+   368,
+   414,
+   554,
+   512,
+   682,
+   410,
+   788,
+   634
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lockheed_Martin_C-130J_Super_Hercules",
+   "https://www.lockheedmartin.com/content/dam/lockheed-martin/aero/documents/C-130FastFacts/May2023C130JFastFacts.pdf"
+  ],
+  "fiabilite": "A",
+  "note": "Longueur 29,79 m pour le C-130J standard (34,37 m pour le C-130J-30). Charge utile : 21 319 kg (Lockheed Martin, colonnes non étiquetées) vs 42 000 lb (Wikipédia, soit environ 19 050 kg). Rayon : 3 300 km à 34 000 lb (Wikipédia) vs 4 000 km à 40 000 lb (Lockheed Martin). Plafond : 28 000 ft à 42 000 lb de charge (converti ; plafond absolu 40 386 ft). Vitesse max Wikipédia 670 km/h. Utilisateurs d'après la liste Wikipédia (RAF retirée en juin 2023, non retenue) ; Allemagne, Égypte, Philippines, Turquie, Vietnam, etc. seulement en commande/projet.",
+  "verifier": false
+ },
+ {
+  "id": "c-130h",
+  "nom": "Lockheed C-130H Hercules",
+  "type": "transport",
+  "archetype": "avion-transport",
+  "pays": 840,
+  "fabricant": "Lockheed",
+  "annee_service": 1964,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 40.41,
+   "longueur_m": 29.79,
+   "masse_max_kg": 70307,
+   "charge_utile_kg": 19000,
+   "vitesse_kmh": 590,
+   "rayon_km": 3800,
+   "plafond_m": 10000,
+   "equipage": 5,
+   "propulsion": "4 turbopropulseurs Allison T56-A-15 (4 590 ch chacun)"
+  },
+  "description": "Version de série du Hercules des années 1960-1990, encore largement employée par de nombreuses forces aériennes. La production de cette variante s'est achevée en 1996.",
+  "utilisateurs": [
+   364,
+   792
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/C130_Hercules"
+  ],
+  "fiabilite": "B",
+  "note": "Les caractéristiques de la page ne sont pas étiquetées C-130H (moteurs T56-A-15 de la variante H). La page ne donne pas de liste claire d'opérateurs C-130H : Iran et Turquie figurent dans une liste de pays, mais la Turquie modernise surtout des C-130B/E (programme Erciyes). Plafond : 33 000 ft à vide. Famille C-130 de la fiche pays Turquie (C-130) et Iran (C-130E/H) rattachée ici.",
+  "verifier": true
+ },
+ {
+  "id": "c-17",
+  "nom": "Boeing C-17 Globemaster III",
+  "type": "transport",
+  "archetype": "avion-transport",
+  "pays": 840,
+  "fabricant": "McDonnell Douglas / Boeing",
+  "annee_service": 1995,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 51.755,
+   "longueur_m": 53,
+   "masse_max_kg": 265352,
+   "charge_utile_kg": 77519,
+   "vitesse_kmh": 830,
+   "rayon_km": 4480,
+   "plafond_m": 14000,
+   "equipage": 3,
+   "propulsion": "4 turbofans Pratt & Whitney F117-PW-100 (PW2000), 40 440 lbf chacun"
+  },
+  "description": "Gros transporteur stratégique capable d'emporter 77 t de fret et d'opérer sur pistes courtes. Entré en service à l'USAF en janvier 1995.",
+  "utilisateurs": [
+   840,
+   356,
+   826,
+   36,
+   124,
+   634,
+   784,
+   414
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/C-17"
+  ],
+  "fiabilite": "B",
+  "note": "Vitesse = croisière (830 km/h, Mach 0,74-0,79) ; max non donnée. Rayon = 4 480 km avec 157 000 lb de charge (convoyage 11 540 km). Équipage 3 (2 pilotes + 1 loadmaster). Un opérateur multinational : le NATO Heavy Airlift Wing (Hongrie), sans code ISO propre.",
+  "verifier": false
+ },
+ {
+  "id": "kc-46a",
+  "nom": "Boeing KC-46A Pegasus",
+  "type": "transport",
+  "archetype": "avion-transport",
+  "pays": 840,
+  "fabricant": "Boeing",
+  "annee_service": 2019,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 47.5,
+   "longueur_m": 48.5,
+   "masse_max_kg": 188240,
+   "charge_utile_kg": 29484,
+   "vitesse_kmh": 850,
+   "rayon_km": 11830,
+   "plafond_m": 12200,
+   "equipage": 3,
+   "propulsion": "2 turbofans Pratt & Whitney PW4062 (62 000 lbf chacun)"
+  },
+  "description": "Ravitailleur dérivé du Boeing 767, livré à l'USAF depuis janvier 2019 et exporté vers le Japon et Israël. Peut emporter 29,5 t de fret et 96 t de carburant.",
+  "utilisateurs": [
+   840,
+   392,
+   376
+  ],
+  "sources": [
+   "https://www.amc.af.mil/About-Us/Fact-Sheets/Display/Article/1738527/kc-46a-pegasus/",
+   "https://en.wikipedia.org/wiki/Boeing_KC-46_Pegasus"
+  ],
+  "fiabilite": "A",
+  "note": "Dimensions : USAF 47,5 m x 48,5 m ; Wikipédia 48,1 m x 50,5 m (valeurs USAF retenues). Vitesse : USAF 850 km/h ; Wikipédia 851 km/h croisière, 914 km/h max. Rayon 11 830 km (Wikipédia, mention 'citation needed' ; USAF 6 385 nmi). Équipage de base 3, 15 sièges supplémentaires. Qatar : vente approuvée par le Département d'État (août 2026), pas de commande indiquée.",
+  "verifier": false
+ },
+ {
+  "id": "il-76md-90a",
+  "nom": "Iliouchine Il-76MD-90A (Il-476)",
+  "type": "transport",
+  "archetype": "avion-transport",
+  "pays": 643,
+  "fabricant": "Ilyushin (usine Aviastar-SP, Oulianovsk)",
+  "annee_service": 2019,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 50.5,
+   "longueur_m": 46.6,
+   "masse_max_kg": 210000,
+   "charge_utile_kg": 60000,
+   "vitesse_kmh": null,
+   "rayon_km": 5000,
+   "plafond_m": 12200,
+   "equipage": 5,
+   "propulsion": "4 turboréacteurs Aviadvigatel PS-90A-76 (156,9 kN chacun)"
+  },
+  "description": "Version modernisée du Il-76 aux moteurs PS-90A-76, produite à Oulianovsk pour les forces aérospatiales russes. Une cadence de 7 appareils par an est indiquée pour 2025.",
+  "utilisateurs": [
+   643
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Il-76"
+  ],
+  "fiabilite": "B",
+  "note": "Masse max 210 000 kg : la mise en page de la source rend l'attribution ambiguë. Vitesse max non donnée (croisière 750-800 km/h). Rayon = 5 000 km avec 52 t. Année : 2019 = premier appareil de série reçu par le MoD russe ; un exemplaire précoce livré en 2015. 27 appareils livrés fin 2025 et 27 commandés jusqu'en 2028 selon la source.",
+  "verifier": false
+ },
+ {
+  "id": "il-76md",
+  "nom": "Iliouchine Il-76MD/TD",
+  "type": "transport",
+  "archetype": "avion-transport",
+  "pays": 643,
+  "fabricant": "Ilyushin",
+  "annee_service": null,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 50.5,
+   "longueur_m": 46.6,
+   "masse_max_kg": null,
+   "charge_utile_kg": 48000,
+   "vitesse_kmh": null,
+   "rayon_km": null,
+   "plafond_m": null,
+   "equipage": null,
+   "propulsion": null
+  },
+  "description": "Version de série du transporteur lourd Il-76, très répandue dans les forces aériennes de l'ex-bloc soviétique et ses clients. Ce fichier correspond aux Il-76MD/TD, distincts de la version modernisée MD-90A.",
+  "utilisateurs": [
+   643,
+   356,
+   364,
+   804,
+   12,
+   818,
+   24,
+   51,
+   31,
+   112,
+   860,
+   180,
+   400,
+   226
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Il-76",
+   "https://en.wikipedia.org/wiki/List_of_Ilyushin_Il-76_operators"
+  ],
+  "fiabilite": "B",
+  "note": "La source donne la charge utile de l'Il-76MD (48 000 kg) ; les dimensions sont celles de la famille Il-76. Autres caractéristiques non documentées pour la variante MD. Année de service non indiquée. Utilisateurs : liste Wikipédia des Il-76 en service (variantes MD/TD/MF/TD-90 mêlées) ; Soudan (statut inconnu), Chine et Corée du Nord (variantes spéciales) non retenus.",
+  "verifier": true
+ },
+ {
+  "id": "il-78",
+  "nom": "Iliouchine Il-78MKI / Il-78M Midas",
+  "type": "transport",
+  "archetype": "avion-transport",
+  "pays": 643,
+  "fabricant": "Ilyushin",
+  "annee_service": 1984,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 50.5,
+   "longueur_m": 46.59,
+   "masse_max_kg": 210000,
+   "charge_utile_kg": 105700,
+   "vitesse_kmh": 850,
+   "rayon_km": 7300,
+   "plafond_m": 12000,
+   "equipage": 6,
+   "propulsion": "4 turbofans Aviadvigatel D-30KP (118 kN chacun)"
+  },
+  "description": "Ravitailleur en vol dérivé de l'Il-76, utilisé par la Russie et plusieurs clients à l'export. La version Il-78MKI équipe l'Inde.",
+  "utilisateurs": [
+   643,
+   356,
+   586,
+   12,
+   156
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ilyushin_Il-78"
+  ],
+  "fiabilite": "B",
+  "note": "Année : 1984 (infobox) ; le texte indique juin 1987. Charge utile = carburant transférable de l'Il-78M (105,7 t sur 138 t). Aucune donnée distincte pour l'Il-78MKI. Pakistan : Il-78/Il-78MP ; Chine : 3 Il-78 livrés 2014-2016.",
+  "verifier": false
+ },
+ {
+  "id": "y-20",
+  "nom": "Xi'an Y-20 Kunpeng",
+  "type": "transport",
+  "archetype": "avion-transport",
+  "pays": 156,
+  "fabricant": "Xi'an Aircraft Industrial Corporation",
+  "annee_service": 2016,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 50,
+   "longueur_m": 47,
+   "masse_max_kg": 220000,
+   "charge_utile_kg": 66000,
+   "vitesse_kmh": 926,
+   "rayon_km": 7800,
+   "plafond_m": 13000,
+   "equipage": 3,
+   "propulsion": "4 turboréacteurs Shenyang WS-20 (140 kN chacun)"
+  },
+  "description": "Gros transporteur stratégique chinois entré en service dans l'armée de l'Air populaire de libération en 2016. Capacité de 66 t selon la source.",
+  "utilisateurs": [
+   156
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Xi%27an_Y-20",
+   "https://www.globalsecurity.org/military/world/china/y-20-specs.htm"
+  ],
+  "fiabilite": "B",
+  "note": "Envergure : Wikipédia 50 m vs GlobalSecurity 45 m (50,5 m marqué incertain). Moteurs : Wikipédia WS-20 (140 kN) vs GlobalSecurity WS-18/D-30KU (125 kN). Rayon 7 800 km avec deux réservoirs Type 15 (convoyage 10 000 km). Première livraison de série le 6 juillet 2016. Données officielles chinoises non disponibles.",
+  "verifier": false
+ },
+ {
+  "id": "c-390",
+  "nom": "Embraer C-390 Millennium",
+  "type": "transport",
+  "archetype": "avion-transport",
+  "pays": 76,
+  "fabricant": "Embraer",
+  "annee_service": 2019,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 35.05,
+   "longueur_m": 35.2,
+   "masse_max_kg": 86999,
+   "charge_utile_kg": 26000,
+   "vitesse_kmh": 988,
+   "rayon_km": 5020,
+   "plafond_m": 11000,
+   "equipage": 3,
+   "propulsion": "2 turbofans IAE V2500-E5 (139,4 kN chacun)"
+  },
+  "description": "Transporteur à réaction brésilien de 26 t de charge utile, livré à la force aérienne brésilienne depuis septembre 2019. Il a séduit plusieurs forces aériennes européennes.",
+  "utilisateurs": [
+   76,
+   348,
+   620,
+   203
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Embraer_C-390_Millennium"
+  ],
+  "fiabilite": "B",
+  "note": "Rayon 5 020 km avec 14 t (2 000 km avec 26 t). Vitesse max Mach 0,93 ; croisière 870 km/h. Livrés : Brésil, Hongrie, Portugal, République tchèque (premier appareil juin 2026). Commandés non livrés : Autriche, Pays-Bas, Suède, Corée du Sud, Grèce, Colombie, Émirats arabes unis.",
+  "verifier": false
+ },
+ {
+  "id": "c-295",
+  "nom": "Airbus C295",
+  "type": "transport",
+  "archetype": "avion-transport",
+  "pays": 724,
+  "fabricant": "Airbus Defence and Space",
+  "annee_service": 2001,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 27.59,
+   "longueur_m": 24.5,
+   "masse_max_kg": 23200,
+   "charge_utile_kg": 9000,
+   "vitesse_kmh": 482,
+   "rayon_km": 5000,
+   "plafond_m": 7620,
+   "equipage": 2,
+   "propulsion": "2 turbopropulseurs Pratt & Whitney Canada PW127G (2 645 ch chacun)"
+  },
+  "description": "Transporteur tactique bimoteur d'environ 9 t de charge utile, décliné en versions transport, patrouille maritime et recherche et sauvetage. La source compte 238 appareils en service dans 38 pays fin novembre 2025.",
+  "utilisateurs": [
+   12,
+   50,
+   76,
+   854,
+   124,
+   152,
+   170,
+   203,
+   218,
+   818,
+   246,
+   288,
+   356,
+   360,
+   372,
+   400,
+   398,
+   466,
+   484,
+   512,
+   608,
+   616,
+   620,
+   686,
+   688,
+   724,
+   764,
+   840,
+   704
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/EADS_CASA_C-295"
+  ],
+  "fiabilite": "B",
+  "note": "Vitesse = croisière (260 kn) ; max non donnée. Rayon 5 000 km avec 3 t (convoyage 5 750 km). Équipage non chiffré (pilote et copilote décrits). Égypte : 24 (2018) vs 21 (2021) selon la page. Utilisateurs listés comme en service par Wikipédia ; commandes non livrées (Angola, Brunei, Émirats, Ouzbékistan, etc.) exclues. Le fabricant n'est pas cité dans l'extrait lu (titre de page Airbus C295).",
+  "verifier": false
+ },
+ {
+  "id": "p-8-poseidon",
+  "nom": "Boeing P-8 Poseidon (P-8A / P-8I)",
+  "type": "surveillance",
+  "archetype": "avion-awacs",
+  "pays": 840,
+  "fabricant": "Boeing",
+  "annee_service": 2013,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 37.64,
+   "longueur_m": 39.47,
+   "masse_max_kg": 85820,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 907,
+   "rayon_km": 2225,
+   "plafond_m": 12500,
+   "equipage": 9,
+   "propulsion": "2 turbofans CFM56-7B27A (121 kN chacun)"
+  },
+  "description": "Avion de patrouille maritime et de lutte anti-sous-marine dérivé du Boeing 737-800, doté de 11 points d'emport. La version P-8I équipe la marine indienne ; la RAF désigne le sien Poseidon MRA.1.",
+  "utilisateurs": [
+   840,
+   36,
+   356,
+   826,
+   410,
+   578,
+   554,
+   276
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/P-8I"
+  ],
+  "fiabilite": "B",
+  "note": "Rayon = rayon d'action de combat (2 225 km, 4 h sur zone, mission ASM). Équipage : 2 navigants + 7 opérateurs de mission. Vitesse max 907 km/h ; croisière 815 km/h. Canada (14) et Singapour (4) en commande ; Danemark envisagé.",
+  "verifier": false
+ },
+ {
+  "id": "e-3-sentry",
+  "nom": "Boeing E-3 Sentry AWACS",
+  "type": "surveillance",
+  "archetype": "avion-awacs",
+  "pays": 840,
+  "fabricant": "Boeing",
+  "annee_service": 1977,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 44.42,
+   "longueur_m": 46.61,
+   "masse_max_kg": 157397,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 854,
+   "rayon_km": 7400,
+   "plafond_m": 8800,
+   "equipage": 4,
+   "propulsion": "4 turbofans Pratt & Whitney TF33-PW-100A (96 kN chacun)"
+  },
+  "description": "Avion de détection et de commandement aéroporté à disque radar dorsal, en service depuis 1977. L'US Air Force en aligne 14 en mars 2026 selon la source.",
+  "utilisateurs": [
+   840,
+   250,
+   682,
+   152
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/AWACS"
+  ],
+  "fiabilite": "B",
+  "note": "Données de l'infobox marquées 'citation needed'. Équipage : 4 navigants + 13 à 19 opérateurs de mission. Plafond = minimum 29 000 ft. Utilisateurs : aussi la composante OTAN E-3A (sans code ISO propre). RAF retirée (dernier vol opérationnel juillet 2021) ; Chili reçoit trois E-3D ex-RAF.",
+  "verifier": false
+ },
+ {
+  "id": "e-7-wedgetail",
+  "nom": "Boeing E-7 Wedgetail",
+  "type": "surveillance",
+  "archetype": "avion-awacs",
+  "pays": 840,
+  "fabricant": "Boeing",
+  "annee_service": 2012,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 35.8,
+   "longueur_m": 33.6,
+   "masse_max_kg": 77600,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 853,
+   "rayon_km": 6500,
+   "plafond_m": 12500,
+   "equipage": 21,
+   "propulsion": "2 turbofans CFM56-7B27A (121 kN chacun)"
+  },
+  "description": "Avion de détection aéroporté dérivé du Boeing 737 à antenne radar dorsale MESA. Quinze appareils construits selon la source, en service en Australie, Corée du Sud, Turquie et Royaume-Uni.",
+  "utilisateurs": [
+   36,
+   410,
+   792,
+   826
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boeing_E-7_Wedgetail"
+  ],
+  "fiabilite": "B",
+  "note": "Année : capacité opérationnelle initiale en novembre 2012. Vitesse = croisière (853 km/h) ; max non donnée. Équipage : 2 navigants + 19 opérateurs de mission. Royaume-Uni : 1 en service, 3 en commande. États-Unis : 2 prototypes financés, programme de 26 appareils annulé en juin 2025.",
+  "verifier": false
+ },
+ {
+  "id": "e-2d-hawkeye",
+  "nom": "Northrop Grumman E-2D Advanced Hawkeye",
+  "type": "surveillance",
+  "archetype": "avion-awacs",
+  "pays": 840,
+  "fabricant": "Northrop Grumman",
+  "annee_service": 2014,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 24.56,
+   "longueur_m": 17.596,
+   "masse_max_kg": 26082,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 650,
+   "rayon_km": 2708,
+   "plafond_m": 10600,
+   "equipage": 5,
+   "propulsion": "2 turbopropulseurs Allison/Rolls-Royce T56-A-427A"
+  },
+  "description": "Avion de guet aérien embarqué à radar AESA, capable d'opérer depuis un porte-avions. Premier vol en 2007, capacité opérationnelle initiale en octobre 2014.",
+  "utilisateurs": [
+   840,
+   392
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye"
+  ],
+  "fiabilite": "B",
+  "note": "Les caractéristiques de la page décrivent la famille E-2 et ne sont pas spécifiques à l'E-2D. Rayon = portée de convoyage (2 708 km). Puissance T56 : 5 100 ou 5 250 ch selon les passages de la page. France : commande de 3 E-2D (livraison 2027), exploite des E-2C. Années : livraisons de série dès 2010, IOC 2014.",
+  "verifier": true
+ },
+ {
+  "id": "a-50u",
+  "nom": "Beriev A-50U (Mainstay)",
+  "type": "surveillance",
+  "archetype": "avion-awacs",
+  "pays": 643,
+  "fabricant": "Beriev",
+  "annee_service": 2011,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 50.6,
+   "longueur_m": 46.6,
+   "masse_max_kg": null,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 850,
+   "rayon_km": 7500,
+   "plafond_m": 15500,
+   "equipage": 15,
+   "propulsion": "4 turbofans Soloviev D-30KP (117,68 kN chacun)"
+  },
+  "description": "Avion russe de détection et de commandement aéroporté sur base Il-76, version modernisée A-50U livrée à partir d'octobre 2011. L'A-100 à radar AESA en est dérivé.",
+  "utilisateurs": [
+   643
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beriev_A-50"
+  ],
+  "fiabilite": "B",
+  "note": "Caractéristiques de la famille A-50 (pas de chiffres propres à l'A-50U). Masse max 170 000 ou 190 000 kg selon la base Il-76M ou MD (donc non retenue). Équipage : 5 navigants + 10 opérateurs. L'Inde exploite l'A-50EI (variante distincte, non rattachée ici). Huit A-50U livrés en septembre 2023.",
+  "verifier": true
+ },
+ {
+  "id": "kj-500",
+  "nom": "Shaanxi KJ-500",
+  "type": "surveillance",
+  "archetype": "avion-awacs",
+  "pays": 156,
+  "fabricant": "Shaanxi Aircraft Corporation",
+  "annee_service": 2020,
+  "statut": "production",
+  "specs": {
+   "envergure_m": null,
+   "longueur_m": null,
+   "masse_max_kg": 77000,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 550,
+   "rayon_km": 5700,
+   "plafond_m": null,
+   "equipage": null,
+   "propulsion": null
+  },
+  "description": "Avion chinois de détection aéroporté à radar à antennes fixes AESA en radôme dorsal, fabriqué depuis 2018. Il équipe l'armée de l'Air et l'aéronavale chinoises.",
+  "utilisateurs": [
+   156
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shaanxi_KJ-500"
+  ],
+  "fiabilite": "C",
+  "note": "Seules quelques valeurs 'publiées' sont données (vitesse 550 km/h, portée 5 700 km, autonomie 12 h, masse 77 t, 470 km contre cibles de taille chasseur). Entrée en service : KJ-500A fin 2020 selon la source (rapportée). Pakistan : 4 en commande. Dimensions, plafond, équipage et motorisation non documentés.",
+  "verifier": true
+ },
+ {
+  "id": "globaleye",
+  "nom": "Saab GlobalEye",
+  "type": "surveillance",
+  "archetype": "avion-awacs",
+  "pays": 752,
+  "fabricant": "Saab",
+  "annee_service": 2020,
+  "statut": "production",
+  "specs": {
+   "envergure_m": 28.7,
+   "longueur_m": 30.3,
+   "masse_max_kg": 45132,
+   "charge_utile_kg": null,
+   "vitesse_kmh": null,
+   "rayon_km": 11112,
+   "plafond_m": 15545,
+   "equipage": 7,
+   "propulsion": "2 turbofans Rolls-Royce BR710A2-20 (65,6 kN chacun ; Global 6000) ou Rolls-Royce Pearl (Global 6500)"
+  },
+  "description": "Avion de surveillance multi-rôle (air, mer, sol) sur jet d'affaires Bombardier Global 6000/6500, avec radar Erieye ER. En service aux Émirats arabes unis depuis avril 2020.",
+  "utilisateurs": [
+   784
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/GlobalEye",
+   "https://www.armyrecognition.com/military-products/air/other/command-and-control/saab-globaleye-aewc-specifications",
+   "https://saab.com/newsroom/press-kits/globaleye"
+  ],
+  "fiabilite": "B",
+  "note": "Dimensions et performances : Army Recognition (Saab ne les donne pas). Vitesse : Mach 0,85 à 0,90 (non converti). Rayon 11 112 km (Global 6000 ; 12 200 km Global 6500). Plafond 15 545 m = famille Global ; altitude de surveillance 9 000-11 000 m. Équipage 2 pilotes + 5 opérateurs (jusqu'à 7 postes C2). Cinq appareils livrés aux Émirats 2020-2024. Commandes : Suède (3), France (2, livraison 2029-2032), pays du Moyen-Orient non nommé (2) ; OTAN, Canada, Pays-Bas non contractualisés.",
+  "verifier": false
+ },
+ {
+  "id": "atlantique-2",
+  "nom": "Dassault Atlantique 2 (ATL2)",
+  "type": "surveillance",
+  "archetype": "avion-awacs",
+  "pays": 250,
+  "fabricant": "Dassault Aviation",
+  "annee_service": 1989,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 37.42,
+   "longueur_m": 31.62,
+   "masse_max_kg": 46200,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 644,
+   "rayon_km": 9069,
+   "plafond_m": 9144,
+   "equipage": 12,
+   "propulsion": "2 turbopropulseurs Rolls-Royce Tyne RTy.20 Mk 21 (6 100 ch chacun)"
+  },
+  "description": "Avion de patrouille maritime et de lutte anti-sous-marine de la Marine nationale, armé d'Exocet AM-39 et de torpilles MU90. Le dernier appareil modernisé a été livré en février 2026.",
+  "utilisateurs": [
+   250
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dassault_Atlantique_2"
+  ],
+  "fiabilite": "B",
+  "note": "Dimensions, masse et équipage proviennent de la fiche générale de la page, attribuée à l'Atlantic d'origine, pas à l'ATL2. Vitesse : 400 mph (converti) ; rayon = portée de convoyage 5 635 miles (converti) ; plafond 30 000 ft (converti). Autonomie jusqu'à 18 h. 18 appareils modernisés à la Marine ; remplacement prévu par l'A321MPA. Pakistan : retiré en 2012.",
+  "verifier": true
+ },
+ {
+  "id": "saab-340-aewc",
+  "nom": "Saab 340 AEW&C (ASC 890 / S 100D)",
+  "type": "surveillance",
+  "archetype": "avion-awacs",
+  "pays": 752,
+  "fabricant": "Saab",
+  "annee_service": 1997,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 21.44,
+   "longueur_m": 20.57,
+   "masse_max_kg": null,
+   "charge_utile_kg": null,
+   "vitesse_kmh": null,
+   "rayon_km": null,
+   "plafond_m": 7620,
+   "equipage": 6,
+   "propulsion": "2 turbopropulseurs General Electric CT7-9B (1 390 kW chacun)"
+  },
+  "description": "Avion de guet aérien léger à radar Erieye, produit de 1994 à 1999 sur base Saab 340. Exploité notamment par la Thaïlande, la Pologne et l'Ukraine.",
+  "utilisateurs": [
+   764,
+   616,
+   804
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saab_340_AEW%26C"
+  ],
+  "fiabilite": "B",
+  "note": "Masse max non donnée (poids brut 13 155 kg listé). Autonomie 5 h et plus. Utilisateurs en service : Thaïlande (2), Pologne (2 ex-Émirats, 2024), Ukraine (2). Suède et Émirats : anciens utilisateurs ; Pakistan et Arabie saoudite apparaissent dans la section Saab 2000 (non retenus).",
+  "verifier": false
+ }
 ]
