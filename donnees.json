@@ -1680,6 +1680,61 @@
    "summary": "L'entreprise Patria développe des essaims de drones pilotés par intelligence artificielle. Parallèlement, la Finlande prépare une production conjointe de ces équipements avec l'Ukraine.",
    "source": "Escudo Digital",
    "url": "https://www.escudodigital.com/en/business/patria-develops-ai-powered-drone-swarms-as-finland-prepares-joint-production-with-ukraine.html"
+  },
+  {
+   "id": "a-127",
+   "date": "2026-12-04",
+   "pays": [
+    376,
+    840
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "États-Unis - Israël : Essai d'un système anti-drone israélien sur une base de l'US Air Force",
+   "summary": "Un système de lutte anti-drone d'origine israélienne a été testé sur une base de l'US Air Force. Cet essai marque une étape dans l'évaluation des technologies de défense anti-drone par l'armée américaine.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/04/israeli-counter-drone-system-us-base/amp/"
+  },
+  {
+   "id": "a-128",
+   "date": "2026-12-04",
+   "pays": [
+    440,
+    528,
+    616
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Lituanie et Pays-Bas - Pologne : Achat de systèmes de défense aérienne Piorun",
+   "summary": "La Lituanie et les Pays-Bas vont acquérir des systèmes de défense aérienne polonais Piorun dans le cadre d'un programme européen. Cet achat vise à renforcer les capacités de défense aérienne des pays acheteurs avec du matériel polonais.",
+   "source": "TVP World",
+   "url": "https://tvpworld.com/96873839/lithuania-netherlands-buy-polish-piorun-air-defense"
+  },
+  {
+   "id": "a-129",
+   "date": "2026-12-04",
+   "pays": [
+    724
+   ],
+   "cat": "vente",
+   "domaine": "Spatial",
+   "title": "Espagne - Hisdesat : Attribution d'un contrat d'imagerie satellitaire militaire",
+   "summary": "L'Espagne a attribué à l'entreprise Hisdesat un contrat d'imagerie satellitaire militaire d'un montant de 2,48 millions d'euros. Ce contrat permettra de fournir des services d'imagerie spatiale pour les besoins de défense du pays.",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/"
+  },
+  {
+   "id": "a-130",
+   "date": "2026-12-04",
+   "pays": [
+    276
+   ],
+   "cat": "vente",
+   "domaine": "Munitions",
+   "title": "Allemagne - Rheinmetall : Attribution d'un contrat de munitions par la Bundeswehr",
+   "summary": "L'entreprise Rheinmetall s'est vu attribuer un nouveau contrat de munitions par la Bundeswehr allemande. Les détails précis sur les volumes et les types de munitions ne sont pas spécifiés dans ce compte rendu.",
+   "source": "Breakingthenews.net",
+   "url": "https://breakingthenews.net/Article/Rheinmetall-awarded-Bundeswehr-ammunition-contract/67700482"
   }
  ]
 }
