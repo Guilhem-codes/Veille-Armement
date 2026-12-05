@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-04",
+ "mise_a_jour": "2026-12-05",
  "propositions": [
   {
    "date": "2026-12-03",
@@ -73,6 +73,620 @@
    "lien": "https://interestingengineering.com/military/ground-launched-cruise-missile-for-europe",
    "autres_liens": [],
    "ajoute_le": "2026-12-04",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "États-Unis - Israël : Essai d'un système anti-drone israélien sur une base de l'US Air Force",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    376,
+    840
+   ],
+   "resume": "Un système de lutte anti-drone d'origine israélienne a été testé sur une base de l'US Air Force. Cet essai marque une étape dans l'évaluation des technologies de défense anti-drone par l'armée américaine.",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/04/israeli-counter-drone-system-us-base/amp/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Lituanie et Pays-Bas - Pologne : Achat de systèmes de défense aérienne Piorun",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    440,
+    528,
+    616
+   ],
+   "resume": "La Lituanie et les Pays-Bas vont acquérir des systèmes de défense aérienne polonais Piorun dans le cadre d'un programme européen. Cet achat vise à renforcer les capacités de défense aérienne des pays acheteurs avec du matériel polonais.",
+   "incomplet": true,
+   "src": "C",
+   "media": "TVP World",
+   "lien": "https://tvpworld.com/96873839/lithuania-netherlands-buy-polish-piorun-air-defense",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Espagne - Hisdesat : Attribution d'un contrat d'imagerie satellitaire militaire",
+   "cat": "vente",
+   "domaine": "Spatial",
+   "pays": [
+    724
+   ],
+   "resume": "L'Espagne a attribué à l'entreprise Hisdesat un contrat d'imagerie satellitaire militaire d'un montant de 2,48 millions d'euros. Ce contrat permettra de fournir des services d'imagerie spatiale pour les besoins de défense du pays.",
+   "incomplet": false,
+   "src": "C",
+   "media": "European Spaceflight",
+   "lien": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Allemagne - Rheinmetall : Attribution d'un contrat de munitions par la Bundeswehr",
+   "cat": "vente",
+   "domaine": "Munitions",
+   "pays": [
+    276
+   ],
+   "resume": "L'entreprise Rheinmetall s'est vu attribuer un nouveau contrat de munitions par la Bundeswehr allemande. Les détails précis sur les volumes et les types de munitions ne sont pas spécifiés dans ce compte rendu.",
+   "incomplet": true,
+   "src": "A",
+   "media": "Breakingthenews.net",
+   "lien": "https://breakingthenews.net/Article/Rheinmetall-awarded-Bundeswehr-ammunition-contract/67700482",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "Finlande et Ukraine - Patria : Développement d'essaims de drones par l'IA et production conjointe",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    246,
+    804
+   ],
+   "resume": "L'entreprise Patria développe des essaims de drones pilotés par intelligence artificielle. Parallèlement, la Finlande prépare une production conjointe de ces équipements avec l'Ukraine.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Escudo Digital",
+   "lien": "https://www.escudodigital.com/en/business/patria-develops-ai-powered-drone-swarms-as-finland-prepares-joint-production-with-ukraine.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Inde : Commande de huit avions Dornier pour les garde-côtes auprès de HAL",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    356
+   ],
+   "resume": "L'Inde a signé un contrat de 2,312 milliards de roupies avec l'entreprise HAL pour l'acquisition de huit avions Dornier destinés aux garde-côtes indiens.",
+   "incomplet": false,
+   "src": "A",
+   "media": "DD News",
+   "lien": "https://ddnews.gov.in/en/india-signs-%E2%82%B92312-crore-deal-with-hal-for-eight-dornier-aircraft-for-coast-guard/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Luxembourg : Visée du système SAMP/T NG pour un contrat de 3 milliards d'euros",
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    442,
+    250,
+    380
+   ],
+   "resume": "Le Luxembourg envisage l'acquisition du système de défense aérienne SAMP/T NG dans le cadre d'un projet de contrat record estimé à 3 milliards d'euros.",
+   "incomplet": false,
+   "src": "C",
+   "media": "La Tribune",
+   "lien": "https://www.latribune.fr/article/defense-aerospatiale/defense/1663094691426514/le-luxembourg",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "États-Unis : Nouvelle usine de robotique par Machina pour le missile JASSM",
+   "cat": "programme",
+   "domaine": "Munitions",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Machina prévoit la construction d'une nouvelle usine de robotique propulsée par l'intelligence artificielle à Huntsville, en Alabama. Le site se concentrera initialement sur la production de composants pour le missile de croisière JASSM.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Breaking Defense",
+   "lien": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Canada : Contrat de drone chasseur de mines attribué à Dominion Dynamics",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    124
+   ],
+   "resume": "La jeune entreprise Dominion Dynamics a décroché son premier contrat majeur d'une valeur de 17 millions de dollars canadiens auprès de la Marine royale canadienne. L'accord porte sur la construction d'un navire de guerre des mines sans équipage.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/dominion-dynamics-to-build-drone-minehunter-for-royal-canadian-navy-citing-lessons-from-ukraine-and-iran/",
+   "autres_liens": [
+    {
+     "media": "Canadian Defence Review",
+     "lien": "https://canadiandefencereview.com/dominion-dynamics-awarded-17m-for-rcn-marine-drone/"
+    }
+   ],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "États-Unis : Lockheed Martin remporte un contrat eCASS pour la Marine",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    840
+   ],
+   "resume": "Lockheed Martin s'est vu attribuer un contrat de 827 millions de dollars par la Marine américaine concernant le système eCASS.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defensehere",
+   "lien": "https://defensehere.com/en/lockheed-martin-827m-navy-ecass-contract/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "États-Unis et Australie : Commandes du Pentagone pour une entreprise de défense anti-drone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    36,
+    840
+   ],
+   "resume": "Une entreprise australienne spécialisée dans la défense anti-drone a remporté des commandes de plusieurs millions de dollars sur la place de marché du Pentagone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Streetwise Reports",
+   "lien": "https://www.streetwisereports.com/article/2026/12/04/australian-drone-defense-firm-wins-multimillion-dollar-pentagon-marketplace-orders.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Lituanie : Signature du contrat d'acquisition du système de défense aérienne PIORUN",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    440,
+    616
+   ],
+   "resume": "La Lituanie a signé un contrat pour l'acquisition du système de défense aérienne à très courte portée PIORUN. Les livraisons doivent débuter au début de l'année 2027.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Krašto apsaugos ministerija",
+   "lien": "https://kam.lt/en/lithuania-signs-piorun-very-short-range-air-defence-system-acquisition-contract-deliveries-starting-in-early-2027/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Brésil : Signature d'un contrat pour des stations d'armes télécommandées par l'armée brésilienne",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    76
+   ],
+   "resume": "L'armée brésilienne a officialisé la signature d'un contrat portant sur l'acquisition de tourelles ou stations d'armes télécommandées.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Janes Defence Intelligence",
+   "lien": "https://www.janes.com/defence-intelligence-insights/defence-news/land/brazilian-army-signs-contract-for-remote-weapon-stations",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Norvège : Ostnes signe une commande record d'hélicoptères Airbus",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    578,
+    250
+   ],
+   "resume": "L'entreprise Ostnes a conclu une commande record portant sur des hélicoptères auprès du constructeur Airbus Helicopters.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Aerospace Global News",
+   "lien": "https://aerospaceglobalnews.com/news/european-rotors-ostnes-order-airbus-helicopters-h125-h130/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Allemagne : Commande de munitions d'entraînement de 30mm à Rheinmetall par la Bundeswehr",
+   "cat": "vente",
+   "domaine": "Munitions",
+   "pays": [
+    276
+   ],
+   "resume": "La Bundeswehr a passé une commande auprès de l'industriel Rheinmetall pour des munitions d'entraînement de 30 mm. Aucun détail supplémentaire sur les volumes ou le montant n'est fourni.",
+   "incomplet": true,
+   "src": "A",
+   "media": "Rheinmetall",
+   "lien": "https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-04-the-bundeswehr-have-placed-an-order-with-rheinmetall-for-30mm-training-ammunition",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Japon : Un fabricant de drones d'origine ukrainienne prévoit une base de production",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    804,
+    392
+   ],
+   "resume": "Un fabricant de drones fondé en Ukraine prévoit d'implanter une base de production au Japon. Ce projet marque une nouvelle étape dans la coopération industrielle entre les deux pays dans le secteur des drones.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Mezha.net",
+   "lien": "https://mezha.net/eng/news/mezha-5866fad5b7d774cc255c12b5_ukraine-founded_drone_maker/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Chine : Test d'un intercepteur spatial",
+   "cat": "nouveau",
+   "domaine": "Spatial",
+   "pays": [
+    156,
+    840
+   ],
+   "resume": "La Chine a effectué un essai d'intercepteur basé dans l'espace. Un porte-parole du Pentagone a confirmé que le département de la Défense américain avait connaissance de ce test d'arme spatiale, sans fournir d'autres détails.",
+   "incomplet": true,
+   "src": "B",
+   "media": "Breaking Defense",
+   "lien": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "États-Unis : Livraison du 10 000e missile Tomahawk à l'US Navy",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "Raytheon a livré son 10 000e missile de croisière Tomahawk à l'US Navy. L'industriel accélère également la production et développe un nouveau missile de croisière nucléaire.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/raytheon-delivers-10000th-tomahawk-to-u-s-navy-speeds-up-production-and-develops-new-nuclear-cruise-missile/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Pologne : Signature d'un accord avec Anduril pour la production locale de missiles Barracuda",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    616,
+    840
+   ],
+   "resume": "La Pologne et l'entreprise américaine Anduril ont signé un accord visant à produire localement des missiles de croisière Barracuda.",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/04/poland-anduril-barracuda-missiles/amp/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Israël : Dévoilement d'un radar optique à IA pour le suivi des drones",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    376
+   ],
+   "resume": "Une startup israélienne a dévoilé un radar optique basé sur l'intelligence artificielle destiné à suivre les drones capables d'éluder le brouillage électronique.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/02/ai-optical-radar-track-drones/amp/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "OTAN : Lancement prévu d'une initiative de dissuasion anti-drone sur le flanc oriental",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'OTAN s'apprête à lancer l'année prochaine une initiative de dissuasion anti-drone ciblant son flanc oriental. Aucun détail technique chiffré n'est communiqué à ce stade.",
+   "incomplet": true,
+   "src": "B",
+   "media": "Defense News",
+   "lien": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "États-Unis : Présentation d'un concept de super frégate de 8 900 tonnes pour l'US Navy",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    840
+   ],
+   "resume": "Un industriel américain a dévoilé un concept de super frégate de 8 900 tonnes armée de six missiles hypersoniques, proposé dans le cadre du programme de frégates de la marine américaine.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Marine Insight",
+   "lien": "https://www.marineinsight.com/super-frigate-concept-tridentis-hypersonic-missiles/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Pologne - Contrat de maintenance de 10 ans pour 366 chars Abrams",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    616,
+    840
+   ],
+   "resume": "La Pologne a attribué un contrat de maintenance d'une durée de 10 ans pour soutenir sa flotte de 366 chars Abrams. Cet accord vise à assurer le maintien en condition opérationnelle de ces véhicules blindés.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Overt Defense -",
+   "lien": "https://www.overtdefense.com/2026/12/04/poland-awards-10-year-maintenance-contract-for-366-abrams-tanks/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat de 2,5 milliards de dollars pour les moteurs F135 des F-35",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "La filiale Pratt & Whitney de RTX a obtenu un contrat de 2,5 milliards de dollars destiné à assurer le soutien et la maintenance des moteurs F135 qui équipent la flotte mondiale d'avions de chasse F-35.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/rtxs-pratt-whitney-gets-2-5-billion-to-support-f135-engines-powering-global-f-35-fleet/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Allemagne - Déploiement d'unités Patriot connectées via l'Integrated Battle Command System",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    276,
+    840
+   ],
+   "resume": "Le commandement de la défense aérienne et antimissile de l'armée américaine en Europe déploie des unités Patriot reliées par son nouveau système de commandement intégré (Integrated Battle Command System). Cette initiative vise à renforcer l'interopérabilité avec les défenses aériennes alliées.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/u-s-army-air-defense-chiefs-in-europe-stress-ally-links/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Union européenne et Ukraine - Versement de près de 1,8 milliard d'euros pour l'équipement militaire",
+   "cat": "programme",
+   "domaine": "Armement",
+   "pays": [
+    804
+   ],
+   "resume": "La Commission européenne a décaissé près de 1,8 milliard d'euros en faveur de l'Ukraine. Ces fonds sont alloués à l'acquisition de drones, de munitions ainsi que de systèmes de défense aérienne et antimissile.",
+   "incomplet": false,
+   "src": "C",
+   "media": "https://defence-industry-space.ec.europa.eu/",
+   "lien": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur18-billion-ukraine-drones-ammunition-and-air-and-anti-missile-defence-2026-12-04_en",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Canada - Contrat de 17 millions de dollars pour des navires anti-mines non habités",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    124
+   ],
+   "resume": "L'entreprise Dominion Dynamics a décroché un contrat d'une valeur de 17 millions de dollars pour construire des navires de chasse aux mines non habités destinés à la marine.",
+   "incomplet": false,
+   "src": "C",
+   "media": "www.vanguarddefence.ca",
+   "lien": "https://www.vanguarddefence.ca/p/dominion-dynamics-awarded-17-million-contract-to-build-uncrewed-minehunting-vessels-for-the-navy",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Allemagne - Rheinmetall fournira des munitions d'entraînement DM58 de 30 mm à la Bundeswehr",
+   "cat": "vente",
+   "domaine": "Munitions",
+   "pays": [
+    276
+   ],
+   "resume": "Rheinmetall a conclu un nouveau contrat-cadre avec la Bundeswehr pour la fourniture de munitions d'entraînement DM58 de 30 mm.",
+   "incomplet": false,
+   "src": "A",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/rheinmetall-to-supply-bundeswehr-with-30mm-dm58-training-ammunition-under-new-framework-contract/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Ukraine - Lancement de la production des premiers lots du drone intercepteur Sting S",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    804
+   ],
+   "resume": "Le groupe Wild Hornets a lancé la production des premiers lots de son nouveau modèle de drone intercepteur, baptisé Sting S. Ce système est conçu pour contrer la menace aérienne des drones.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Українська правда",
+   "lien": "https://www.pravda.com.ua/eng/news/2026/12/04/8066070/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni : Leonardo UK teste le système MIPS contre des drones et des RPG sur des véhicules Ajax et Jackal",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    826
+   ],
+   "resume": "Leonardo UK a annoncé que son système de protection de véhicules MIPS, développé pour le ministère de la Défense britannique, a neutralisé des drones et des grenades propulsées par roquette lors d'essais à tir réel sur des véhicules Ajax et Jackal.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/leonardo-uk-demonstrates-mips-defeating-drones-and-rpgs-in-ajax-and-jackal-live-fire-trials/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Indonésie : Premier acheteur des avions d'entraînement PC-21 de nouvelle génération de Pilatus",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    360,
+    756
+   ],
+   "resume": "L'Indonésie est devenue le tout premier acheteur des avions d'entraînement de nouvelle génération PC-21 construits par le fabricant suisse Pilatus.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Defense Mirror",
+   "lien": "https://www.defensemirror.com/news/42489",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Union européenne / Ukraine : Versement de 1,79 milliard d'euros pour l'achat de drones, munitions et défense aérienne",
+   "cat": "programme",
+   "domaine": "Munitions",
+   "pays": [
+    804
+   ],
+   "resume": "L'Union européenne a décaissé 1,79 milliard d'euros pour aider l'Ukraine à acquérir des drones, des munitions et des systèmes de défense aérienne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/eu-pays-out-e1-79-billion-to-help-ukraine-buy-drones-ammunition-and-air-defence-systems/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "États-Unis : Lockheed Martin dévoile le missile de croisière JASSM ACE pour les lanceurs HIMARS FLEX",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "Lockheed Martin a dévoilé le missile de croisière JASSM ACE d'une portée de 560 miles, destiné à être tiré depuis les lanceurs HIMARS FLEX.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The SOFX Report",
+   "lien": "https://www.sofx.com/lockheed-martin-unveils-560-mile-jassm-ace-cruise-missile-for-himars-flex-launchers/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
    "statut": "à vérifier"
   }
  ]
