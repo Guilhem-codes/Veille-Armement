@@ -40,24 +40,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-03",
-   "date_incertaine": false,
-   "titre": "Lockheed Martin dévoile un missile lancé depuis le sol pour l'Europe",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin a dévoilé un nouveau missile lancé depuis le sol doté d'une portée de frappe de 560 miles destiné à l'Europe.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Interesting Engineering",
-   "lien": "https://interestingengineering.com/military/ground-launched-cruise-missile-for-europe",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-02",
    "date_incertaine": false,
    "titre": "Israël : Dévoilement d'un radar optique à IA pour le suivi des drones",
