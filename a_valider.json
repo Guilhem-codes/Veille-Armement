@@ -58,25 +58,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-04",
-   "date_incertaine": false,
-   "titre": "Pologne : Signature d'un accord avec Anduril pour la production locale de missiles Barracuda",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    616,
-    840
-   ],
-   "resume": "La Pologne et l'entreprise américaine Anduril ont signé un accord visant à produire localement des missiles de croisière Barracuda.",
-   "incomplet": true,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/04/poland-anduril-barracuda-missiles/amp/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-02",
    "date_incertaine": false,
    "titre": "Israël : Dévoilement d'un radar optique à IA pour le suivi des drones",
@@ -93,42 +74,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-05",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
-   "titre": "OTAN : Lancement prévu d'une initiative de dissuasion anti-drone sur le flanc oriental",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'OTAN s'apprête à lancer l'année prochaine une initiative de dissuasion anti-drone ciblant son flanc oriental. Aucun détail technique chiffré n'est communiqué à ce stade.",
-   "incomplet": true,
-   "src": "B",
-   "media": "Defense News",
-   "lien": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
-   "titre": "États-Unis : Présentation d'un concept de super frégate de 8 900 tonnes pour l'US Navy",
-   "cat": "nouveau",
-   "domaine": "Naval",
-   "pays": [
-    840
-   ],
-   "resume": "Un industriel américain a dévoilé un concept de super frégate de 8 900 tonnes armée de six missiles hypersoniques, proposé dans le cadre du programme de frégates de la marine américaine.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Marine Insight",
-   "lien": "https://www.marineinsight.com/super-frigate-concept-tridentis-hypersonic-missiles/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "valide"
   },
   {
    "date": "2026-12-04",

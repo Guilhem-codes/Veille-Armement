@@ -1951,6 +1951,32 @@
    "summary": "Raytheon a livré son 10 000e missile de croisière Tomahawk à l'US Navy. L'industriel accélère également la production et développe un nouveau missile de croisière nucléaire.",
    "source": "Defence Industry Europe",
    "url": "https://defence-industry.eu/raytheon-delivers-10000th-tomahawk-to-u-s-navy-speeds-up-production-and-develops-new-nuclear-cruise-missile/"
+  },
+  {
+   "id": "a-147",
+   "date": "2026-12-04",
+   "pays": [
+    840
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "OTAN : Lancement prévu d'une initiative de dissuasion anti-drone sur le flanc oriental",
+   "summary": "L'OTAN s'apprête à lancer l'année prochaine une initiative de dissuasion anti-drone ciblant son flanc oriental. Aucun détail technique chiffré n'est communiqué à ce stade.",
+   "source": "Defense News",
+   "url": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/"
+  },
+  {
+   "id": "a-148",
+   "date": "2026-12-04",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "title": "États-Unis : Présentation d'un concept de super frégate de 8 900 tonnes pour l'US Navy",
+   "summary": "Un industriel américain a dévoilé un concept de super frégate de 8 900 tonnes armée de six missiles hypersoniques, proposé dans le cadre du programme de frégates de la marine américaine.",
+   "source": "Marine Insight",
+   "url": "https://www.marineinsight.com/super-frigate-concept-tridentis-hypersonic-missiles/"
   }
  ]
 }
