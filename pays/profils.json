@@ -1,1 +1,2767 @@
-
+[
+{
+"iso": 250,
+"pays": "France",
+"annee_donnees": 2025,
+"effectifs": {
+"actifs": 264000,
+"reserve": 43444,
+"paramilitaires": 155000,
+"annee": 2025
+},
+"budget": {
+"usd_md": 68.0,
+"pct_pib": 2.0,
+"annee": 2025,
+"source_type": "SIPRI"
+},
+"composantes": [
+{
+"nom": "Forces terrestres",
+"effectif": null,
+"resume": "Parc documenté : Leclerc 225 (dont XLR), VBCI 627 (déc. 2025), Griffon 886 livrés (31 déc. 2025), EBRC Jaguar 91 livrés (mars 2025), CAESAR 75."
+},
+{
+"nom": "Forces aériennes",
+"effectif": null,
+"resume": "Rafale B/C 105 (+42 en commande) et Rafale M 42 ; Mirage 2000D 50 modernisés (RMV) ; flotte de ravitaillement/transport : A330 MRTT 13, A400M 20."
+},
+{
+"nom": "Marine",
+"effectif": null,
+"resume": "Wikipédia compte 168 navires actifs dont 29 « majeurs » : porte-avions Charles de Gaulle (nucléaire), 4 SSBN Triomphant, 4 SSN Suffren (+2 en commande), 3 BPC Mistral."
+}
+],
+"equipements_cles": [
+{
+"categorie": "Chasseurs",
+"nom": "Rafale B/C",
+"quantite": 105,
+"annee": null,
+"note": "+42 en commande ; année du comptage non précisée (liste Wikipédia)"
+},
+{
+"categorie": "Chasseurs",
+"nom": "Rafale M",
+"quantite": 42,
+"annee": null,
+"note": "Marine, standards F3-R/F4"
+},
+{
+"categorie": "Chasseurs",
+"nom": "Mirage 2000D",
+"quantite": 50,
+"annee": 2026,
+"note": "« Sur 52 Mirage 2000D, 50 modernisés (RMV) d'ici juin 2026 » ; une ligne séparée de 2 appareils inexpliquée dans la source"
+},
+{
+"categorie": "Chasseurs",
+"nom": "Mirage 2000-5F",
+"quantite": 23,
+"annee": null,
+"note": "6 biplaces 2000-5F-SF2 listés à part"
+},
+{
+"categorie": "Transport/ravitailleurs",
+"nom": "A330 MRTT Phénix",
+"quantite": 13,
+"annee": null,
+"note": "+2 en commande"
+},
+{
+"categorie": "Transport/ravitailleurs",
+"nom": "A400M",
+"quantite": 20,
+"annee": null,
+"note": "+25 en commande ; 5 autres en version ravitailleur A400M MRTT"
+},
+{
+"categorie": "Détection aéroportée",
+"nom": "E-3F Sentry",
+"quantite": 4,
+"annee": null,
+"note": "Entré en service en mai 1991"
+},
+{
+"categorie": "Hélicoptères",
+"nom": "Tigre",
+"quantite": 67,
+"annee": null,
+"note": "HAD Mk I ; année non précisée"
+},
+{
+"categorie": "Hélicoptères",
+"nom": "NH90 TTH Caïman",
+"quantite": 63,
+"annee": null,
+"note": "Armée de terre ; année non précisée"
+},
+{
+"categorie": "Hélicoptères",
+"nom": "NH90 NFH Caïman Marine",
+"quantite": 27,
+"annee": null,
+"note": "Marine ; année non précisée"
+},
+{
+"categorie": "Drones",
+"nom": "MQ-9 Reaper",
+"quantite": 12,
+"annee": null,
+"note": "MQ-9 Block 5 ER, en service depuis 2013 ; 4 systèmes de 3 drones"
+},
+{
+"categorie": "Drones",
+"nom": "Patroller",
+"quantite": 5,
+"annee": 2023,
+"note": "1 système (5 drones) livré en décembre 2023 ; 5 systèmes (28 drones) prévus"
+},
+{
+"categorie": "Chars",
+"nom": "Leclerc",
+"quantite": 225,
+"annee": null,
+"note": "Tableau : « 225 (dont XLR) » ; les notes donnent aussi « 406 (222 en service, 184 en stockage) » ; 21 XLR, 200 à moderniser"
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "VBCI",
+"quantite": 627,
+"annee": 2025,
+"note": "En service en décembre 2025"
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "VBMR Griffon",
+"quantite": 886,
+"annee": 2025,
+"note": "886 livrés au 31 décembre 2025"
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "EBRC Jaguar",
+"quantite": 91,
+"annee": 2025,
+"note": "91 livrés en mars 2025 (tableau : 128)"
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "AMX-10RC",
+"quantite": 181,
+"annee": null,
+"note": "Remplacé progressivement par le Jaguar"
+},
+{
+"categorie": "Artillerie",
+"nom": "CAESAR",
+"quantite": 75,
+"annee": null,
+"note": "Livraisons depuis 2008 ; année du comptage non précisée"
+},
+{
+"categorie": "Défense sol-air",
+"nom": "Mistral",
+"quantite": 234,
+"annee": null,
+"note": "Missile sol-air (systèmes) ; des systèmes supplémentaires sont en commande"
+},
+{
+"categorie": "Navires",
+"nom": "Charles de Gaulle",
+"quantite": 1,
+"annee": 2001,
+"note": "Porte-avions nucléaire, mis en service 2001"
+},
+{
+"categorie": "Sous-marins",
+"nom": "Triomphant (SSBN)",
+"quantite": 4,
+"annee": null,
+"note": "4 en service, 1997 à 2010"
+},
+{
+"categorie": "Sous-marins",
+"nom": "Suffren (SSN)",
+"quantite": 4,
+"annee": 2026,
+"note": "+2 en commande ; De Grasse livré en juin 2026 d'après le tableau"
+},
+{
+"categorie": "Navires",
+"nom": "Mistral (BPC)",
+"quantite": 3,
+"annee": null,
+"note": "Mistral, Tonnerre, Dixmude"
+},
+{
+"categorie": "Navires",
+"nom": "Aquitaine (FREMM)",
+"quantite": 8,
+"annee": null,
+"note": "Commissionnés 2012 à 2023"
+},
+{
+"categorie": "Navires",
+"nom": "Horizon",
+"quantite": 2,
+"annee": null,
+"note": "Forbin 2008, Chevalier Paul 2009"
+}
+],
+"nucleaire": "oui — SIPRI (janvier 2026) : 280 ogives déployées, 290 en stock militaire, 370 en inventaire total (dont environ 80 retirées).",
+"alliances": [
+"OTAN",
+"Union européenne",
+"Membre permanent du Conseil de sécurité de l'ONU",
+"OSCE"
+],
+"doctrine_drones": "Les sources consultées ne décrivent pas de doctrine ; elles documentent seulement le parc : 12 MQ-9 Reaper (en service depuis 2013), un système Patroller (5 drones, déc. 2023) pour l'armée de terre, et un système anti-drone NEROD F5-5 listé sans quantité.",
+"sources": [
+"https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf",
+"https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+"https://www.sipri.org/sites/default/files/YB26%2008%20World%20Nuclear%20Forces.pdf",
+"https://en.wikipedia.org/wiki/French_Armed_Forces",
+"https://en.wikipedia.org/wiki/List_of_active_military_aircraft_of_the_French_Armed_Forces",
+"https://en.wikipedia.org/wiki/List_of_equipment_of_the_French_Army",
+"https://en.wikipedia.org/wiki/List_of_active_French_Navy_ships"
+],
+"fiabilite": "B",
+"notes": "Budget : SIPRI 2025 = 68,0 Md USD courants, 2,0 % du PIB. OTAN (estimation 2025) = 66 531 M USD, 2,05 % du PIB ; Wikipédia (loi de finances 2025) = 61,8 Md EUR avec pensions (71,7 Md USD), soit 2,06 % (2024). Effectifs (Wikipédia, infobox) : 264 000 actifs (2025/2026), 43 444 réservistes (2025) ; gendarmerie 155 000 en 2024 (corps de gendarmerie dit inclus dans le total, donc paramilitaires et actifs peuvent se recouper). L'OTAN ne publie pas les effectifs français 2025. Aucun ministère de la Défense n'a été consulté directement : les quantités d'équipement viennent des listes Wikipédia, souvent sans année ; VAB non renseigné (conflit 1474 / 2557 dans la source) ; SAMP/T et AuF1/TRF1 absents des pages consultées."
+},
+{
+"iso": 792,
+"pays": "Turquie",
+"annee_donnees": 2025,
+"effectifs": {
+"actifs": null,
+"reserve": null,
+"paramilitaires": null,
+"annee": null
+},
+"budget": {
+"usd_md": 30.0,
+"pct_pib": 1.9,
+"annee": 2025,
+"source_type": "SIPRI"
+},
+"composantes": [
+{
+"nom": "Forces terrestres",
+"effectif": null,
+"resume": "Parc blindé documenté : Leopard 2A4 310, M60A3 TTS 650, Altay (5 en version T1, 250 commandés) ; artillerie T-155 Fırtına I (280+)."
+},
+{
+"nom": "Forces aériennes",
+"effectif": null,
+"resume": "F-16C/D : 34 Block 30TM, 172 Block 40/50, 29 Block 50+ ; 30 F-4E Terminator 2020 ; KAAN (20 commandés) et Hürjet (16 commandés) pas encore en service."
+},
+{
+"nom": "Marine",
+"effectif": null,
+"resume": "TCG Anadolu (porte-drones / assaut amphibie, 2023) ; 8 sous-marins Preveze et Gür ; frégates Gabya 8, Barbaros 4, Istanbul 1."
+}
+],
+"equipements_cles": [
+{
+"categorie": "Chasseurs",
+"nom": "F-16C/D Block 30TM",
+"quantite": 34,
+"annee": null,
+"note": "Liste Wikipédia citant Flight Global World Air Forces 2026 (publié 2025)"
+},
+{
+"categorie": "Chasseurs",
+"nom": "F-16C/DM Block 40/50",
+"quantite": 172,
+"annee": null,
+"note": "Idem"
+},
+{
+"categorie": "Chasseurs",
+"nom": "F-16C/D Block 50+",
+"quantite": 29,
+"annee": null,
+"note": "Idem ; Block 70 : 0 en service, 40 commandés"
+},
+{
+"categorie": "Chasseurs",
+"nom": "F-4E Terminator 2020",
+"quantite": 30,
+"annee": null,
+"note": "18 autres en réserve"
+},
+{
+"categorie": "Transport/ravitailleurs",
+"nom": "KC-135R",
+"quantite": 7,
+"annee": null,
+"note": "Remplacement en négociation (A330 MRTT ou KC-46A)"
+},
+{
+"categorie": "Transport/ravitailleurs",
+"nom": "A400M",
+"quantite": 10,
+"annee": null,
+"note": "Version A400M-180"
+},
+{
+"categorie": "Transport/ravitailleurs",
+"nom": "C-130",
+"quantite": 17,
+"annee": null,
+"note": "6 C-130BM et 11 C-130EM"
+},
+{
+"categorie": "Détection aéroportée",
+"nom": "E-7T Peace Eagle",
+"quantite": 4,
+"annee": null,
+"note": ""
+},
+{
+"categorie": "Hélicoptères",
+"nom": "T129 ATAK",
+"quantite": 74,
+"annee": 2023,
+"note": "Titre de presse cité par Wikipédia (11 janv. 2023) : 74 livrés aux forces de sécurité ; pas de décompte actuel dans la source"
+},
+{
+"categorie": "Hélicoptères",
+"nom": "S-70 Black Hawk (T-70)",
+"quantite": 6,
+"annee": null,
+"note": "Produits sous licence par TAI"
+},
+{
+"categorie": "Drones",
+"nom": "Bayraktar TB2",
+"quantite": null,
+"annee": null,
+"note": "Aucun effectif dans la liste de l'armée de l'air ; seulement un titre de presse de juin 2022 sur de nouvelles livraisons à l'armée de terre, sans chiffre"
+},
+{
+"categorie": "Drones",
+"nom": "Bayraktar Akıncı",
+"quantite": 20,
+"annee": null,
+"note": ""
+},
+{
+"categorie": "Drones",
+"nom": "TAI Anka",
+"quantite": 36,
+"annee": 2022,
+"note": "Wikipédia cite un article de juin 2022 : livraisons à 36"
+},
+{
+"categorie": "Drones",
+"nom": "TAI Aksungur",
+"quantite": 5,
+"annee": null,
+"note": ""
+},
+{
+"categorie": "Chars",
+"nom": "Leopard 2A4",
+"quantite": 310,
+"annee": null,
+"note": "354 acquis au total, +15 pour pièces détachées"
+},
+{
+"categorie": "Chars",
+"nom": "M60A3 TTS",
+"quantite": 650,
+"annee": null,
+"note": "Parc M60 : 165 M60TM listés à part"
+},
+{
+"categorie": "Chars",
+"nom": "Altay",
+"quantite": 5,
+"annee": null,
+"note": "T1 ; 250 commandés (85 T1 + 165 T2), 1000 prévus"
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "ACV-15 AIFV",
+"quantite": 511,
+"annee": null,
+"note": "Autres variantes ACV-15 listées séparément (AAPC 1381, TOW 365...)"
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "Kirpi",
+"quantite": null,
+"annee": null,
+"note": "KIRPI-I : 1000 ; KIRPI-II : « 1100+ »"
+},
+{
+"categorie": "Artillerie",
+"nom": "T-155 Fırtına",
+"quantite": null,
+"annee": null,
+"note": "Fırtına I « 280+ » ; Fırtına II 30 (140 commandés)"
+},
+{
+"categorie": "Défense sol-air",
+"nom": "Korkut",
+"quantite": 14,
+"annee": null,
+"note": "14 batteries (42 véhicules SSA et 14 CCA), livraisons en cours"
+},
+{
+"categorie": "Navires",
+"nom": "TCG Anadolu",
+"quantite": 1,
+"annee": 2023,
+"note": "Porte-drones / navire d'assaut amphibie"
+},
+{
+"categorie": "Sous-marins",
+"nom": "Preveze / Gür",
+"quantite": 8,
+"annee": null,
+"note": "4 Preveze (1994-1999) et 4 Gür (2003-2007)"
+},
+{
+"categorie": "Navires",
+"nom": "Gabya (ex-Oliver Hazard Perry)",
+"quantite": 8,
+"annee": null,
+"note": "1997-2003"
+},
+{
+"categorie": "Navires",
+"nom": "Istanbul (TCG Istanbul F-515)",
+"quantite": 1,
+"annee": 2024,
+"note": "Frégates en tout : 17 actives + 7 en commande selon l'en-tête du tableau"
+}
+],
+"nucleaire": "partagé — pas d'arsenal propre ; SIPRI (YB 2026) : la Türkiye est l'un des cinq États hôtes du partage nucléaire de l'OTAN (avec Belgique, Allemagne, Italie, Pays-Bas), des B61-12 étant considérées comme déployées dans plusieurs bases OTAN dont la Türkiye.",
+"alliances": [
+"OTAN (depuis 1952)",
+"EU Battlegroup italo-roumano-turc",
+"Eurocorps (contribution en état-major)"
+],
+"doctrine_drones": "Wikipédia (Forces armées turques) : usage massif de drones en Syrie, coordonné avec la guerre électronique, ce qui a déplacé la doctrine vers drones et guerre électronique selon des analystes cités. Daily Sabah (avril 2021) : plus de 140 drones, environ 500 munitions rôdeuses KARGU et plus de 200 mini-drones. Rien de précis sur l'anti-drone, hormis le Korkut (canon sol-air, 14 batteries).",
+"sources": [
+"https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf",
+"https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+"https://www.sipri.org/sites/default/files/YB26%2008%20World%20Nuclear%20Forces.pdf",
+"https://www.wikiwand.com/en/Turkish_Armed_Forces",
+"https://en.wikipedia.org/wiki/List_of_Turkish_Air_Force_aircraft",
+"https://en.wikipedia.org/wiki/Modern_equipment_of_the_Turkish_Land_Forces",
+"https://en.wikipedia.org/wiki/List_of_active_ships_of_the_Turkish_Naval_Forces",
+"https://www.dailysabah.com/business/defense/turkishdrones-continue-to-rise-in-numbers-make-global-splash"
+],
+"fiabilite": "B",
+"notes": "Effectifs laissés à null car contestés : Wikipédia cite une audit de la Cour des comptes 2023 (210 989 actifs, 121 161 réservistes, total 332 150, Gendarmerie et Garde côtière exclues car rattachées à l'Intérieur depuis 2016) alors que l'OTAN (def-exp-2025, tableau 7) donne 494,5 milliers de militaires en 2025e sans préciser le périmètre. Budget : SIPRI 2025 = 30,0 Md USD, 1,9 % du PIB ; OTAN 2025e = 32 573 M USD, 2,33 % du PIB. Wikipédia mentionne aussi 90 bombes B61 à Incirlik dont 40 allouées à l'armée de l'air turque, chiffre non recoupé ici. Quantités d'équipement : Wikipédia (Flight Global World Air Forces 2026 pour l'aviation), la plupart des listes terrestres sans année. Bayraktar TB2, AH-1, AH-64, CH-47 et S-400 absents des pages consultées."
+},
+{
+"iso": 804,
+"pays": "Ukraine",
+"annee_donnees": 2025,
+"effectifs": {
+"actifs": 900000,
+"reserve": null,
+"paramilitaires": null,
+"annee": 2025
+},
+"budget": {
+"usd_md": 84.1,
+"pct_pib": 40.0,
+"annee": 2025,
+"source_type": "SIPRI"
+},
+"composantes": [
+{
+"nom": "Forces terrestres",
+"effectif": null,
+"resume": "Parc très hétérogène (soviétique et occidental) : Leopard 2 (60), Abrams M1A1SA (31+), Challenger 2 (13), Bradley (300+), CV90 (48) ; la plupart des brigades interarmes ont leurs propres unités de drones."
+},
+{
+"nom": "Forces aériennes",
+"effectif": 35000,
+"resume": "Effectif 2022 (infobox Wikipédia). Flotte de combat soviétique (Su-27, MiG-29, Su-24M, Su-25) complétée par des F-16 et Mirage 2000-5F donnés ; nombre d'appareils actuel incertain."
+},
+{
+"nom": "Marine",
+"effectif": null,
+"resume": "Flotte très réduite : frégate Hetman Sahaidachny sabordée en 2022, au moins une douzaine de navires capturés ou détruits en 2022 ; patrouilleurs classe Island et Gyurza-M."
+},
+{
+"nom": "Forces des systèmes sans pilote",
+"effectif": null,
+"resume": "Créées le 11 juin 2024, présentées comme la première branche de drones au monde ; elles ne contrôlent pas tous les drones ukrainiens."
+}
+],
+"equipements_cles": [
+{
+"categorie": "Chasseurs",
+"nom": "Su-27",
+"quantite": 23,
+"annee": 2021,
+"note": "Tableau de décembre 2021 ; le texte cite 26 en 2021 (Flight Global) ; avant les pertes de 2022"
+},
+{
+"categorie": "Chasseurs",
+"nom": "MiG-29",
+"quantite": 45,
+"annee": 2021,
+"note": "Tableau 2021 ; le texte cite 43 en 2021 ; avant les pertes de 2022"
+},
+{
+"categorie": "Chasseurs",
+"nom": "Su-24M",
+"quantite": 13,
+"annee": 2021,
+"note": "Su-24M/MR ; avant les pertes de 2022"
+},
+{
+"categorie": "Chasseurs",
+"nom": "Su-25",
+"quantite": 17,
+"annee": 2021,
+"note": "Avant les pertes de 2022"
+},
+{
+"categorie": "Chasseurs",
+"nom": "F-16",
+"quantite": null,
+"annee": null,
+"note": "Le tableau indique 39 « en service » (table 2021) mais le texte parle de 39 utilisés depuis l'invasion ; 10 reçus en août 2024 ; la source est incohérente"
+},
+{
+"categorie": "Chasseurs",
+"nom": "Mirage 2000-5F",
+"quantite": 6,
+"annee": null,
+"note": "4 à 14 autres à livrer ; livraison d'un nombre non communiqué le 6 février 2025"
+},
+{
+"categorie": "Drones",
+"nom": "Bayraktar TB2",
+"quantite": 36,
+"annee": 2022,
+"note": "« 36 opérationnels (armée de l'air et marine) en 2022 » d'après le texte ; tableau : « ? »"
+},
+{
+"categorie": "Hélicoptères",
+"nom": "Mi-8",
+"quantite": 15,
+"annee": 2021,
+"note": "Tableau 2021 ; avant les pertes de 2022"
+},
+{
+"categorie": "Chars",
+"nom": "T-64",
+"quantite": null,
+"annee": null,
+"note": "« 200+ » (sans année)"
+},
+{
+"categorie": "Chars",
+"nom": "Leopard 2",
+"quantite": 60,
+"annee": null,
+"note": "Sans année"
+},
+{
+"categorie": "Chars",
+"nom": "M1A1 Abrams (SA)",
+"quantite": null,
+"annee": null,
+"note": "« 31+ » donnés par les États-Unis"
+},
+{
+"categorie": "Chars",
+"nom": "Challenger 2",
+"quantite": 13,
+"annee": null,
+"note": "Sans année"
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "M2 Bradley",
+"quantite": null,
+"annee": null,
+"note": "« 300+ » (sans année)"
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "Marder",
+"quantite": 120,
+"annee": null,
+"note": "Donnés par l'Allemagne"
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "CV90",
+"quantite": 48,
+"annee": null,
+"note": "Sans année"
+},
+{
+"categorie": "Artillerie",
+"nom": "M777",
+"quantite": null,
+"annee": null,
+"note": "« 130+ » (sans année)"
+},
+{
+"categorie": "Artillerie",
+"nom": "CAESAR",
+"quantite": null,
+"annee": null,
+"note": "26 (6x6) et 17 (8x8) selon la page ; 78 supplémentaires prévus en 2024"
+},
+{
+"categorie": "Artillerie",
+"nom": "PzH 2000",
+"quantite": 28,
+"annee": null,
+"note": ""
+},
+{
+"categorie": "Artillerie",
+"nom": "M142 HIMARS",
+"quantite": 38,
+"annee": null,
+"note": "3 supplémentaires promis par l'Allemagne"
+},
+{
+"categorie": "Artillerie",
+"nom": "M270 MLRS",
+"quantite": 23,
+"annee": null,
+"note": ""
+},
+{
+"categorie": "Défense sol-air",
+"nom": "Patriot (MIM-104)",
+"quantite": 8,
+"annee": null,
+"note": "8 unités selon le texte, sans année"
+},
+{
+"categorie": "Défense sol-air",
+"nom": "NASAMS",
+"quantite": 14,
+"annee": null,
+"note": "Sans année"
+},
+{
+"categorie": "Défense sol-air",
+"nom": "Buk (9K37 Buk-M1)",
+"quantite": 50,
+"annee": null,
+"note": "Tableau de la page aviation, sans année"
+},
+{
+"categorie": "Navires",
+"nom": "Hetman Sahaidachny",
+"quantite": 0,
+"annee": 2022,
+"note": "Frégate sabordée par son équipage en mars 2022"
+},
+{
+"categorie": "Navires",
+"nom": "Island (patrouilleur)",
+"quantite": 4,
+"annee": null,
+"note": "4 listés comme livrés, 1 en attente de livraison en juin 2022 ; l'un a été endommagé par un Lancet en mars 2024"
+}
+],
+"nucleaire": "non — l'Ukraine ne figure pas parmi les neuf États dotés recensés par le SIPRI (Yearbook 2026).",
+"alliances": [
+"Partenariat avec l'OTAN (non membre)",
+"Intégration à l'UE politique nationale déclarée"
+],
+"doctrine_drones": "Wikipédia : les Forces des systèmes sans pilote (11 juin 2024) sont présentées comme la première branche de drones au monde, mais la marine, les marines, l'armée de l'air et la plupart des brigades terrestres gardent leurs propres unités ; une sous-branche d'intercepteurs de drones a été créée en septembre 2025. Aucune doctrine anti-drone détaillée dans les sources.",
+"sources": [
+"https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf",
+"https://www.sipri.org/sites/default/files/YB26%2008%20World%20Nuclear%20Forces.pdf",
+"https://en.wikipedia.org/wiki/Armed_Forces_of_Ukraine",
+"https://en.wikipedia.org/wiki/Ukrainian_Air_Force",
+"https://www.wikiwand.com/en/List_of_equipment_of_the_Ukrainian_Ground_Forces",
+"https://en.wikipedia.org/wiki/List_of_active_Ukrainian_Navy_ships"
+],
+"fiabilite": "C",
+"notes": "PRUDENCE : chiffres de temps de guerre, à prendre avec précaution ; les quantités d'équipement sont des estimations Wikipédia, souvent sans année ; celles d'aviation datent du tableau de décembre 2021, donc avant les pertes de 2022 et les livraisons occidentales. Effectif actif : 900 000 en 2025 (infobox Wikipédia) ; Reznikov indiquait 700 000 en juillet 2022 (environ un million avec garde frontière, garde nationale et police). Réserve laissée à null : l'infobox donne 4 000 000 sans année ni définition. Budget : SIPRI 2025 = 84,1 Md USD et 40 % du PIB, deux chiffres estimés (SIPRI) ; la liste budgétaire de Wikipédia donne 70,86 Md USD (2025) et 31,1 % du PIB. Les systèmes S-300, IRIS-T et SAMP/T n'ont pas de quantité fiable dans les pages consultées."
+},
+{
+"iso": 643,
+"pays": "Russie",
+"annee_donnees": 2025,
+"effectifs": {
+"actifs": null,
+"reserve": null,
+"paramilitaires": null,
+"annee": null
+},
+"budget": {
+"usd_md": 190.0,
+"pct_pib": 7.5,
+"annee": 2025,
+"source_type": "SIPRI"
+},
+"composantes": [
+{
+"nom": "Forces terrestres",
+"effectif": null,
+"resume": "Estimations Wikipédia : T-72B3 850, T-90A 350, T-80BVM 170, T-90M 67 (2021), avec des pertes importantes recensées jusqu'en juillet 2024."
+},
+{
+"nom": "Forces aériennes",
+"effectif": null,
+"resume": "Forces aérospatiales : Su-34 (142 à 163+), Su-35S (118+), Su-57 29 en service (« as of 2025 ») ; bombardiers Tu-95MS 46, Tu-160 17, Tu-22M3 55."
+},
+{
+"nom": "Marine",
+"effectif": null,
+"resume": "Kuznetsov formellement en service mais n'a pas navigué depuis 2017 ; sous-marins Borei (8 listés), Yasen (5) ; plusieurs navires endommagés par frappes de drones entre 2023 et 2026."
+},
+{
+"nom": "Forces des systèmes sans pilote",
+"effectif": null,
+"resume": "Créées le 12 novembre 2025 pour centraliser développement, déploiement et commandement des systèmes aériens, terrestres et navals sans pilote."
+}
+],
+"equipements_cles": [
+{
+"categorie": "Chasseurs",
+"nom": "Su-35S",
+"quantite": null,
+"annee": 2025,
+"note": "« 118+ » ; au moins 7 perdus d'après une note du 28 mai 2024 (citation requise)"
+},
+{
+"categorie": "Chasseurs",
+"nom": "Su-30SM",
+"quantite": null,
+"annee": 2025,
+"note": "« 110+ » (Su-30SM/M2)"
+},
+{
+"categorie": "Chasseurs",
+"nom": "Su-34",
+"quantite": null,
+"annee": 2025,
+"note": "Entre 142 et 163+ selon la page ; au moins 27 Su-34 et 1 Su-34M perdus (note du 27 juil. 2024)"
+},
+{
+"categorie": "Chasseurs",
+"nom": "Su-57",
+"quantite": 29,
+"annee": 2025,
+"note": "78 en commande"
+},
+{
+"categorie": "Chasseurs",
+"nom": "MiG-31",
+"quantite": null,
+"annee": 2025,
+"note": "Tableau : 128 à 247 selon les tableaux de la page"
+},
+{
+"categorie": "Chasseurs",
+"nom": "MiG-29",
+"quantite": 256,
+"annee": 2025,
+"note": ""
+},
+{
+"categorie": "Chasseurs",
+"nom": "Su-24",
+"quantite": 259,
+"annee": 2025,
+"note": "Pertes de 10 à 20 fin 2024 d'après une note ; environ 100 en réserve"
+},
+{
+"categorie": "Bombardiers",
+"nom": "Tu-95MS",
+"quantite": 46,
+"annee": 2025,
+"note": "Plusieurs détruits ou endommagés par des frappes ukrainiennes"
+},
+{
+"categorie": "Bombardiers",
+"nom": "Tu-160",
+"quantite": 17,
+"annee": 2025,
+"note": ""
+},
+{
+"categorie": "Bombardiers",
+"nom": "Tu-22M3",
+"quantite": 55,
+"annee": 2025,
+"note": "Plusieurs pertes listées"
+},
+{
+"categorie": "Transport/ravitailleurs",
+"nom": "Il-76",
+"quantite": 130,
+"annee": 2025,
+"note": "Famille Il-76, sans séparation MD/MDM"
+},
+{
+"categorie": "Détection aéroportée",
+"nom": "A-50",
+"quantite": 12,
+"annee": 2025,
+"note": "7 modernisés en A-50U ; pertes notées 2023-2025"
+},
+{
+"categorie": "Hélicoptères",
+"nom": "Mi-28N",
+"quantite": 94,
+"annee": 2025,
+"note": "98 en commande"
+},
+{
+"categorie": "Hélicoptères",
+"nom": "Ka-52",
+"quantite": 135,
+"annee": 2025,
+"note": ""
+},
+{
+"categorie": "Chars",
+"nom": "T-90M",
+"quantite": 67,
+"annee": 2021,
+"note": "100 perdus au 16 juillet 2024 d'après la page"
+},
+{
+"categorie": "Chars",
+"nom": "T-90A",
+"quantite": 350,
+"annee": 2021,
+"note": "40 perdus au 16 juillet 2024"
+},
+{
+"categorie": "Chars",
+"nom": "T-80BVM",
+"quantite": 170,
+"annee": 2021,
+"note": "125 perdus au 16 juillet 2024"
+},
+{
+"categorie": "Chars",
+"nom": "T-72B3",
+"quantite": 850,
+"annee": 2021,
+"note": "369 T-72B3 perdus au 16 juillet 2024"
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "BMP-3",
+"quantite": 350,
+"annee": null,
+"note": "Année non précisée ; 350 BMP-3 perdus au 17 juillet 2024 (autres variantes en plus)"
+},
+{
+"categorie": "Artillerie",
+"nom": "2S19 Msta-S",
+"quantite": 600,
+"annee": null,
+"note": "600 actifs et 150 en réserve (tableau, sans année)"
+},
+{
+"categorie": "Missiles",
+"nom": "9K720 Iskander-M",
+"quantite": 150,
+"annee": null,
+"note": "Tableau, sans année"
+},
+{
+"categorie": "Navires",
+"nom": "Amiral Kouznetsov",
+"quantite": 1,
+"annee": 2026,
+"note": "Formellement en service, n'a pas navigué depuis 2017 ; incendie en 2019"
+},
+{
+"categorie": "Sous-marins",
+"nom": "Borei (SSBN)",
+"quantite": 8,
+"annee": 2026,
+"note": "8 listés ; Iouri Dolgorouki en refonte jusqu'en 2027 ; l'en-tête du tableau (13) et la liste (14) divergent pour l'ensemble des SSBN"
+},
+{
+"categorie": "Sous-marins",
+"nom": "Yasen / Yasen-M (SSGN)",
+"quantite": 5,
+"annee": 2026,
+"note": "Severodvinsk, Kazan, Novosibirsk, Krasnoïarsk, Arkhangelsk"
+},
+{
+"categorie": "Navires",
+"nom": "Amiral Gorchkov (frégate)",
+"quantite": 3,
+"annee": 2026,
+"note": "Gorchkov, Kasatonov, Golovko ; d'autres en construction"
+}
+],
+"nucleaire": "oui — SIPRI (janvier 2026) : 1 796 ogives déployées, 4 400 en stock militaire, 5 420 en inventaire total.",
+"alliances": [],
+"doctrine_drones": "Wikipédia : création le 12 novembre 2025 des Forces des systèmes sans pilote, chargées de centraliser le développement, le déploiement et le commandement des drones aériens, terrestres et navals. Service de renseignement extérieur estonien (rapport 2026) : la réforme devrait produire environ 190 bataillons de systèmes sans pilote ; des Geran-2 ont été montrés au défilé du 9 mai 2025. L'anti-drone n'est pas traité dans ces sources.",
+"sources": [
+"https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf",
+"https://www.sipri.org/sites/default/files/YB26%2008%20World%20Nuclear%20Forces.pdf",
+"https://en.wikipedia.org/wiki/Russian_Armed_Forces",
+"https://en.wikipedia.org/wiki/List_of_active_Russian_military_aircraft",
+"https://wikiwand.com/en/List_of_equipment_of_the_Russian_Ground_Forces",
+"https://en.wikipedia.org/wiki/List_of_active_Russian_Navy_ships",
+"https://raport.valisluureamet.ee/2026/en/5-russian-armed-forces/5-1-russia-is-adapting-its-armed-forces-for-unmanned-warfare/"
+],
+"fiabilite": "C",
+"notes": "PRUDENCE : chiffres de temps de guerre, à prendre avec précaution ; les quantités sont des estimations Wikipédia (aviation « as of 2025 », terrestre surtout 2021, avec pertes jusqu'à mi-2024) et la page prévient que les données sont très incertaines. Effectifs laissés à null : Wikipédia dit seulement « environ un million de militaires d'active » et « près de deux millions de réservistes », sans année, et renvoie à l'IISS ; aucun chiffre de paramilitaires (Rosgvardia, garde-frontière). Budget : SIPRI 2025 = 190 Md USD et 7,5 % du PIB, deux chiffres estimés ; SIPRI signale une moindre transparence budgétaire (poste « classified residual » d'environ 79 % du budget de défense nationale en 2025). Aucune alliance formelle n'est nommée par les sources consultées (la CEI n'est citée que pour les années 1990). Orion-E, Forpost, Altius, S-400 et Pantsir-S1 sans quantité dans les pages consultées."
+},
+{
+"iso": 840,
+"pays": "États-Unis",
+"annee_donnees": 2025,
+"effectifs": {
+"actifs": 1298000,
+"reserve": 760000,
+"paramilitaires": null,
+"annee": 2025
+},
+"budget": {
+"usd_md": 954.0,
+"pct_pib": 3.1,
+"annee": 2025,
+"source_type": "SIPRI"
+},
+"composantes": [
+{
+"nom": "Forces terrestres (Army)",
+"effectif": 455000,
+"resume": "Effectif d'active FY2025 ; Army National Guard 329 000 et Army Reserve 170 000 (Selected Reserve). Parc : environ 5 000 Abrams en service et 4 466 Stryker."
+},
+{
+"nom": "Forces aériennes (Air Force)",
+"effectif": 319000,
+"resume": "Effectif d'active FY2025 (Space Force : 10 000 en plus). Parc USAF : F-35A 302, F-22A 183, F-16C/D 762, B-52H 72."
+},
+{
+"nom": "Marine (Navy)",
+"effectif": 341000,
+"resume": "Effectif d'active FY2025 ; Marine Corps 173 000 en plus. 11 porte-avions (10 Nimitz et 1 Ford) et 230 navires commissionnés selon Wikipédia."
+}
+],
+"equipements_cles": [
+{
+"categorie": "Chasseurs",
+"nom": "F-35A",
+"quantite": 302,
+"annee": null,
+"note": "USAF, inventaire ; 1 763 prévus ; année non précisée (liste Wikipédia)"
+},
+{
+"categorie": "Chasseurs",
+"nom": "F-35B",
+"quantite": 112,
+"annee": null,
+"note": "USMC ; 280 prévus"
+},
+{
+"categorie": "Chasseurs",
+"nom": "F-35C",
+"quantite": 45,
+"annee": null,
+"note": "Navy ; 260 prévus"
+},
+{
+"categorie": "Chasseurs",
+"nom": "F-22A",
+"quantite": 183,
+"annee": null,
+"note": "USAF"
+},
+{
+"categorie": "Chasseurs",
+"nom": "F-15E",
+"quantite": 218,
+"annee": null,
+"note": "USAF"
+},
+{
+"categorie": "Chasseurs",
+"nom": "F-16C/D",
+"quantite": 762,
+"annee": null,
+"note": "USAF"
+},
+{
+"categorie": "Chasseurs",
+"nom": "F/A-18E/F",
+"quantite": 549,
+"annee": null,
+"note": "Navy ; 76 en commande"
+},
+{
+"categorie": "Bombardiers",
+"nom": "B-52H",
+"quantite": 72,
+"annee": null,
+"note": "USAF"
+},
+{
+"categorie": "Bombardiers",
+"nom": "B-1 Lancer",
+"quantite": 40,
+"annee": null,
+"note": "Désignation de la page : « B-1 Lancer »"
+},
+{
+"categorie": "Bombardiers",
+"nom": "B-2 Spirit",
+"quantite": 20,
+"annee": null,
+"note": "Désignation de la page : « B-2 Spirit »"
+},
+{
+"categorie": "Transport/ravitailleurs",
+"nom": "KC-135R/T",
+"quantite": 376,
+"annee": null,
+"note": "USAF"
+},
+{
+"categorie": "Transport/ravitailleurs",
+"nom": "C-17A",
+"quantite": 219,
+"annee": null,
+"note": "USAF"
+},
+{
+"categorie": "Hélicoptères",
+"nom": "AH-64D/E",
+"quantite": 824,
+"annee": null,
+"note": "Army ; 15 en commande"
+},
+{
+"categorie": "Drones",
+"nom": "MQ-9A Reaper",
+"quantite": 102,
+"annee": null,
+"note": "USAF ; USMC : 20 en service à part"
+},
+{
+"categorie": "Drones",
+"nom": "MQ-1C Gray Eagle",
+"quantite": 75,
+"annee": null,
+"note": "Army ; 133 prévus"
+},
+{
+"categorie": "Drones",
+"nom": "MQ-4C Triton",
+"quantite": 20,
+"annee": null,
+"note": "Navy ; 27 prévus"
+},
+{
+"categorie": "Chars",
+"nom": "M1 Abrams",
+"quantite": 5000,
+"annee": null,
+"note": "« 5 000 en service actif » et environ 3 600 stockés ; la source ne distingue pas les variantes"
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "Stryker",
+"quantite": 4466,
+"annee": null,
+"note": "Sans détail par variante"
+},
+{
+"categorie": "Artillerie",
+"nom": "M142 HIMARS",
+"quantite": 500,
+"annee": null,
+"note": "Source sans année ni référence précise"
+},
+{
+"categorie": "Défense sol-air",
+"nom": "Patriot (MIM-104)",
+"quantite": 483,
+"annee": null,
+"note": "La source ne sépare pas batteries et lanceurs"
+},
+{
+"categorie": "Navires",
+"nom": "Nimitz (porte-avions)",
+"quantite": 10,
+"annee": null,
+"note": "Nimitz et Eisenhower prévus au retrait en 2027"
+},
+{
+"categorie": "Navires",
+"nom": "Gerald R. Ford (porte-avions)",
+"quantite": 1,
+"annee": null,
+"note": "CVN-78"
+},
+{
+"categorie": "Sous-marins",
+"nom": "Ohio (SSBN)",
+"quantite": 14,
+"annee": null,
+"note": "Classe Ohio ; 3 SSGN listés à part"
+},
+{
+"categorie": "Sous-marins",
+"nom": "Virginia (SSN)",
+"quantite": 26,
+"annee": null,
+"note": "18 Los Angeles et 3 Seawolf listés à part"
+},
+{
+"categorie": "Navires",
+"nom": "Arleigh Burke (destroyer)",
+"quantite": 76,
+"annee": null,
+"note": "Pas de ventilation par Flight dans la source"
+}
+],
+"nucleaire": "oui — SIPRI (janvier 2026) : 1 770 ogives déployées, 3 700 en stock militaire, 5 042 en inventaire total.",
+"alliances": [
+"OTAN"
+],
+"doctrine_drones": null,
+"sources": [
+"https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf",
+"https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+"https://www.sipri.org/sites/default/files/YB26%2008%20World%20Nuclear%20Forces.pdf",
+"https://www.airandspaceforces.com/article/2026-usaf-ussf-almanac-dod-personnel/",
+"https://en.wikipedia.org/wiki/List_of_active_United_States_military_aircraft",
+"https://en.wikipedia.org/wiki/List_of_currently_active_United_States_military_land_vehicles",
+"https://en.wikipedia.org/wiki/List_of_current_ships_of_the_United_States_Navy"
+],
+"fiabilite": "B",
+"notes": "Effectifs : Air & Space Forces Magazine (almanach 2026, données FY2025 au 30 sept. 2025) : 1 298 000 d'active (Army 455 000, Navy 341 000, Marine Corps 173 000, Air Force 319 000, Space Force 10 000) et 760 000 en Selected Reserve ; les réserves à temps plein ne sont pas fournies. La page Wikipédia « US Forces » donne des chiffres incohérents (1 340 655 / 1 344 500 actifs, sans année) : écartés. Garde côtière (50 200 d'après Wikipédia, sans année) non comptée, ni comme paramilitaire. Budget : SIPRI 2025 = 954 Md USD, 3,1 % du PIB ; OTAN 2025e = 980 000 M USD, 3,22 % du PIB ; Wikipédia = 901 Md USD (2026). Les quantités d'équipement viennent de listes Wikipédia sans année ; le chiffre UH-60 (1 443) est marqué « citation requise » et n'est pas repris ; M2 Bradley, M109 et M777 non repris faute de source fiable. Aucune source consultée ne décrit la doctrine drones américaine : doctrine_drones laissé à null."
+},
+{
+"iso": 156,
+"pays": "Chine",
+"annee_donnees": 2025,
+"effectifs": {
+"actifs": 2035000,
+"reserve": null,
+"paramilitaires": 500000,
+"annee": 2024
+},
+"budget": {
+"usd_md": 336.0,
+"pct_pib": 1.7,
+"annee": 2025,
+"source_type": "SIPRI"
+},
+"composantes": [
+{
+"nom": "Forces terrestres",
+"effectif": 965000,
+"resume": "Estimation IISS (Military Balance, état 2024). Artillerie documentée : PLZ-05 320, PLZ-07A/B 450, PHL-03 175 ; antiaérien HQ-16 250."
+},
+{
+"nom": "Forces aériennes",
+"effectif": 403000,
+"resume": "Estimation IISS (état 2024). Parc : J-20 (330+), J-16 450, J-11 445, J-10C 240, J-35A (54+), H-6K 110."
+},
+{
+"nom": "Marine",
+"effectif": 252000,
+"resume": "Estimation IISS (état 2024). Trois porte-avions (Liaoning, Shandong, Fujian selon Wikipédia 2026), 10 Type 055, 35 Type 052D ; Rocket Force : 120 000 (IISS)."
+}
+],
+"equipements_cles": [
+{
+"categorie": "Chasseurs",
+"nom": "J-20",
+"quantite": null,
+"annee": null,
+"note": "« 330+ » (J-20A/S) ; page citant IISS Military Balance 2025 et 2026"
+},
+{
+"categorie": "Chasseurs",
+"nom": "J-10C",
+"quantite": 240,
+"annee": null,
+"note": "J-10A 236, J-10S 77 et J-10B 55 listés à part"
+},
+{
+"categorie": "Chasseurs",
+"nom": "J-10A",
+"quantite": 236,
+"annee": null,
+"note": ""
+},
+{
+"categorie": "Chasseurs",
+"nom": "J-11",
+"quantite": 445,
+"annee": null,
+"note": "J-11/B/BS/BG ; 50 J-11B/BS dans le tableau naval"
+},
+{
+"categorie": "Chasseurs",
+"nom": "J-16",
+"quantite": 450,
+"annee": null,
+"note": "J-16/D ; 12 J-16D (guerre électronique) à part"
+},
+{
+"categorie": "Chasseurs",
+"nom": "J-15",
+"quantite": 59,
+"annee": null,
+"note": "Tableau naval ; 10 J-15T et 6 J-15D à part"
+},
+{
+"categorie": "Chasseurs",
+"nom": "J-35A",
+"quantite": null,
+"annee": null,
+"note": "« 54+ »"
+},
+{
+"categorie": "Bombardiers",
+"nom": "H-6K",
+"quantite": 110,
+"annee": null,
+"note": "H-6N « 12+ » ; autres variantes H-6 listées à part"
+},
+{
+"categorie": "Bombardiers",
+"nom": "JH-7A",
+"quantite": 200,
+"annee": null,
+"note": "Anciennes cellules progressivement retirées"
+},
+{
+"categorie": "Transport/ravitailleurs",
+"nom": "Y-20",
+"quantite": 95,
+"annee": null,
+"note": "Plus 8 YY-20A ravitailleurs listés à part"
+},
+{
+"categorie": "Détection aéroportée",
+"nom": "KJ-500",
+"quantite": 40,
+"annee": null,
+"note": "Tableau armée/armée de l'air ; 20+ dans le tableau naval"
+},
+{
+"categorie": "Hélicoptères",
+"nom": "Z-10",
+"quantite": null,
+"annee": null,
+"note": "« 200+ »"
+},
+{
+"categorie": "Artillerie",
+"nom": "PLZ-05",
+"quantite": 320,
+"annee": null,
+"note": "Obusier 155 mm ; estimation IISS (année non précisée)"
+},
+{
+"categorie": "Artillerie",
+"nom": "PLZ-07A/B",
+"quantite": 450,
+"annee": null,
+"note": "Obusier 122 mm ; estimation IISS"
+},
+{
+"categorie": "Artillerie",
+"nom": "PHL-03",
+"quantite": 175,
+"annee": null,
+"note": "Lance-roquettes 300 mm ; estimation IISS"
+},
+{
+"categorie": "Défense sol-air",
+"nom": "HQ-16/B",
+"quantite": 250,
+"annee": null,
+"note": "Estimation IISS ; HQ-17A : « 50 », HQ-17 : 200"
+},
+{
+"categorie": "Navires",
+"nom": "Liaoning (Type 001)",
+"quantite": 1,
+"annee": 2026,
+"note": "Porte-avions STOBAR"
+},
+{
+"categorie": "Navires",
+"nom": "Shandong (Type 002)",
+"quantite": 1,
+"annee": 2026,
+"note": "Porte-avions STOBAR"
+},
+{
+"categorie": "Navires",
+"nom": "Fujian (Type 003)",
+"quantite": 1,
+"annee": 2026,
+"note": "CATOBAR ; essais en mer terminés en mai 2024 d'après le rapport du DoD 2025, qui ne comptait alors que 2 porte-avions opérationnels"
+},
+{
+"categorie": "Navires",
+"nom": "Type 075 (Yushen)",
+"quantite": 4,
+"annee": 2026,
+"note": "Navire d'assaut amphibie"
+},
+{
+"categorie": "Navires",
+"nom": "Type 055 (Renhai)",
+"quantite": 10,
+"annee": 2026,
+"note": ""
+},
+{
+"categorie": "Navires",
+"nom": "Type 052D (Luyang III)",
+"quantite": 35,
+"annee": 2026,
+"note": ""
+},
+{
+"categorie": "Navires",
+"nom": "Type 056 (Jiangdao)",
+"quantite": 50,
+"annee": 2026,
+"note": "Plus 22 à la garde côtière depuis 2021"
+},
+{
+"categorie": "Sous-marins",
+"nom": "Type 094 (Jin) SSBN",
+"quantite": 6,
+"annee": 2026,
+"note": ""
+},
+{
+"categorie": "Sous-marins",
+"nom": "Type 093 (Shang) SSN",
+"quantite": null,
+"annee": 2026,
+"note": "12 à 14 au total : 093B 6-8, 093A 4, 093 2"
+}
+],
+"nucleaire": "oui — SIPRI (janvier 2026) : 620 ogives en stock militaire (environ 34 sur des missiles potentiellement équipés) ; rapport du DoD 2025 : « bas 600 » jusqu'à fin 2024, plus de 1 000 d'ici 2030.",
+"alliances": [],
+"doctrine_drones": "Rapport du DoD 2025 (p. 22, état 2024) : des capteurs aéroportés, dont divers UAV, assurent renseignement, relais de communications et possible guerre électronique. Pas d'information sur la doctrine anti-drone.",
+"sources": [
+"https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf",
+"https://www.sipri.org/sites/default/files/YB26%2008%20World%20Nuclear%20Forces.pdf",
+"https://warontherocks.com/2024/07/back-to-the-basics-how-many-people-are-in-the-peoples-liberation-army/",
+"https://media.defense.gov/2025/Dec/23/2003849070/-1/-1/1/annual-report-to-congress-military-and-security-developments-involving-the-peoples-republic-of-china-2025.pdf",
+"https://en.wikipedia.org/wiki/List_of_active_People%27s_Liberation_Army_aircraft",
+"https://wikiwand.com/en/List_of_equipment_of_the_People's_Liberation_Army_Ground_Force",
+"https://en.wikipedia.org/wiki/List_of_ships_of_the_People%27s_Liberation_Army_Navy"
+],
+"fiabilite": "C",
+"notes": "Données contestées : la Chine ne publie pas de décompte détaillé. Actifs 2 035 000 = estimation IISS (état 2024) citée par War on the Rocks, qualifiée de « deviné » par ses auteurs ; le Pentagone donnait environ 2,185 millions en 2023 et le Livre blanc chinois de 2019 « 2 millions ». PAP : 500 000 (IISS ; le DoD 2025 donne aussi une estimation de 500 000). Réserve laissée à null : IISS 510 000 (d'après des sources chinoises de 2009) contre 1,17 million dans le rapport du Pentagone 2023 ; milices : 8 millions déclarés, probablement plusieurs millions sur le papier. Budget : SIPRI 2025 = 336 Md USD et 1,7 % du PIB, deux estimations (la part du PIB reprend la moyenne 2016-2024 du SIPRI). Chars (Type 99A, Type 96, Type 15), véhicules de combat, HQ-9 et S-400 absents des pages consultées ; les drones CH-4, Wing Loong, GJ-2 et WZ-7 ont peu ou pas de quantité. Les quantités aviation citent l'IISS 2025 et 2026 sans lier chaque chiffre à une édition."
+},
+{
+"iso": 376,
+"pays": "Israël",
+"annee_donnees": 2025,
+"effectifs": {
+"actifs": 169500,
+"reserve": 465000,
+"paramilitaires": null,
+"annee": null
+},
+"budget": {
+"usd_md": 48.3,
+"pct_pib": 7.8,
+"annee": 2025,
+"source_type": "SIPRI"
+},
+"composantes": [
+{
+"nom": "Forces terrestres",
+"effectif": 126000,
+"resume": "Effectif actif donné par la page Wikipedia Israeli Ground Forces (126 000 actifs, 400 000 réservistes), sans année. Le noyau blindé repose sur le Merkava Mk 4 et le blindé de transport Namer."
+},
+{
+"nom": "Forces aériennes",
+"effectif": 34000,
+"resume": "34 000 actifs et 55 000 réservistes selon la page Wikipedia Israeli Air Force (sans année) ; 594 aéronefs au total (infobox, sans année). Flotte de F-35I, F-15, F-16, ravitailleurs, hélicoptères et drones."
+},
+{
+"nom": "Marine",
+"effectif": 9500,
+"resume": "9 500 actifs et 10 000 réservistes (IISS Military Balance 2023, tel que cité par Wikipedia). Sous-marins Dolphin, corvettes Sa'ar 5 et Sa'ar 6, vedettes lance-missiles Sa'ar 4.5 et environ 45 patrouilleurs."
+}
+],
+"equipements_cles": [
+{
+"categorie": "Chasseurs",
+"nom": "F-35I Adir",
+"quantite": 48,
+"annee": null,
+"note": "48 en service et 52 commandés selon la page Wikipedia Israeli Air Force (sans année ; la page mentionne des événements de 2026). La liste d'équipements de l'IDF donne 39 (FlightGlobal et IISS, éditions 2024) et 9 (INSS, ancien) : chiffre en évolution, source non datée."
+},
+{
+"categorie": "Chasseurs",
+"nom": "F-15I Ra'am",
+"quantite": 25,
+"annee": 2024,
+"note": "25 selon la liste d'équipements de l'IDF (FlightGlobal World Air Forces 2024 / IISS Military Balance 2024 ; date exacte non rattachée par la page)."
+},
+{
+"categorie": "Chasseurs",
+"nom": "F-15 Baz (A/C)",
+"quantite": 66,
+"annee": null,
+"note": "66 F-15A/C en service + 21 F-15B/D d'entraînement conversion (page Israeli Air Force, sans année). La liste d'équipements donne des totaux discordants selon les sources."
+},
+{
+"categorie": "Chasseurs",
+"nom": "F-16C/I",
+"quantite": 173,
+"annee": null,
+"note": "Page Israeli Air Force : 173 F-16C/I + 49 F-16D conversion (sans année). La liste d'équipements donne F-16I Sufa : 97 (IISS), 99 (FlightGlobal), 100 (INSS) ; chiffres non additionnables."
+},
+{
+"categorie": "Ravitailleurs",
+"nom": "KC-707 (Boeing 707 Re'em/Saknai)",
+"quantite": 7,
+"annee": null,
+"note": "7 KC-707-300, dont un utilisé pour le transport (page Israeli Air Force, sans année) ; 7 KC-130H également listés."
+},
+{
+"categorie": "Ravitailleurs",
+"nom": "KC-46A Pegasus",
+"quantite": 2,
+"annee": null,
+"note": "2 en service, 4 de plus commandés (page Israeli Air Force, sans année)."
+},
+{
+"categorie": "Transport",
+"nom": "C-130J-30 Shimshon",
+"quantite": 7,
+"annee": null,
+"note": "7 C-130J-30 en service ; 1 C-130E/H (page Israeli Air Force, sans année)."
+},
+{
+"categorie": "Hélicoptères",
+"nom": "AH-64A/D Peten/Saraph",
+"quantite": 48,
+"annee": null,
+"note": "48 AH-64A/D en service ; 30 AH-64E commandés (page Israeli Air Force, sans année)."
+},
+{
+"categorie": "Hélicoptères",
+"nom": "UH-60A/L Yanshuf",
+"quantite": 49,
+"annee": null,
+"note": "49 en service (un perdu en 2026 selon la page, sans année pour le chiffre)."
+},
+{
+"categorie": "Hélicoptères",
+"nom": "CH-53 Yas'ur",
+"quantite": 21,
+"annee": null,
+"note": "21 CH-53 (S-65C-3) ; 12 CH-53K commandés (page Israeli Air Force, sans année)."
+},
+{
+"categorie": "Drones",
+"nom": "Heron TP",
+"quantite": null,
+"annee": null,
+"note": "Désigné Eitan en Israël. Listé dans le tableau d'inventaire de l'IAF sans quantité ; effectifs non publiés de façon fiable (RUSI)."
+},
+{
+"categorie": "Drones",
+"nom": "Heron",
+"quantite": null,
+"annee": null,
+"note": "Heron-1 listé sans quantité. En juin 2025 (Rising Lion), au moins deux Heron et trois Hermes 900 auraient été perdus (IISS UAV 2026)."
+},
+{
+"categorie": "Drones",
+"nom": "Hermes 900",
+"quantite": null,
+"annee": null,
+"note": "MALE armé-capable (endurance d'environ 36 h, RUSI). Quantité non indiquée."
+},
+{
+"categorie": "Drones",
+"nom": "Hermes 450",
+"quantite": null,
+"annee": null,
+"note": "MALE armé-capable (RUSI). Quantité non indiquée ; frappes en général attribuées au Hermes 450."
+},
+{
+"categorie": "Chars",
+"nom": "Merkava Mk 4M",
+"quantite": 400,
+"annee": null,
+"note": "Environ 400 en service dont environ 200 en réserve/stockés (liste d'équipements, sans année). Merkava Mk 3 : environ 700 stockés."
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "Namer",
+"quantite": 290,
+"annee": null,
+"note": "Environ 290 en service ; 531 prévus d'ici 2027 (liste d'équipements, sans année) ; 200 commandés en 2014 selon la page IDF."
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "Achzarit",
+"quantite": 100,
+"annee": null,
+"note": "Environ 100 (liste d'équipements, sans année)."
+},
+{
+"categorie": "Artillerie",
+"nom": "M109 Doher",
+"quantite": 250,
+"annee": null,
+"note": "250 (sans année) + 30 M109A2 en stock ; retrait progressif prévu selon la page IDF."
+},
+{
+"categorie": "Défense sol-air",
+"nom": "Iron Dome",
+"quantite": null,
+"annee": null,
+"note": "Liste d'équipements : '9+' (batteries ?), sans année ; la page IAF ne donne pas de nombre de batteries. Opéré par l'IAF depuis 2011."
+},
+{
+"categorie": "Défense sol-air",
+"nom": "Arrow",
+"quantite": null,
+"annee": null,
+"note": "Arrow 2 et Arrow 3 : quantités non données (N/A) ; interception d'un S-200 syrien avec un Arrow 2 le 17 mars 2017."
+},
+{
+"categorie": "Défense sol-air",
+"nom": "David's Sling",
+"quantite": null,
+"annee": null,
+"note": "Quantité non donnée (N/A dans la liste d'équipements)."
+},
+{
+"categorie": "Sous-marins",
+"nom": "Dolphin",
+"quantite": 6,
+"annee": 2026,
+"note": "6 sous-marins : 3 Dolphin 2 AIP (Tanin, Rahav, Drakon, arrivé à Haïfa le 24 sept. 2026) et 3 Dolphin 1 (aerocorner, nov. 2026, source secondaire). La page Wikipedia Israel Navy indique 5 (sans année) : écart dû à la livraison du Drakon."
+},
+{
+"categorie": "Corvettes",
+"nom": "Sa'ar 6",
+"quantite": 4,
+"annee": 2026,
+"note": "4 corvettes (Magen, Oz, Atzmaut, Nitzachon), en service de 2020 à décembre 2023 (aerocorner, nov. 2026)."
+},
+{
+"categorie": "Corvettes",
+"nom": "Sa'ar 5",
+"quantite": 3,
+"annee": 2026,
+"note": "3 corvettes (Eilat, Lahav, Hanit), lancées en 1993-1994 (aerocorner, nov. 2026)."
+},
+{
+"categorie": "Navires",
+"nom": "Sa'ar 4.5 (Hetz)",
+"quantite": 8,
+"annee": 2026,
+"note": "8 vedettes lance-missiles ; les plus anciennes datent de 1981-1982 (aerocorner, nov. 2026)."
+}
+],
+"nucleaire": "oui, non reconnu officiellement : politique d'opacité (Israël 'ne reconnaît ni ne dément' posséder l'arme et affirme ne pas vouloir être le premier à l'introduire au Moyen-Orient, selon l'Arms Control Association). Estimations externes très variables : environ 90 têtes (SIPRI 2023, cité par l'ACA) ; 80 à 400 selon Wikipedia.",
+"alliances": [
+"Partenariat de sécurité étroit avec les États-Unis (équipements d'origine américaine : F-35I, F-15I, F-16I, KC-46A, CH-53, AH-64) ; aucun traité d'alliance cité dans les sources consultées"
+],
+"doctrine_drones": "Selon RUSI, les drones de l'IDF servent surtout à la surveillance et au renseignement ; l'IAF pratique l'appui feu rapproché dans le cadre d'un ISR persistant et des frappes non revendiquées sur cibles de haute valeur (Heron TP, Hermes 450, Hermes 900 armables ; reconnaissance officielle des MALE armés en 2022 selon l'IISS). En lutte anti-drone, le Drone Dome (radar et laser) est cité par RUSI, et des avions de chasse ont intercepté des drones iraniens en 2024 et 2025 (IISS).",
+"sources": [
+"https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf",
+"https://en.wikipedia.org/wiki/Israel_Defense_Forces",
+"https://en.wikipedia.org/wiki/List_of_equipment_of_the_Israel_Defense_Forces",
+"https://en.wikipedia.org/wiki/Israeli_Air_Force",
+"https://wikiwand.com/EN/Israel_Navy",
+"https://aerocorner.com/blog/israeli-navy/",
+"https://drones.rusi.org/countries/israel/",
+"https://www.iiss.org/globalassets/media-library---content--migration/files/publications---free-files/strategic-dossier/uavs-2026/iiss_ch-4-uavs-isr-deterrence-and-war_032026.pdf",
+"https://www.armscontrol.org/factsheets/nuclear-weapons-who-has-what-glance"
+],
+"fiabilite": "C",
+"notes": "PRUDENCE : l'armée israélienne publie peu de données ; les chiffres d'équipement viennent de Wikipedia (qui cite IISS, FlightGlobal, INSS sans rattacher chaque chiffre à une année) et sont donc non datés ou discordants ; l'inventaire a en outre évolué avec la guerre de Gaza et les affrontements avec l'Iran en 2025-2026. Effectifs (169 500 actifs, 465 000 réservistes) : infobox Wikipedia, année non précisée (annee = null), ordre de grandeur seulement ; les réservistes dépendent de la mobilisation. Paramilitaires : non sourcé (null). Budget SIPRI 2025 : 48,3 Md USD courants, 7,8 % du PIB (baisse réelle de 4,9 % avec la réduction d'intensité de la guerre à Gaza) ; Wikipedia donne 46,5 Md USD pour 2024 (8,8 % du PIB). Composantes : effectifs non datés. Page Wikipedia Israel Defense Forces tronquée à 100 000 caractères lors de la lecture. Patriot non quantifié ; Iron Beam non quantifié (annoncé 'fin 2025' par la liste d'équipements). Les tableaux CIA World Factbook ne sont plus disponibles (arrêt du Factbook annoncé le 4 février 2026)."
+},
+{
+"iso": 364,
+"pays": "Iran",
+"annee_donnees": 2025,
+"effectifs": {
+"actifs": 610000,
+"reserve": 350000,
+"paramilitaires": 40000,
+"annee": 2025
+},
+"budget": {
+"usd_md": 7.4,
+"pct_pib": 2.1,
+"annee": 2025,
+"source_type": "SIPRI"
+},
+"composantes": [
+{
+"nom": "Forces terrestres (Artesh)",
+"effectif": 350000,
+"resume": "Armée régulière : environ 350 000 hommes (IISS Military Balance 2025, cité par Anadolu). La page Wikipedia Artesh donne 550 000 pour la force terrestre, sans source ni année : chiffre contesté, non retenu."
+},
+{
+"nom": "Forces aériennes (Artesh)",
+"effectif": 37000,
+"resume": "Environ 37 000 hommes (IISS 2025 via Anadolu), environ 250 appareils de combat dont beaucoup datent d'avant 1979 (F-4, F-5, F-14) ; maintenance limitée par les sanctions."
+},
+{
+"nom": "Marine (Artesh)",
+"effectif": 18000,
+"resume": "Environ 18 000 hommes (IISS 2025 via Anadolu). Complétée par la marine du CGRI (IRGC), dont les effectifs sont d'au moins 20 000 (IISS 2020 via Wikipedia) et qui aligne de nombreuses vedettes rapides."
+},
+{
+"nom": "Corps des Gardiens de la révolution (CGRI/IRGC)",
+"effectif": 190000,
+"resume": "Environ 190 000 hommes (IISS 2025 via Anadolu) ; opère les missiles balistiques (Force aérospatiale, environ 15 000 selon IISS 2020), la Force Al-Qods (2 000 à 5 000 estimés) et la Basij (environ 90 000 actifs selon Wikipedia/CSIS)."
+},
+{
+"nom": "Défense aérienne (Artesh)",
+"effectif": 15000,
+"resume": "Environ 15 000 hommes (IISS 2025 via Anadolu). Aucun inventaire de systèmes sol-air n'est donné par les sources consultées."
+}
+],
+"equipements_cles": [
+{
+"categorie": "Chasseurs",
+"nom": "F-14A Tomcat",
+"quantite": 40,
+"annee": 2014,
+"note": "'40 en inventaire en 2014' (Wikipedia) ; environ 40 restants en 2018 ; des frappes israéliennes en auraient détruit plusieurs."
+},
+{
+"categorie": "Chasseurs",
+"nom": "F-4D/E Phantom II",
+"quantite": 60,
+"annee": 2014,
+"note": "60 F-4D/E et 4 RF-4E en 2014 (Wikipedia)."
+},
+{
+"categorie": "Chasseurs",
+"nom": "F-5E/F Tiger II",
+"quantite": 50,
+"annee": 2026,
+"note": "35 F-5E et 15 F-5F en service en 2026 (Wikipedia)."
+},
+{
+"categorie": "Chasseurs",
+"nom": "Su-24MK",
+"quantite": 21,
+"annee": 2026,
+"note": "21 en service en 2026 (FlightGlobal World Air Forces 2026, cité par Wikipedia)."
+},
+{
+"categorie": "Chasseurs",
+"nom": "MiG-29",
+"quantite": null,
+"annee": null,
+"note": "29 listés par Wikipedia, mais la page précise que le nombre en service actif est inconnu : chiffre non retenu."
+},
+{
+"categorie": "Chasseurs",
+"nom": "Mirage F1",
+"quantite": 17,
+"annee": 2026,
+"note": "12 Mirage F1EQ et 5 F1BQ en service en 2026 (Wikipedia)."
+},
+{
+"categorie": "Chasseurs",
+"nom": "Su-22",
+"quantite": 7,
+"annee": 2020,
+"note": "Jusqu'à 7 Su-22M4 et au moins 3 Su-22UM-3K opérationnels selon l'IISS Military Balance 2020 (Wikipedia, liste IRGC Aerospace Force)."
+},
+{
+"categorie": "Ravitailleurs",
+"nom": "Boeing 707",
+"quantite": 12,
+"annee": null,
+"note": "12 Boeing 707 listés dont 1 ravitailleur et 2 transports (Wikipedia, sans année)."
+},
+{
+"categorie": "Transport",
+"nom": "C-130E/H Hercules",
+"quantite": 27,
+"annee": null,
+"note": "27 selon Wikipedia, sans année."
+},
+{
+"categorie": "Transport",
+"nom": "Il-76TD/MD",
+"quantite": 12,
+"annee": null,
+"note": "12 selon Wikipedia, sans année."
+},
+{
+"categorie": "Drones",
+"nom": "Mohajer-6",
+"quantite": null,
+"annee": null,
+"note": "'221+' (Wikipedia, liste de l'armée, production depuis 2017-2018) ; Mohajer 1-5 : '300+'."
+},
+{
+"categorie": "Drones",
+"nom": "Shahed 129",
+"quantite": null,
+"annee": null,
+"note": "'42+' (Wikipedia, depuis 2012) ; MALE armé."
+},
+{
+"categorie": "Drones",
+"nom": "Shahed 136",
+"quantite": null,
+"annee": 2021,
+"note": "'Des milliers' (Wikipedia, 2020/2021) ; le Washington Institute (mai 2026) estime que l'IRGC et l'Artesh en avaient chacun des centaines de chaque type de drone d'attaque, soit des milliers au total avant la guerre ; inventaire exact inconnu."
+},
+{
+"categorie": "Chars",
+"nom": "T-72S",
+"quantite": 480,
+"annee": null,
+"note": "480 en service ; T-72Z Safir-74 : 540 (Wikipedia, sans année)."
+},
+{
+"categorie": "Chars",
+"nom": "T-72Z Safir-74",
+"quantite": 540,
+"annee": null,
+"note": "540 en service (Wikipedia, sans année)."
+},
+{
+"categorie": "Chars",
+"nom": "M60A1 Samsam",
+"quantite": 150,
+"annee": null,
+"note": "150 en service (Wikipedia, sans année) ; T-62 : '75+'."
+},
+{
+"categorie": "Chars",
+"nom": "Karrar",
+"quantite": null,
+"annee": null,
+"note": "En service 'N/A' ; Wikipedia indique '800 prévus d'ici fin 2021'."
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "BMP-2",
+"quantite": 400,
+"annee": null,
+"note": "400 en service (Wikipedia, sans année) ; BMP-1 : 210 ; Boragh : 140."
+},
+{
+"categorie": "Artillerie",
+"nom": "M109A1 / Hoveyzeh",
+"quantite": 150,
+"annee": null,
+"note": "150 (Wikipedia, sans année) ; 2S1 Gvozdika : 60 ; total des automoteurs : 292."
+},
+{
+"categorie": "Hélicoptères",
+"nom": "CH-47C Chinook",
+"quantite": 38,
+"annee": null,
+"note": "38 (Wikipedia, aviation de l'armée, sans année) ; Bell 214 : 25 ; Toufan : 13."
+},
+{
+"categorie": "Hélicoptères",
+"nom": "Bell 214",
+"quantite": 25,
+"annee": null,
+"note": "25 (Wikipedia, aviation de l'armée, sans année)."
+},
+{
+"categorie": "Sous-marins",
+"nom": "Kilo (Tareq, projet 877)",
+"quantite": 2,
+"annee": 2026,
+"note": "2 en service listés (Nooh, Yunes) et 2 non opérationnels ; l'IRIS Taregh aurait été coulé le 13 mars 2026 (Wikipedia)."
+},
+{
+"categorie": "Sous-marins",
+"nom": "Ghadir (mini-sous-marins)",
+"quantite": 16,
+"annee": null,
+"note": "Environ 16 (Wikipedia, sans année)."
+},
+{
+"categorie": "Navires",
+"nom": "Kaman (vedettes lance-missiles)",
+"quantite": 11,
+"annee": null,
+"note": "11 vedettes lance-missiles listées (10 Kaman + Sina IRIS Zereh) selon Wikipedia ; la marine du CGRI aligne en plus des centaines de petits bâtiments (ε126 patrouilleurs, IISS 2020)."
+},
+{
+"categorie": "Missiles",
+"nom": "Missiles balistiques (toutes familles)",
+"quantite": null,
+"annee": 2025,
+"note": "Inventaire estimé entre 2 500 et 3 000 avant la guerre de juin 2025, qui l'aurait à peu près réduit de moitié selon des analystes cités par Anadolu (février 2026) ; données non vérifiées, et la guerre de 2026 a de nouveau modifié les stocks."
+}
+],
+"nucleaire": "non (aucune arme déclarée) : État du seuil selon l'Arms Control Association, disposant d'uranium enrichi à 60 % en quantité suffisante pour fabriquer des armes ; Téhéran affirme ne pas vouloir de l'arme mais a menacé de quitter le TNP.",
+"alliances": [
+"Aucune alliance de défense formelle dans les sources consultées",
+"Réseau de groupes alliés soutenus par la Force Al-Qods (Wikipedia, page CGRI)",
+"Fournitures d'armement de Russie, Chine et Biélorussie depuis 2010 (CIA World Factbook, mise à jour 2021)"
+],
+"doctrine_drones": "Le Washington Institute (mai 2026) décrit l'emploi des drones d'attaque à sens unique (Shahed-136, Arash-2) comme moyen de frappe autonome et d'intimidation, saturant la défense en paquets mixtes avec missiles balistiques et de croisière ; après la perte de la liberté de l'espace aérien, l'Iran serait passé à des tirs dispersés et dissimulés. Environ 4 400 drones de ce type auraient été lancés avant le cessez-le-feu du 7 avril 2026, dont environ 90 % interceptés (mêmes sources) ; l'IISS cite environ 170 drones en avril 2024 et environ 1 000 en juin 2025.",
+"sources": [
+"https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf",
+"https://www.aa.com.tr/en/middle-east/factbox-iran-s-military-power-missiles-drones-and-deterrence/3822798",
+"https://en.wikipedia.org/wiki/Islamic_Revolutionary_Guard_Corps",
+"https://en.wikipedia.org/wiki/List_of_aircraft_of_the_Iranian_Air_Force",
+"https://en.wikipedia.org/wiki/List_of_equipment_of_the_Iranian_Army",
+"https://en.wikipedia.org/wiki/List_of_current_ships_of_the_Islamic_Republic_of_Iran_Navy",
+"https://www.washingtoninstitute.org/policy-analysis/irans-drone-strategy-part-1-wartime-performance-and-adaptations",
+"https://www.iiss.org/globalassets/media-library---content--migration/files/publications---free-files/strategic-dossier/uavs-2026/iiss_ch-4-uavs-isr-deterrence-and-war_032026.pdf",
+"https://www.armscontrol.org/factsheets/nuclear-weapons-who-has-what-glance"
+],
+"fiabilite": "C",
+"notes": "PRUDENCE : opacité forte, sanctions, et guerre Israël/États-Unis-Iran en 2026 (cessez-le-feu du 7 avril 2026 selon le Washington Institute) ayant modifié l'inventaire : tous les chiffres d'équipement sont des estimations de sources ouvertes (Wikipedia, souvent non datées) et probablement dépassés. Effectifs 2025 : IISS Military Balance 2025 tel que cité par Anadolu (6 février 2026, source secondaire) : 610 000 actifs (350 000 armée, 190 000 CGRI, 18 000 marine, 37 000 armée de l'air, 15 000 défense aérienne), 350 000 réservistes, environ 40 000 gendarmerie/paramilitaires ; la Basij (environ 90 000 actifs, jusqu'à 600 000 selon Wikipedia ; revendications iraniennes beaucoup plus élevées) n'est pas comptée. Budget SIPRI 2025 : 7,4 Md USD, 2,1 % du PIB, en baisse réelle de 5,6 % essentiellement à cause d'une inflation de 42 % ; SIPRI précise que des parties des programmes de drones et missiles sont financées hors budget, donc sous-estimées. Défense sol-air (S-300, Bavar-373, Khordad…) : non documentée par les sources consultées (ni la page Wikipedia de l'armée ni Anadolu ne donnent d'inventaire) : aucune ligne ajoutée. Page Wikipedia Military of Iran non lue (non accessible via les outils). Effectifs de l'infobox Wikipedia Artesh (550 000 pour la force terrestre) : contestés, non retenus."
+},
+{
+"iso": 826,
+"pays": "Royaume-Uni",
+"annee_donnees": 2026,
+"effectifs": {
+"actifs": 136960,
+"reserve": 32030,
+"paramilitaires": null,
+"annee": 2026
+},
+"budget": {
+"usd_md": 89.0,
+"pct_pib": 2.4,
+"annee": 2025,
+"source_type": "SIPRI"
+},
+"composantes": [
+{
+"nom": "Forces terrestres (British Army)",
+"effectif": 78500,
+"resume": "78 500 réguliers, Gurkhas inclus (1er oct. 2025 ; 109 060 avec réservistes et autres personnels) ; 48 bataillons d'infanterie (32 d'active, 16 de réserve)."
+},
+{
+"nom": "Forces aériennes (Royal Air Force)",
+"effectif": 30670,
+"resume": "30 670 réguliers (1er oct. 2025). Exploite F-35B, Typhoon, avions de transport/ravitaillement, patrouille maritime P-8A et drones Protector ; le RAF Regiment a un rôle croissant en lutte anti-drone."
+},
+{
+"nom": "Marine (Royal Navy)",
+"effectif": 32160,
+"resume": "32 160 réguliers (1er oct. 2025). 62 navires armés en service (juin 2026) plus 9 auxiliaires RFA ; porte la dissuasion nucléaire (4 SNLE Vanguard)."
+}
+],
+"equipements_cles": [
+{
+"categorie": "Chasseurs",
+"nom": "F-35B Lightning",
+"quantite": 47,
+"annee": null,
+"note": "47 en service sur 48 reçus (63 au total prévus) selon la liste Wikipedia (sans date unique ; citations jusqu'à juin 2026)."
+},
+{
+"categorie": "Chasseurs",
+"nom": "Eurofighter Typhoon",
+"quantite": 110,
+"annee": null,
+"note": "110 en service sur 137 (liste Wikipedia, sans date unique)."
+},
+{
+"categorie": "Transport",
+"nom": "A400M Atlas C.1",
+"quantite": 22,
+"annee": null,
+"note": "22 en service (liste Wikipedia)."
+},
+{
+"categorie": "Transport",
+"nom": "C-17A Globemaster III",
+"quantite": 8,
+"annee": null,
+"note": "8 en service (liste Wikipedia)."
+},
+{
+"categorie": "Ravitailleurs",
+"nom": "Voyager",
+"quantite": 14,
+"annee": null,
+"note": "14 en service (liste Wikipedia)."
+},
+{
+"categorie": "Patrouille maritime",
+"nom": "P-8A Poseidon MRA.1",
+"quantite": 9,
+"annee": null,
+"note": "9 en service (liste Wikipedia)."
+},
+{
+"categorie": "Alerte avancée",
+"nom": "E-7 Wedgetail AEW.1",
+"quantite": 1,
+"annee": null,
+"note": "1 en service, 3 au total prévus (liste Wikipedia)."
+},
+{
+"categorie": "Drones",
+"nom": "Protector RG1",
+"quantite": 10,
+"annee": 2025,
+"note": "10 livrés en juin 2025 sur 16 prévus (liste Wikipedia)."
+},
+{
+"categorie": "Hélicoptères",
+"nom": "AH-64E Apache",
+"quantite": 50,
+"annee": null,
+"note": "50 en service (liste Wikipedia)."
+},
+{
+"categorie": "Hélicoptères",
+"nom": "Chinook",
+"quantite": 37,
+"annee": null,
+"note": "37 en service sur 51 (liste Wikipedia ; désigné 'Chinook' sans variante)."
+},
+{
+"categorie": "Hélicoptères",
+"nom": "AW101 Merlin HM2",
+"quantite": 30,
+"annee": null,
+"note": "30 en service sur 44 (liste Wikipedia) ; Merlin Mk4/4A : 23 sur 25 ; Wildcat HMA2 : 28."
+},
+{
+"categorie": "Chars",
+"nom": "Challenger 2",
+"quantite": 285,
+"annee": null,
+"note": "285 Challenger 2, en cours de conversion en 148 Challenger 3 d'ici 2027 (liste Wikipedia ; 8 Challenger 3 de pré-série livrés en avril 2024)."
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "Boxer",
+"quantite": 100,
+"annee": null,
+"note": "100 livrés sur 623 commandés (liste Wikipedia, sans date)."
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "Ajax",
+"quantite": 185,
+"annee": null,
+"note": "185 livrés sur 589 prévus ; emploi opérationnel suspendu en novembre 2025 pour raisons de sécurité, essais repris en 2026 (liste Wikipedia)."
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "Warrior",
+"quantite": 526,
+"annee": null,
+"note": "526 (liste Wikipedia), à remplacer par les Boxer."
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "Jackal 2",
+"quantite": 480,
+"annee": null,
+"note": "480 Jackal 2 ; Jackal 3 : 70 + 53 commandés ; Mastiff : 296 (liste Wikipedia)."
+},
+{
+"categorie": "Artillerie",
+"nom": "M270 MLRS",
+"quantite": 26,
+"annee": null,
+"note": "26 en service, 61 en cours de modernisation (liste Wikipedia)."
+},
+{
+"categorie": "Artillerie",
+"nom": "Archer",
+"quantite": 14,
+"annee": 2024,
+"note": "14 livrés d'ici juillet 2024 ; AS-90 : aucun chiffre actuel, à remplacer par le RCH 155 (liste Wikipedia)."
+},
+{
+"categorie": "Défense sol-air",
+"nom": "Sky Sabre",
+"quantite": null,
+"annee": 2022,
+"note": "Au moins 6 lanceurs (3 batteries), 6 commandés ; opérationnel depuis janvier 2022 (liste Wikipedia)."
+},
+{
+"categorie": "Défense sol-air",
+"nom": "Starstreak SP HVM",
+"quantite": 53,
+"annee": null,
+"note": "53 versions automotrices (liste Wikipedia) ; pas de chiffre pour les versions LML/portables."
+},
+{
+"categorie": "Sous-marins",
+"nom": "Vanguard (SNLE)",
+"quantite": 4,
+"annee": 2026,
+"note": "4 SNLE (Vanguard, Victorious, Vigilant, Vengeance) ; juillet 2026 (liste Wikipedia des navires)."
+},
+{
+"categorie": "Sous-marins",
+"nom": "Astute (SNA)",
+"quantite": 6,
+"annee": 2026,
+"note": "6 SNA ; juillet 2026."
+},
+{
+"categorie": "Porte-avions",
+"nom": "Queen Elizabeth",
+"quantite": 2,
+"annee": 2026,
+"note": "2 porte-avions (Queen Elizabeth, Prince of Wales) ; juillet 2026."
+},
+{
+"categorie": "Destroyers",
+"nom": "Type 45",
+"quantite": 6,
+"annee": 2026,
+"note": "6 destroyers ; juillet 2026."
+},
+{
+"categorie": "Frégates",
+"nom": "Type 23",
+"quantite": 5,
+"annee": 2026,
+"note": "5 frégates ; juillet 2026 (Type 26 et Type 31 non listés par la page)."
+}
+],
+"nucleaire": "oui : dissuasion exclusivement sous-marine, avec 4 SNLE classe Vanguard emportant des missiles Trident II D5 ; Wikipedia indique 160 têtes opérationnelles et un plafond de 40 têtes par sous-marin depuis 2015 ; l'Arms Control Association donne 225 têtes au total dont environ 120 opérationnelles (janvier 2022) ; remplacement par la classe Dreadnought approuvé en 2016. La Revue de défense 2025 évoque une possible entrée dans le partage nucléaire OTAN via le F-35A.",
+"alliances": [
+"OTAN (membre fondateur, 1949)",
+"AUKUS",
+"Five Power Defence Arrangements",
+"Traités de Lancaster House (2010) avec la France, Combined Joint Expeditionary Force",
+"Membre permanent du Conseil de sécurité de l'ONU"
+],
+"doctrine_drones": "La Strategic Defence Review 2025 appelle à déployer des systèmes sans équipage et autonomes en grand nombre dans les cinq ans ; un paquet technologique de 5 Md£ (plus de 4 Md£ pour les systèmes autonomes, près de 1 Md£ pour les armes à énergie dirigée) et un Drone Centre sont annoncés. En lutte anti-drone, le laser DragonFire doit équiper quatre navires de la Royal Navy, le premier (un Type 45) en 2027, et le RAF Regiment a un rôle C-UAS croissant (gov.uk, Wikipedia).",
+"sources": [
+"https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf",
+"https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+"https://en.wikipedia.org/wiki/British_Armed_Forces",
+"https://en.wikipedia.org/wiki/List_of_active_United_Kingdom_military_aircraft",
+"https://en.wikipedia.org/wiki/Current_Equipment_of_the_British_Army",
+"https://en.wikipedia.org/wiki/List_of_active_Royal_Navy_ships",
+"https://www.gov.uk/government/news/major-5-billion-technology-investment-accelerates-uk-defence-innovation-in-a-european-first",
+"https://www.armscontrol.org/factsheets/nuclear-weapons-who-has-what-glance"
+],
+"fiabilite": "A",
+"notes": "Effectifs (Wikipedia, infobox janvier 2026) : 136 960 réguliers, hors 4 190 Gurkhas comptés à part, et 32 030 réservistes volontaires ; total du 1er octobre 2025 : 182 060 y compris réservistes et 'autres personnels'. Budget SIPRI 2025 : 89,0 Md USD, 2,4 % du PIB (-2,0 % en réel). Autres sources : OTAN estimation 2025 : 70 196 M£ soit 90 508 M USD, 2,40 % du PIB (date limite des données 3 juin 2025, estimations) ; budget national 62,0 Md£ en 2025/26 (Wikipedia). Équipements : listes Wikipedia sans date unique d'extraction (annee = null sauf mention) ; la liste de l'armée de terre est tronquée à 100 000 caractères ; AS-90, Javelin, Land Ceptor : sans chiffre ; Reaper, Watchkeeper (13 en service sur 47, retrait avant mars 2027) non retenus comme lignes. Estimation du stock nucléaire : écart Wikipedia/ACA, d'où la mention des deux."
+},
+{
+"iso": 276,
+"pays": "Allemagne",
+"annee_donnees": 2026,
+"effectifs": {
+"actifs": 190600,
+"reserve": null,
+"paramilitaires": null,
+"annee": 2026
+},
+"budget": {
+"usd_md": 114.0,
+"pct_pib": 2.3,
+"annee": 2025,
+"source_type": "SIPRI"
+},
+"composantes": [
+{
+"nom": "Forces terrestres (Heer)",
+"effectif": null,
+"resume": "Effectif par composante non fourni par les sources consultées. Équipée de Leopard 2, Puma, Boxer et PzH 2000 ; un projet de brigade (Panzerbrigade 45) est stationné en Lituanie."
+},
+{
+"nom": "Forces aériennes (Luftwaffe)",
+"effectif": null,
+"resume": "Effectif récent non trouvé (environ 38 000 en 2016 selon Wikipedia, trop ancien). Eurofighter, Tornado en fin de vie, A400M et défense antiaérienne (Patriot, IRIS-T SLM, Arrow 3)."
+},
+{
+"nom": "Marine (Marine)",
+"effectif": null,
+"resume": "Effectif non fourni. 6 sous-marins Type 212A, frégates F125/F124/F123 et 6 corvettes K130 ; l'achat de la frégate F126 est annulé selon Wikipedia."
+}
+],
+"equipements_cles": [
+{
+"categorie": "Chasseurs",
+"nom": "Eurofighter Typhoon",
+"quantite": 138,
+"annee": 2025,
+"note": "138 en service en 2025 : T1 31, T2 76, T3A 31 (liste Wikipedia de la Luftwaffe)."
+},
+{
+"categorie": "Chasseurs",
+"nom": "Tornado IDS",
+"quantite": 63,
+"annee": null,
+"note": "63 Tornado IDS (+ 21 ECR) selon la liste Wikipedia, sans année ; en cours de remplacement."
+},
+{
+"categorie": "Chasseurs",
+"nom": "F-35A",
+"quantite": null,
+"annee": null,
+"note": "Pas de chiffre en service ; 35 commandés, livraison prévue à partir de 2027 (liste Wikipedia)."
+},
+{
+"categorie": "Transport",
+"nom": "A400M",
+"quantite": 52,
+"annee": null,
+"note": "52 en service ; 53 commandés au total (liste Wikipedia)."
+},
+{
+"categorie": "Ravitailleurs",
+"nom": "A330 MRTT",
+"quantite": 9,
+"annee": 2025,
+"note": "9 en service dans la flotte multinationale, le neuvième en février 2025 ; 3 commandés (liste Wikipedia)."
+},
+{
+"categorie": "Drones",
+"nom": "Heron TP",
+"quantite": 5,
+"annee": 2025,
+"note": "5 en service ; 3 prévus à l'achat en juin 2025 (liste Wikipedia)."
+},
+{
+"categorie": "Hélicoptères",
+"nom": "CH-53 (G/GA/GS)",
+"quantite": 81,
+"annee": null,
+"note": "81 en service sur 112 reçus (liste Wikipedia)."
+},
+{
+"categorie": "Hélicoptères",
+"nom": "Tiger UHT",
+"quantite": 51,
+"annee": null,
+"note": "51 en service actif sur 68 livrés (liste Wikipedia des véhicules)."
+},
+{
+"categorie": "Hélicoptères",
+"nom": "NH90",
+"quantite": null,
+"annee": null,
+"note": "Versions TGEA 40 et TGEE 42 listées par Wikipedia ; total non additionné (versions distinctes)."
+},
+{
+"categorie": "Chars",
+"nom": "Leopard 2A6",
+"quantite": 68,
+"annee": null,
+"note": "68 dans le tableau (225 modernisés en A6 par le passé, notes de la liste ; sans année pour le 68)."
+},
+{
+"categorie": "Chars",
+"nom": "Leopard 2A7V",
+"quantite": 104,
+"annee": 2023,
+"note": "104 livrés en novembre 2023 ; 2A7A1 : 1 + 16 commandés (liste Wikipedia). Leopard 2A8 : non indiqué."
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "Puma",
+"quantite": 337,
+"annee": 2022,
+"note": "337 en service en 2022 ; 250 commandés dont 200 en décembre 2025 (liste Wikipedia)."
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "Marder",
+"quantite": null,
+"annee": null,
+"note": "Quantité 'unclear' ; environ 140 Marder 1A3 livrés en 2025 (à l'Ukraine d'après la page ?), contrats pour environ 200 de plus ; modernisation de 71 Marder 1A5 (2021)."
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "Boxer",
+"quantite": 403,
+"annee": null,
+"note": "403 en service, 48 commandés (novembre 2025) (liste Wikipedia)."
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "TPz Fuchs",
+"quantite": 825,
+"annee": 2022,
+"note": "825 en 2022 dont 272 Fuchs 1A8 (liste Wikipedia)."
+},
+{
+"categorie": "Artillerie",
+"nom": "PzH 2000",
+"quantite": 134,
+"annee": null,
+"note": "134 PzH 2000 A2 (+22 commandés) et 1 A4 (+21 à livrer, premier A4 livré octobre 2025) ; liste Wikipedia."
+},
+{
+"categorie": "Artillerie",
+"nom": "MARS II (M270A1)",
+"quantite": 33,
+"annee": null,
+"note": "33 selon la liste Wikipedia ; 5 donnés à l'Ukraine."
+},
+{
+"categorie": "Drones",
+"nom": "LUNA NG",
+"quantite": 20,
+"annee": null,
+"note": "20 en service, 45 de plus commandés (liste Wikipedia) ; KZO : 43, en cours de remplacement par LUNA NG."
+},
+{
+"categorie": "Défense sol-air",
+"nom": "Patriot",
+"quantite": 9,
+"annee": null,
+"note": "9 unités de tir en service ; 8 PAC-3+ commandées (liste Wikipedia de la Luftwaffe)."
+},
+{
+"categorie": "Défense sol-air",
+"nom": "IRIS-T SLM",
+"quantite": 1,
+"annee": null,
+"note": "1 unité de tir en service, 5 en commande (liste Wikipedia)."
+},
+{
+"categorie": "Défense sol-air",
+"nom": "Arrow 3",
+"quantite": 2,
+"annee": 2025,
+"note": "2 systèmes en service, 1 en commande ; le premier est entré en service le 3 décembre 2025 (liste Wikipedia)."
+},
+{
+"categorie": "Sous-marins",
+"nom": "Type 212A",
+"quantite": 6,
+"annee": null,
+"note": "6 en service (U-31 à U-36) (liste Wikipedia des navires)."
+},
+{
+"categorie": "Frégates",
+"nom": "F125 Baden-Württemberg",
+"quantite": 4,
+"annee": null,
+"note": "4 en service ; F124 Sachsen : 3 ; F123 Brandenburg : 4 ; F126 : achat annulé selon la page."
+},
+{
+"categorie": "Frégates",
+"nom": "F124 Sachsen",
+"quantite": 3,
+"annee": null,
+"note": "3 en service (liste Wikipedia des navires)."
+},
+{
+"categorie": "Corvettes",
+"nom": "K130 Braunschweig",
+"quantite": 6,
+"annee": null,
+"note": "6 en service (5 du lot 1 + 1 du lot 2) ; 4 autres en construction (liste Wikipedia)."
+}
+],
+"nucleaire": "partagé : pas d'arsenal propre, mais participation au partage nucléaire de l'OTAN (bombes américaines B61 sur la base de Büchel) ; le F-35A a été choisi pour remplacer le Tornado IDS dans cette mission (Arms Control Association ; Army Recognition, 3 juin 2026).",
+"alliances": [
+"OTAN",
+"Union européenne",
+"Contribution à la défense de l'Est de l'OTAN (Panzerbrigade 45 en Lituanie)"
+],
+"doctrine_drones": "La Bundeswehr achète des munitions télé-opérées (Helsing HX-2, Stark Virtus, Rheinmetall FV-014 ; contrats du 26 février 2026 et du 22 avril 2026) pour frapper à longue distance des cibles ponctuelles, la Panzerbrigade 45 en Lituanie les recevant en premier à partir de 2027 dans un réseau reconnaissance-frappe ; la page précise 'pas de combat autonome', un opérateur décidant du tir. Côté anti-drone, le Skyranger et le Gepard ne sont pas documentés par les sources lues.",
+"sources": [
+"https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf",
+"https://en.wikipedia.org/wiki/German_Armed_Forces",
+"https://en.wikipedia.org/wiki/List_of_currently_active_German_military_land_vehicles",
+"https://en.wikipedia.org/wiki/List_of_active_equipment_of_the_German_Air_Force",
+"https://en.wikipedia.org/wiki/List_of_active_German_Navy_ships",
+"https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/loitering-munition",
+"https://armyrecognition.com/news/aerospace-news/2026/nato-nuclear-sharing-expansion-poland-us",
+"https://www.armscontrol.org/factsheets/nuclear-weapons-who-has-what-glance"
+],
+"fiabilite": "B",
+"notes": "Budget SIPRI 2025 : 114 Md USD courants, 2,3 % du PIB (+24 % en réel). Wikipedia : 108,2 Md EUR pour 2026 (2,69 % du PIB) ; 2,22 % du PIB en 2025 ; le tableau OTAN 2025 (date limite 3 juin 2025) ne publie pas de montant allemand ('..'), mais indique 186,4 milliers de militaires. Effectif actif 190 600 en 2026 (Wikipedia, hors 83 200 civils). Réserve : Wikipedia donne environ 860 000 (2025) sans définition claire de la population comptée : non retenu (null). Effectifs par composante : non trouvés. Quantités d'équipements issues de listes Wikipedia sans année (annee = null sauf mention) ; Skyranger, Gepard, Mantis, P-8A, P-3C, CH-53K, Leopard 2A8 : non documentés par les pages lues ; F123 Brandenburg : 4 en service mais sans ligne dédiée (limite de 25 lignes) ; Frankenthal : 10 listés dont 2 retirés ; Type 702 Berlin : 3."
+},
+{
+"iso": 616,
+"pays": "Pologne",
+"annee_donnees": 2025,
+"effectifs": {
+"actifs": 216100,
+"reserve": null,
+"paramilitaires": null,
+"annee": 2024
+},
+"budget": {
+"usd_md": 46.8,
+"pct_pib": 4.5,
+"annee": 2025,
+"source_type": "SIPRI"
+},
+"composantes": [
+{
+"nom": "Forces terrestres",
+"effectif": 100200,
+"resume": "100 200 selon Wikipedia (2023). Les forces territoriales (WOT) comptent 55 000 (2023) en plus. Renouvellement massif en cours : K2, K9, Abrams, Borsuk, HIMARS et Chunmoo."
+},
+{
+"nom": "Forces aériennes",
+"effectif": null,
+"resume": "Chiffres discordants : 46 500 (Wikipedia 2023, page forces armées) contre 16 500 (infobox de la page Polish Air Force, sans année) : non retenu. F-16, F-35A (21 reçus sur 32 en 2026), FA-50GF."
+},
+{
+"nom": "Marine",
+"effectif": null,
+"resume": "Chiffres discordants : 17 000 (Wikipedia 2023) contre 8 240 (infobox Polish Navy, 2025) : non retenu. Un sous-marin Kilo, des frégates Oliver Hazard Perry."
+}
+],
+"equipements_cles": [
+{
+"categorie": "Chasseurs",
+"nom": "F-35A",
+"quantite": 21,
+"annee": 2026,
+"note": "21 sur 32 en service ; premier lot arrivé le 22 mai 2026 (page Wikipedia Polish Air Force)."
+},
+{
+"categorie": "Chasseurs",
+"nom": "F-16C/D Block 52+",
+"quantite": 47,
+"annee": 2026,
+"note": "47 en service (48 commandés, 1 perdu), selon la page de l'armée de l'air (rapport d'octobre 2026)."
+},
+{
+"categorie": "Chasseurs",
+"nom": "FA-50GF",
+"quantite": 12,
+"annee": null,
+"note": "12 FA-50GF en service ; 36 variantes PL commandées (sans année)."
+},
+{
+"categorie": "Chasseurs",
+"nom": "MiG-29",
+"quantite": 10,
+"annee": null,
+"note": "10 (A/UB) en service ; retrait prévu d'ici 2027."
+},
+{
+"categorie": "Transport",
+"nom": "C-295",
+"quantite": 16,
+"annee": null,
+"note": "16 en service (page Polish Air Force) ; M-28 : 24 ; C-130H : 5."
+},
+{
+"categorie": "Drones",
+"nom": "Bayraktar TB2",
+"quantite": 24,
+"annee": null,
+"note": "24 en service (page Polish Air Force) ; MQ-9B : 3 commandés."
+},
+{
+"categorie": "Drones",
+"nom": "FlyEye",
+"quantite": 68,
+"annee": null,
+"note": "68 en service sur 258 (liste de l'armée de terre) ; Warmate : 100/1000 (notation en service/total)."
+},
+{
+"categorie": "Hélicoptères",
+"nom": "AH-64E Apache",
+"quantite": null,
+"annee": null,
+"note": "0 livré sur 96 commandés ; livraisons prévues 2028-2032 ; 8 AH-64D loués pour l'entraînement (liste de l'armée de terre)."
+},
+{
+"categorie": "Hélicoptères",
+"nom": "AW149",
+"quantite": null,
+"annee": null,
+"note": "14 livrés sur 32 (notation de la liste : '14/32'), 32 commandés ; sens exact de la notation non précisé."
+},
+{
+"categorie": "Chars",
+"nom": "K2 Black Panther",
+"quantite": null,
+"annee": 2026,
+"note": "Liste : 'K2 (batch IV) 238/296' et K2PL 0/64 ; lecture en service/total non explicitée par la page ; 1 000 K2PL prévus ; 116 K2GF et 3 K2PL pour la 2e tranche signée le 1er août 2025."
+},
+{
+"categorie": "Chars",
+"nom": "M1A2 SEPv3 Abrams",
+"quantite": null,
+"annee": 2026,
+"note": "'217/250' dans la liste, avec livraisons en 2025-2026 (dernière 21 sept. 2026) ; lecture non explicitée."
+},
+{
+"categorie": "Chars",
+"nom": "M1A1 FEP Abrams",
+"quantite": 116,
+"annee": null,
+"note": "116, tous à passer au standard SEPv3 ultérieurement."
+},
+{
+"categorie": "Chars",
+"nom": "Leopard 2A5",
+"quantite": 105,
+"annee": 2015,
+"note": "105 reçus à partir de novembre 2015 (liste Wikipedia) ; Leopard 2A4 : 13 listés."
+},
+{
+"categorie": "Chars",
+"nom": "PT-91 Twardy",
+"quantite": null,
+"annee": null,
+"note": "PT-91 : 12 ; PT-91MA : 27 ; PT-91MA1 : 113 (liste Wikipedia) ; total non additionné."
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "BMP-1",
+"quantite": 850,
+"annee": null,
+"note": "Environ 850 (BWP-1/BWP-1D) ; à ne pas retirer avant 2030 ; à remplacer par le Borsuk."
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "Rosomak",
+"quantite": 360,
+"annee": null,
+"note": "360 en version de base ; Rosomak-S : 98 ; 43/128 avec tourelle ZSSW-30 (liste Wikipedia)."
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "Borsuk",
+"quantite": null,
+"annee": 2026,
+"note": "18 livrés sur 262 selon la liste ('18/262') ; 111 en commande ferme (27 mars 2025) et 146 de plus le 31 mai 2026."
+},
+{
+"categorie": "Artillerie",
+"nom": "K9 Thunder",
+"quantite": 218,
+"annee": null,
+"note": "K9A1 : 218 (livraison 2022-2026) ; K9PL : environ 24 sur 146 dans le tableau (liste Wikipedia)."
+},
+{
+"categorie": "Artillerie",
+"nom": "K239 Chunmoo",
+"quantite": null,
+"annee": null,
+"note": "Liste : '156/290' ; 218 commandés en nov. 2022 (livraison d'ici 2027) et 72 en avril 2024 ; WR-40 Langusta : 75."
+},
+{
+"categorie": "Artillerie",
+"nom": "HIMARS (HOMAR-A)",
+"quantite": 20,
+"annee": null,
+"note": "20 livrés au titre de l'accord du 13 février 2019 ; 486 de plus approuvés le 11 septembre 2023."
+},
+{
+"categorie": "Défense sol-air",
+"nom": "Piorun",
+"quantite": null,
+"annee": null,
+"note": "1 020 lanceurs et 4 800 missiles ; 600 lanceurs et 3 500 missiles supplémentaires commandés en 2022 (liste Wikipedia)."
+},
+{
+"categorie": "Défense sol-air",
+"nom": "Patriot",
+"quantite": null,
+"annee": null,
+"note": "2 batteries en service, 6 en commande (page Polish Air Force) ; quantité en nombre de batteries."
+},
+{
+"categorie": "Défense sol-air",
+"nom": "Narew",
+"quantite": null,
+"annee": null,
+"note": "6 lanceurs en service (Mała Narew : 2 batteries) ; 23 batteries (138 lanceurs) commandées, livraisons 2027-2035."
+},
+{
+"categorie": "Sous-marins",
+"nom": "Kilo (ORP Orzeł)",
+"quantite": 1,
+"annee": null,
+"note": "Un sous-marin Kilo en service (page Polish Navy, sans année)."
+},
+{
+"categorie": "Frégates",
+"nom": "Oliver Hazard Perry",
+"quantite": 3,
+"annee": null,
+"note": "3 listés (Orkan, Piorun, Grom) alors que le texte dit 2 : discordance de la source (page Polish Navy, 2025)."
+}
+],
+"nucleaire": "non : pas de participation au partage nucléaire de l'OTAN en juin 2026 ; Pologne présentée comme principal candidat à une extension vers l'est (Financial Times, 2 mai 2026, selon Army Recognition) sans accord annoncé.",
+"alliances": [
+"OTAN",
+"Union européenne (prêts SAFE, 43,7 Md EUR alloués à la Pologne)"
+],
+"doctrine_drones": "Après l'incursion d'environ 20 drones russes dans l'espace aérien polonais en septembre 2025, la Pologne lance son propre système national anti-drones financé par le programme européen SAFE : premières capacités visées sous trois mois et système complet sous deux ans, avec au moins la moitié des contrats pour l'industrie polonaise (Polskie Radio). Des plans anciens prévoyaient environ 1 200 drones dont au moins 1 000 de combat (Wikipedia) ; 24 Bayraktar TB2 sont listés en service.",
+"sources": [
+"https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf",
+"https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+"https://en.wikipedia.org/wiki/Polish_Armed_Forces",
+"https://en.wikipedia.org/wiki/List_of_equipment_of_the_Polish_Land_Forces",
+"https://en.wikipedia.org/wiki/Polish_Air_Force",
+"https://en.wikipedia.org/wiki/Polish_Navy",
+"https://www.polskieradio.pl/395/7784/Artykul/3603167",
+"https://armyrecognition.com/news/aerospace-news/2026/nato-nuclear-sharing-expansion-poland-us"
+],
+"fiabilite": "B",
+"notes": "Budget : SIPRI 2025 = 46,8 Md USD, 4,5 % du PIB (+23 % en réel). Autres chiffres : OTAN 2025 (estimation, date limite 3 juin 2025) : 44 314 M USD, 4,48 % du PIB, 233,8 milliers de militaires ; Wikipedia indique 4,2 % dans le corps du texte et 4,7 % dans l'infobox (contradiction). Effectifs : 216 100 (2024, Wikipedia) ; l'infobox donne environ 200 000 et la TDF 55 000 (2023) est comptée à part ; réserve environ 50 000 (infobox, sans année) non retenue ; paramilitaires : Gendarmerie militaire 4 500 (sans année), non retenue. Plusieurs quantités de la liste de l'armée de terre sont au format 'x/y' (probablement en service/commandé) mais ce n'est pas écrit par la source : laissées à null avec le texte dans la note. Krab, Rak, 2S1 Goździk (206 en 2024), Dana, Mi-24 (18), Mi-17 (27), W-3 non retenus (limite de 25 lignes ou chiffres illisibles). Pages Wikipedia datées de la fin 2026."
+},
+{
+"iso": 356,
+"pays": "Inde",
+"annee_donnees": 2025,
+"effectifs": {
+"actifs": 1431000,
+"reserve": 1000000,
+"paramilitaires": null,
+"annee": null
+},
+"budget": {
+"usd_md": 92.1,
+"pct_pib": 2.3,
+"annee": 2025,
+"source_type": "SIPRI"
+},
+"composantes": [
+{
+"nom": "Forces terrestres (Indian Army)",
+"effectif": 1237117,
+"resume": "Environ 1,24 million (tableau Wikipedia, sans année). Chars principalement T-90S et T-72M1 (la page générale cite 4 614 chars, sans année) ; K9 Vajra, M777, Pinaka et BrahMos en renfort."
+},
+{
+"nom": "Forces aériennes (Indian Air Force)",
+"effectif": 149900,
+"resume": "149 900 d'après l'IISS en 2025 (Wikipedia, page IAF) ; environ 1 750 appareils dont 721 de combat (IISS 2025) ; 29 escadrons de combat en avril 2026 pour 42 autorisés. L'autre tableau Wikipedia donne 139 576 (sans année)."
+},
+{
+"nom": "Marine (Indian Navy)",
+"effectif": 67228,
+"resume": "67 228 d'après le tableau Wikipedia (sans année) ; 2 porte-avions, SNLE Arihant, sous-marins Scorpène et Kilo ; environ 131 bâtiments de surface et 20 sous-marins en octobre 2026 (Wikipedia)."
+}
+],
+"equipements_cles": [
+{
+"categorie": "Chasseurs",
+"nom": "Su-30MKI",
+"quantite": 258,
+"annee": 2024,
+"note": "258 (+12 commandés ; liste Wikipedia citant l'IISS 2024) ; la page IAF donne 260."
+},
+{
+"categorie": "Chasseurs",
+"nom": "Rafale",
+"quantite": 36,
+"annee": 2024,
+"note": "28 monoplaces (EH) + 8 biplaces (DH) selon l'IISS 2024 via Wikipedia ; 114 envisagés."
+},
+{
+"categorie": "Chasseurs",
+"nom": "MiG-29",
+"quantite": 59,
+"annee": 2024,
+"note": "59 (40 B + 12 UPG + 7 UB) selon l'IISS 2024 via Wikipedia ; la page IAF donne 69."
+},
+{
+"categorie": "Chasseurs",
+"nom": "Tejas Mk1",
+"quantite": 30,
+"annee": 2024,
+"note": "30 chasseurs + 8 biplaces ; Mk1A : aucun en service et 141 commandés (97 contrat signé le 25 sept. 2025)."
+},
+{
+"categorie": "Ravitailleurs",
+"nom": "Il-78MKI",
+"quantite": 6,
+"annee": 2024,
+"note": "6 (IISS 2024 via Wikipedia)."
+},
+{
+"categorie": "Transport",
+"nom": "C-17 Globemaster III",
+"quantite": 11,
+"annee": 2024,
+"note": "11 (IISS 2024 via Wikipedia) ; C-130J : 12 ; C-295 : 16 (40 commandés)."
+},
+{
+"categorie": "Alerte avancée",
+"nom": "A-50EI Phalcon",
+"quantite": 3,
+"annee": 2024,
+"note": "3 A-50EI ; Netra Mk1/1A : 3 (IISS 2024 via Wikipedia)."
+},
+{
+"categorie": "Hélicoptères",
+"nom": "AH-64E Apache",
+"quantite": 22,
+"annee": 2024,
+"note": "22 dans le tableau IAF (6 dans le tableau de l'armée de terre) ; LCH Prachand : 156 commandés en mars 2025."
+},
+{
+"categorie": "Drones",
+"nom": "Heron Mk II",
+"quantite": 9,
+"annee": 2024,
+"note": "9 pour l'IAF, 4 pour l'armée de terre (IISS 2024 via Wikipedia) ; Heron Mk I (marine) : 10 ; Searcher : 12 (armée)."
+},
+{
+"categorie": "Patrouille maritime",
+"nom": "P-8I Neptune",
+"quantite": 12,
+"annee": 2024,
+"note": "12 en service (6 prévus) (IISS 2024 via Wikipedia)."
+},
+{
+"categorie": "Chars",
+"nom": "T-90S Bhishma",
+"quantite": 1300,
+"annee": null,
+"note": "1 300 T-90S en service (Wikipedia, sans année) ; 464 Mk 3 commandés en 2019."
+},
+{
+"categorie": "Chars",
+"nom": "T-72M1 Ajeya",
+"quantite": 2418,
+"annee": null,
+"note": "2 418 au total (Wikipedia, sans année)."
+},
+{
+"categorie": "Chars",
+"nom": "Arjun",
+"quantite": 124,
+"annee": null,
+"note": "124 Mk 1 et 2 Mk 1A en service ; 118 Mk 1A commandés (Wikipedia, sans année)."
+},
+{
+"categorie": "Véhicules de combat",
+"nom": "BMP-2 Sarath",
+"quantite": 2400,
+"annee": null,
+"note": "2 400 en service ; contrat de modernisation de 693 signé en mars 2024 (Wikipedia)."
+},
+{
+"categorie": "Artillerie",
+"nom": "K9 Vajra-T",
+"quantite": 100,
+"annee": null,
+"note": "100 livrés d'ici 2021 ; 100 supplémentaires commandés en décembre 2024 (Wikipedia)."
+},
+{
+"categorie": "Artillerie",
+"nom": "M777",
+"quantite": 145,
+"annee": null,
+"note": "145 en service (Wikipedia, sans année)."
+},
+{
+"categorie": "Artillerie",
+"nom": "Pinaka",
+"quantite": null,
+"annee": 2026,
+"note": "'126+ lanceurs' ; 7 régiments actifs en mars 2026, 3 de plus commandés (Wikipedia)."
+},
+{
+"categorie": "Missiles",
+"nom": "BrahMos",
+"quantite": null,
+"annee": null,
+"note": "120 lanceurs (quantité de lanceurs, 5 régiments opérationnels ; Wikipedia, sans année)."
+},
+{
+"categorie": "Défense sol-air",
+"nom": "S-400",
+"quantite": null,
+"annee": null,
+"note": "3 régiments, 48 lanceurs au total selon la page IAF ; 2 autres régiments attendus d'ici 2026 (Wikipedia)."
+},
+{
+"categorie": "Défense sol-air",
+"nom": "Akash",
+"quantite": null,
+"annee": null,
+"note": "Armée de terre : 2 régiments (48 lanceurs) ; IAF : 15 escadrons, 120 lanceurs (pages Wikipedia, sans année) ; non additionnés."
+},
+{
+"categorie": "Porte-avions",
+"nom": "INS Vikrant",
+"quantite": 1,
+"annee": 2026,
+"note": "1 (R11), commissionné en 2022 ; liste Wikipedia des navires, octobre 2026."
+},
+{
+"categorie": "Porte-avions",
+"nom": "INS Vikramaditya",
+"quantite": 1,
+"annee": 2026,
+"note": "1 (R33), commissionné en 2013 ; octobre 2026. MiG-29K : 34 + 6 KUB ; Rafale M : 26 commandés, aucun en service (IISS 2024)."
+},
+{
+"categorie": "Sous-marins",
+"nom": "Arihant (SNLE)",
+"quantite": 3,
+"annee": 2026,
+"note": "3 (S2, S3, S4) selon la liste de navires d'octobre 2026."
+},
+{
+"categorie": "Sous-marins",
+"nom": "Scorpène (Kalvari)",
+"quantite": 6,
+"annee": 2026,
+"note": "6 ; octobre 2026."
+},
+{
+"categorie": "Sous-marins",
+"nom": "Kilo (Sindhughosh)",
+"quantite": 6,
+"annee": 2026,
+"note": "6 ; octobre 2026."
+}
+],
+"nucleaire": "oui : triade revendiquée (Wikipedia) avec SNLE Arihant ; jusqu'à 190 têtes d'après la SIPRI en juin 2026 (via l'ACA). Doctrine opérationnalisée en 2003 par le Comité du cabinet pour la sécurité : non-emploi en premier (NFU), dissuasion minimale crédible et riposte 'massive' (Drishti IAS, 29 septembre 2026).",
+"alliances": [
+"Pas d'alliance militaire formelle dans les sources lues",
+"Partenariats d'armement avec la Russie (S-400, rencontre du 27 juin 2025), la France (26 Rafale M, accord d'avril 2025) et les États-Unis (P-8I, MH-60R, C-17)"
+],
+"doctrine_drones": "Le bilan annuel 2025 du ministère de la Défense cite 791 intrusions de drones aux frontières, 237 drones abattus et 819 drones fabriqués par les unités EME (193 de surveillance, 337 kamikazes/armés, 289 FPV) ; 850 munitions télé-opérées autorisées le 29 décembre 2025 dans une procurement totale de 30 000 (Wikipedia). L'IAF emploie surtout des Searcher II et Heron israéliens ; des Harop auraient été utilisés lors de l'opération Sindoor, sans confirmation complète.",
+"sources": [
+"https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf",
+"https://en.wikipedia.org/wiki/Indian_Armed_Forces",
+"https://en.wikipedia.org/wiki/List_of_active_Indian_military_aircraft",
+"https://en.wikipedia.org/wiki/List_of_equipment_of_the_Indian_Army",
+"https://en.wikipedia.org/wiki/List_of_active_Indian_Navy_ships",
+"https://en.wikipedia.org/wiki/Indian_Air_Force",
+"https://www.globalsecurity.org/wmd/library/news/india/2025/india-251231-india-pib01.htm",
+"https://www.drishtiias.com/daily-updates/daily-news-analysis/need-to-revisit-indias-nuclear-doctrine",
+"https://www.armscontrol.org/factsheets/nuclear-weapons-who-has-what-glance"
+],
+"fiabilite": "B",
+"notes": "Effectifs : actifs 1 431 000 et réserve 1 000 000 viennent de l'infobox Wikipedia sans année (annee = null) ; snl.no (mise à jour mai 2025) donne environ 1,5 million actifs, un peu plus d'1 million de réservistes et plus de 2,5 millions de paramilitaires, mais avec des incohérences ; la page Wikipedia ne donne que 1,3 million de paramilitaires pour 2010 (trop ancien) : paramilitaires = null. Budget SIPRI 2025 : 92,1 Md USD, 2,3 % du PIB (+8,9 % en réel) ; Wikipedia : 6,81 lakh crore de roupies en 2025/26 (environ 75 Md USD), 2,22 % du PIB. Équipements : tableaux Wikipedia citant l'IISS Military Balance 2024 pour l'IAF/marine/armée (année 2024 retenue quand la page le dit), le reste non daté ; la page générale Indian Armed Forces donne des chiffres plus anciens (2010-2015) non retenus. Chakra SNA, Delhi/Kolkata/Visakhapatnam, MQ-9B, Harop non quantifiés ou absents de pages lues. Page Wikipedia Indian Armed Forces tronquée à 100 000 caractères."
+}
+]
