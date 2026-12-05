@@ -60,24 +60,6 @@
   {
    "date": "2026-12-04",
    "date_incertaine": false,
-   "titre": "États-Unis : Livraison du 10 000e missile Tomahawk à l'US Navy",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Raytheon a livré son 10 000e missile de croisière Tomahawk à l'US Navy. L'industriel accélère également la production et développe un nouveau missile de croisière nucléaire.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/raytheon-delivers-10000th-tomahawk-to-u-s-navy-speeds-up-production-and-develops-new-nuclear-cruise-missile/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
    "titre": "Pologne : Signature d'un accord avec Anduril pour la production locale de missiles Barracuda",
    "cat": "vente",
    "domaine": "Missiles et défense aérienne",
