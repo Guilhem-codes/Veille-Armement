@@ -78,25 +78,6 @@
   {
    "date": "2026-12-04",
    "date_incertaine": false,
-   "titre": "Pologne - Contrat de maintenance de 10 ans pour 366 chars Abrams",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    616,
-    840
-   ],
-   "resume": "La Pologne a attribué un contrat de maintenance d'une durée de 10 ans pour soutenir sa flotte de 366 chars Abrams. Cet accord vise à assurer le maintien en condition opérationnelle de ces véhicules blindés.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Overt Defense -",
-   "lien": "https://www.overtdefense.com/2026/12/04/poland-awards-10-year-maintenance-contract-for-366-abrams-tanks/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
    "titre": "États-Unis - Contrat de 2,5 milliards de dollars pour les moteurs F135 des F-35",
    "cat": "vente",
    "domaine": "Aéronautique",
