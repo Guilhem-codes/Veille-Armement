@@ -74,24 +74,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-05",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
-   "titre": "États-Unis : Lockheed Martin dévoile le missile de croisière JASSM ACE pour les lanceurs HIMARS FLEX",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin a dévoilé le missile de croisière JASSM ACE d'une portée de 560 miles, destiné à être tiré depuis les lanceurs HIMARS FLEX.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The SOFX Report",
-   "lien": "https://www.sofx.com/lockheed-martin-unveils-560-mile-jassm-ace-cruise-missile-for-himars-flex-launchers/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "valide"
   }
  ]
 }
