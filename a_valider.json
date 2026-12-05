@@ -78,24 +78,6 @@
   {
    "date": "2026-12-04",
    "date_incertaine": false,
-   "titre": "Canada - Contrat de 17 millions de dollars pour des navires anti-mines non habités",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    124
-   ],
-   "resume": "L'entreprise Dominion Dynamics a décroché un contrat d'une valeur de 17 millions de dollars pour construire des navires de chasse aux mines non habités destinés à la marine.",
-   "incomplet": false,
-   "src": "C",
-   "media": "www.vanguarddefence.ca",
-   "lien": "https://www.vanguarddefence.ca/p/dominion-dynamics-awarded-17-million-contract-to-build-uncrewed-minehunting-vessels-for-the-navy",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
    "titre": "États-Unis : Lockheed Martin dévoile le missile de croisière JASSM ACE pour les lanceurs HIMARS FLEX",
    "cat": "nouveau",
    "domaine": "Missiles et défense aérienne",
