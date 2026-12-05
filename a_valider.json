@@ -392,24 +392,6 @@
   {
    "date": "2026-12-04",
    "date_incertaine": false,
-   "titre": "Union européenne / Ukraine : Versement de 1,79 milliard d'euros pour l'achat de drones, munitions et défense aérienne",
-   "cat": "programme",
-   "domaine": "Munitions",
-   "pays": [
-    804
-   ],
-   "resume": "L'Union européenne a décaissé 1,79 milliard d'euros pour aider l'Ukraine à acquérir des drones, des munitions et des systèmes de défense aérienne.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/eu-pays-out-e1-79-billion-to-help-ukraine-buy-drones-ammunition-and-air-defence-systems/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-05",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
    "titre": "États-Unis : Lockheed Martin dévoile le missile de croisière JASSM ACE pour les lanceurs HIMARS FLEX",
    "cat": "nouveau",
    "domaine": "Missiles et défense aérienne",
