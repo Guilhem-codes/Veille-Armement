@@ -4,44 +4,6 @@
   {
    "date": "2026-12-05",
    "date_incertaine": true,
-   "titre": "BAE Systems décroche un contrat de 138 millions de dollars pour des propulseurs de sous-marins de classe Virginia",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    840,
-    826
-   ],
-   "resume": "L'industriel BAE Systems s'est vu attribuer un contrat de 138 millions de dollars pour la fourniture de propulseurs destinés aux sous-marins nucléaires d'attaque de classe Virginia de la marine américaine.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defense and Munitions",
-   "lien": "https://www.defenseandmunitions.com/news/bae-systems-awarded-138-million-dollar-contract-for-virginia-class-submarine-propulsors/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-06",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-05",
-   "date_incertaine": true,
-   "titre": "Ukraine - Utilisation documentée de drones kamikazes américains Dominator",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    804,
-    840
-   ],
-   "resume": "Des images diffusées par le groupe White Ravens montrent la préparation de drones kamikazes américains Dominator par des équipages ukrainiens avant une mission. Ces grands appareils à double empennage font partie des armements fournis par Washington à l'Ukraine dans le cadre d'un programme secret.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/rare-footage-shows-ukraine-using-u-s-made-dominator-drones/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-06",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-05",
-   "date_incertaine": true,
    "titre": "États-Unis - Vente approuvée de missiles AIM-9X Sidewinder au Qatar pour 432 millions de dollars",
    "cat": "vente",
    "domaine": "Missiles et défense aérienne",
