@@ -27,24 +27,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-06",
-   "date_incertaine": true,
-   "titre": "Émirats arabes unis - EDGE dévoile l'intercepteur de drones autonome SHAHEEN",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    784
-   ],
-   "resume": "Le groupe émirati EDGE a dévoilé un nouvel intercepteur de drones autonome baptisé SHAHEEN. Ce système est conçu pour contrer les menaces de véhicules aériens sans pilote.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Israel Defense",
-   "lien": "https://www.israeldefense.co.il/en/node/73613",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-06",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-05",
    "date_incertaine": true,
    "titre": "États-Unis - Powerus remporte un contrat de 22,3 millions de dollars pour protéger les infrastructures énergétiques au Moyen-Orient",
