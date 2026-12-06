@@ -4,24 +4,6 @@
   {
    "date": "2026-12-05",
    "date_incertaine": true,
-   "titre": "Inde : Contrat BEML pour des équipements de minage",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    356
-   ],
-   "resume": "Le ministre de la Défense indien a signé un contrat de 7,67 milliards de roupies avec l'entreprise BEML pour l'acquisition d'équipements de pose de mines, incluant des enfouisseurs de mines automoteurs.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Times of India",
-   "lien": "https://timesofindia.indiatimes.com/defence/news/defence-minister-signs-rs-767cr-deal-with-beml-for-mine-laying-equipment-self-propelled-mine-burier-to-be-made-in-india-for-first-time/articleshow/136486071.cms",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-06",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-05",
-   "date_incertaine": true,
    "titre": "Allemagne et États-Unis : Production européenne des missiles ATACMS avec Rheinmetall",
    "cat": "programme",
    "domaine": "Missiles et défense aérienne",
