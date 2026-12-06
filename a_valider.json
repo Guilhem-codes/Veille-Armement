@@ -1,4 +1,435 @@
 {
- "mise_a_jour": "2026-12-05",
- "propositions": []
+ "mise_a_jour": "2026-12-06",
+ "propositions": [
+  {
+   "date": "2026-12-05",
+   "date_incertaine": true,
+   "titre": "Lituanie et Pays-Bas signent des contrats pour les systèmes de défense aérienne polonais Piorun",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    440,
+    528,
+    616
+   ],
+   "resume": "La Lituanie et les Pays-Bas ont signé des contrats d'acquisition pour les systèmes de défense aérienne portables polonais Piorun. Ces commandes s'inscrivent dans le cadre d'un pool de défense aérienne de l'OTAN dirigé par la Pologne dont le montant total dépasse 1,9 milliard de dollars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/05/lithuania-netherlands-sign-deals-for-polish-piorun-air-defense-systems/amp/",
+   "autres_liens": [
+    {
+     "media": "Envanter Medya",
+     "lien": "https://envantermedya.com/en/en-lithuania-netherlands-piorun-deals-nato-air-defense/"
+    }
+   ],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-06",
+   "date_incertaine": true,
+   "titre": "Émirats arabes unis - EDGE dévoile l'intercepteur de drones autonome SHAHEEN",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    784
+   ],
+   "resume": "Le groupe émirati EDGE a dévoilé un nouvel intercepteur de drones autonome baptisé SHAHEEN. Ce système est conçu pour contrer les menaces de véhicules aériens sans pilote.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Israel Defense",
+   "lien": "https://www.israeldefense.co.il/en/node/73613",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": true,
+   "titre": "États-Unis - Powerus remporte un contrat de 22,3 millions de dollars pour protéger les infrastructures énergétiques au Moyen-Orient",
+   "cat": "vente",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise américaine Powerus a décroché un contrat d'une valeur de 22,3 millions de dollars visant à protéger les infrastructures énergétiques au Moyen-Orient contre la menace des drones.",
+   "incomplet": false,
+   "src": "C",
+   "media": "EnergyNow.com",
+   "lien": "https://energynow.com/2026/08/us-firm-powerus-wins-22-3-million-contract-to-protect-middle-east-energy-infrastructure-from-drones/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": true,
+   "titre": "Iran - Le CGRI dévoile un nouveau missile de croisière Paveh doté d'une capacité d'attaque en essaim",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    364
+   ],
+   "resume": "Le Corps des gardiens de la révolution islamique (CGRI) en Iran a dévoilé un nouveau missile de croisière nommé Paveh. Celui-ci est doté d'une capacité d'attaque en essaim.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Tasnim",
+   "lien": "https://www.tasnimnews.ir/en/news/2026/12/05/3765860/irgc-unveils-new-paveh-cruise-missile-with-swarm-attack-capability",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": true,
+   "titre": "BAE Systems décroche un contrat de 138 millions de dollars pour des propulseurs de sous-marins de classe Virginia",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    840,
+    826
+   ],
+   "resume": "L'industriel BAE Systems s'est vu attribuer un contrat de 138 millions de dollars pour la fourniture de propulseurs destinés aux sous-marins nucléaires d'attaque de classe Virginia de la marine américaine.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defense and Munitions",
+   "lien": "https://www.defenseandmunitions.com/news/bae-systems-awarded-138-million-dollar-contract-for-virginia-class-submarine-propulsors/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-06",
+   "date_incertaine": true,
+   "titre": "Corée du Sud - Hanwha retenu pour développer des satellites radars militaires pour 254 millions de dollars",
+   "cat": "programme",
+   "domaine": "Spatial",
+   "pays": [
+    410
+   ],
+   "resume": "La Corée du Sud a sélectionné l'entreprise Hanwha dans le cadre d'un accord d'une valeur de 254 millions de dollars pour développer des satellites radars militaires.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/06/south-korea-taps-hanwha-to-develop-military-radar-satellites-in-254m-deal/amp/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": true,
+   "titre": "Ukraine - Utilisation documentée de drones kamikazes américains Dominator",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    804,
+    840
+   ],
+   "resume": "Des images diffusées par le groupe White Ravens montrent la préparation de drones kamikazes américains Dominator par des équipages ukrainiens avant une mission. Ces grands appareils à double empennage font partie des armements fournis par Washington à l'Ukraine dans le cadre d'un programme secret.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/rare-footage-shows-ukraine-using-u-s-made-dominator-drones/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": true,
+   "titre": "États-Unis - Vente approuvée de missiles AIM-9X Sidewinder au Qatar pour 432 millions de dollars",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840,
+    634
+   ],
+   "resume": "Le gouvernement américain a approuvé une vente potentielle de missiles AIM-9X Sidewinder au Qatar pour un montant total de 432 millions de dollars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "MiGFlug",
+   "lien": "https://migflug.com/afterburner/qatar-aim-9x-sidewinder-block-ii-sale-432-million-state-department/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": true,
+   "titre": "Inde : Contrat BEML pour des équipements de minage",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    356
+   ],
+   "resume": "Le ministre de la Défense indien a signé un contrat de 7,67 milliards de roupies avec l'entreprise BEML pour l'acquisition d'équipements de pose de mines, incluant des enfouisseurs de mines automoteurs.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Times of India",
+   "lien": "https://timesofindia.indiatimes.com/defence/news/defence-minister-signs-rs-767cr-deal-with-beml-for-mine-laying-equipment-self-propelled-mine-burier-to-be-made-in-india-for-first-time/articleshow/136486071.cms",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": true,
+   "titre": "Allemagne et États-Unis : Production européenne des missiles ATACMS avec Rheinmetall",
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    276,
+    840
+   ],
+   "resume": "Lockheed Martin indique que le projet de fabrication des missiles tactiques à longue portée ATACMS en Europe, en collaboration avec l'entreprise allemande Rheinmetall, progresse. Il s'agirait de la première production de cette arme en dehors des États-Unis.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/lockheed-martin-says-atacms-tactical-missile-production-in-europe-with-rheinmetall-is-moving-forward/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": true,
+   "titre": "Iran : Dévoilement du nouveau missile Paveh",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    364
+   ],
+   "resume": "L'Iran a dévoilé un nouveau missile Paveh, capable de frapper des cibles au sol en groupes à une distance pouvant atteindre 1 650 kilomètres.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Informat.ro",
+   "lien": "https://informat.ro/en/international/iran-unveils-paveh-missile-with-a-range-of-1650-km-151154",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": true,
+   "titre": "Japon : Projet d'implantation d'un pôle de production de drones fondé en Ukraine",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    804,
+    392
+   ],
+   "resume": "Un fabricant de drones fondé en Ukraine prévoit d'ouvrir un pôle de production au Japon en 2027.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Japan Times",
+   "lien": "https://www.japantimes.co.jp/business/2026/12/04/companies/uforce-drone-japan/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-06",
+   "date_incertaine": true,
+   "titre": "Inde : Contrat de modernisation pour le navire INS Betwa",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    356
+   ],
+   "resume": "Le ministère de la Défense indien a signé un contrat de 498,58 crores de roupies avec Cochin Shipyard pour la refonte et la remotorisation du navire INS Betwa.",
+   "incomplet": false,
+   "src": "A",
+   "media": "DD News",
+   "lien": "https://ddnews.gov.in/en/defence-ministry-signs-rs-498-58-crore-contract-with-cochin-shipyard-for-ins-betwa-refit-and-re-powering/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "États-Unis : Pose de la quille du porte-avions USS Doris Miller",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    840
+   ],
+   "resume": "Les constructeurs navals du chantier naval HII Newport News en Virginia ont posé la quille du futur porte-avions USS Doris Miller (CVN 81) de la classe Ford. La livraison de ce nouveau navire est prévue pour 2032.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/u-s-navys-newest-ford-class-aircraft-carrier-doris-miller-begins-to-take-shape-with-delivery-set-for-2032/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": true,
+   "titre": "États-Unis : Essais en vol réussis pour l'intercepteur de drones Buckler d'X-Bow",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'intercepteur de drones Buckler d'X-Bow Systems, présenté comme coûtant moins de 100 000 dollars, a réalisé trois nouveaux vols d'essai réussis. Ces essais marquent la fin de la campagne de vol numéro 2 de l'entreprise.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/x-bows-sub-100k-buckler-drone-killer-passes-three-test-flights/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "Kership dévoile le porte-drones SV70 DC",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    250
+   ],
+   "resume": "L'entreprise Kership a dévoilé un nouveau modèle de navire porte-drones, le SV70 DC. Ce bâtiment est conçu pour transporter et opérer des drones dans le cadre de missions navales.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Naval News",
+   "lien": "https://www.navalnews.com/naval-news/2026/12/video-kership-unveils-sv70-dc-drone-carrier/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "L'Iran dévoile le missile de croisière Paveh amélioré",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    364
+   ],
+   "resume": "Le Corps des gardiens de la révolution islamique (IRGC) a dévoilé une version améliorée de son missile de croisière Paveh dotée d'une capacité d'attaque en essaim.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Tehran Times",
+   "lien": "https://www.tehrantimes.com/news/532863/IRGC-unveils-upgraded-Paveh-cruise-missile-with-swarm-attack",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "Australie et Canada : jalon atteint pour l'exportation de radars trans horizon",
+   "cat": "programme",
+   "domaine": "Électronique",
+   "pays": [
+    36,
+    124
+   ],
+   "resume": "L'Australie et le Canada ont atteint un jalon important concernant l'exportation d'un système de radar transhorizon (over-the-horizon radar). Ce projet s'inscrit dans le cadre de leur coopération en matière de défense.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Asia Pacific Defence Reporter",
+   "lien": "https://asiapacificdefencereporter.com/posts/australia-and-canada-reach-milestone-in-over-the-horizon-radar-export",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "L'Inde commande pour 83 millions de dollars de poseurs de mines automoteurs à BEML",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    356
+   ],
+   "resume": "L'Inde a passé une commande de 83 millions de dollars auprès de l'entreprise BEML pour l'acquisition de véhicules poseurs de mines automoteurs destinés à ses forces armées.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/05/india-orders-83m-of-self-propelled-mine-buriers-from-beml/amp/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "Les États-Unis approuvent la vente de 400 missiles AIM-9X Sidewinder au Qatar",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840,
+    634
+   ],
+   "resume": "Le gouvernement américain a approuvé la vente pour 432 millions de dollars de 400 missiles AIM-9X Sidewinder au Qatar dans le cadre d'un contrat validé pour l'exportation.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Envanter Medya",
+   "lien": "https://envantermedya.com/en/en-us-qatar-432-million-aim-9x-sidewinder-sale/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-10-01",
+   "date_incertaine": false,
+   "titre": "La Chine teste un intercepteur spatial contre un missile en octobre",
+   "cat": "nouveau",
+   "domaine": "Spatial",
+   "pays": [
+    156,
+    840
+   ],
+   "resume": "La Chine a procédé au mois d'octobre à un essai au cours duquel elle a tiré un intercepteur basé dans l'espace contre un missile. Cet événement notable a été rapporté par la presse spécialisée.",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/05/china-fired-space-based-interceptor-at-missile-in-october-test-report/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-03",
+   "date_incertaine": false,
+   "titre": "Anduril contracte Ursa Major pour des moteurs de fusée de missiles",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise de défense Anduril Industries a attribué un contrat de plusieurs millions de dollars à la startup Ursa Major pour développer et fabriquer un moteur de taille moyenne destiné à ses futurs systèmes de missiles.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/anduril-hires-ursa-major-to-build-more-rocket-motors-for-missiles/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "Allemagne et États-Unis : Production des missiles ATACMS par Rheinmetall en Allemagne",
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    276,
+    840
+   ],
+   "resume": "Lockheed Martin et Rheinmetall avancent dans leurs projets visant à fabriquer des missiles ATACMS en Allemagne. Il s'agit de la première ligne de production pour ce missile balistique en dehors des États-Unis, destinée à accroître la capacité de fabrication alliée en Europe.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/rheinmetall-to-build-atacms-missiles-in-germany/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  }
+ ]
 }
