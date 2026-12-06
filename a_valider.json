@@ -4,25 +4,6 @@
   {
    "date": "2026-12-05",
    "date_incertaine": true,
-   "titre": "États-Unis - Vente approuvée de missiles AIM-9X Sidewinder au Qatar pour 432 millions de dollars",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840,
-    634
-   ],
-   "resume": "Le gouvernement américain a approuvé une vente potentielle de missiles AIM-9X Sidewinder au Qatar pour un montant total de 432 millions de dollars.",
-   "incomplet": false,
-   "src": "C",
-   "media": "MiGFlug",
-   "lien": "https://migflug.com/afterburner/qatar-aim-9x-sidewinder-block-ii-sale-432-million-state-department/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-06",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-05",
-   "date_incertaine": true,
    "titre": "Inde : Contrat BEML pour des équipements de minage",
    "cat": "vente",
    "domaine": "Terrestre",
