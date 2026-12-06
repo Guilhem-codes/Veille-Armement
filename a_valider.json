@@ -4,67 +4,6 @@
   {
    "date": "2026-12-05",
    "date_incertaine": true,
-   "titre": "Lituanie et Pays-Bas signent des contrats pour les systèmes de défense aérienne polonais Piorun",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    440,
-    528,
-    616
-   ],
-   "resume": "La Lituanie et les Pays-Bas ont signé des contrats d'acquisition pour les systèmes de défense aérienne portables polonais Piorun. Ces commandes s'inscrivent dans le cadre d'un pool de défense aérienne de l'OTAN dirigé par la Pologne dont le montant total dépasse 1,9 milliard de dollars.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/05/lithuania-netherlands-sign-deals-for-polish-piorun-air-defense-systems/amp/",
-   "autres_liens": [
-    {
-     "media": "Envanter Medya",
-     "lien": "https://envantermedya.com/en/en-lithuania-netherlands-piorun-deals-nato-air-defense/"
-    }
-   ],
-   "ajoute_le": "2026-12-06",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-05",
-   "date_incertaine": true,
-   "titre": "États-Unis - Powerus remporte un contrat de 22,3 millions de dollars pour protéger les infrastructures énergétiques au Moyen-Orient",
-   "cat": "vente",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise américaine Powerus a décroché un contrat d'une valeur de 22,3 millions de dollars visant à protéger les infrastructures énergétiques au Moyen-Orient contre la menace des drones.",
-   "incomplet": false,
-   "src": "C",
-   "media": "EnergyNow.com",
-   "lien": "https://energynow.com/2026/08/us-firm-powerus-wins-22-3-million-contract-to-protect-middle-east-energy-infrastructure-from-drones/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-06",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-05",
-   "date_incertaine": true,
-   "titre": "Iran - Le CGRI dévoile un nouveau missile de croisière Paveh doté d'une capacité d'attaque en essaim",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    364
-   ],
-   "resume": "Le Corps des gardiens de la révolution islamique (CGRI) en Iran a dévoilé un nouveau missile de croisière nommé Paveh. Celui-ci est doté d'une capacité d'attaque en essaim.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Tasnim",
-   "lien": "https://www.tasnimnews.ir/en/news/2026/12/05/3765860/irgc-unveils-new-paveh-cruise-missile-with-swarm-attack-capability",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-06",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-05",
-   "date_incertaine": true,
    "titre": "BAE Systems décroche un contrat de 138 millions de dollars pour des propulseurs de sous-marins de classe Virginia",
    "cat": "vente",
    "domaine": "Naval",
@@ -192,24 +131,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-06",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-06",
-   "date_incertaine": true,
-   "titre": "Inde : Contrat de modernisation pour le navire INS Betwa",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    356
-   ],
-   "resume": "Le ministère de la Défense indien a signé un contrat de 498,58 crores de roupies avec Cochin Shipyard pour la refonte et la remotorisation du navire INS Betwa.",
-   "incomplet": false,
-   "src": "A",
-   "media": "DD News",
-   "lien": "https://ddnews.gov.in/en/defence-ministry-signs-rs-498-58-crore-contract-with-cochin-shipyard-for-ins-betwa-refit-and-re-powering/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-06",
-   "statut": "valide"
   },
   {
    "date": "2026-12-05",
