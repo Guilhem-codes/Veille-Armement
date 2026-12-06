@@ -4,25 +4,6 @@
   {
    "date": "2026-12-05",
    "date_incertaine": true,
-   "titre": "Allemagne et États-Unis : Production européenne des missiles ATACMS avec Rheinmetall",
-   "cat": "programme",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    276,
-    840
-   ],
-   "resume": "Lockheed Martin indique que le projet de fabrication des missiles tactiques à longue portée ATACMS en Europe, en collaboration avec l'entreprise allemande Rheinmetall, progresse. Il s'agirait de la première production de cette arme en dehors des États-Unis.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/lockheed-martin-says-atacms-tactical-missile-production-in-europe-with-rheinmetall-is-moving-forward/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-06",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-05",
-   "date_incertaine": true,
    "titre": "Iran : Dévoilement du nouveau missile Paveh",
    "cat": "nouveau",
    "domaine": "Missiles et défense aérienne",
@@ -56,60 +37,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-06",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-05",
-   "date_incertaine": false,
-   "titre": "États-Unis : Pose de la quille du porte-avions USS Doris Miller",
-   "cat": "nouveau",
-   "domaine": "Naval",
-   "pays": [
-    840
-   ],
-   "resume": "Les constructeurs navals du chantier naval HII Newport News en Virginia ont posé la quille du futur porte-avions USS Doris Miller (CVN 81) de la classe Ford. La livraison de ce nouveau navire est prévue pour 2032.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/u-s-navys-newest-ford-class-aircraft-carrier-doris-miller-begins-to-take-shape-with-delivery-set-for-2032/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-06",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-05",
-   "date_incertaine": true,
-   "titre": "États-Unis : Essais en vol réussis pour l'intercepteur de drones Buckler d'X-Bow",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'intercepteur de drones Buckler d'X-Bow Systems, présenté comme coûtant moins de 100 000 dollars, a réalisé trois nouveaux vols d'essai réussis. Ces essais marquent la fin de la campagne de vol numéro 2 de l'entreprise.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/x-bows-sub-100k-buckler-drone-killer-passes-three-test-flights/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-06",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-05",
-   "date_incertaine": false,
-   "titre": "Kership dévoile le porte-drones SV70 DC",
-   "cat": "nouveau",
-   "domaine": "Naval",
-   "pays": [
-    250
-   ],
-   "resume": "L'entreprise Kership a dévoilé un nouveau modèle de navire porte-drones, le SV70 DC. Ce bâtiment est conçu pour transporter et opérer des drones dans le cadre de missions navales.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Naval News",
-   "lien": "https://www.navalnews.com/naval-news/2026/12/video-kership-unveils-sv70-dc-drone-carrier/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-06",
-   "statut": "valide"
   },
   {
    "date": "2026-12-05",
