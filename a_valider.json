@@ -20,25 +20,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-04",
-   "date_incertaine": true,
-   "titre": "Japon : Projet d'implantation d'un pôle de production de drones fondé en Ukraine",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    804,
-    392
-   ],
-   "resume": "Un fabricant de drones fondé en Ukraine prévoit d'ouvrir un pôle de production au Japon en 2027.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Japan Times",
-   "lien": "https://www.japantimes.co.jp/business/2026/12/04/companies/uforce-drone-japan/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-06",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-05",
    "date_incertaine": false,
    "titre": "L'Iran dévoile le missile de croisière Paveh amélioré",
@@ -76,44 +57,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-05",
-   "date_incertaine": false,
-   "titre": "Les États-Unis approuvent la vente de 400 missiles AIM-9X Sidewinder au Qatar",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840,
-    634
-   ],
-   "resume": "Le gouvernement américain a approuvé la vente pour 432 millions de dollars de 400 missiles AIM-9X Sidewinder au Qatar dans le cadre d'un contrat validé pour l'exportation.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Envanter Medya",
-   "lien": "https://envantermedya.com/en/en-us-qatar-432-million-aim-9x-sidewinder-sale/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-06",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-10-01",
-   "date_incertaine": false,
-   "titre": "La Chine teste un intercepteur spatial contre un missile en octobre",
-   "cat": "nouveau",
-   "domaine": "Spatial",
-   "pays": [
-    156,
-    840
-   ],
-   "resume": "La Chine a procédé au mois d'octobre à un essai au cours duquel elle a tiré un intercepteur basé dans l'espace contre un missile. Cet événement notable a été rapporté par la presse spécialisée.",
-   "incomplet": true,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/05/china-fired-space-based-interceptor-at-missile-in-october-test-report/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-06",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-03",
    "date_incertaine": false,
    "titre": "Anduril contracte Ursa Major pour des moteurs de fusée de missiles",
@@ -130,25 +73,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-06",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-05",
-   "date_incertaine": false,
-   "titre": "Allemagne et États-Unis : Production des missiles ATACMS par Rheinmetall en Allemagne",
-   "cat": "programme",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    276,
-    840
-   ],
-   "resume": "Lockheed Martin et Rheinmetall avancent dans leurs projets visant à fabriquer des missiles ATACMS en Allemagne. Il s'agit de la première ligne de production pour ce missile balistique en dehors des États-Unis, destinée à accroître la capacité de fabrication alliée en Europe.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/rheinmetall-to-build-atacms-missiles-in-germany/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-06",
-   "statut": "rejete"
   }
  ]
 }
