@@ -2308,6 +2308,46 @@
    "summary": "L'Inde a mené avec succès un essai de la munition rôdeuse KAL sur le polymôme de Pokhran. Cet armement possède une portée de 1 000 km et intègre un système de navigation indépendant du GPS.",
    "source": "SSBCrack",
    "url": "https://www.ssbcrack.com/2026/12/india-tests-1000-km-range-kal-loitering-munition-in-pokhran-features-gps-independent-navigation.html"
+  },
+  {
+   "id": "a-174",
+   "date": "2026-12-06",
+   "pays": [
+    792,
+    458
+   ],
+   "cat": "programme",
+   "domaine": "Électronique",
+   "title": "Malaisie - HAVELSAN : Accord de coopération stratégique",
+   "summary": "L'entreprise turque HAVELSAN a signé un accord de coopération stratégique en Malaisie.",
+   "source": "Defensehere",
+   "url": "https://defensehere.com/fr/havelsan-signe-un-accord-de-cooperation-strategique-en-malaisie/"
+  },
+  {
+   "id": "a-175",
+   "date": "2026-12-06",
+   "pays": [
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Chine - Drone de combat furtif GJ-21 : Premiers catapultages et appontages",
+   "summary": "Le drone de combat furtif chinois GJ-21 a réalisé ses premiers lancements par catapultage et ses premiers appontages brins d'arrêt à bord du porte-hélicoptères d'assaut (LHA) Sichuan.",
+   "source": "Meta-Defense",
+   "url": "https://meta-defense.fr/en/2026/12/06/china-gj-21-first-launches-landings-sichuan/"
+  },
+  {
+   "id": "a-176",
+   "date": "2026-12-06",
+   "pays": [
+    840
+   ],
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "title": "États-Unis - Covenant : Levée de fonds pour la production de missiles Anthem",
+   "summary": "L'entreprise américaine Covenant, spécialisée dans les armes de frappe à longue portée, a levé 500 millions de dollars lors d'un tour de table mené par Andreessen Horowitz pour une valorisation de 4 milliards de dollars. Les fonds visent notamment à construire 10 000 missiles de frappe Anthem par an.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/covenant-raises-500-million-at-4-billion-valuation-to-build-10000-anthem-strike-missiles-a-year/"
   }
  ]
 }

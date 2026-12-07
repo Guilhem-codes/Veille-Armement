@@ -75,25 +75,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-06",
-   "date_incertaine": false,
-   "titre": "Malaisie - HAVELSAN : Accord de coopération stratégique",
-   "cat": "programme",
-   "domaine": "Électronique",
-   "pays": [
-    792,
-    458
-   ],
-   "resume": "L'entreprise turque HAVELSAN a signé un accord de coopération stratégique en Malaisie.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Defensehere",
-   "lien": "https://defensehere.com/fr/havelsan-signe-un-accord-de-cooperation-strategique-en-malaisie/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-07",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-04",
    "date_incertaine": false,
    "titre": "États-Unis - U.S. Air Force : Achat de drones DJI pour entraînement anti-drone",
@@ -110,42 +91,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-07",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-06",
-   "date_incertaine": false,
-   "titre": "Chine - Drone de combat furtif GJ-21 : Premiers catapultages et appontages",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    156
-   ],
-   "resume": "Le drone de combat furtif chinois GJ-21 a réalisé ses premiers lancements par catapultage et ses premiers appontages brins d'arrêt à bord du porte-hélicoptères d'assaut (LHA) Sichuan.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Meta-Defense",
-   "lien": "https://meta-defense.fr/en/2026/12/06/china-gj-21-first-launches-landings-sichuan/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-07",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-06",
-   "date_incertaine": false,
-   "titre": "États-Unis - Covenant : Levée de fonds pour la production de missiles Anthem",
-   "cat": "programme",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise américaine Covenant, spécialisée dans les armes de frappe à longue portée, a levé 500 millions de dollars lors d'un tour de table mené par Andreessen Horowitz pour une valorisation de 4 milliards de dollars. Les fonds visent notamment à construire 10 000 missiles de frappe Anthem par an.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/covenant-raises-500-million-at-4-billion-valuation-to-build-10000-anthem-strike-missiles-a-year/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-07",
-   "statut": "valide"
   },
   {
    "date": "2026-12-05",
