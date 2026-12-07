@@ -184,24 +184,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-07",
-   "date_incertaine": false,
-   "titre": "Corée du Sud - LIG D&A : Présentation d'un système anti-drone intégré au K-DEX",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    410
-   ],
-   "resume": "L'entreprise LIG D&A s'apprête à dévoiler un système anti-drone intégré lors de l'événement K-DEX.",
-   "incomplet": true,
-   "src": "C",
-   "media": "파이낸셜뉴스",
-   "lien": "https://en.fnnews.com/news/202612071003027698",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-07",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-06",
    "date_incertaine": false,
    "titre": "États-Unis - Covenant : Levée de fonds pour la production de missiles Anthem",
