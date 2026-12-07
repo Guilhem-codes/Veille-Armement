@@ -4,24 +4,6 @@
   {
    "date": "2026-12-06",
    "date_incertaine": false,
-   "titre": "Iran - Dévoilement d'une nouvelle variante du missile de croisière Paveh",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    364
-   ],
-   "resume": "L'Iran a dévoilé une nouvelle variante de son missile de croisière Paveh. Aucune information détaillée sur les spécificités techniques n'a été fournie dans l'immédiat.",
-   "incomplet": true,
-   "src": "C",
-   "media": "WANA News Agency",
-   "lien": "https://wanaen.com/iran-unveils-new-variant-of-paveh-cruise-missile/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-07",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-06",
-   "date_incertaine": false,
    "titre": "Inde : essais en vol du drone kamikaze KAL par IG Defence",
    "cat": "nouveau",
    "domaine": "Drones",
