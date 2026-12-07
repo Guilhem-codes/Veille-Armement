@@ -113,24 +113,6 @@
   {
    "date": "2026-12-07",
    "date_incertaine": false,
-   "titre": "Chine : dévoilement d'un robot soldat blindé et d'un transporteur de drones",
-   "cat": "nouveau",
-   "domaine": "Terrestre",
-   "pays": [
-    156
-   ],
-   "resume": "La Chine a dévoilé un robot soldat blindé ainsi qu'un véhicule transporteur de drones lors du salon aéronautique de Zhuhai. Ces nouveaux équipements renforcent l'offre d'armements terrestres automatisés présentés par les industriels chinois.",
-   "incomplet": false,
-   "src": "C",
-   "media": "조선일보",
-   "lien": "https://www.chosun.com/english/world-en/2026/12/07/EPX2YAIJKFFQFNQ5HTFMMDJBX4/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-07",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-07",
-   "date_incertaine": false,
    "titre": "États-Unis : Lockheed Martin dévoile le missile de croisière JASSM ACE lancé au sol",
    "cat": "nouveau",
    "domaine": "Missiles et défense aérienne",
