@@ -2413,6 +2413,19 @@
    "summary": "Lockheed Martin a dévoilé une variante lancée depuis le sol de son missile de croisière JASSM ACE (Air-to-Surface Missile Extended Range). Aucun détail sur les performances ou de calendrier n'est fourni.",
    "source": "Israel Defense",
    "url": "https://www.israeldefense.co.il/en/node/73699"
+  },
+  {
+   "id": "a-182",
+   "date": "2026-12-06",
+   "pays": [
+    356
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Inde : essais en vol du drone kamikaze KAL par IG Defence",
+   "summary": "Le développeur IG Defence a fait passer une nouvelle série d'essais en vol au champ de tir de Pokhran au Rajasthan à son drone suicide KAL. Cet appareil de type Shahed peut transporter une charge utile de 50 kg sur une distance maximale de 1 000 km et naviguer sans signaux satellites.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/india-develops-its-own-shahed-type-drone/"
   }
  ]
 }
