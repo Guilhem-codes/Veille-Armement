@@ -2,24 +2,6 @@
  "mise_a_jour": "2026-12-07",
  "propositions": [
   {
-   "date": "2026-12-07",
-   "date_incertaine": false,
-   "titre": "Inde - Essai d'une munition rôdeuse d'une portée de 1 000 km",
-   "cat": "nouveau",
-   "domaine": "Munitions",
-   "pays": [
-    356
-   ],
-   "resume": "L'Inde a mené avec succès l'essai d'une munition rôdeuse dotée d'une portée de 1 000 kilomètres. Cet essai s'inscrit dans un contexte mondial d'évolution rapide vers la guerre centrée sur les drones.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Times of India",
-   "lien": "https://timesofindia.indiatimes.com/defence/news/india-tests-1000-km-range-loitering-munition-amid-global-shift-towards-drone-warfare/articleshow/136515390.cms",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-07",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-06",
    "date_incertaine": false,
    "titre": "Iran - Dévoilement d'une nouvelle variante du missile de croisière Paveh",
@@ -36,42 +18,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-07",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-06",
-   "date_incertaine": false,
-   "titre": "Turquie - Essai du drone armé AZAK E6 par K2 UAV",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    792
-   ],
-   "resume": "La société K2 UAV a réalisé un essai du drone armé AZAK E6. Ce test illustre une évolution vers des drones armés consommables et à bas coût.",
-   "incomplet": false,
-   "src": "C",
-   "media": "TURDEF",
-   "lien": "https://turdef.com/article/k2-uav-s-azak-e6-test-signals-shift-to-attritable-armed-uav",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-07",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-06",
-   "date_incertaine": false,
-   "titre": "États-Unis - Contrat de 827 millions de dollars attribué à Lockheed Martin pour l'US Navy",
-   "cat": "vente",
-   "domaine": "Électronique",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin a décroché un contrat de suivi d'une valeur de 827 millions de dollars auprès de l'U.S. Navy. L'accord porte sur la livraison de 200 stations de test avionique.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/lockheed-martin-to-deliver-200-avionics-test-stations-to-u-s-navy-in-827-million-follow-on-deal/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-07",
-   "statut": "valide"
   },
   {
    "date": "2026-12-06",
@@ -202,24 +148,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-07",
-   "date_incertaine": false,
-   "titre": "Corée du Sud : KDI dévoile deux drones de reconnaissance et suicide au salon K-DEX",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    410
-   ],
-   "resume": "L'entreprise sud-coréenne KDI a dévoilé deux nouveaux modèles de drones, l'un de reconnaissance et l'autre suicide, lors du salon K-DEX. Ces équipements viennent enrichir le portefeuille de cette entreprise spécialisée initialement dans les munitions pour roquettes Chunmoo.",
-   "incomplet": false,
-   "src": "C",
-   "media": "매일경제",
-   "lien": "https://www.mk.co.kr/en/business/12227615",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-07",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-05",
    "date_incertaine": false,
    "titre": "AeroVironment : commande internationale de 405 millions de dollars pour les systèmes laser LOCUST X3",
@@ -277,24 +205,6 @@
    ],
    "ajoute_le": "2026-12-07",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-07",
-   "date_incertaine": false,
-   "titre": "Inde : Essai réussi pour la munition rôdeuse KAL d'une portée de 1 000 km à Pokhran",
-   "cat": "nouveau",
-   "domaine": "Munitions",
-   "pays": [
-    356
-   ],
-   "resume": "L'Inde a mené avec succès un essai de la munition rôdeuse KAL sur le polymôme de Pokhran. Cet armement possède une portée de 1 000 km et intègre un système de navigation indépendant du GPS.",
-   "incomplet": false,
-   "src": "C",
-   "media": "SSBCrack",
-   "lien": "https://www.ssbcrack.com/2026/12/india-tests-1000-km-range-kal-loitering-munition-in-pokhran-features-gps-independent-navigation.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-07",
-   "statut": "valide"
   },
   {
    "date": "2026-12-05",

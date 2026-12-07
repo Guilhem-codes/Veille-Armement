@@ -2256,6 +2256,58 @@
    "summary": "L'entreprise LIG D&A s'apprête à dévoiler un système anti-drone intégré lors de l'événement K-DEX.",
    "source": "파이낸셜뉴스",
    "url": "https://en.fnnews.com/news/202612071003027698"
+  },
+  {
+   "id": "a-170",
+   "date": "2026-12-06",
+   "pays": [
+    792
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Turquie - Essai du drone armé AZAK E6 par K2 UAV",
+   "summary": "La société K2 UAV a réalisé un essai du drone armé AZAK E6. Ce test illustre une évolution vers des drones armés consommables et à bas coût.",
+   "source": "TURDEF",
+   "url": "https://turdef.com/article/k2-uav-s-azak-e6-test-signals-shift-to-attritable-armed-uav"
+  },
+  {
+   "id": "a-171",
+   "date": "2026-12-06",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Électronique",
+   "title": "États-Unis - Contrat de 827 millions de dollars attribué à Lockheed Martin pour l'US Navy",
+   "summary": "Lockheed Martin a décroché un contrat de suivi d'une valeur de 827 millions de dollars auprès de l'U.S. Navy. L'accord porte sur la livraison de 200 stations de test avionique.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/lockheed-martin-to-deliver-200-avionics-test-stations-to-u-s-navy-in-827-million-follow-on-deal/"
+  },
+  {
+   "id": "a-172",
+   "date": "2026-12-07",
+   "pays": [
+    410
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Corée du Sud : KDI dévoile deux drones de reconnaissance et suicide au salon K-DEX",
+   "summary": "L'entreprise sud-coréenne KDI a dévoilé deux nouveaux modèles de drones, l'un de reconnaissance et l'autre suicide, lors du salon K-DEX. Ces équipements viennent enrichir le portefeuille de cette entreprise spécialisée initialement dans les munitions pour roquettes Chunmoo.",
+   "source": "매일경제",
+   "url": "https://www.mk.co.kr/en/business/12227615"
+  },
+  {
+   "id": "a-173",
+   "date": "2026-12-07",
+   "pays": [
+    356
+   ],
+   "cat": "nouveau",
+   "domaine": "Munitions",
+   "title": "Inde : Essai réussi pour la munition rôdeuse KAL d'une portée de 1 000 km à Pokhran",
+   "summary": "L'Inde a mené avec succès un essai de la munition rôdeuse KAL sur le polymôme de Pokhran. Cet armement possède une portée de 1 000 km et intègre un système de navigation indépendant du GPS.",
+   "source": "SSBCrack",
+   "url": "https://www.ssbcrack.com/2026/12/india-tests-1000-km-range-kal-loitering-munition-in-pokhran-features-gps-independent-navigation.html"
   }
  ]
 }
