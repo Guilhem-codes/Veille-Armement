@@ -1,23 +1,4 @@
 {
  "mise_a_jour": "2026-12-07",
- "propositions": [
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
-   "titre": "États-Unis : Rhoads Industries décroche un contrat de 2,5 milliards de dollars pour les sous-marins au Navy Yard",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Rhoads Industries étend ses activités au Navy Yard dans le cadre d'un contrat massif de 2,5 milliards de dollars lié aux sous-marins. Cette expansion industrielle vise à soutenir les besoins de production navale.",
-   "incomplet": false,
-   "src": "C",
-   "media": "BUCKSCO.Today",
-   "lien": "https://bucksco.today/2026/12/rhoads-industries-navy-yard-submarine-deal/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-07",
-   "statut": "valide"
-  }
- ]
+ "propositions": []
 }
