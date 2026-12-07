@@ -1,4 +1,372 @@
 {
- "mise_a_jour": "2026-12-06",
- "propositions": []
+ "mise_a_jour": "2026-12-07",
+ "propositions": [
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Chine - Nouveaux systèmes sans pilote et technologies de drones au salon de Zhuhai",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a dévoilé ses derniers systèmes sans pilote et ses nouvelles technologies de drones militaires lors du salon aéronautique de Zhuhai. Ces présentations mettent en avant les dernières innovations du pays dans le domaine des vecteurs aériens autonomes.",
+   "incomplet": false,
+   "src": "C",
+   "media": "South China Morning Post",
+   "lien": "https://www.scmp.com/video/china/3377059/china-unveils-latest-uncrewed-systems-and-drone-military-technology-zhuhai-air-show",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Inde - Essai d'une munition rôdeuse d'une portée de 1 000 km",
+   "cat": "nouveau",
+   "domaine": "Munitions",
+   "pays": [
+    356
+   ],
+   "resume": "L'Inde a mené avec succès l'essai d'une munition rôdeuse dotée d'une portée de 1 000 kilomètres. Cet essai s'inscrit dans un contexte mondial d'évolution rapide vers la guerre centrée sur les drones.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Times of India",
+   "lien": "https://timesofindia.indiatimes.com/defence/news/india-tests-1000-km-range-loitering-munition-amid-global-shift-towards-drone-warfare/articleshow/136515390.cms",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-06",
+   "date_incertaine": false,
+   "titre": "Iran - Dévoilement d'une nouvelle variante du missile de croisière Paveh",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    364
+   ],
+   "resume": "L'Iran a dévoilé une nouvelle variante de son missile de croisière Paveh. Aucune information détaillée sur les spécificités techniques n'a été fournie dans l'immédiat.",
+   "incomplet": true,
+   "src": "C",
+   "media": "WANA News Agency",
+   "lien": "https://wanaen.com/iran-unveils-new-variant-of-paveh-cruise-missile/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-06",
+   "date_incertaine": false,
+   "titre": "Turquie - Essai du drone armé AZAK E6 par K2 UAV",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "La société K2 UAV a réalisé un essai du drone armé AZAK E6. Ce test illustre une évolution vers des drones armés consommables et à bas coût.",
+   "incomplet": false,
+   "src": "C",
+   "media": "TURDEF",
+   "lien": "https://turdef.com/article/k2-uav-s-azak-e6-test-signals-shift-to-attritable-armed-uav",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-06",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat de 827 millions de dollars attribué à Lockheed Martin pour l'US Navy",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    840
+   ],
+   "resume": "Lockheed Martin a décroché un contrat de suivi d'une valeur de 827 millions de dollars auprès de l'U.S. Navy. L'accord porte sur la livraison de 200 stations de test avionique.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/lockheed-martin-to-deliver-200-avionics-test-stations-to-u-s-navy-in-827-million-follow-on-deal/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-06",
+   "date_incertaine": false,
+   "titre": "Inde : essais en vol du drone kamikaze KAL par IG Defence",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    356
+   ],
+   "resume": "Le développeur IG Defence a fait passer une nouvelle série d'essais en vol au champ de tir de Pokhran au Rajasthan à son drone suicide KAL. Cet appareil de type Shahed peut transporter une charge utile de 50 kg sur une distance maximale de 1 000 km et naviguer sans signaux satellites.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/india-develops-its-own-shahed-type-drone/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Norvège / Corée du Sud : accord entre Hanwha Aerospace et Nammo",
+   "cat": "programme",
+   "domaine": "Terrestre",
+   "pays": [
+    410,
+    578
+   ],
+   "resume": "Hanwha Aerospace et Nammo ont signé un accord visant à moderniser les installations d'essais d'artillerie en Norvège. Aucun montant ni détail calendaire n'est précisé dans l'article.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Businesskorea",
+   "lien": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283037",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Chine : dévoilement d'un robot soldat blindé et d'un transporteur de drones",
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a dévoilé un robot soldat blindé ainsi qu'un véhicule transporteur de drones lors du salon aéronautique de Zhuhai. Ces nouveaux équipements renforcent l'offre d'armements terrestres automatisés présentés par les industriels chinois.",
+   "incomplet": false,
+   "src": "C",
+   "media": "조선일보",
+   "lien": "https://www.chosun.com/english/world-en/2026/12/07/EPX2YAIJKFFQFNQ5HTFMMDJBX4/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "États-Unis : Lockheed Martin dévoile le missile de croisière JASSM ACE lancé au sol",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "Lockheed Martin a dévoilé une variante lancée depuis le sol de son missile de croisière JASSM ACE (Air-to-Surface Missile Extended Range). Aucun détail sur les performances ou de calendrier n'est fourni.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Israel Defense",
+   "lien": "https://www.israeldefense.co.il/en/node/73699",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-06",
+   "date_incertaine": false,
+   "titre": "Malaisie - HAVELSAN : Accord de coopération stratégique",
+   "cat": "programme",
+   "domaine": "Électronique",
+   "pays": [
+    792,
+    458
+   ],
+   "resume": "L'entreprise turque HAVELSAN a signé un accord de coopération stratégique en Malaisie.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Defensehere",
+   "lien": "https://defensehere.com/fr/havelsan-signe-un-accord-de-cooperation-strategique-en-malaisie/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "États-Unis - U.S. Air Force : Achat de drones DJI pour entraînement anti-drone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'U.S. Air Force a lancé un second achat de sept drones DJI de génération actuelle pour la base de missiles de F.E. Warren, afin de les utiliser comme menaces 'RED' lors d'entraînements de lutte anti-drone. La demande de prix a été publiée le 4 décembre 2026 par le 90th Contracting Squadron.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/u-s-air-force-orders-newest-dji-drones-for-nuclear-missile-base/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-06",
+   "date_incertaine": false,
+   "titre": "Chine - Drone de combat furtif GJ-21 : Premiers catapultages et appontages",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    156
+   ],
+   "resume": "Le drone de combat furtif chinois GJ-21 a réalisé ses premiers lancements par catapultage et ses premiers appontages brins d'arrêt à bord du porte-hélicoptères d'assaut (LHA) Sichuan.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Meta-Defense",
+   "lien": "https://meta-defense.fr/en/2026/12/06/china-gj-21-first-launches-landings-sichuan/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Corée du Sud - LIG D&A : Présentation d'un système anti-drone intégré au K-DEX",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    410
+   ],
+   "resume": "L'entreprise LIG D&A s'apprête à dévoiler un système anti-drone intégré lors de l'événement K-DEX.",
+   "incomplet": true,
+   "src": "C",
+   "media": "파이낸셜뉴스",
+   "lien": "https://en.fnnews.com/news/202612071003027698",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-06",
+   "date_incertaine": false,
+   "titre": "États-Unis - Covenant : Levée de fonds pour la production de missiles Anthem",
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise américaine Covenant, spécialisée dans les armes de frappe à longue portée, a levé 500 millions de dollars lors d'un tour de table mené par Andreessen Horowitz pour une valorisation de 4 milliards de dollars. Les fonds visent notamment à construire 10 000 missiles de frappe Anthem par an.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/covenant-raises-500-million-at-4-billion-valuation-to-build-10000-anthem-strike-missiles-a-year/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : KDI dévoile deux drones de reconnaissance et suicide au salon K-DEX",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    410
+   ],
+   "resume": "L'entreprise sud-coréenne KDI a dévoilé deux nouveaux modèles de drones, l'un de reconnaissance et l'autre suicide, lors du salon K-DEX. Ces équipements viennent enrichir le portefeuille de cette entreprise spécialisée initialement dans les munitions pour roquettes Chunmoo.",
+   "incomplet": false,
+   "src": "C",
+   "media": "매일경제",
+   "lien": "https://www.mk.co.kr/en/business/12227615",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "AeroVironment : commande internationale de 405 millions de dollars pour les systèmes laser LOCUST X3",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise AeroVironment s'est vue attribuer une commande internationale historique d'une valeur de 405 millions de dollars portant sur ses systèmes de défense laser LOCUST X3. Ce contrat marque une étape importante dans le déploiement de ces équipements anti-drone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defense and Munitions",
+   "lien": "https://www.defenseandmunitions.com/news/av-awarded-landmark-405-million-dollar-international-order-for-locust-x3-laser-defense-systems/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "États-Unis : Rhoads Industries décroche un contrat de 2,5 milliards de dollars pour les sous-marins au Navy Yard",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Rhoads Industries étend ses activités au Navy Yard dans le cadre d'un contrat massif de 2,5 milliards de dollars lié aux sous-marins. Cette expansion industrielle vise à soutenir les besoins de production navale.",
+   "incomplet": false,
+   "src": "C",
+   "media": "BUCKSCO.Today",
+   "lien": "https://bucksco.today/2026/12/rhoads-industries-navy-yard-submarine-deal/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Inde : Premier vol de l'hélicoptère naval UH-M de HAL",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    356
+   ],
+   "resume": "L'hélicoptère naval indigène UH-M développé par Hindustan Aeronautics Limited (HAL) a effectué son premier vol. L'appareil est en lice pour remporter une commande future de la Marine indienne face à des concurrents étrangers.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Times of India",
+   "lien": "https://timesofindia.indiatimes.com/defence/news/hals-naval-helicopter-takes-flight-can-indigenous-uh-m-beat-foreign-rivals-for-navy-order/articleshow/136453020.cms",
+   "autres_liens": [
+    {
+     "media": "The Times of India",
+     "lien": "https://timesofindia.indiatimes.com/videos/explainers/hals-naval-helicopter-takes-flight-can-indigenous-uh-m-beat-foreign-rivals-for-navy-order/videoshow/136481664.cms"
+    }
+   ],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Inde : Essai réussi pour la munition rôdeuse KAL d'une portée de 1 000 km à Pokhran",
+   "cat": "nouveau",
+   "domaine": "Munitions",
+   "pays": [
+    356
+   ],
+   "resume": "L'Inde a mené avec succès un essai de la munition rôdeuse KAL sur le polymôme de Pokhran. Cet armement possède une portée de 1 000 km et intègre un système de navigation indépendant du GPS.",
+   "incomplet": false,
+   "src": "C",
+   "media": "SSBCrack",
+   "lien": "https://www.ssbcrack.com/2026/12/india-tests-1000-km-range-kal-loitering-munition-in-pokhran-features-gps-independent-navigation.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "Allemagne : Commande de munitions d'entraînement de 30 mm pour les équipages de Puma et Schakal",
+   "cat": "vente",
+   "domaine": "Munitions",
+   "pays": [
+    276
+   ],
+   "resume": "L'Allemagne a passé une commande portant sur des munitions d'entraînement de 30 mm destinées aux équipages de ses véhicules blindés Puma et Schakal. Ces munitions serviront à renforcer l'entraînement opérationnel des forces terrestres.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/05/germany-orders-30mm-training-ammunition-for-puma-schakal-crews/amp/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  }
+ ]
 }
