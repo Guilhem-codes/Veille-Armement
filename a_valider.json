@@ -38,24 +38,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-07",
-   "date_incertaine": false,
-   "titre": "États-Unis : Lockheed Martin dévoile le missile de croisière JASSM ACE lancé au sol",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin a dévoilé une variante lancée depuis le sol de son missile de croisière JASSM ACE (Air-to-Surface Missile Extended Range). Aucun détail sur les performances ou de calendrier n'est fourni.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Israel Defense",
-   "lien": "https://www.israeldefense.co.il/en/node/73699",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-07",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-04",
    "date_incertaine": false,
    "titre": "États-Unis : Rhoads Industries décroche un contrat de 2,5 milliards de dollars pour les sous-marins au Navy Yard",
