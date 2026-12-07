@@ -40,25 +40,6 @@
   {
    "date": "2026-12-07",
    "date_incertaine": false,
-   "titre": "Norvège / Corée du Sud : accord entre Hanwha Aerospace et Nammo",
-   "cat": "programme",
-   "domaine": "Terrestre",
-   "pays": [
-    410,
-    578
-   ],
-   "resume": "Hanwha Aerospace et Nammo ont signé un accord visant à moderniser les installations d'essais d'artillerie en Norvège. Aucun montant ni détail calendaire n'est précisé dans l'article.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Businesskorea",
-   "lien": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283037",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-07",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-07",
-   "date_incertaine": false,
    "titre": "États-Unis : Lockheed Martin dévoile le missile de croisière JASSM ACE lancé au sol",
    "cat": "nouveau",
    "domaine": "Missiles et défense aérienne",
