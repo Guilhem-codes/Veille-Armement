@@ -2505,6 +2505,46 @@
    "summary": "Otto Aerospace a signé un contrat avec l'U.S. Air Force et la Defense Innovation Unit (DIU) pour développer l'aéronef Invictus dans le cadre du programme Massed Modular Aircraft.",
    "source": "Avi-Go",
    "url": "https://avi-go.com/news/articles/1c045bb087eb13addc35be9fd7d953f6"
+  },
+  {
+   "id": "a-189",
+   "date": "2026-12-07",
+   "pays": [
+    840
+   ],
+   "cat": "programme",
+   "domaine": "Spatial",
+   "title": "États-Unis : Choix d'Anduril, Leonardo DRS et Snowflake pour les prototypes Hydra",
+   "summary": "Le Space Systems Command et la Defense Innovation Unit (DIU) ont sélectionné les entreprises Anduril, Leonardo DRS et Snowflake afin de développer des prototypes pour le programme Hydra.",
+   "source": "Defense Daily",
+   "url": "https://www.defensedaily.com/space-systems-command-diu-select-anduril-leonardo-drs-and-snowflake-for-hydra-prototypes/space/"
+  },
+  {
+   "id": "a-190",
+   "date": "2026-12-07",
+   "pays": [
+    826,
+    250
+   ],
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "title": "Royaume-Uni : Contrat de 41 millions de dollars attribué à Thales pour l'entraînement des pilotes de la RAF",
+   "summary": "Le Royaume-Uni a attribué à Thales un contrat de 41 millions de dollars pour continuer à exploiter la centrifugeuse d'entraînement pour pilotes à forte gravité de la Royal Air Force, la seule centrifugeuse humaine du pays.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/07/uk-awards-thales-41m-to-run-rafs-high-g-pilot-training-centrifuge/"
+  },
+  {
+   "id": "a-191",
+   "date": "2026-12-07",
+   "pays": [
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Chine : Dévoilement des drones CS-200 et CS-500",
+   "summary": "La Chine a dévoilé les nouveaux drones CS-200 et CS-500, dotés d'une capacité de production annuelle pouvant atteindre 100 000 unités.",
+   "source": "Global Times",
+   "url": "https://www.globaltimes.cn/page/202612/1375776.shtml"
   }
  ]
 }

@@ -486,61 +486,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-08",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-07",
-   "date_incertaine": false,
-   "titre": "États-Unis : Choix d'Anduril, Leonardo DRS et Snowflake pour les prototypes Hydra",
-   "cat": "programme",
-   "domaine": "Spatial",
-   "pays": [
-    840
-   ],
-   "resume": "Le Space Systems Command et la Defense Innovation Unit (DIU) ont sélectionné les entreprises Anduril, Leonardo DRS et Snowflake afin de développer des prototypes pour le programme Hydra.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defense Daily",
-   "lien": "https://www.defensedaily.com/space-systems-command-diu-select-anduril-leonardo-drs-and-snowflake-for-hydra-prototypes/space/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-08",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-07",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni : Contrat de 41 millions de dollars attribué à Thales pour l'entraînement des pilotes de la RAF",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    826,
-    250
-   ],
-   "resume": "Le Royaume-Uni a attribué à Thales un contrat de 41 millions de dollars pour continuer à exploiter la centrifugeuse d'entraînement pour pilotes à forte gravité de la Royal Air Force, la seule centrifugeuse humaine du pays.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/07/uk-awards-thales-41m-to-run-rafs-high-g-pilot-training-centrifuge/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-08",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-07",
-   "date_incertaine": false,
-   "titre": "Chine : Dévoilement des drones CS-200 et CS-500",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    156
-   ],
-   "resume": "La Chine a dévoilé les nouveaux drones CS-200 et CS-500, dotés d'une capacité de production annuelle pouvant atteindre 100 000 unités.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Global Times",
-   "lien": "https://www.globaltimes.cn/page/202612/1375776.shtml",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-08",
-   "statut": "valide"
   }
  ]
 }
