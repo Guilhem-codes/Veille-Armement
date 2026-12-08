@@ -1,4 +1,655 @@
 {
- "mise_a_jour": "2026-12-07",
- "propositions": []
+ "mise_a_jour": "2026-12-08",
+ "propositions": [
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Chine - Drone furtif GJ-12",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a dévoilé deux versions du drone furtif GJ-12 lors du salon aéronautique de Zhuhai.",
+   "incomplet": false,
+   "src": "C",
+   "media": "South China Morning Post",
+   "lien": "https://www.scmp.com/news/china/military/article/3377173/china-unveils-dual-versions-gj-12-stealth-drone-zhuhai-air-show",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni - Drone de combat Talon de Northrop Grumman",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    826,
+    840
+   ],
+   "resume": "La British Navy va lancer et expérimenter le drone de combat Talon de Northrop Grumman depuis un porte-avions, avec des essais prévus en 2027.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Defense News",
+   "lien": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/",
+   "autres_liens": [
+    {
+     "media": "Mer et Marine",
+     "lien": "https://www.meretmarine.com/fr/defense/la-royal-navy-va-experimenter-le-drone-de-combat-talon-depuis-un-porte-avions-en-2027-0"
+    }
+   ],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat anti-drone L3Harris pour l'US Army",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L3Harris a remporté un contrat d'un montant pouvant atteindre 500 millions de dollars auprès de l'US Army pour un système anti-drone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPekIyOHE3TUhZTXhONEI3TjBuTHhuWU9CRGhxQy1zUHJScVBLVkRqWVVMRW8xWTRsUVY2c09pRnVfOGpYakRDaGlTdVI0Yk5BSUN4TlMtTmEwYWVTZ21MRUY2OHgzWVB5NkduWmVOMDU0aHJ1M2FCSVBSYzktSFc0RWx6Q00xNGFHdDVhSnJSckhBV0M0cUE?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Inde et Oman - Munition rôdeuse KAL d'IG Defence",
+   "cat": "vente",
+   "domaine": "Munitions",
+   "pays": [
+    356,
+    512
+   ],
+   "resume": "L'entreprise indienne IG Defence a testé sa munition rôdeuse KAL et a confirmé une exportation à destination de l'Oman.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Army Technology",
+   "lien": "https://www.army-technology.com/news/ig-defence-kal-loitering-munition/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "États-Unis - Missile sol-sol JASSM ACE de Lockheed Martin",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "Lockheed Martin a dévoilé le missile JASSM ACE en version tirée depuis le sol.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Machine Maker",
+   "lien": "https://themachinemaker.com/news/lockheed-martin-unveils-jassm-ace-ground-launched-missile/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Allemagne et Canada - Carnet de commandes TKMS et sous-marins",
+   "cat": "programme",
+   "domaine": "Naval",
+   "pays": [
+    276,
+    124
+   ],
+   "resume": "Le carnet de commandes du groupe TKMS a atteint un record de 24,6 milliards d'euros grâce à des contrats de frégates, tandis qu'un potentiel contrat de sous-marins avec le Canada est en discussion.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/tkms-backlog-hits-record-e24-6bn-on-frigate-orders-canadian-submarine-deal-could-be-its-biggest-yet/",
+   "autres_liens": [
+    {
+     "media": "Zonebourse Suisse",
+     "lien": "https://ch.zonebourse.com/actualite-bourse/le-groupe-da-armement-tkms-decoit-avec-ses-perspectives-a-le-contrat-de-sous-marins-en-ligne-de-m-ce7851d3da8cf020"
+    }
+   ],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Allemagne - Commande d'hôpitaux de campagne Rheinmetall",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    276
+   ],
+   "resume": "L'Allemagne a commandé 16 hôpitaux de campagne protégés et hautement mobiles supplémentaires auprès de Rheinmetall afin de fournir des soins d'urgence et de soins intensifs aux troupes de première ligne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/07/germany-protected-field-hospital/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Inde : Un consortium mené par Bharat Forge remporte un contrat pour le premier chasseur furtif indien",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    356
+   ],
+   "resume": "Un consortium dirigé par Bharat Forge a remporté un contrat pour construire le premier avion de chasse furtif de l'Inde. Aucun autre détail chiffré n'est communiqué dans l'article.",
+   "incomplet": true,
+   "src": "C",
+   "media": "NDTV",
+   "lien": "https://www.ndtv.com/india-news/bharat-forge-led-consortium-wins-contract-to-build-indias-first-stealth-fighter-jet-12431210",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : L'industrie de défense dévoile deux nouveaux drones au salon K-DEX",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    410
+   ],
+   "resume": "L'industrie de défense sud-coréenne a dévoilé deux nouveaux modèles de drones lors du salon K-DEX. Les spécificités techniques et les désignations exactes ne sont pas précisées.",
+   "incomplet": true,
+   "src": "C",
+   "media": "조선일보",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV09DWEYwQWxpMUNSXy1yYUtFWG9YR3c5eVNDdkdjQjI0Z3pCNXIzNEVOMEthYXl6cUQ2LTM3RGZsN1pVOWZoU1A5Zm9EX3RqSDNJUTZEWmNTWmJoRTNEY2lZNDlTR3pNMXluNUtMWEgwVGc2Wm83VHVLdXFHM2Y3RjRzNWFkZklL?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "États-Unis : L3Harris décroche un contrat de 500 millions de dollars pour la lutte anti-drone de l'Armée",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise L3Harris a remporté un contrat d'une valeur de 500 millions de dollars auprès de l'Armée américaine portant sur des équipements de lutte anti-drone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "grafa.com",
+   "lien": "https://grafa.com/en/news/united-states/l3harris-wins-500-million-army-counter-drone-contract",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Canada : Dominion Dynamics remporte un contrat pour construire un drone de surface anti-mines pour la Marine royale canadienne",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    124
+   ],
+   "resume": "L'entreprise Dominion Dynamics a obtenu un contrat pour la construction d'un véhicule de surface sans pilote (USV) destiné à la guerre des mines (MCM) pour la Marine royale canadienne (RCN).",
+   "incomplet": true,
+   "src": "B",
+   "media": "Janes Defence Intelligence",
+   "lien": "https://www.janes.com/defence-intelligence-insights/defence-news/sea/dominion-dynamics-wins-contract-to-build-mcm-usv-for-rcn",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Sri Lanka et Indonésie : Signature d'un accord de coopération en matière de défense",
+   "cat": "programme",
+   "domaine": "Armement",
+   "pays": [
+    144,
+    360
+   ],
+   "resume": "Le Sri Lanka et l'Indonésie ont signé un accord de coopération dans le domaine de la défense. Le texte ne précise pas d'acquisitions d'équipements spécifiques.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Tamil Guardian",
+   "lien": "https://www.tamilguardian.com/content/sri-lanka-and-indonesia-strengthen-defence-ties-new-military-cooperation-agreement",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Australie - Commandes de missiles Naval Strike Missiles à Kongsberg",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    36,
+    578
+   ],
+   "resume": "L'Australie et Kongsberg ont signé une commande de 115 millions de dollars pour des missiles Naval Strike Missiles. Ces équipements seront construits dans la nouvelle usine de l'entreprise norvégienne située en Nouvelle-Galles du Sud.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/07/australia-orders-naval-strike-missiles/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni - Essais futurs de drones Northrop Grumman Talon",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    826,
+    840
+   ],
+   "resume": "La Royal Navy britannique prévoit d'essayer le lancement d'un drone à réaction autonome depuis un porte-avions en 2027. L'objectif est de faire voler des aéronefs sans pilote aux côtés des chasseurs F-35B à l'avenir.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/royal-navy-says-northrop-grumman-talon-trials-will-show-how-jet-drones-can-work-alongside-its-f-35b-fighters/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Canada - Lancement d'un véhicule terrestre sans pilote par Movex Innovation",
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "pays": [
+    124
+   ],
+   "resume": "L'entreprise canadienne Movex Innovation a lancé un véhicule terrestre sans pilote chenillé et modulaire destiné à un usage militaire. Il est proposé dans des configurations de motorisation entièrement électrique et hybride, sans désignation de modèle précise pour l'instant.",
+   "incomplet": true,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/canadian-maker-of-mini-dozers-turns-to-military-ugvs/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat de lutte anti-drone attribué à L3Harris",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'US Army a attribué à L3Harris un contrat d'une valeur de 500 millions de dollars dans le domaine de la lutte anti-drone.",
+   "incomplet": true,
+   "src": "C",
+   "media": "StreetInsider",
+   "lien": "https://www.streetinsider.com/Corporate+News/US+Army+awards+L3Harris+a+%24500M+counter-drone+contract/27443464.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat d'arme laser pour AeroVironment par l'US Air Force",
+   "cat": "vente",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "AeroVironment a remporté un contrat de 12,93 millions de dollars de la part de l'US Air Force portant sur une arme laser.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Investing.com",
+   "lien": "https://www.investing.com/news/company-news/aerovironment-wins-1293m-air-force-laser-weapon-contract-93CH-5071993",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "États-Unis - Dévoilement d'une variante de missile de croisière JASSM lancé au sol par Lockheed Martin",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "Lockheed Martin a dévoilé une variante de son missile de croisière JASSM conçue pour être lancée depuis le sol.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Overt Defense -",
+   "lien": "https://www.overtdefense.com/2026/12/07/lockheed-martin-unveils-ground-launched-jassm-cruise-missile-variant/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "États-Unis - Réception de nouveaux drones MQ-1C Gray Eagle par l'US Army",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "Deux ans après son premier vol, l'US Army a officiellement reçu ses nouveaux drones MQ-1C Gray Eagle à Fort Huachuca.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Zona Militar",
+   "lien": "https://www.zona-militar.com/en/2026/12/07/two-years-after-its-first-flight-the-u-s-army-receives-its-new-mq-1c-gray-eagle-drones-at-fort-huachuca/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Allemagne - Commande de 16 unités Role 2B à Rheinmetall",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    276
+   ],
+   "resume": "L'Allemagne a commandé 16 unités Role 2B supplémentaires auprès de Rheinmetall, constituant le plus grand contrat de médecine militaire de l'entreprise.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/germany-orders-16-more-role-2b-units-in-rheinmetalls-largest-military-medical-contract/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Ukraine teste des drones intercepteurs ultra-rapides",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    804
+   ],
+   "resume": "L'Ukraine teste actuellement de nouveaux modèles de drones intercepteurs conçus pour être ultra-rapides. Aucun détail chiffré ni calendrier précis n'est fourni dans l'article.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Technology Org",
+   "lien": "https://www.technology.org/2026/12/07/ukraine-is-testing-ultra-fast-interceptor-drones/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "L'Ukraine vise un accord de drones avec le Royaume-Uni d'ici fin d'année",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    804,
+    826
+   ],
+   "resume": "Le président ukrainien a annoncé que Kyiv se prépare à signer un accord dans le domaine des drones avec le Royaume-Uni d'ici la fin de l'année. Cette déclaration fait suite à des discussions avec le secrétaire à la Défense britannique lors d'une visite de pilotes ukrainiens en Angleterre.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/07/ukraine-drone-deal-uk/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Australie commande des missiles Naval Strike Missiles pour 175 millions de dollars australiens",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    36,
+    578
+   ],
+   "resume": "L'Australie a signé un contrat de 175 millions de dollars australiens pour la production en série de missiles Naval Strike Missiles (NSM). Ces munitions seront construites directement dans l'usine de Kongsberg située en Nouvelle-Galles du Sud.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/kongsberg-says-australia-signs-a175-million-full-rate-production-order-for-locally-made-naval-strike-missiles/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "La Russie expose ses drones-missiles S-71 au salon Airshow China",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    643,
+    156
+   ],
+   "resume": "La Russie a dévoilé des détails chiffrés sur sa famille de munitions propulsées S-71 en présentant deux versions du S-71K et du S-71M lors du salon Airshow China 2026 à Zhuhai. La variante la plus lourde du S-71K atteint un poids de 1 100 kg.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/russia-shows-s-71-drone-missiles-at-chinas-biggest-airshow/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Inde choisit un consortium mené par Bharat Forge pour le chasseur furtif AMCA",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    356
+   ],
+   "resume": "Un consortium dirigé par l'entreprise Bharat Forge a remporté l'appel d'offres pour développer le futur chasseur furtif de cinquième génération indien, le projet AMCA. Aucun montant financier ni calendrier de livraison n'est précisé.",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Times of India",
+   "lien": "https://timesofindia.indiatimes.com/defence/news/amca-project-bharat-forge-led-consortium-wins-race-to-develop-indias-fifth-generation-stealth-fighter-jet/articleshow/136542126.cms",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Stellarion présente le nouveau drone d'attaque Dominor d'une portée de 500 km",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    804
+   ],
+   "resume": "L'entreprise Stellarion a présenté le Dominor, un nouveau drone d'attaque à voilure fixe conçu pour des frappes à moyenne distance. L'appareil dispose d'une portée opérationnelle annoncée de 500 km.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The New Voice of Ukraine",
+   "lien": "https://english.nv.ua/nation/stellarion-dominor-new-strike-drone-for-deep-targets-unveiled-in-ukraine-50666049.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "L3Harris décroche un contrat de capteurs anti-drones pour l'armée américaine",
+   "cat": "vente",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise L3Harris a indiqué qu'un contrat portant sur des capteurs anti-drones destiné à l'Armée de terre américaine s'élève à une valeur maximale de 500 millions de dollars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "MLQ.ai",
+   "lien": "https://mlq.ai/news/l3harris-says-army-counter-drone-sensor-deal-is-worth-up-to-500-million/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Lockheed Martin dévoile une version à coût réduit du missile de croisière JASSM",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "Lockheed Martin a dévoilé une nouvelle variante de son missile de croisière JASSM conçue pour être produite à un coût inférieur. Les détails précis sur les réductions de coûts ou les commandes associées ne sont pas divulgués.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Israel Defense",
+   "lien": "https://www.israeldefense.co.il/en/node/73755",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "États-Unis : Choix d'Anduril, Leonardo DRS et Snowflake pour les prototypes Hydra",
+   "cat": "programme",
+   "domaine": "Spatial",
+   "pays": [
+    840
+   ],
+   "resume": "Le Space Systems Command et la Defense Innovation Unit (DIU) ont sélectionné les entreprises Anduril, Leonardo DRS et Snowflake afin de développer des prototypes pour le programme Hydra.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defense Daily",
+   "lien": "https://www.defensedaily.com/space-systems-command-diu-select-anduril-leonardo-drs-and-snowflake-for-hydra-prototypes/space/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-06",
+   "date_incertaine": false,
+   "titre": "États-Unis : Trois vols d'essai réussis pour l'intercepteur de drones d'X-Bow",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'intercepteur de drones à moins de 100 000 dollars développé par X-Bow a achevé avec succès une série de trois vols d'essai.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/06/x-bows-sub-100000-drone-interceptor-completes-three-test-flights/amp/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni : Contrat de 41 millions de dollars attribué à Thales pour l'entraînement des pilotes de la RAF",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    826,
+    250
+   ],
+   "resume": "Le Royaume-Uni a attribué à Thales un contrat de 41 millions de dollars pour continuer à exploiter la centrifugeuse d'entraînement pour pilotes à forte gravité de la Royal Air Force, la seule centrifugeuse humaine du pays.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/07/uk-awards-thales-41m-to-run-rafs-high-g-pilot-training-centrifuge/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "États-Unis : L'US Air Force sélectionne sept entreprises pour concevoir le successeur du drone Reaper",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "L'U.S. Air Force et la Defense Innovation Unit ont sélectionné sept entreprises pour concevoir un drone abordable et produit en série, capable de transporter une charge utile de 1 270 kg sur de longues distances dans le cadre du programme Massed Modular Aircraft.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/u-s-air-force-taps-7-firms-to-design-reaper-successor-drone/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Chine : Dévoilement des drones CS-200 et CS-500",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a dévoilé les nouveaux drones CS-200 et CS-500, dotés d'une capacité de production annuelle pouvant atteindre 100 000 unités.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Global Times",
+   "lien": "https://www.globaltimes.cn/page/202612/1375776.shtml",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Israël : Contrat de 37 millions de NIS attribué à Aeroneus pour des systèmes anti-drones",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    376
+   ],
+   "resume": "L'entreprise Aeroneus a remporté un contrat de 37 millions de shekels auprès du ministère de la Défense israélien pour la fourniture de systèmes de lutte anti-drone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Israel Defense",
+   "lien": "https://www.israeldefense.co.il/en/node/73747",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "États-Unis : Otto Aerospace sous contrat avec l'US Air Force et la DIU pour le programme Invictus",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "Otto Aerospace a signé un contrat avec l'U.S. Air Force et la Defense Innovation Unit (DIU) pour développer l'aéronef Invictus dans le cadre du programme Massed Modular Aircraft.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Avi-Go",
+   "lien": "https://avi-go.com/news/articles/1c045bb087eb13addc35be9fd7d953f6",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  }
+ ]
 }
