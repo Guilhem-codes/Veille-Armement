@@ -64,25 +64,6 @@
   {
    "date": "2026-12-07",
    "date_incertaine": false,
-   "titre": "Inde et Oman - Munition rôdeuse KAL d'IG Defence",
-   "cat": "vente",
-   "domaine": "Munitions",
-   "pays": [
-    356,
-    512
-   ],
-   "resume": "L'entreprise indienne IG Defence a testé sa munition rôdeuse KAL et a confirmé une exportation à destination de l'Oman.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Army Technology",
-   "lien": "https://www.army-technology.com/news/ig-defence-kal-loitering-munition/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-08",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-07",
-   "date_incertaine": false,
    "titre": "Allemagne et Canada - Carnet de commandes TKMS et sous-marins",
    "cat": "programme",
    "domaine": "Naval",
