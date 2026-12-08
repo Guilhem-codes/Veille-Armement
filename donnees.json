@@ -2652,6 +2652,87 @@
    "summary": "L'Allemagne a commandé 16 unités Role 2B supplémentaires auprès de Rheinmetall, constituant le plus grand contrat de médecine militaire de l'entreprise.",
    "source": "Defence Industry Europe",
    "url": "https://defence-industry.eu/germany-orders-16-more-role-2b-units-in-rheinmetalls-largest-military-medical-contract/"
+  },
+  {
+   "id": "a-200",
+   "date": "2026-12-07",
+   "pays": [
+    124
+   ],
+   "cat": "vente",
+   "domaine": "Naval",
+   "title": "Canada : Dominion Dynamics remporte un contrat pour construire un drone de surface anti-mines pour la Marine royale canadienne",
+   "summary": "L'entreprise Dominion Dynamics a obtenu un contrat pour la construction d'un véhicule de surface sans pilote (USV) destiné à la guerre des mines (MCM) pour la Marine royale canadienne (RCN).",
+   "source": "Janes Defence Intelligence",
+   "url": "https://www.janes.com/defence-intelligence-insights/defence-news/sea/dominion-dynamics-wins-contract-to-build-mcm-usv-for-rcn"
+  },
+  {
+   "id": "a-201",
+   "date": "2026-12-07",
+   "pays": [
+    144,
+    360
+   ],
+   "cat": "programme",
+   "domaine": "Armement",
+   "title": "Sri Lanka et Indonésie : Signature d'un accord de coopération en matière de défense",
+   "summary": "Le Sri Lanka et l'Indonésie ont signé un accord de coopération dans le domaine de la défense. Le texte ne précise pas d'acquisitions d'équipements spécifiques.",
+   "source": "Tamil Guardian",
+   "url": "https://www.tamilguardian.com/content/sri-lanka-and-indonesia-strengthen-defence-ties-new-military-cooperation-agreement"
+  },
+  {
+   "id": "a-202",
+   "date": "2026-12-07",
+   "pays": [
+    36,
+    578
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Australie - Commandes de missiles Naval Strike Missiles à Kongsberg",
+   "summary": "L'Australie et Kongsberg ont signé une commande de 115 millions de dollars pour des missiles Naval Strike Missiles. Ces équipements seront construits dans la nouvelle usine de l'entreprise norvégienne située en Nouvelle-Galles du Sud.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/07/australia-orders-naval-strike-missiles/"
+  },
+  {
+   "id": "a-203",
+   "date": "2026-12-07",
+   "pays": [
+    826,
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Royaume-Uni - Essais futurs de drones Northrop Grumman Talon",
+   "summary": "La Royal Navy britannique prévoit d'essayer le lancement d'un drone à réaction autonome depuis un porte-avions en 2027. L'objectif est de faire voler des aéronefs sans pilote aux côtés des chasseurs F-35B à l'avenir.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/royal-navy-says-northrop-grumman-talon-trials-will-show-how-jet-drones-can-work-alongside-its-f-35b-fighters/"
+  },
+  {
+   "id": "a-204",
+   "date": "2026-12-07",
+   "pays": [
+    124
+   ],
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "title": "Canada - Lancement d'un véhicule terrestre sans pilote par Movex Innovation",
+   "summary": "L'entreprise canadienne Movex Innovation a lancé un véhicule terrestre sans pilote chenillé et modulaire destiné à un usage militaire. Il est proposé dans des configurations de motorisation entièrement électrique et hybride, sans désignation de modèle précise pour l'instant.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/canadian-maker-of-mini-dozers-turns-to-military-ugvs/"
+  },
+  {
+   "id": "a-205",
+   "date": "2026-12-07",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Anti-drone",
+   "title": "États-Unis - Contrat d'arme laser pour AeroVironment par l'US Air Force",
+   "summary": "AeroVironment a remporté un contrat de 12,93 millions de dollars de la part de l'US Air Force portant sur une arme laser.",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/company-news/aerovironment-wins-1293m-air-force-laser-weapon-contract-93CH-5071993"
   }
  ]
 }
