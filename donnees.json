@@ -2733,6 +2733,46 @@
    "summary": "AeroVironment a remporté un contrat de 12,93 millions de dollars de la part de l'US Air Force portant sur une arme laser.",
    "source": "Investing.com",
    "url": "https://www.investing.com/news/company-news/aerovironment-wins-1293m-air-force-laser-weapon-contract-93CH-5071993"
+  },
+  {
+   "id": "a-206",
+   "date": "2026-12-07",
+   "pays": [
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Chine - Drone furtif GJ-12",
+   "summary": "La Chine a dévoilé deux versions du drone furtif GJ-12 lors du salon aéronautique de Zhuhai.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/news/china/military/article/3377173/china-unveils-dual-versions-gj-12-stealth-drone-zhuhai-air-show"
+  },
+  {
+   "id": "a-207",
+   "date": "2026-12-07",
+   "pays": [
+    276,
+    124
+   ],
+   "cat": "programme",
+   "domaine": "Naval",
+   "title": "Allemagne et Canada - Carnet de commandes TKMS et sous-marins",
+   "summary": "Le carnet de commandes du groupe TKMS a atteint un record de 24,6 milliards d'euros grâce à des contrats de frégates, tandis qu'un potentiel contrat de sous-marins avec le Canada est en discussion.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/tkms-backlog-hits-record-e24-6bn-on-frigate-orders-canadian-submarine-deal-could-be-its-biggest-yet/"
+  },
+  {
+   "id": "a-208",
+   "date": "2026-12-08",
+   "pays": [
+    804
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Stellarion présente le nouveau drone d'attaque Dominor d'une portée de 500 km",
+   "summary": "L'entreprise Stellarion a présenté le Dominor, un nouveau drone d'attaque à voilure fixe conçu pour des frappes à moyenne distance. L'appareil dispose d'une portée opérationnelle annoncée de 500 km.",
+   "source": "The New Voice of Ukraine",
+   "url": "https://english.nv.ua/nation/stellarion-dominor-new-strike-drone-for-deep-targets-unveiled-in-ukraine-50666049.html"
   }
  ]
 }
