@@ -104,24 +104,6 @@
    "statut": "rejete"
   },
   {
-   "date": "2026-12-07",
-   "date_incertaine": false,
-   "titre": "Inde : Un consortium mené par Bharat Forge remporte un contrat pour le premier chasseur furtif indien",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    356
-   ],
-   "resume": "Un consortium dirigé par Bharat Forge a remporté un contrat pour construire le premier avion de chasse furtif de l'Inde. Aucun autre détail chiffré n'est communiqué dans l'article.",
-   "incomplet": true,
-   "src": "C",
-   "media": "NDTV",
-   "lien": "https://www.ndtv.com/india-news/bharat-forge-led-consortium-wins-contract-to-build-indias-first-stealth-fighter-jet-12431210",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-08",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-08",
    "date_incertaine": false,
    "titre": "Corée du Sud : L'industrie de défense dévoile deux nouveaux drones au salon K-DEX",
@@ -138,24 +120,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-08",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-07",
-   "date_incertaine": false,
-   "titre": "États-Unis : L3Harris décroche un contrat de 500 millions de dollars pour la lutte anti-drone de l'Armée",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise L3Harris a remporté un contrat d'une valeur de 500 millions de dollars auprès de l'Armée américaine portant sur des équipements de lutte anti-drone.",
-   "incomplet": false,
-   "src": "C",
-   "media": "grafa.com",
-   "lien": "https://grafa.com/en/news/united-states/l3harris-wins-500-million-army-counter-drone-contract",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-08",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-08",
