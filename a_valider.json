@@ -450,42 +450,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-08",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-07",
-   "date_incertaine": false,
-   "titre": "L3Harris décroche un contrat de capteurs anti-drones pour l'armée américaine",
-   "cat": "vente",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise L3Harris a indiqué qu'un contrat portant sur des capteurs anti-drones destiné à l'Armée de terre américaine s'élève à une valeur maximale de 500 millions de dollars.",
-   "incomplet": false,
-   "src": "C",
-   "media": "MLQ.ai",
-   "lien": "https://mlq.ai/news/l3harris-says-army-counter-drone-sensor-deal-is-worth-up-to-500-million/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-08",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-07",
-   "date_incertaine": false,
-   "titre": "Lockheed Martin dévoile une version à coût réduit du missile de croisière JASSM",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin a dévoilé une nouvelle variante de son missile de croisière JASSM conçue pour être produite à un coût inférieur. Les détails précis sur les réductions de coûts ou les commandes associées ne sont pas divulgués.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Israel Defense",
-   "lien": "https://www.israeldefense.co.il/en/node/73755",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-08",
-   "statut": "rejete"
   }
  ]
 }
