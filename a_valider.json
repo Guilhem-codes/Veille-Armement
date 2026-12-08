@@ -81,24 +81,6 @@
    "statut": "valide"
   },
   {
-   "date": "2026-12-08",
-   "date_incertaine": false,
-   "titre": "États-Unis - Missile sol-sol JASSM ACE de Lockheed Martin",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin a dévoilé le missile JASSM ACE en version tirée depuis le sol.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Machine Maker",
-   "lien": "https://themachinemaker.com/news/lockheed-martin-unveils-jassm-ace-ground-launched-missile/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-08",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-07",
    "date_incertaine": false,
    "titre": "Allemagne et Canada - Carnet de commandes TKMS et sous-marins",
