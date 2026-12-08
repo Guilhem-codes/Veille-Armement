@@ -2453,6 +2453,58 @@
    "summary": "L'entreprise indienne IG Defence a testé sa munition rôdeuse KAL et a confirmé une exportation à destination de l'Oman.",
    "source": "Army Technology",
    "url": "https://www.army-technology.com/news/ig-defence-kal-loitering-munition/"
+  },
+  {
+   "id": "a-185",
+   "date": "2026-12-06",
+   "pays": [
+    840
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "États-Unis : Trois vols d'essai réussis pour l'intercepteur de drones d'X-Bow",
+   "summary": "L'intercepteur de drones à moins de 100 000 dollars développé par X-Bow a achevé avec succès une série de trois vols d'essai.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/06/x-bows-sub-100000-drone-interceptor-completes-three-test-flights/amp/"
+  },
+  {
+   "id": "a-186",
+   "date": "2026-12-05",
+   "pays": [
+    840
+   ],
+   "cat": "programme",
+   "domaine": "Drones",
+   "title": "États-Unis : L'US Air Force sélectionne sept entreprises pour concevoir le successeur du drone Reaper",
+   "summary": "L'U.S. Air Force et la Defense Innovation Unit ont sélectionné sept entreprises pour concevoir un drone abordable et produit en série, capable de transporter une charge utile de 1 270 kg sur de longues distances dans le cadre du programme Massed Modular Aircraft.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/u-s-air-force-taps-7-firms-to-design-reaper-successor-drone/"
+  },
+  {
+   "id": "a-187",
+   "date": "2026-12-07",
+   "pays": [
+    376
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Israël : Contrat de 37 millions de NIS attribué à Aeroneus pour des systèmes anti-drones",
+   "summary": "L'entreprise Aeroneus a remporté un contrat de 37 millions de shekels auprès du ministère de la Défense israélien pour la fourniture de systèmes de lutte anti-drone.",
+   "source": "Israel Defense",
+   "url": "https://www.israeldefense.co.il/en/node/73747"
+  },
+  {
+   "id": "a-188",
+   "date": "2026-12-07",
+   "pays": [
+    840
+   ],
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "title": "États-Unis : Otto Aerospace sous contrat avec l'US Air Force et la DIU pour le programme Invictus",
+   "summary": "Otto Aerospace a signé un contrat avec l'U.S. Air Force et la Defense Innovation Unit (DIU) pour développer l'aéronef Invictus dans le cadre du programme Massed Modular Aircraft.",
+   "source": "Avi-Go",
+   "url": "https://avi-go.com/news/articles/1c045bb087eb13addc35be9fd7d953f6"
   }
  ]
 }

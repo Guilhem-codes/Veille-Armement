@@ -506,24 +506,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-06",
-   "date_incertaine": false,
-   "titre": "États-Unis : Trois vols d'essai réussis pour l'intercepteur de drones d'X-Bow",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'intercepteur de drones à moins de 100 000 dollars développé par X-Bow a achevé avec succès une série de trois vols d'essai.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/06/x-bows-sub-100000-drone-interceptor-completes-three-test-flights/amp/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-08",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-07",
    "date_incertaine": false,
    "titre": "Royaume-Uni : Contrat de 41 millions de dollars attribué à Thales pour l'entraînement des pilotes de la RAF",
@@ -543,24 +525,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-05",
-   "date_incertaine": false,
-   "titre": "États-Unis : L'US Air Force sélectionne sept entreprises pour concevoir le successeur du drone Reaper",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "L'U.S. Air Force et la Defense Innovation Unit ont sélectionné sept entreprises pour concevoir un drone abordable et produit en série, capable de transporter une charge utile de 1 270 kg sur de longues distances dans le cadre du programme Massed Modular Aircraft.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/u-s-air-force-taps-7-firms-to-design-reaper-successor-drone/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-08",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-07",
    "date_incertaine": false,
    "titre": "Chine : Dévoilement des drones CS-200 et CS-500",
@@ -577,42 +541,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-08",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-07",
-   "date_incertaine": false,
-   "titre": "Israël : Contrat de 37 millions de NIS attribué à Aeroneus pour des systèmes anti-drones",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    376
-   ],
-   "resume": "L'entreprise Aeroneus a remporté un contrat de 37 millions de shekels auprès du ministère de la Défense israélien pour la fourniture de systèmes de lutte anti-drone.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Israel Defense",
-   "lien": "https://www.israeldefense.co.il/en/node/73747",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-08",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-07",
-   "date_incertaine": false,
-   "titre": "États-Unis : Otto Aerospace sous contrat avec l'US Air Force et la DIU pour le programme Invictus",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    840
-   ],
-   "resume": "Otto Aerospace a signé un contrat avec l'U.S. Air Force et la Defense Innovation Unit (DIU) pour développer l'aéronef Invictus dans le cadre du programme Massed Modular Aircraft.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Avi-Go",
-   "lien": "https://avi-go.com/news/articles/1c045bb087eb13addc35be9fd7d953f6",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-08",
-   "statut": "valide"
   }
  ]
 }
