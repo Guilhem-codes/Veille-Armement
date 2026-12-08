@@ -2558,6 +2558,74 @@
    "summary": "L'entreprise L3Harris a indiqué qu'un contrat portant sur des capteurs anti-drones destiné à l'Armée de terre américaine s'élève à une valeur maximale de 500 millions de dollars.",
    "source": "MLQ.ai",
    "url": "https://mlq.ai/news/l3harris-says-army-counter-drone-sensor-deal-is-worth-up-to-500-million/"
+  },
+  {
+   "id": "a-193",
+   "date": "2026-12-07",
+   "pays": [
+    804
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Ukraine teste des drones intercepteurs ultra-rapides",
+   "summary": "L'Ukraine teste actuellement de nouveaux modèles de drones intercepteurs conçus pour être ultra-rapides. Aucun détail chiffré ni calendrier précis n'est fourni dans l'article.",
+   "source": "Technology Org",
+   "url": "https://www.technology.org/2026/12/07/ukraine-is-testing-ultra-fast-interceptor-drones/"
+  },
+  {
+   "id": "a-194",
+   "date": "2026-12-07",
+   "pays": [
+    804,
+    826
+   ],
+   "cat": "programme",
+   "domaine": "Drones",
+   "title": "L'Ukraine vise un accord de drones avec le Royaume-Uni d'ici fin d'année",
+   "summary": "Le président ukrainien a annoncé que Kyiv se prépare à signer un accord dans le domaine des drones avec le Royaume-Uni d'ici la fin de l'année. Cette déclaration fait suite à des discussions avec le secrétaire à la Défense britannique lors d'une visite de pilotes ukrainiens en Angleterre.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/07/ukraine-drone-deal-uk/"
+  },
+  {
+   "id": "a-195",
+   "date": "2026-12-07",
+   "pays": [
+    36,
+    578
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Australie commande des missiles Naval Strike Missiles pour 175 millions de dollars australiens",
+   "summary": "L'Australie a signé un contrat de 175 millions de dollars australiens pour la production en série de missiles Naval Strike Missiles (NSM). Ces munitions seront construites directement dans l'usine de Kongsberg située en Nouvelle-Galles du Sud.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/kongsberg-says-australia-signs-a175-million-full-rate-production-order-for-locally-made-naval-strike-missiles/"
+  },
+  {
+   "id": "a-196",
+   "date": "2026-12-07",
+   "pays": [
+    643,
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "La Russie expose ses drones-missiles S-71 au salon Airshow China",
+   "summary": "La Russie a dévoilé des détails chiffrés sur sa famille de munitions propulsées S-71 en présentant deux versions du S-71K et du S-71M lors du salon Airshow China 2026 à Zhuhai. La variante la plus lourde du S-71K atteint un poids de 1 100 kg.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/russia-shows-s-71-drone-missiles-at-chinas-biggest-airshow/"
+  },
+  {
+   "id": "a-197",
+   "date": "2026-12-07",
+   "pays": [
+    356
+   ],
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "title": "Inde choisit un consortium mené par Bharat Forge pour le chasseur furtif AMCA",
+   "summary": "Un consortium dirigé par l'entreprise Bharat Forge a remporté l'appel d'offres pour développer le futur chasseur furtif de cinquième génération indien, le projet AMCA. Aucun montant financier ni calendrier de livraison n'est précisé.",
+   "source": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/defence/news/amca-project-bharat-forge-led-consortium-wins-race-to-develop-indias-fifth-generation-stealth-fighter-jet/articleshow/136542126.cms"
   }
  ]
 }
