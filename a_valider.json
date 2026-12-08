@@ -287,60 +287,6 @@
    "statut": "valide"
   },
   {
-   "date": "2026-12-07",
-   "date_incertaine": false,
-   "titre": "États-Unis - Dévoilement d'une variante de missile de croisière JASSM lancé au sol par Lockheed Martin",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin a dévoilé une variante de son missile de croisière JASSM conçue pour être lancée depuis le sol.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Overt Defense -",
-   "lien": "https://www.overtdefense.com/2026/12/07/lockheed-martin-unveils-ground-launched-jassm-cruise-missile-variant/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-08",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-07",
-   "date_incertaine": false,
-   "titre": "États-Unis - Réception de nouveaux drones MQ-1C Gray Eagle par l'US Army",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "Deux ans après son premier vol, l'US Army a officiellement reçu ses nouveaux drones MQ-1C Gray Eagle à Fort Huachuca.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Zona Militar",
-   "lien": "https://www.zona-militar.com/en/2026/12/07/two-years-after-its-first-flight-the-u-s-army-receives-its-new-mq-1c-gray-eagle-drones-at-fort-huachuca/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-08",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-07",
-   "date_incertaine": false,
-   "titre": "Allemagne - Commande de 16 unités Role 2B à Rheinmetall",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    276
-   ],
-   "resume": "L'Allemagne a commandé 16 unités Role 2B supplémentaires auprès de Rheinmetall, constituant le plus grand contrat de médecine militaire de l'entreprise.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/germany-orders-16-more-role-2b-units-in-rheinmetalls-largest-military-medical-contract/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-08",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-08",
    "date_incertaine": false,
    "titre": "Stellarion présente le nouveau drone d'attaque Dominor d'une portée de 500 km",
