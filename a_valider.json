@@ -1,4 +1,539 @@
 {
- "mise_a_jour": "2026-12-08",
- "propositions": []
+ "mise_a_jour": "2026-12-09",
+ "propositions": [
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "États-Unis - Programme de drones MQ-9",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "L'US Air Force a sélectionné sept entreprises, dont Anduril, General Atomics et Shield AI, pour concevoir un drone économique destiné à remplacer le MQ-9A Reaper.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/anduril-general-atomics-shield-ai-among-seven-firms-chosen-to-replace-u-s-air-forces-mq-9-reaper/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Pérou / États-Unis - Chasseurs F-16",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    604,
+    840
+   ],
+   "resume": "Le Pérou a doublé sa commande de chasseurs F-16 Block 70 de Lockheed Martin en signant un second contrat pour 12 appareils supplémentaires, portant sa flotte prévue à 24 avions. Le contrat, d'un montant de 1,5 milliard de dollars, a été signé à Lima par le ministère de la Défense péruvien, l'Armée de l'air péruvienne, l'ambassade des États-Unis et Lockheed Martin.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/peru-doubles-f-16-order-to-24-fighter-jets-in-1-5b-deal/",
+   "autres_liens": [
+    {
+     "media": "upi",
+     "lien": "https://www.upi.com/Top_News/World-News/2026/12/08/latam-peru-f16-fighter-jets/7101796752878/"
+    }
+   ],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "États-Unis - Capteurs anti-drone L3Harris",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise L3Harris a remporté un contrat auprès de l'US Army pour la fourniture de capteurs de lutte anti-drone.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Army Technology",
+   "lien": "https://www.army-technology.com/news/l3harris-us-army-counter-drone-sensors/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Corée du Sud - Munitions rôdeuses Poongsan",
+   "cat": "nouveau",
+   "domaine": "Munitions",
+   "pays": [
+    410
+   ],
+   "resume": "À l'occasion du salon K-DEX 2026, l'entreprise Poongsan a achevé le développement de munitions rôdeuses portables.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Janes Defence Intelligence",
+   "lien": "https://www.janes.com/defence-intelligence-insights/defence-news/industry/k-dex-2026-poongsan-completes-development-of-portable-loitering-munitions",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Canada / Australie - Contrat radars arctiques",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    124,
+    36
+   ],
+   "resume": "Le Canada et l'Australie ont conclu un accord d'exportation de radars arctiques d'un montant record de 2,5 milliards de dollars.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Overt Defense -",
+   "lien": "https://www.overtdefense.com/2026/12/08/canada-and-australia-agree-record-2-5-billion-arctic-radar-export-deal/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "États-Unis - Systèmes d'imagerie pour sous-marins Lockheed Martin",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    840
+   ],
+   "resume": "Lockheed Martin a remporté une commande de 31 millions de dollars de la part de l'US Navy pour des systèmes d'imagerie destinés aux sous-marins.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Military Aerospace",
+   "lien": "https://www.militaryaerospace.com/sensors/article/55423562/lockheed-martin-wins-31-million-navy-submarine-imaging-systems-order",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Pologne et Ukraine concluent un accord de production de drones",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    616,
+    804
+   ],
+   "resume": "La Pologne et l'Ukraine ont conclu un accord portant sur la production conjointe de drones. Cet accord bilatéral vise à renforcer les capacités de défense face à la Russie.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Ukrinform",
+   "lien": "https://www.ukrinform.net/rubric-polytics/4192979-polishukrainian-drone-production-deal-sends-clear-signal-to-russia-expert.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "NUBURU remporte une commande anti-drones de 3,5 millions de dollars dans le Golfe",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise NUBURU (via Tekne) a remporté une commande d'une valeur de 3,5 millions de dollars portant sur des équipements de lutte anti-drones destinés à la région du Golfe.",
+   "incomplet": false,
+   "src": "C",
+   "media": "DroneXL",
+   "lien": "https://dronexl.co/2026/12/08/nuburu-tekne-gulf-counter-drone-order/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Les Pays-Bas financent pour 380 millions de dollars d'armes américaines pour l'Ukraine",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    528,
+    804,
+    840
+   ],
+   "resume": "Les Pays-Bas se sont engagés à verser 350 millions d'euros (soit environ 380 millions de dollars) pour l'achat d'armes américaines destinées à l'Ukraine. Cet effort vise à renforcer les défenses aériennes de Kiev pour la saison hivernale.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/08/netherlands-us-weapons-ukraine/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Le Pérou signe un contrat de 1,5 milliard de dollars pour 24 chasseurs F-16",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    604,
+    840
+   ],
+   "resume": "Le Pérou a doublé sa commande initiale pour porter son acquisition à 24 avions de combat F-16 Block 70 auprès de Lockheed Martin, dans le cadre d'un accord de 1,5 milliard de dollars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defence Blog",
+   "lien": "https://defence-blog.com/peru-doubles-f-16-order-to-24-fighter-jets-in-1-5b-deal/",
+   "autres_liens": [
+    {
+     "media": "TradingView",
+     "lien": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47J1FR:0-lockheed-martin-signs-contract-to-supply-24-f-16-block-70-aircraft-to-peru/"
+    }
+   ],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "L'US Army choisit L3Harris pour un contrat anti-drones de 500 millions de dollars",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'US Army a attribué à L3Harris un contrat d'une valeur de 500 millions de dollars dans le domaine des systèmes de lutte anti-drones (C-UAS).",
+   "incomplet": false,
+   "src": "C",
+   "media": "Unmanned airspace",
+   "lien": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/us-army-selects-l3harris-for-usd500m-c-uas-contract/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "LIFT décroche un contrat de 83,4 millions de dollars de l'US Air Force pour des casques de vol",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise LIFT a remporté un contrat de 83,4 millions de dollars auprès de l'US Air Force pour la fourniture de casques de vol de nouvelle génération.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Military Aerospace",
+   "lien": "https://www.militaryaerospace.com/home/article/55423549/lift-wins-834-million-air-force-contract-for-next-generation-flight-helmets",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "L'Allemagne commande 16 hôpitaux de campagne protégés supplémentaires à Rheinmetall",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    276
+   ],
+   "resume": "Le gouvernement allemand a passé une nouvelle commande de 16 hôpitaux de campagne protégés auprès de l'industriel de la défense Rheinmetall.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/07/germany-protected-field-hospital/amp/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Ukraine - Drone intercepteur à guidage IA contre drone Geran-5",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    804,
+    643
+   ],
+   "resume": "L'Ukraine annonce qu'un drone intercepteur guidé par intelligence artificielle a abattu un drone à réaction russe Geran-5 lors d'une frappe frontale. L'événement s'inscrit dans le cadre du conflit en cours.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Kyiv Independent",
+   "lien": "https://kyivindependent.com/ukraine-war-latest-ukraine-says-ai-guided-interceptor-drone-downed-russian-jet-powered-geran-5-in-head-on-strike/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Australie - Viasat Contrat de station sol satellite",
+   "cat": "vente",
+   "domaine": "Spatial",
+   "pays": [
+    36,
+    840
+   ],
+   "resume": "L'Australie a attribué à Viasat un contrat de 53 millions de dollars pour assurer la maintenance d'une station sol satellite reliant les réseaux militaires australiens aux systèmes de communication par satellite.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/08/viasat-australian-satellite-ground-station/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Pérou et Lockheed Martin - Contrat de chasseurs F-16 Block 70",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    604,
+    840
+   ],
+   "resume": "Lockheed Martin a finalisé un accord pour fournir au Pérou 24 avions de chasse F-16 Block 70.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/lockheed-martin-finalizes-deal-to-supply-peru-with-24-f-16-block-70-fighter-jets/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Chine - Nouveaux drones de frappe de type automobile",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a dévoilé de nouveaux drones d'attaque conçus et construits comme des voitures, pouvant être assemblés en 15 minutes ou moins. Les responsables affirment que la production pourrait atteindre 100 000 unités par an.",
+   "incomplet": false,
+   "src": "C",
+   "media": "UNITED24 Media",
+   "lien": "https://united24media.com/world/china-unveils-new-drones-built-like-cars-and-says-production-could-reach-100000-a-year-25054",
+   "autres_liens": [
+    {
+     "media": "South China Morning Post",
+     "lien": "https://amp.scmp.com/news/china/military/article/3377361/china-reveals-cloud-shadow-strike-drones-can-be-built-cars-15-minutes-or-less"
+    }
+   ],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Corée du Sud et Italie - Coopération Hanwha Systems et Leonardo sur les armes laser",
+   "cat": "programme",
+   "domaine": "Anti-drone",
+   "pays": [
+    410,
+    380
+   ],
+   "resume": "L'entreprise sud-coréenne Hanwha Systems et l'italienne Leonardo s'associent pour exporter des armes laser.",
+   "incomplet": false,
+   "src": "C",
+   "media": "K-VIBE",
+   "lien": "https://korean-vibe.com/article/179557944096209",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "États-Unis : Contrat de 24,7 millions de dollars pour les bateaux-drones Chaser de la Garde côtière",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "Le département de la Sécurité intérieure des États-Unis a attribué à AEVEX un contrat de 24,7 millions de dollars pour fournir des navires de surface sans pilote Chaser à la Garde côtière américaine pour la surveillance maritime. Le contrat comprend un financement initial de 13 millions de dollars et une option d'une valeur de 11,7 millions de dollars.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/u-s-coast-guard-to-get-chaser-drone-boats-in-24-7m-deal/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Russie : Révélation du missile-drone S-71M en Chine",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    643,
+    156
+   ],
+   "resume": "La Russie a dévoilé en Chine le missile-drone S-71M doté d'une portée de 370 miles et d'une ogive de 500 livres.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Interesting Engineering",
+   "lien": "https://interestingengineering.com/military/russia-s71m-drone-missile-china-zhuhai-airshow",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "États-Unis : L3Harris décroche un contrat anti-drone IDIQ de 500 millions de dollars de l'US Army",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'armée américaine a attribué à L3Harris un contrat IDIQ d'une valeur de 500 millions de dollars portant sur des systèmes de lutte anti-drone (Counter-UAS).",
+   "incomplet": false,
+   "src": "C",
+   "media": "L3Harris® Fast. Forward.",
+   "lien": "https://www.l3harris.com/newsroom/press-release/2026/12/us-army-awards-l3harris-500m-idiq-counter-uas-contract",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Allemagne : Commande de 248 véhicules blindés Patria 6x6 supplémentaires",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    276,
+    246
+   ],
+   "resume": "L'Allemagne a passé une nouvelle commande portant sur 248 véhicules blindés Patria 6x6 supplémentaires.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Envanter Medya",
+   "lien": "https://envantermedya.com/en/germany-orders-248-more-patria-6x6-armored-vehicles/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Corée du Sud et Italie : Partenariat entre Hanwha Systems et Leonardo pour l'exportation d'armes laser",
+   "cat": "programme",
+   "domaine": "Anti-drone",
+   "pays": [
+    410,
+    380
+   ],
+   "resume": "L'entreprise sud-coréenne Hanwha Systems et l'italienne Leonardo s'associent pour exporter conjointement des armes laser.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Yonhap News Agency",
+   "lien": "https://en.yna.co.kr/view/AEN20261209006300320",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Philippines et Vietnam - Accord de soutien logistique militaire",
+   "cat": "programme",
+   "domaine": "Armement",
+   "pays": [
+    608,
+    704
+   ],
+   "resume": "Les départements de la défense philippin et vietnamien s'apprêtent à signer cette semaine un pacte de soutien logistique militaire. Il s'agit du premier accord de ce type conclu par les Philippines avec une autre nation d'Asie du Sud-Est.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/08/philippines-vietnam-military-logistics-pact/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Pérou et Lockheed Martin - Contrat de 24 chasseurs F-16 Block 70",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    604,
+    840
+   ],
+   "resume": "Le Pérou a signé un contrat avec l'entreprise américaine Lockheed Martin pour finaliser l'acquisition de 24 avions de combat F-16 Block 70. Cet accord concrétise l'achat prévu de ces appareils par les forces armées péruviennes.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/lockheed-martin-finalizes-deal-to-supply-peru-with-24-f-16-block-70-fighter-jets/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "États-Unis et L3Harris - Test d'un autodirecteur anti-drone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L3Harris Technologies a testé un missile équipé d'un nouvel autodirecteur à radiofréquence tiré depuis un lanceur anti-drone VAMPIRE contre une cible aérienne. Réalisé au polymètre d'essais de Yuma en Arizona en collaboration avec l'US Navy, ce test vise à développer une arme capable d'abattre des drones par tous les temps avec une intervention réduite de l'opérateur.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/u-s-navy-l3harris-test-new-seeker-against-aerial-target/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Chine - Dévoilement de drones militaires à charges utiles",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a dévoilé de nouveaux drones militaires dotés de charges utiles de 50 et 100 kilogrammes, conçus pour percer les défenses aériennes adverses.",
+   "incomplet": true,
+   "src": "C",
+   "media": "파이낸셜뉴스",
+   "lien": "https://en.fnnews.com/news/202612081824023341",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Chine - Présentation duessaim de drones Atlas AI à Zhuhai",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a présenté la version destinée à l'exportation de son essaim de drones dotés d'intelligence artificielle Atlas AI lors du salon aéronautique de Zhuhai.",
+   "incomplet": false,
+   "src": "C",
+   "media": "South China Morning Post",
+   "lien": "https://www.scmp.com/news/china/diplomacy/article/3377308/china-showcases-export-version-atlas-ai-drone-swarm-zhuhai-air-show",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  }
+ ]
 }
