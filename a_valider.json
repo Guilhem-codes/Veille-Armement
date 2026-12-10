@@ -745,25 +745,6 @@
   {
    "date": "2026-12-09",
    "date_incertaine": false,
-   "titre": "Pérou - Chasseurs F-16 Block 70",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    604,
-    840
-   ],
-   "resume": "Le Pérou a signé un contrat pour l'acquisition de 24 chasseurs F-16 Block 70. Aucun autre détail concernant les montants ou les délais n'est fourni dans l'article.",
-   "incomplet": true,
-   "src": "C",
-   "media": "The Aviationist",
-   "lien": "https://theaviationist.com/2026/12/09/peru-signs-contract-for-24-f-16-block-70-fighters/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-09",
-   "date_incertaine": false,
    "titre": "Inde - Contrat HAL de 650 crores pour la modernisation de 32 Dornier",
    "cat": "vente",
    "domaine": "Aéronautique",
