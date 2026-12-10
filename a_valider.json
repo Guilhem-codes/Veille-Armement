@@ -1018,25 +1018,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-10",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "Belgique - Projet de commande de onze F-35 supplémentaires",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    56,
-    840
-   ],
-   "resume": "La Belgique s'apprête à commander onze chasseurs-bombardiers F-35 supplémentaires, et ce malgré des réserves budgétaires soulevées. Le contrat n'est pas encore formellement signé.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Virgule.lu",
-   "lien": "https://www.virgule.lu/international/la-belgique-sapprete-a-commander-onze-chasseurs-bombardiers-f-35-supplementaires-malgre-les-reserves-budgetaires/165703549.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "valide"
   }
  ]
 }
