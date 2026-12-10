@@ -556,24 +556,6 @@
   {
    "date": "2026-12-09",
    "date_incertaine": false,
-   "titre": "Inde : Contrat de 650 milliards de roupies avec HAL pour la modernisation des Dornier des garde-côtes",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    356
-   ],
-   "resume": "Le ministère de la Défense indien a signé un contrat de 650 crores de roupies avec HAL pour équiper 32 appareils Dornier des garde-côtes de systèmes de surveillance modernisés.",
-   "incomplet": false,
-   "src": "C",
-   "media": "India Sentinels",
-   "lien": "https://www.indiasentinels.com/defence-industry/dpsu/mod-signs-650-crore-deal-with-hal-to-fit-upgraded-surveillance-systems-on-32-coast-guard-dornier-aircraft-7742",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-09",
-   "date_incertaine": false,
    "titre": "France : La DGA lance la préparation d’un missile balistique conventionnel de frappe",
    "cat": "programme",
    "domaine": "Missiles et défense aérienne",
