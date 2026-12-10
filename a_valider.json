@@ -140,30 +140,6 @@
   {
    "date": "2026-12-08",
    "date_incertaine": false,
-   "titre": "Le Pérou signe un contrat de 1,5 milliard de dollars pour 24 chasseurs F-16",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    604,
-    840
-   ],
-   "resume": "Le Pérou a doublé sa commande initiale pour porter son acquisition à 24 avions de combat F-16 Block 70 auprès de Lockheed Martin, dans le cadre d'un accord de 1,5 milliard de dollars.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defence Blog",
-   "lien": "https://defence-blog.com/peru-doubles-f-16-order-to-24-fighter-jets-in-1-5b-deal/",
-   "autres_liens": [
-    {
-     "media": "TradingView",
-     "lien": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47J1FR:0-lockheed-martin-signs-contract-to-supply-24-f-16-block-70-aircraft-to-peru/"
-    }
-   ],
-   "ajoute_le": "2026-12-09",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-08",
-   "date_incertaine": false,
    "titre": "L'US Army choisit L3Harris pour un contrat anti-drones de 500 millions de dollars",
    "cat": "antidrone",
    "domaine": "Anti-drone",
