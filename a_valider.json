@@ -2,30 +2,6 @@
  "mise_a_jour": "2026-12-10",
  "propositions": [
   {
-   "date": "2026-12-07",
-   "date_incertaine": false,
-   "titre": "Pérou / États-Unis - Chasseurs F-16",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    604,
-    840
-   ],
-   "resume": "Le Pérou a doublé sa commande de chasseurs F-16 Block 70 de Lockheed Martin en signant un second contrat pour 12 appareils supplémentaires, portant sa flotte prévue à 24 avions. Le contrat, d'un montant de 1,5 milliard de dollars, a été signé à Lima par le ministère de la Défense péruvien, l'Armée de l'air péruvienne, l'ambassade des États-Unis et Lockheed Martin.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/peru-doubles-f-16-order-to-24-fighter-jets-in-1-5b-deal/",
-   "autres_liens": [
-    {
-     "media": "upi",
-     "lien": "https://www.upi.com/Top_News/World-News/2026/12/08/latam-peru-f16-fighter-jets/7101796752878/"
-    }
-   ],
-   "ajoute_le": "2026-12-09",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-08",
    "date_incertaine": false,
    "titre": "États-Unis - Capteurs anti-drone L3Harris",
