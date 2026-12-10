@@ -627,43 +627,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-09",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni - Anduril sélectionné pour les drones loyal wingman de l'Armée britannique",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    826,
-    840
-   ],
-   "resume": "Anduril a remporté le contrat pour développer des drones de type 'loyal wingman' destinés à accompagner les hélicoptères Apache de l'Armée britannique.",
-   "incomplet": false,
-   "src": "B",
-   "media": "FlightGlobal",
-   "lien": "https://www.flightglobal.com/defence/2026/12/anduril-wins-contest-to-develop-apache-loyal-wingman-drones-for-british-army/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-09",
-   "date_incertaine": false,
-   "titre": "Inde - Contrat de mise à niveau de Dornier pour les garde-côtes avec HAL",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    356
-   ],
-   "resume": "Le ministère de la Défense indien a signé un accord de 650 crores de roupies avec HAL pour moderniser 32 aéronefs Dornier des garde-côtes indiens.",
-   "incomplet": false,
-   "src": "C",
-   "media": "SSBCrack",
-   "lien": "https://www.ssbcrack.com/2026/12/defence-ministry-signs-%E2%82%B9650-crore-deal-with-hal-to-upgrade-32-indian-coast-guard-dornier-aircraft.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-10",
    "date_incertaine": false,
    "titre": "Chine - Dévoilement de deux nouveaux drones de combat",
@@ -684,24 +647,6 @@
   {
    "date": "2026-12-09",
    "date_incertaine": false,
-   "titre": "Suède - Accord de coopération entre Saab et Noctis",
-   "cat": "programme",
-   "domaine": "Électronique",
-   "pays": [
-    752
-   ],
-   "resume": "L'entreprise suédoise Saab a signé un accord de coopération industrielle avec la société Noctis.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Nordic Defence Sector",
-   "lien": "https://nordicdefencesector.com/fr/article/saab-signs-cooperation-agreement-with-noctis",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-09",
-   "date_incertaine": false,
    "titre": "Pologne - Commande de véhicules terrestres non armés GEREON à ARX Robotics",
    "cat": "vente",
    "domaine": "Terrestre",
@@ -717,24 +662,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-10",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-09",
-   "date_incertaine": false,
-   "titre": "États-Unis - Contrat de 544 millions de dollars pour les systèmes de guerre électronique F-16 Viper Shield de L3Harris",
-   "cat": "vente",
-   "domaine": "Électronique",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise L3Harris a décroché un contrat d'une valeur de 544 millions de dollars portant sur les systèmes de guerre électronique Viper Shield destinés aux chasseurs F-16.",
-   "incomplet": true,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/09/l3harris-viper-shield-contract/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "valide"
   },
   {
    "date": "2026-12-09",

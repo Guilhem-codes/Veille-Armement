@@ -2857,6 +2857,32 @@
    "summary": "L'Allemagne a passé une commande de 248 véhicules blindés Patria 6x6 supplémentaires pour un montant supérieur à 540 millions de dollars.",
    "source": "The Defense Post",
    "url": "https://thedefensepost.com/2026/12/09/germany-patria-armored-vehicles/"
+  },
+  {
+   "id": "a-215",
+   "date": "2026-12-09",
+   "pays": [
+    752
+   ],
+   "cat": "programme",
+   "domaine": "Électronique",
+   "title": "Suède - Accord de coopération entre Saab et Noctis",
+   "summary": "L'entreprise suédoise Saab a signé un accord de coopération industrielle avec la société Noctis.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/fr/article/saab-signs-cooperation-agreement-with-noctis"
+  },
+  {
+   "id": "a-216",
+   "date": "2026-12-09",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Électronique",
+   "title": "États-Unis - Contrat de 544 millions de dollars pour les systèmes de guerre électronique F-16 Viper Shield de L3Harris",
+   "summary": "L'entreprise L3Harris a décroché un contrat d'une valeur de 544 millions de dollars portant sur les systèmes de guerre électronique Viper Shield destinés aux chasseurs F-16.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/09/l3harris-viper-shield-contract/"
   }
  ]
 }
