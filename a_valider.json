@@ -2,24 +2,6 @@
  "mise_a_jour": "2026-12-10",
  "propositions": [
   {
-   "date": "2026-12-09",
-   "date_incertaine": false,
-   "titre": "États-Unis - Programme de drones MQ-9",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "L'US Air Force a sélectionné sept entreprises, dont Anduril, General Atomics et Shield AI, pour concevoir un drone économique destiné à remplacer le MQ-9A Reaper.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/anduril-general-atomics-shield-ai-among-seven-firms-chosen-to-replace-u-s-air-forces-mq-9-reaper/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-09",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-07",
    "date_incertaine": false,
    "titre": "Pérou / États-Unis - Chasseurs F-16",
