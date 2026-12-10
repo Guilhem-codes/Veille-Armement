@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-09",
+ "mise_a_jour": "2026-12-10",
  "propositions": [
   {
    "date": "2026-12-09",
@@ -533,6 +533,565 @@
    "lien": "https://www.scmp.com/news/china/diplomacy/article/3377308/china-showcases-export-version-atlas-ai-drone-swarm-zhuhai-air-show",
    "autres_liens": [],
    "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "États-Unis - AeroVironment laser LOCUST X3",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'US Air Force a signé un contrat de 12,93 millions de dollars avec AeroVironment pour l'acquisition de son arme laser anti-drone LOCUST X3 en vue de phases de test.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/u-s-air-force-orders-locust-x3-counter-drone-laser-for-testing-as-demand-for-drone-defense-grows/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "États-Unis - Démonstration du système anti-drone Leonidas d'Epirus",
+   "cat": "nouveau",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Epirus a réalisé une démonstration en direct dans l'Indiana où son arme à micro-ondes de haute puissance Leonidas a neutralisé 29 drones, incluant des essaims et des modèles guidés par fibre optique, devant des responsables de 19 nations.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/epirus-says-its-microwave-weapon-fried-29-drones-in-indiana/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat L3Harris pour systèmes de protection d'avions de chasse",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise L3Harris a obtenu un contrat d'une valeur de 544 millions de dollars afin de livrer des systèmes de protection et de blindage pour avions de chasse.",
+   "incomplet": false,
+   "src": "C",
+   "media": "ROI-NJ",
+   "lien": "https://www.roi-nj.com/2026/12/09/industry/military/l3harris-gets-544m-contract-to-deliver-fighter-jet-shielding-systems/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "États-Unis - Seconde commande BAE Systems de roquettes APKWS pour la lutte anti-drone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "BAE Systems a décroché une seconde commande portant sur le système de roquettes guidées APKWS pour des applications de lutte anti-drone, s'inscrivant dans le cadre d'un contrat global de l'US Air Force évalué à 145 millions de dollars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "UASweekly.com",
+   "lien": "https://uasweekly.com/2026/12/09/bae-systems-secures-second-apkws-counter-uas-order-under-145-million-u-s-air-force-contract/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "Allemagne / États-Unis - Premiers vols d'entraînement de pilotes allemands sur F-35A",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    276,
+    840
+   ],
+   "resume": "Les premiers pilotes de la Luftwaffe ont effectué leurs vols d'entraînement à bord de l'avion de chasse F-35A en Arkansas. L'Allemagne prévoit d'acquérir 35 exemplaires de cet appareil américain.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/deutschewellenews/videos/a-major-milestone-for-the-luftwaffe-the-first-german-pilots-flew-the-f-35a-fight/1667346111738910/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Inde : Contrat de 650 milliards de roupies avec HAL pour la modernisation des Dornier des garde-côtes",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    356
+   ],
+   "resume": "Le ministère de la Défense indien a signé un contrat de 650 crores de roupies avec HAL pour équiper 32 appareils Dornier des garde-côtes de systèmes de surveillance modernisés.",
+   "incomplet": false,
+   "src": "C",
+   "media": "India Sentinels",
+   "lien": "https://www.indiasentinels.com/defence-industry/dpsu/mod-signs-650-crore-deal-with-hal-to-fit-upgraded-surveillance-systems-on-32-coast-guard-dornier-aircraft-7742",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "France : La DGA lance la préparation d’un missile balistique conventionnel de frappe",
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    250
+   ],
+   "resume": "La Direction générale de l'armement (DGA) a lancé la préparation d’un projet de missile balistique conventionnel destiné à la frappe dans la profondeur.",
+   "incomplet": false,
+   "src": "A",
+   "media": "Ministère des Armées",
+   "lien": "https://www.defense.gouv.fr/dga/actualites/dga-lance-preparation-dun-missile-balistique-conventionnel-frappe-profondeur",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Norvège : Commande de simulateurs de K9 auprès de Hanwha pour 51 millions de dollars",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    578,
+    410
+   ],
+   "resume": "La Norvège a commandé quatre simulateurs d'entraînement pour les obusiers autopropulsés K9 VIDAR auprès de l'entreprise sud-coréenne Hanwha Aerospace pour un montant de 51 millions de dollars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/09/norway-k9-howitzer-simulators/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Danemark : Choix et mise en service des drones intercepteurs BLAZE de fabrication lettone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    208,
+    428
+   ],
+   "resume": "Le Danemark a choisi le drone intercepteur autonome BLAZE de l'entreprise lettone Origin Robotics pour équiper sa nouvelle flotte de véhicules anti-drones mobiles MODRIN. Les premiers systèmes armés sont déjà en service au sein des forces armées danoises.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/denmark-arms-ford-rangers-with-latvian-drone-interceptors/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Pérou : Finalisation d'un accord pour 24 chasseurs F-16 Block 70",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    604,
+    840
+   ],
+   "resume": "Le Pérou a finalisé un accord portant sur l'acquisition de 24 avions de chasse F-16 Block 70.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Airforce Technology",
+   "lien": "https://www.airforce-technology.com/news/peru-f16-lockheed-martin/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Chine : Dévoilement de drones d'attaque à fabrication rapide",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a dévoilé de nouveaux drones d'attaque dont la construction peut être réalisée en 15 minutes ou moins.",
+   "incomplet": false,
+   "src": "C",
+   "media": "South China Morning Post",
+   "lien": "https://www.scmp.com/news/china/military/article/3377361/china-reveals-cloud-shadow-strike-drones-can-be-built-cars-15-minutes-or-less",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "États-Unis : Commande du laser anti-drone LOCUST X3 par l'Air Force pour essais",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'US Air Force a commandé le laser anti-drone LOCUST X3 en vue de le soumettre à des phases de test face à la demande croissante de défense anti-drone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/u-s-air-force-orders-locust-x3-counter-drone-laser-for-testing-as-demand-for-drone-defense-grows/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Allemagne - Commande de véhicules blindés Patria 6x6",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    276,
+    246
+   ],
+   "resume": "L'Allemagne a passé une commande de 248 véhicules blindés Patria 6x6 supplémentaires pour un montant supérieur à 540 millions de dollars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/09/germany-patria-armored-vehicles/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni - Anduril sélectionné pour les drones loyal wingman de l'Armée britannique",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    826,
+    840
+   ],
+   "resume": "Anduril a remporté le contrat pour développer des drones de type 'loyal wingman' destinés à accompagner les hélicoptères Apache de l'Armée britannique.",
+   "incomplet": false,
+   "src": "B",
+   "media": "FlightGlobal",
+   "lien": "https://www.flightglobal.com/defence/2026/12/anduril-wins-contest-to-develop-apache-loyal-wingman-drones-for-british-army/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Inde - Contrat de mise à niveau de Dornier pour les garde-côtes avec HAL",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    356
+   ],
+   "resume": "Le ministère de la Défense indien a signé un accord de 650 crores de roupies avec HAL pour moderniser 32 aéronefs Dornier des garde-côtes indiens.",
+   "incomplet": false,
+   "src": "C",
+   "media": "SSBCrack",
+   "lien": "https://www.ssbcrack.com/2026/12/defence-ministry-signs-%E2%82%B9650-crore-deal-with-hal-to-upgrade-32-indian-coast-guard-dornier-aircraft.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "Chine - Dévoilement de deux nouveaux drones de combat",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a dévoilé deux nouveaux modèles de drones de combat conçus pour être produits en série à grande échelle.",
+   "incomplet": false,
+   "src": "C",
+   "media": "magazine GEO",
+   "lien": "https://www.geo.fr/geopolitique/la-chine-devoile-deux-nouveaux-drones-de-combat-concus-pour-etre-produits-en-masse-234733",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Suède - Accord de coopération entre Saab et Noctis",
+   "cat": "programme",
+   "domaine": "Électronique",
+   "pays": [
+    752
+   ],
+   "resume": "L'entreprise suédoise Saab a signé un accord de coopération industrielle avec la société Noctis.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Nordic Defence Sector",
+   "lien": "https://nordicdefencesector.com/fr/article/saab-signs-cooperation-agreement-with-noctis",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Pologne - Commande de véhicules terrestres non armés GEREON à ARX Robotics",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    616,
+    276
+   ],
+   "resume": "L'entreprise allemande ARX Robotics livrera plusieurs dizaines de véhicules terrestres non armés (UGV) GEREON aux forces armées polonaises d'ici la fin du mois. Ce contrat, conclu avec le ministère polonais de la Défense, représente sa toute première acquisition d'UGV de taille moyenne pour un usage opérationnel.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/poland-orders-arx-robotics-gereon-uncrewed-ground-vehicles/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat de 544 millions de dollars pour les systèmes de guerre électronique F-16 Viper Shield de L3Harris",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise L3Harris a décroché un contrat d'une valeur de 544 millions de dollars portant sur les systèmes de guerre électronique Viper Shield destinés aux chasseurs F-16.",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/09/l3harris-viper-shield-contract/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Russie - Dévoilement d'un drone kamerouze à longue portée en Chine",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    643,
+    156
+   ],
+   "resume": "La Russie a dévoilé en Chine un drone kamikaze doté d'une portée de 621 miles, destiné aux acheteurs mondiaux.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Interesting Engineering",
+   "lien": "https://interestingengineering.com/military/russia-unveils-loitering-munition",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Éthiopie - Émergence comme premier opérateur connu des drones de combat chinois Wing Loong III",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    231,
+    156
+   ],
+   "resume": "L'Éthiopie apparaît comme le premier opérateur connu à exporter les drones de combat avancés Wing Loong III de fabrication chinoise. La présence d'un appareil a été observée aux côtés de nouvelles structures de type hangar construites entre septembre et octobre, suggérant une livraison récente.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/AddisstandardEng/posts/news-ethiopia-emerges-as-first-known-export-operator-of-chinas-wing-loong-iii-ad/1603042291861001/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "BAE Systems - Livraison de roquettes anti-drone APKWS à double mode",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "BAE Systems va fournir des roquettes anti-drone APKWS à double mode. Ces munitions disposent de capacités de type tire et oublie pour éliminer les menaces de drones.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Aviationist",
+   "lien": "https://theaviationist.com/2026/12/09/bae-systems-dual-mode-apkws-counter-drone-rockets/",
+   "autres_liens": [
+    {
+     "media": "MiGFlug",
+     "lien": "https://migflug.com/afterburner/apkws-dual-mode-infrared-seeker-fire-and-forget-145-million-bae-2026/"
+    }
+   ],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni - Anduril remporte la compétition pour développer un drone aillier pour les hélicoptères Apache",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    826,
+    840
+   ],
+   "resume": "L'entreprise Anduril a remporté une compétition au Royaume-Uni pour développer un drone aillier (wingman drone) destiné à accompagner les hélicoptères Apache de l'armée britannique.",
+   "incomplet": false,
+   "src": "C",
+   "media": "AeroTime",
+   "lien": "https://www.aerotime.aero/articles/anduril-uk-apache-wingman-drone-project-nyx",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Israël et Inde - Création d'une coentreprise entre Rafael et Centum pour la production militaire",
+   "cat": "programme",
+   "domaine": "Armement",
+   "pays": [
+    376,
+    356
+   ],
+   "resume": "La société israélienne Rafael et la société indienne Centum s'associent pour former une coentreprise dédiée à la production militaire.",
+   "incomplet": false,
+   "src": "C",
+   "media": "thecradle.co",
+   "lien": "https://thecradle.co/articles-id/41517",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "France - Commande d'une étude de levée de risques à ArianeGroup pour des missiles balistiques conventionnels",
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    250
+   ],
+   "resume": "Dans le cadre de la frappe dans la profondeur, la DGA a commandé à ArianeGroup une étude de levée de risques en vue du développement de missiles balistiques conventionnels.",
+   "incomplet": false,
+   "src": "C",
+   "media": "ArianeGroup",
+   "lien": "https://www.ariane.group/actualite/frappe-dans-la-profondeur-la-dga-commande-a-arianegroup-letude-de-levee-de-risques-pour-le-developpement-de-missiles-balistiques-conventionnels/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Pérou - Chasseurs F-16 Block 70",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    604,
+    840
+   ],
+   "resume": "Le Pérou a signé un contrat pour l'acquisition de 24 chasseurs F-16 Block 70. Aucun autre détail concernant les montants ou les délais n'est fourni dans l'article.",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Aviationist",
+   "lien": "https://theaviationist.com/2026/12/09/peru-signs-contract-for-24-f-16-block-70-fighters/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni - Drones ailiers autonomes Anduril pour les hélicoptères Apache",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    826,
+    840
+   ],
+   "resume": "L'entreprise Anduril a remporté un contrat face à BAE Systems pour construire des drones ailiers autonomes destinés à accompagner les hélicoptères Apache de l'armée britannique.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Dealroom",
+   "lien": "https://app.dealroom.co/news/note/anduril-beats-bae-systems-to-build-autonomous-wingman-drones-for-british-army-apaches",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Inde - Contrat HAL de 650 crores pour la modernisation de 32 Dornier",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    356
+   ],
+   "resume": "Le ministre de la Défense et HAL ont signé un contrat d'une valeur de 650 crores de roupies portant sur la modernisation des capteurs de 32 avions Dornier destinés aux garde-côtes indiens.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Times of India",
+   "lien": "https://timesofindia.indiatimes.com/defence/news/def-min-hal-sign-650-cr-deal-for-upgrading-sensors-of-32-dornier-aircraft-with-coast-guard/articleshow/136599248.cms",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "France - Logic Instrument décroche deux contrats de défense",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    250
+   ],
+   "resume": "L'entreprise Logic Instrument a annoncé avoir décroché deux contrats dans le secteur de la défense, lui permettant de prévoir un chiffre d'affaires dépassant les 75 millions d'euros. Les détails précis des équipements ou des clients ne sont pas mentionnés.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Idéal Investisseur",
+   "lien": "https://www.ideal-investisseur.fr/actions-b/logic-instrument-decroche-deux-contrats-dans-la-defense-et-prevoit-de-depasser-75-m-de-chiffre-daffaires/31309.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "Belgique - Projet de commande de onze F-35 supplémentaires",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    56,
+    840
+   ],
+   "resume": "La Belgique s'apprête à commander onze chasseurs-bombardiers F-35 supplémentaires, et ce malgré des réserves budgétaires soulevées. Le contrat n'est pas encore formellement signé.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Virgule.lu",
+   "lien": "https://www.virgule.lu/international/la-belgique-sapprete-a-commander-onze-chasseurs-bombardiers-f-35-supplementaires-malgre-les-reserves-budgetaires/165703549.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
    "statut": "à vérifier"
   }
  ]
