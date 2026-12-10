@@ -214,25 +214,6 @@
   {
    "date": "2026-12-08",
    "date_incertaine": false,
-   "titre": "Pérou et Lockheed Martin - Contrat de chasseurs F-16 Block 70",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    604,
-    840
-   ],
-   "resume": "Lockheed Martin a finalisé un accord pour fournir au Pérou 24 avions de chasse F-16 Block 70.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/lockheed-martin-finalizes-deal-to-supply-peru-with-24-f-16-block-70-fighter-jets/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-09",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-08",
-   "date_incertaine": false,
    "titre": "Chine - Nouveaux drones de frappe de type automobile",
    "cat": "nouveau",
    "domaine": "Drones",
