@@ -593,25 +593,6 @@
   {
    "date": "2026-12-09",
    "date_incertaine": false,
-   "titre": "Pérou : Finalisation d'un accord pour 24 chasseurs F-16 Block 70",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    604,
-    840
-   ],
-   "resume": "Le Pérou a finalisé un accord portant sur l'acquisition de 24 avions de chasse F-16 Block 70.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Airforce Technology",
-   "lien": "https://www.airforce-technology.com/news/peru-f16-lockheed-martin/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-09",
-   "date_incertaine": false,
    "titre": "Chine : Dévoilement de drones d'attaque à fabrication rapide",
    "cat": "nouveau",
    "domaine": "Drones",
