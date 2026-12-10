@@ -538,24 +538,6 @@
   {
    "date": "2026-12-09",
    "date_incertaine": false,
-   "titre": "États-Unis - Contrat L3Harris pour systèmes de protection d'avions de chasse",
-   "cat": "vente",
-   "domaine": "Électronique",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise L3Harris a obtenu un contrat d'une valeur de 544 millions de dollars afin de livrer des systèmes de protection et de blindage pour avions de chasse.",
-   "incomplet": false,
-   "src": "C",
-   "media": "ROI-NJ",
-   "lien": "https://www.roi-nj.com/2026/12/09/industry/military/l3harris-gets-544m-contract-to-deliver-fighter-jet-shielding-systems/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-09",
-   "date_incertaine": false,
    "titre": "États-Unis - Seconde commande BAE Systems de roquettes APKWS pour la lutte anti-drone",
    "cat": "antidrone",
    "domaine": "Anti-drone",
