@@ -984,25 +984,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni - Drones ailiers autonomes Anduril pour les hélicoptères Apache",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    826,
-    840
-   ],
-   "resume": "L'entreprise Anduril a remporté un contrat face à BAE Systems pour construire des drones ailiers autonomes destinés à accompagner les hélicoptères Apache de l'armée britannique.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Dealroom",
-   "lien": "https://app.dealroom.co/news/note/anduril-beats-bae-systems-to-build-autonomous-wingman-drones-for-british-army-apaches",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-09",
    "date_incertaine": false,
    "titre": "Inde - Contrat HAL de 650 crores pour la modernisation de 32 Dornier",
