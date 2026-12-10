@@ -629,25 +629,6 @@
   {
    "date": "2026-12-09",
    "date_incertaine": false,
-   "titre": "Allemagne - Commande de véhicules blindés Patria 6x6",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    276,
-    246
-   ],
-   "resume": "L'Allemagne a passé une commande de 248 véhicules blindés Patria 6x6 supplémentaires pour un montant supérieur à 540 millions de dollars.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/09/germany-patria-armored-vehicles/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-09",
-   "date_incertaine": false,
    "titre": "Royaume-Uni - Anduril sélectionné pour les drones loyal wingman de l'Armée britannique",
    "cat": "programme",
    "domaine": "Drones",
