@@ -536,24 +536,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "États-Unis - AeroVironment laser LOCUST X3",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'US Air Force a signé un contrat de 12,93 millions de dollars avec AeroVironment pour l'acquisition de son arme laser anti-drone LOCUST X3 en vue de phases de test.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/u-s-air-force-orders-locust-x3-counter-drone-laser-for-testing-as-demand-for-drone-defense-grows/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-09",
    "date_incertaine": false,
    "titre": "États-Unis - Démonstration du système anti-drone Leonidas d'Epirus",
@@ -606,25 +588,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-10",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "Allemagne / États-Unis - Premiers vols d'entraînement de pilotes allemands sur F-35A",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    276,
-    840
-   ],
-   "resume": "Les premiers pilotes de la Luftwaffe ont effectué leurs vols d'entraînement à bord de l'avion de chasse F-35A en Arkansas. L'Allemagne prévoit d'acquérir 35 exemplaires de cet appareil américain.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Facebook",
-   "lien": "https://www.facebook.com/deutschewellenews/videos/a-major-milestone-for-the-luftwaffe-the-first-german-pilots-flew-the-f-35a-fight/1667346111738910/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "valide"
   },
   {
    "date": "2026-12-09",
