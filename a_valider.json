@@ -156,24 +156,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-08",
-   "date_incertaine": false,
-   "titre": "LIFT décroche un contrat de 83,4 millions de dollars de l'US Air Force pour des casques de vol",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise LIFT a remporté un contrat de 83,4 millions de dollars auprès de l'US Air Force pour la fourniture de casques de vol de nouvelle génération.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Military Aerospace",
-   "lien": "https://www.militaryaerospace.com/home/article/55423549/lift-wins-834-million-air-force-contract-for-next-generation-flight-helmets",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-09",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-07",
    "date_incertaine": false,
    "titre": "L'Allemagne commande 16 hôpitaux de campagne protégés supplémentaires à Rheinmetall",
