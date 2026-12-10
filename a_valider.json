@@ -593,25 +593,6 @@
   {
    "date": "2026-12-09",
    "date_incertaine": false,
-   "titre": "Danemark : Choix et mise en service des drones intercepteurs BLAZE de fabrication lettone",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    208,
-    428
-   ],
-   "resume": "Le Danemark a choisi le drone intercepteur autonome BLAZE de l'entreprise lettone Origin Robotics pour équiper sa nouvelle flotte de véhicules anti-drones mobiles MODRIN. Les premiers systèmes armés sont déjà en service au sein des forces armées danoises.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/denmark-arms-ford-rangers-with-latvian-drone-interceptors/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-09",
-   "date_incertaine": false,
    "titre": "Pérou : Finalisation d'un accord pour 24 chasseurs F-16 Block 70",
    "cat": "vente",
    "domaine": "Aéronautique",
