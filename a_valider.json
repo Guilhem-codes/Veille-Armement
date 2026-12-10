@@ -741,42 +741,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-10",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-09",
-   "date_incertaine": false,
-   "titre": "Inde - Contrat HAL de 650 crores pour la modernisation de 32 Dornier",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    356
-   ],
-   "resume": "Le ministre de la Défense et HAL ont signé un contrat d'une valeur de 650 crores de roupies portant sur la modernisation des capteurs de 32 avions Dornier destinés aux garde-côtes indiens.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Times of India",
-   "lien": "https://timesofindia.indiatimes.com/defence/news/def-min-hal-sign-650-cr-deal-for-upgrading-sensors-of-32-dornier-aircraft-with-coast-guard/articleshow/136599248.cms",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-09",
-   "date_incertaine": false,
-   "titre": "France - Logic Instrument décroche deux contrats de défense",
-   "cat": "vente",
-   "domaine": "Électronique",
-   "pays": [
-    250
-   ],
-   "resume": "L'entreprise Logic Instrument a annoncé avoir décroché deux contrats dans le secteur de la défense, lui permettant de prévoir un chiffre d'affaires dépassant les 75 millions d'euros. Les détails précis des équipements ou des clients ne sont pas mentionnés.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Idéal Investisseur",
-   "lien": "https://www.ideal-investisseur.fr/actions-b/logic-instrument-decroche-deux-contrats-dans-la-defense-et-prevoit-de-depasser-75-m-de-chiffre-daffaires/31309.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "valide"
   }
  ]
 }
