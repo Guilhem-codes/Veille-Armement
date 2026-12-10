@@ -685,25 +685,6 @@
   {
    "date": "2026-12-09",
    "date_incertaine": false,
-   "titre": "Éthiopie - Émergence comme premier opérateur connu des drones de combat chinois Wing Loong III",
-   "cat": "vente",
-   "domaine": "Drones",
-   "pays": [
-    231,
-    156
-   ],
-   "resume": "L'Éthiopie apparaît comme le premier opérateur connu à exporter les drones de combat avancés Wing Loong III de fabrication chinoise. La présence d'un appareil a été observée aux côtés de nouvelles structures de type hangar construites entre septembre et octobre, suggérant une livraison récente.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Facebook",
-   "lien": "https://www.facebook.com/AddisstandardEng/posts/news-ethiopia-emerges-as-first-known-export-operator-of-chinas-wing-loong-iii-ad/1603042291861001/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-09",
-   "date_incertaine": false,
    "titre": "BAE Systems - Livraison de roquettes anti-drone APKWS à double mode",
    "cat": "antidrone",
    "domaine": "Anti-drone",
@@ -723,25 +704,6 @@
    ],
    "ajoute_le": "2026-12-10",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-09",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni - Anduril remporte la compétition pour développer un drone aillier pour les hélicoptères Apache",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    826,
-    840
-   ],
-   "resume": "L'entreprise Anduril a remporté une compétition au Royaume-Uni pour développer un drone aillier (wingman drone) destiné à accompagner les hélicoptères Apache de l'armée britannique.",
-   "incomplet": false,
-   "src": "C",
-   "media": "AeroTime",
-   "lien": "https://www.aerotime.aero/articles/anduril-uk-apache-wingman-drone-project-nyx",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-09",
