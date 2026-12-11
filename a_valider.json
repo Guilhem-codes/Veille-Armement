@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-10",
+ "mise_a_jour": "2026-12-11",
  "propositions": [
   {
    "date": "2026-12-08",
@@ -619,6 +619,430 @@
    "lien": "https://www.ariane.group/actualite/frappe-dans-la-profondeur-la-dga-commande-a-arianegroup-letude-de-levee-de-risques-pour-le-developpement-de-missiles-balistiques-conventionnels/",
    "autres_liens": [],
    "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "UK - Contrat de chasseur à réaction de 3,85 milliards de livres",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    826
+   ],
+   "resume": "Le Royaume-Uni a attribué un contrat de 3,85 milliards de livres sterling portant sur des avions de chasse. Selon les déclarations officielles, ce contrat vise à renforcer les capacités de défense du pays.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Sky News",
+   "lien": "https://news.sky.com/story/uks-3-85bn-fighter-jet-contract-will-make-war-less-likely-says-streeting-13622570",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "Kratos Defense - Contrat de production de système de défense aérienne",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Kratos Defense & Security Solutions a reçu un contrat de production unitaire d'environ 70 millions de dollars pour un système de défense aérienne.",
+   "incomplet": true,
+   "src": "C",
+   "media": "marketscreener.com",
+   "lien": "https://www.marketscreener.com/news/kratos-defense-security-solutions-inc-receives-approximate-70-million-air-defense-system-single-ce7850d8d880f62d",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "Rheinmetall - Maquette du futur véhicule de défense aérienne allemand",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    276
+   ],
+   "resume": "Rheinmetall a dévoilé une maquette représentant le futur véhicule de transport de missiles pour la défense aérienne de l'Allemagne.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Breaking Defense",
+   "lien": "https://breakingdefense.com/2026/12/rheinmetall-unveils-mock-up-of-germanys-future-air-defense-missile-vehicle/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "Anduril - Drones fidèles d'accompagnement pour l'Armée britannique",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    826,
+    840
+   ],
+   "resume": "Anduril a remporté un contrat pour développer des drones autonomes de type \"loyal wingman\" destinés à opérer avec les hélicoptères d'attaque Apache de l'armée britannique.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/anduril-wins-contract-to-develop-autonomous-loyal-wingman-drones-for-british-army-apache-attack-helicopters/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "Lockheed Martin - Contrat de réseaux remorqués multifonctions pour l'US Navy",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    840
+   ],
+   "resume": "Lockheed Martin a remporté un contrat de 40,8 millions de dollars auprès de la marine américaine pour la fourniture de réseaux remorqués multifonctions.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Military Aerospace",
+   "lien": "https://www.militaryaerospace.com/sensors/article/55424221/lockheed-martin-wins-408-million-navy-contract-for-multifunction-towed-arrays",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "États-Unis : Le détecteur de drones VICTOR V3 de Lighthouse Avionics intégré au marché du Pentagone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise américaine Lighthouse Avionics a annoncé mercredi que son système de détection de drones VICTOR V3 a été accepté dans le catalogue en ligne du gouvernement américain Counter-Unmanned Aircraft Systems Marketplace. Cette intégration permet aux unités militaires et aux agences fédérales autorisées de commander cet équipement de lutte anti-drone.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/ohio-firms-passive-drone-detector-joins-pentagons-marketplace/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni : BAE Systems décroche un contrat de 5 milliards de dollars pour le soutien des chasseurs Typhoon",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    826
+   ],
+   "resume": "BAE Systems a remporté un contrat d'une valeur de 5 milliards de dollars visant à assurer le soutien des chasseurs Typhoon de la Royal Air Force britannique.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Bloomberg.com",
+   "lien": "https://www.bloomberg.com/news/articles/2026-12-11/bae-lands-3-85-billion-contract-to-support-uk-typhoon-fighters",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "États-Unis : BAE Systems modernisera les véhicules de dépannage M88A2 Hercules de l'US Army pour 136,8 millions de dollars",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    840
+   ],
+   "resume": "BAE Systems a obtenu un contrat de 136,8 millions de dollars pour la mise à niveau des véhicules de dépannage M88A2 Hercules de l'US Army.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/bae-systems-to-upgrade-u-s-armys-m88a2-hercules-recovery-vehicles-under-136-8-million-contract/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni : Anduril UK sélectionné pour construire les drones d'accompagnement Apache dans le cadre du projet Nyx",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    826
+   ],
+   "resume": "La Grande-Bretagne a choisi Anduril UK pour construire des drones dits 'wingman' destinés à accompagner les hélicoptères Apache, à travers un contrat de 27 millions de livres sterling dans le cadre du projet Nyx.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The SOFX Report",
+   "lien": "https://www.sofx.com/britain-picks-anduril-uk-to-build-apache-wingman-drones-under-27m-project-nyx-deal/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "États-Unis : Karman décroche un contrat de 300 millions de dollars auprès de L3Harris pour des tuyères de moteurs fusées",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "Le fabricant américain Karman Space & Defense a signé un accord à long terme d'une valeur initiale de 300 millions de dollars pour fournir à L3Harris des assemblages de tuyères de moteurs à androgène solide, dans le cadre des efforts américains visant à accélérer la production de missiles.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/10/karman-solid-rocket-motor-nozzles/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "États-Unis : Contrat de soutien logistique F-35 pour Lockheed Martin",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "Le Pentagone a signé un contrat d'une valeur maximale de 3,9 milliards de dollars avec Lockheed Martin afin de fournir un soutien logistique pour les chasseurs F-35 à travers le monde.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/f-35-contract-wave-lockheed-and-pratt-whitney-secure-up-to-6-7-billion-in-three-weeks/",
+   "autres_liens": [
+    {
+     "media": "Defence Industry Europe",
+     "lien": "https://defence-industry.eu/f-35-contract-wave-lockheed-and-pratt-whitney-secure-up-to-6-7-billion-in-three-weeks/"
+    }
+   ],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "France : Premier vol d'essai d'un Mirage 2000D équipé d'un logiciel d'intelligence artificielle",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    250
+   ],
+   "resume": "L'Armée de l'air et de l'espace française a effectué son premier vol avec un Mirage 2000D doté d'un logiciel d'intelligence artificielle développé par Thales. Cet essai, réalisé le 8 décembre, vise à tester la planification automatique de routes de vol à travers des zones couvertes par des défenses aériennes ennemie.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/france-starts-ai-flight-tests-on-modified-mirage-2000ds/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": true,
+   "titre": "Russie - Renforcement des défenses à Kaliningrad",
+   "cat": "programme",
+   "domaine": "Armement",
+   "pays": [
+    643
+   ],
+   "resume": "Le président russe a annoncé que son pays renforcerait les défenses militaires de l'enclave de Kaliningrad et y déployerait de nouvelles armes, invoquant des menaces occidentales. Aucun détail précis sur les équipements ou les calendriers n'a été fourni dans l'article.",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/10/russia-strengthen-kaliningrad/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni / États-Unis - Anduril développe des drones pour les hélicoptères Apache",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    826,
+    840
+   ],
+   "resume": "L'armée britannique a engagé la filiale britannique d'Anduril pour développer des drones autonomes de type « loyal wingman ». Ces appareils voleront en amont des hélicoptères d'attaque Apache pour détecter les menaces et aider les équipages à cibler leurs objectifs.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/anduril-wins-contract-to-develop-autonomous-loyal-wingman-drones-for-british-army-apache-attack-helicopters/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Corée du Sud - Hanwha dévoile sept prototypes de véhicules blindés",
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "pays": [
+    410
+   ],
+   "resume": "Hanwha Aerospace a dévoilé les prototypes de sept nouveaux véhicules de combat lors d'un événement de deux jours les 9 et 10 décembre à Changwon. Parmi ces nouveautés figurent un véhicule de combat d'infanterie de 45 tonnes, une version sans pilote du K21 et un obusier automoteur sur roues de 155 mm.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/hanwha-rolls-out-seven-new-armored-vehicle-prototypes/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": true,
+   "titre": "Ukraine - Nouvelle entreprise de défense dévoile un drone similaire au Molniya russe",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    804,
+    643
+   ],
+   "resume": "Une entreprise de défense ukrainienne a dévoilé un nouveau drone dont la conception est similaire à celle du drone russe Molniya. Aucun détail technique supplémentaire ni calendrier de production n'est fourni.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Gwara Media",
+   "lien": "https://gwaramedia.com/en/ukrainian-defense-company-unveils-drone-similar-to-russias-molniya/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat de capteurs anti-drone de 500 millions de dollars pour L3Harris",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L3Harris a décroché un contrat d'une valeur de 500 millions de dollars auprès de l'Armée américaine pour la fourniture de capteurs destinés à la lutte anti-drone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Israel Defense",
+   "lien": "https://www.israeldefense.co.il/en/node/73924",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "États-Unis - Kratos remporte un contrat de 70 millions de dollars pour du matériel de défense aérienne",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "Kratos Defense & Security Solutions a remporté un contrat d'une valeur de 70 millions de dollars portant sur la fourniture de matériel destiné à la défense aérienne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Investing.com",
+   "lien": "https://www.investing.com/news/company-news/kratos-wins-70m-contract-for-air-defense-hardware-93CH-5079309",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "Vietnam - Viettel dévoile plus de 110 nouveaux produits de défense",
+   "cat": "nouveau",
+   "domaine": "Armement",
+   "pays": [
+    704
+   ],
+   "resume": "L'entreprise Viettel a dévoilé plus de 110 nouveaux produits de défense lors de l'exposition internationale de défense du Vietnam en 2026. L'événement met en avant de nouvelles innovations technologiques nationales.",
+   "incomplet": false,
+   "src": "C",
+   "media": "PR Newswire",
+   "lien": "https://www.prnewswire.com/news-releases/viettel-unveils-over-110-new-products-at-vietnam-international-defence-expo-2026-302963627.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "Suède - FMV signe un accord de maintenance pour le FPL 100",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    752
+   ],
+   "resume": "L'Administration suédoise des matériels de défense (FMV) a signé un accord de maintenance concernant l'aéronef FPL 100. Cet accord garantit le soutien logistique et technique de cet équipement.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Nordic Defence Sector",
+   "lien": "https://nordicdefencesector.com/en/article/fmv-signs-maintenance-contract-for-fpl-100",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": true,
+   "titre": "Corée du Sud / Pérou - HD Hyundai en passe de conclure un accord de sous-marins de 1,5 milliard de dollars",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    410,
+    604
+   ],
+   "resume": "L'industriel HD Hyundai est sur le point de finaliser un contrat de sous-marins évalué à 1,5 milliard de dollars avec le Pérou, alors que Séoul et Lima s'apprêtent à tenir des discussions de défense la semaine prochaine.",
+   "incomplet": false,
+   "src": "C",
+   "media": "KED Global",
+   "lien": "https://www.kedglobal.com/aerospace-defense/newsView/ked202612100009",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat de construction de chasseurs F-16 par Lockheed Martin",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "Lockheed Martin a signé un nouveau contrat pour construire des chasseurs F-16 dans son usine de Greenville pour un pays étranger. Aucun détail financier ou quantitatif précis n'est mentionné dans l'article.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Post and Courier",
+   "lien": "https://www.postandcourier.com/greenville/business/lockheed-martin-peru-fight-jets-contract-f16/article_c86ea58c-37ef-4ad7-8010-0c1cafd9861b.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni - Choix d'Anduril pour développer des drones 'loyal wingman' pour les Apache",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    826,
+    840
+   ],
+   "resume": "Le Royaume-Uni a sélectionné l'entreprise Anduril afin de développer des drones de type 'loyal wingman' destinés à opérer avec les hélicoptères Apache. L'annonce a été rapportée par Reuters.",
+   "incomplet": false,
+   "src": "A",
+   "media": "Reuters",
+   "lien": "https://www.reuters.com/business/aerospace-defense/uk-picks-anduril-develop-apache-loyal-wingman-drones-2026-12-10/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
    "statut": "à vérifier"
   }
  ]
