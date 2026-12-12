@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-11",
+ "mise_a_jour": "2026-12-12",
  "propositions": [
   {
    "date": "2026-12-08",
@@ -1043,6 +1043,583 @@
    "lien": "https://www.reuters.com/business/aerospace-defense/uk-picks-anduril-develop-apache-loyal-wingman-drones-2026-12-10/",
    "autres_liens": [],
    "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "États-Unis - Oshkosh Defense - JLTV",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    840
+   ],
+   "resume": "L'US Marine Corps a attribué un contrat de 152 millions de dollars à Oshkosh Defense, sélectionné comme second fabricant pour le véhicule tactique léger JLTV. Ces camions doivent équiper des unités pour des systèmes de défense aérienne et de missiles anti-navires.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/u-s-marine-corps-selects-oshkosh-defense-as-second-production-source-for-jltv-in-152-million-contract/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "États-Unis - Raytheon - Radar LTAMDS",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "Raytheon a achevé l'agrandissement de son usine d'Andover dans le Massachusetts, d'un montant de 53 millions de dollars et d'une superficie d'environ 2 100 mètres carrés. Cet investissement vise à accélérer la production du radar LTAMDS destiné à remplacer celui des batteries Patriot de l'US Army.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/raytheon-expands-massachusetts-plant-to-build-more-ltamds/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni - RAF - Maintenance des Typhoon",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    826
+   ],
+   "resume": "La Royal Air Force a conclu un contrat de maintenance de 3,85 milliards de livres sterling pour ses avions de combat Typhoon, intégrant l'utilisation de l'intelligence artificielle et de lasers.",
+   "incomplet": false,
+   "src": "B",
+   "media": "BBC",
+   "lien": "https://www.bbc.com/news/articles/c5m2lj1e89pwo",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "États-Unis - L3Harris - Capteurs anti-drone WESCAM",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L3Harris a décroché un contrat IDIQ de 500 millions de dollars auprès de l'US Army pour la fourniture de capteurs anti-drone WESCAM.",
+   "incomplet": false,
+   "src": "A",
+   "media": "GovCon Wire",
+   "lien": "https://www.govconwire.com/articles/l3harris-army-wescam-counter-uas-idiq-jiatf-401",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Allemagne - Rheinmetall - Véhicule lance-missiles",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    276
+   ],
+   "resume": "Rheinmetall a dévoilé un nouveau véhicule lance-missiles destiné à la branche de défense aérienne de l'armée de terre allemande.",
+   "incomplet": true,
+   "src": "B",
+   "media": "Defense News",
+   "lien": "https://www.defensenews.com/global/europe/2026/12/11/rheinmetall-unveils-missile-vehicle-for-germanys-revived-army-air-defense-branch/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Italie - OCCAR - Sous-marins U212 NFS",
+   "cat": "programme",
+   "domaine": "Naval",
+   "pays": [
+    380
+   ],
+   "resume": "L'OCCAR a signé le neuvième amendement au contrat relatif aux sous-marins italiens U212 NFS.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Baird Maritime",
+   "lien": "https://www.bairdmaritime.com/security/naval/naval-submersibles/u212-nfs-submarine-contract-amendment",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "Airbus - Nouvel avion ravitailleur",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    250
+   ],
+   "resume": "Un nouvel avion ravitailleur militaire d'Airbus a effectué son premier vol, affichant une économie de carburant de 8 %.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Interesting Engineering",
+   "lien": "https://interestingengineering.com/military/airbus-a330-mrtt-completes-maiden-flight",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "France - MBDA et DGA - MdCN Mk2",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    250
+   ],
+   "resume": "La Direction générale de l'Armement (DGA) et MBDA ont signé le contrat de développement et de production du missile de croisière naval MdCN Mk2. Cette nouvelle génération de missile, destinée aux frégates et sous-marins d'attaque français, offre une portée supérieure à 1 000 kilomètres.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Mer et Marine",
+   "lien": "https://www.meretmarine.com/fr/defense/mbda-et-la-direction-generale-de-l-armement-dga-signent-le-contrat-de-developpement-et-de-production",
+   "autres_liens": [
+    {
+     "media": "The Defense Post",
+     "lien": "https://thedefensepost.com/2026/12/11/france-orders-next-generation-naval-cruise-missile-with-1000-km-range/"
+    }
+   ],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "États-Unis - Northrop Grumman : essai en vol du missile SiAW depuis un F-16 et un F-35A",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "Le nouveau missile air-sol SiAW développé par Northrop Grumman pour l'US Air Force a passé avec succès un test en vol après avoir été tiré depuis un chasseur F-16. L'essai a permis de valider les fonctions critiques de guidage, de navigation et d'exécution de mission, tout en préparant son intégration sur le F-35A.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/northrop-grumman-says-siaw-missile-designed-to-strike-enemy-launchers-passed-key-flight-test-from-f-16-fighter/",
+   "autres_liens": [
+    {
+     "media": "The Defence Blog – Military and Defense News",
+     "lien": "https://defence-blog.com/northrop-tests-new-missile-made-to-hit-mobile-air-defenses/"
+    }
+   ],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Pologne - Système anti-drone SAN : premiers tirs réels",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    616
+   ],
+   "resume": "La Pologne a réalisé les premiers tirs réels de son système anti-drone SAN. Ces essais marquent une étape importante dans le développement et la validation de cette solution de lutte anti-drone.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Defense Mirror",
+   "lien": "https://defensemirror.com/news/42529",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat de matériel de combat sous-marin pour les États-Unis, le Royaume-Uni et l'Australie",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    840,
+    826,
+    36
+   ],
+   "resume": "Une entreprise du Minnesota a remporté un contrat d'une valeur de 242 millions de dollars portant sur du matériel de combat sous-marin destiné aux forces navales des États-Unis, du Royaume-Uni et de l'Australie.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/11/submarine-combat-hardware-us-uk-australia/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "France - Airbus : début des essais en vol de l'hélicoptère d'attaque Tigre Mark III",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    250
+   ],
+   "resume": "Airbus a débuté les essais en vol de la version modernisée de son hélicoptère d'attaque, le Tigre Mark III. Cette phase de test marque une avancée majeure pour ce programme de modernisation aéronautique militaire.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Vertical Mag",
+   "lien": "https://verticalmag.com/press-releases/airbus-attack-helicopter-tiger-mark-iii-starts-flight-testing/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Inde - Ministère de la Défense : contrat avec HAL pour des équipements infrarouges",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    356
+   ],
+   "resume": "Le ministère indien de la Défense a signé un contrat avec l'entreprise Hindustan Aeronautics Limited (HAL) pour l'acquisition de systèmes optiques et infrarouges avancés (Electro Optical Infra).",
+   "incomplet": false,
+   "src": "A",
+   "media": "News On AIR",
+   "lien": "https://newsonair.gov.in/defence-ministry-signs-contract-with-hal-for-procurement-installation-integration-of-upgraded-eo-ir-system-on-32-indian-coast-guard-dornier-aircraft/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "France - MBDA : signature d'un contrat pour un nouveau missile de croisière naval",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    250
+   ],
+   "resume": "MBDA a signé un contrat avec l'armée française pour le développement et la fourniture de son nouveau missile de croisière naval destiné à la frappe dans la profondeur.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Yahoo Actualités",
+   "lien": "https://fr.news.yahoo.com/frappe-profondeur-mbda-signe-contrat-125036864.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Pologne - HSW : accord pour la production locale de transmissions Allison pour le véhicule Borsuk",
+   "cat": "programme",
+   "domaine": "Terrestre",
+   "pays": [
+    616,
+    840
+   ],
+   "resume": "L'entreprise polonaise Huta Stalowa Wola (HSW) a conclu un accord pour produire sur le territoire national les boîtes de vitesses Allison destinées à ses véhicules de combat d'infanterie chenillés Borsuk, assurant ainsi la production domestique d'un composant essentiel de la chaîne cinématique.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/11/polands-hsw-to-build-allison-transmissions-for-borsuk-combat-vehicles/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "États-Unis/Roumanie : Changement de commandement sur le site Aegis Ashore",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840,
+    642
+   ],
+   "resume": "Le commandant Sean Harney a pris le commandement du site de défense antimissile Aegis Ashore de l'U.S. Navy à Deveselu en Roumanie. Il succède au commandant Carleigh Gregory, à la suite de mises à niveau du radar.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/u-s-navy-says-new-commander-takes-over-at-romanias-aegis-ashore-site-after-radar-upgrades/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "France : Essai d'une IA de reconnaissance vocale sur Mirage 2000",
+   "cat": "nouveau",
+   "domaine": "Électronique",
+   "pays": [
+    250
+   ],
+   "resume": "Un chasseur Mirage 2000 français a effectué un vol d'essai équipé d'un programme d'intelligence artificielle développé par la DGA. Ce système écoute les instructions tactiques, les transcrit en temps réel et en extrait les mots-clés afin d'alléger la charge de travail des pilotes.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/france-tests-voice-recognition-ai-on-mirage-2000-fighter/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Pérou : Signature d'un deuxième contrat pour 12 chasseurs F-16 Block 70",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    604,
+    840
+   ],
+   "resume": "Le Pérou a signé un second contrat portant sur l'acquisition de 12 avions de chasse F-16 Block 70 supplémentaires.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Overt Defense -",
+   "lien": "https://www.overtdefense.com/2026/12/11/peru-signs-second-contract-for-12-additional-f-16-block-70-jets/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Vietnam/France : Viettel signe un accord de coopération avec une filiale d'Airbus",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    704,
+    250
+   ],
+   "resume": "L'entreprise vietnamienne Viettel a signé un accord de coopération dans l'industrie des hélicoptères avec une filiale d'Airbus.",
+   "incomplet": true,
+   "src": "A",
+   "media": "Reuters",
+   "lien": "https://www.reuters.com/markets/emerging/vietnams-viettel-signs-helicopter-industry-cooperation-deal-with-airbus-unit-2026-12-11/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Ukraine : Reactive Drone dévoile le mini-drone Kazhan Mini S",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    804
+   ],
+   "resume": "L'entreprise Reactive Drone a dévoilé son nouveau mini-drone nommé Kazhan Mini S. Cet appareil dispose d'une portée de 50 kilomètres et d'une connectivité Starlink.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Мілітарний",
+   "lien": "https://militarnyi.com/en/news/50-km-range-starlink-reactive-drone-kazhan-mini-s-drone/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "États-Unis : Oshkosh Defense retenu comme seconde source de production pour le JLTV",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    840
+   ],
+   "resume": "Le Corps des Marines américain a attribué à Oshkosh Defense un contrat d'une valeur de 152 millions de dollars pour devenir la seconde source de production des véhicules blindés JLTV.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/u-s-marine-corps-selects-oshkosh-defense-as-second-production-source-for-jltv-in-152-million-contract/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Inde : Contrat de modernisation d'avions des garde-côtes avec HAL",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    356
+   ],
+   "resume": "Le ministère de la Défense indien a signé un contrat d'une valeur de 650 crores de roupies avec Hindustan Aeronautics Limited (HAL) pour la modernisation d'appareils destinés aux garde-côtes.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Electronics For You BUSINESS",
+   "lien": "https://www.electronicsforyou.biz/industry-buzz/ministry-of-defence-signs-rs-650-crore-contract-with-hal-for-coast-guard-aircraft-upgrade/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "France : Commande du missile de croisière MdCN Mk2",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    250
+   ],
+   "resume": "La France a officiellement commandé le missile de croisière MdCN Mk2. Ce nouveau modèle est annoncé comme plus furtif et doté d'une portée supérieure à 1 000 kilomètres.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Forum Militaire",
+   "lien": "https://www.forum-militaire.fr/le-tomahawk-americain-a-desormais-un-rival-europeen-sous-contrat-la-france-commande-le-mdcn-mk2-un-missile-de-croisiere-plus-furtif-a-plus-de-1-000-km/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Brésil/Pays-Bas/Autriche/Suède : Premier vol du transporteur C-390 commandé conjointement",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    76,
+    528,
+    40
+   ],
+   "resume": "Embraer a réalisé le premier vol du premier avion de transport C-390 construit dans le cadre d'une commande conjointe passée par les Pays-Bas, l'Autriche et la Suède.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/11/embraer-flies-first-c-390-airlifter-ordered-by-netherlands-austria-sweden/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "France : Vol d'essai d'un drone propulsé par une batterie thermique",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    250
+   ],
+   "resume": "La Direction générale de l'armement (DGA) a annoncé la réalisation de premiers vols réussis du démonstrateur POWER. Ce drone utilise une batterie thermique à usage unique, habituellement réservée aux missiles et aux fusées spatiales, en remplacement des traditionnelles batteries lithium-ion.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/france-flies-drone-on-missile-style-thermal-battery/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "États-Unis : Contrat de 70 millions de dollars pour Kratos dans le cadre d'un programme de défense aérienne",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Kratos a décroché un contrat d'une valeur de 70 millions de dollars pour fabriquer du matériel destiné à un programme de défense aérienne non divulgué.",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/11/kratos-hardware-air-defense-program/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "Rheinmetall : Dévoilement d'un nouveau véhicule lance-missiles de défense aérienne",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    276
+   ],
+   "resume": "L'industriel Rheinmetall a dévoilé pour la première fois son nouveau véhicule lance-missiles de défense aérienne.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Rheinmetall",
+   "lien": "https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-10-rheinmetall-unveils-its-new-air-defence-missile-vehicle-for-the-first-time",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "États-Unis : Helsing USA remporte un contrat du DoD pour les drones d'attaque HX-2",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "Helsing USA a remporté un contrat auprès du département de la Défense des États-Unis (DoD) portant sur des drones d'attaque HX-2.",
+   "incomplet": true,
+   "src": "B",
+   "media": "Janes Defence Intelligence",
+   "lien": "https://www.janes.com/defence-intelligence-insights/defence-news/air/helsing-usa-wins-dod-contract-for-hx-2-strike-drones",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Pérou - Lockheed Martin : Doublement de la commande de chasseurs F-16",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    604,
+    840
+   ],
+   "resume": "Le Pérou a doublé sa commande de chasseurs F-16 auprès de l'industriel Lockheed Martin à Greenville.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Hilton Head Island Packet",
+   "lien": "https://www.islandpacket.com/news/state/south-carolina/article318508628.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Ukraine : Dévoilement de deux nouveaux drones d'attaque connectés par Starlink",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    804
+   ],
+   "resume": "L'Ukraine a dévoilé deux nouveaux modèles de drones d'attaque caractérisés par une portée étendue et l'intégration d'une connectivité par satellite Starlink.",
+   "incomplet": false,
+   "src": "C",
+   "media": "L'Indépendant",
+   "lien": "https://www.lindependant.fr/2026/12/11/guerre-en-ukraine-dotes-dune-connectivite-par-satellite-starlink-et-dune-portee-etendue-lukraine-devoile-deux-nouveaux-drones-dattaque-13696285.php",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "États-Unis : Contrats de 87 millions de dollars pour Critical Materials Group dans la modernisation des énergétiques",
+   "cat": "programme",
+   "domaine": "Munitions",
+   "pays": [
+    840
+   ],
+   "resume": "La startup texane Critical Materials Group a décroché 87 millions de dollars de contrats auprès du gouvernement américain afin de moderniser la production de matériaux énergétiques de nouvelle génération destinés aux munitions.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/11/critical-materials-us-energetics-production/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
    "statut": "à vérifier"
   }
  ]
