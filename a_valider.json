@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-12",
+ "mise_a_jour": "2026-12-13",
  "propositions": [
   {
    "date": "2026-12-08",
@@ -1620,6 +1620,502 @@
    "lien": "https://thedefensepost.com/2026/12/11/critical-materials-us-energetics-production/",
    "autres_liens": [],
    "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "Lettonie - Entrainement d'un peloton de chasseurs de drones avec des intercepteurs explosifs",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    428
+   ],
+   "resume": "La Lettonie a fait passer un nouveau peloton de la Garde nationale par des exercices de tir réel avec des drones intercepteurs armés d'explosifs. Ces équipements visent à protéger Riga et la frontière orientale contre des drones hostiles.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/12/latvia-trains-new-drone-hunting-platoon-with-live-explosive-interceptors/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "États-Unis - Tir réel d'un missile AIM-120 par un drone Fury commandé par un F-15EX",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "L'armée de l'air américaine a utilisé un chasseur F-15EX pour ordonner à un drone YFQ-44 Fury de tirer un missile air-air AIM-120 sur une cible réelle lors de l'exercice Emerald Flag, marquant la première fois qu'un tel drone réalise cette opération.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/u-s-air-force-says-fury-and-vengeance-drones-carried-out-live-fire-and-teamed-with-fighters-at-emerald-flag/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "Kosovo - Achat du premier système de défense aérienne EAGLS X aux États-Unis",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "Le Kosovo a signé un contrat avec l'entreprise américaine MSI Defense Solutions pour l'acquisition du système de défense aérienne EAGLS X. Annoncé par le ministre de la Défense Ejup Maqedonci, cet accord dote pour la première fois la Force de sécurité du Kosovo d'une capacité de défense aérienne par missiles.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/kosovo-buys-its-first-air-defense-missile-system-from-the-u-s/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "Allemagne - Projet d'achat record de roquettes Elbit auprès d'Israël",
+   "cat": "programme",
+   "domaine": "Munitions",
+   "pays": [
+    276,
+    376
+   ],
+   "resume": "L'Allemagne avance vers la conclusion d'un accord d'armement record estimé à 7 milliards d'euros portant sur l'achat de roquettes fabriquées par l'entreprise israélienne Elbit Systems.",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Jerusalem Post",
+   "lien": "https://www.jpost.com/defense-and-tech/article-917927",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "Israël - Projet d'acquisition d'un million de drones d'attaque par Tsahal",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    376
+   ],
+   "resume": "Les Forces de défense israéliennes (Tsahal) prévoient d'acquérir un million de drones d'attaque au cours des trois prochaines années.",
+   "incomplet": false,
+   "src": "C",
+   "media": "CTech",
+   "lien": "https://www.calcalistech.com/ctechnews/article/jqyg11bu5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "Corée du Sud - Poursuite de négociations pour une vente de sous-marins au Pérou",
+   "cat": "programme",
+   "domaine": "Naval",
+   "pays": [
+    410,
+    604
+   ],
+   "resume": "La Corée du Sud poursuit une démarche commerciale en Amérique latine visant à conclure un accord de 1,5 milliard de dollars avec le Pérou pour la fourniture de sous-marins.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Businesskorea",
+   "lien": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283584",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Airbus - Premier vol du ravitailleur nouvelle génération A330 MRTT+",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    250
+   ],
+   "resume": "L'avion ravitailleur de nouvelle génération Airbus A330 MRTT+ a effectué son premier vol.",
+   "incomplet": false,
+   "src": "C",
+   "media": "MiGFlug",
+   "lien": "https://migflug.com/afterburner/airbus-a330-mrtt-plus-first-flight-toulouse-thailand-2026/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Portugal - Intensification de la compétition pour le contrat de chasseurs",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    620,
+    250,
+    840
+   ],
+   "resume": "La compétition pour le choix des futurs avions de combat du Portugal s'intensifie, la France, les États-Unis et la Suède étant en lice pour emporter le contrat.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence24.com",
+   "lien": "https://defence24.com/geopolitics/portugals-fighter-jet-competition-intensifies-france-the-us-and-sweden-fight-for-the-contract",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "Canada et Inde - Signature d'un accord de défense lors de la visite de Narendra Modi",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    124,
+    356
+   ],
+   "resume": "Le Canada et l'Inde ont conclu des discussions commerciales et signé un accord de défense à l'occasion de la visite du Premier ministre Narendra Modi à Ottawa.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Yahoo! Finance Canada",
+   "lien": "https://ca.finance.yahoo.com/news/indian-prime-minister-narendra-modi-110019893.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "Chine : dévoilement d'un nouveau navire de guerre modulaire pour drones pentamarans",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a dévoilé un nouveau navire de guerre modulaire pour drones long de 187 pieds, doté de cinq coques et d'un déplacement de 463 tonnes.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Interesting Engineering",
+   "lien": "https://interestingengineering.com/military/china-flying-blade-drone-warship",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "Rheinmetall : dévoilement d'un nouveau véhicule de missiles de défense aérienne",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    276
+   ],
+   "resume": "L'entreprise Rheinmetall a dévoilé un nouveau véhicule armé de missiles destiné à la défense aérienne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Asia Pacific Defence Reporter",
+   "lien": "https://asiapacificdefencereporter.com/posts/rheinmetall-unveils-new-air-defence-missile-vehicle-for-the-first-time",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "Japon : essais réussis pour le missile de croisière Type 12 lancé par navire",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    392
+   ],
+   "resume": "Le Japon a mené avec succès six tirs d'essai de la version navale de son missile à longue portée Type 12 amélioré, rapprochant l'arme d'une finalisation imminente pour sa marine.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/12/japan-nears-completion-of-ship-launched-type-12-long-range-missile/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "Allemagne et Ukraine : production en série des robots terrestres TerMIT",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    276,
+    804
+   ],
+   "resume": "Une coentreprise germano-ukrainienne a débuté la fabrication de véhicules terrestres sans équipage TerMIT en Allemagne pour les forces armées ukrainiennes. Cette production fait suite à une première commande portant sur 2 000 unités de ces véhicules robotisés.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/ukraines-battle-tested-termit-ground-robot-goes-into-production-in-germany-under-2000-unit-order/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "États-Unis : contrat de recherche radar MIMO attribué par l'US Army à l'Université du Kansas",
+   "cat": "programme",
+   "domaine": "Électronique",
+   "pays": [
+    840
+   ],
+   "resume": "L'US Army a attribué au Centre de recherche de l'Université du Kansas un contrat d'une valeur maximale de 27,8 millions de dollars pour des services de recherche et développement dans le domaine des radars MIMO et de la détection du spectre électromagnétique. Le contrat s'étend jusqu'au 10 décembre 2031.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/u-s-army-awards-university-of-kansas-27-8m-for-mimo-radar-research/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "Kosovo : signature d'un contrat pour un premier système de défense aérienne avec une entreprise américaine",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "Le Kosovo a signé un contrat pour l'acquisition de son tout premier système de missile de défense aérienne auprès d'une entreprise américaine.",
+   "incomplet": true,
+   "src": "C",
+   "media": "IntelliNews",
+   "lien": "https://www.intellinews.com/kosovo-signs-contract-for-first-air-defence-missile-system-with-us-company/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "États-Unis : Anduril, Palantir et SpaceX retenus pour le concours de flottes de drones du Pentagone",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "Le Pentagone a attribué son concours de flottes de drones d'une valeur de 100 millions de dollars aux entreprises Anduril, Palantir et SpaceX.",
+   "incomplet": false,
+   "src": "C",
+   "media": "DroneXL",
+   "lien": "https://dronexl.co/2026/12/12/pentagon-avo-challenge-winners-anduril-palantir-spacex/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "États-Unis : Kratos décroche un contrat de production pour un système de défense aérienne",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Kratos a décroché un contrat de production d'un montant de près de 70 millions de dollars portant sur un système de défense aérienne.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Defensehere",
+   "lien": "https://defensehere.com/fr/kratos-decroche-un-contrat-de-production-de-pres-de-70-millions-de-dollars-pour-un-systeme-de-defense-aerienne/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "États-Unis - Royaume-Uni : Northrop Grumman reçoit un contrat pour des lance-missiles",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    840,
+    826
+   ],
+   "resume": "La marine américaine a attribué à Northrop Grumman un contrat de 86,9 millions de dollars pour la fabrication de lance-missiles destinés aux sous-marins nucléaires lanceurs d'engins de classe Columbia américains et Dreadnought britanniques. Les travaux s'étaleront jusqu'au 8 janvier 2032.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/northrop-grumman-gets-86-9m-for-columbia-dreadnought-missile-launchers/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni : BAE Systems remporte un contrat de maintenance pour la flotte de Typhoon",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    826
+   ],
+   "resume": "BAE Systems a remporté un contrat d'une durée de 10 ans et d'un montant de 3,85 milliards de livres sterling pour assurer le maintien en condition opérationnelle de la flotte d'avions de combat Typhoon de la Royal Air Force.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Defense News",
+   "lien": "https://www.defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "États-Unis : Carnegie Robotics décroche un contrat de l'US Army",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Carnegie Robotics a décroché un contrat de 605,7 millions de dollars auprès de l'US Army dans le cadre de programmes liés à l'intelligence artificielle physique pour la défense.",
+   "incomplet": true,
+   "src": "C",
+   "media": "AI Insider",
+   "lien": "https://theaiinsider.tech/2026/12/11/defense-physical-ai-roundup-carnegie-robotics-wins-605-7m-us-army-contract-as-auterion-raises-150m-in-series-c-funding/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "France - Espagne : Airbus lance les essais en vol du Tigre Mk III",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    250,
+    724
+   ],
+   "resume": "Airbus a débuté les essais en vol de l'hélicoptère d'attaque Tigre Mk III, une version modernisée développée pour la France et l'Espagne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/airbus-begins-flight-tests-of-tiger-mk-iii-attack-helicopter-upgraded-for-france-and-spain/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "Taïwan : Réception des premiers drones MQ-9B SkyGuardian",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    158,
+    840
+   ],
+   "resume": "Taïwan a officiellement accepté ses deux premiers drones de surveillance à longue autonomie MQ-9B SkyGuardian afin de surveiller l'activité autour de l'île.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/12/taiwan-formally-accepts-first-mq-9b-skyguardian-surveillance-drones/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "Finlande - Allemagne : Accord entre Patria, RENK et Diehl Defence pour un prototype terrestre non habité",
+   "cat": "programme",
+   "domaine": "Terrestre",
+   "pays": [
+    246,
+    276
+   ],
+   "resume": "Les entreprises Patria, RENK et Diehl Defence ont conclu un accord pour développer une version non habitée du véhicule blindé TRACKX de Patria. Un prototype opérationnel doit être dévoilé à la mi-2027.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/patria-renk-and-diehl-defence-agree-to-develop-an-uncrewed-prototype-of-the-trackx-armoured-vehicle/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "États-Unis : Oshkosh décroche un contrat JLTV pour le Corps des Marines",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    840
+   ],
+   "resume": "Le Corps des Marines américain a attribué à Oshkosh Defense un contrat de 152 millions de dollars pour la production du véhicule tactique léger JLTV, le service ayant choisi l'entreprise comme seconde source de production face aux retards de livraison du modèle plus récent d'AM General.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/oshkosh-returns-to-jltv-production-with-152m-marine-corps-deal/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": true,
+   "titre": "Royaume-Uni - Contrat de chasseur à réaction pour 3,85 milliards de livres",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    826
+   ],
+   "resume": "Le secrétaire à la Défense britannique a annoncé un nouveau contrat pour un chasseur à réaction d'une valeur de 3,85 milliards de livres sterling. Aucun détail supplémentaire sur l'industriel ou le modèle exact n'est précisé dans le texte.",
+   "incomplet": true,
+   "src": "C",
+   "media": "ITN",
+   "lien": "https://www.itn.co.uk/news/defence-sec-announces-new-ps385-billion-fighter-jet-contract-0",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": true,
+   "titre": "Israël - Commande de lutte anti-drone AeroNous par le ministère de la Défense",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    376
+   ],
+   "resume": "La société AeroNous a remporté une commande d'une valeur de 37 millions de NIS auprès du ministère israélien de la Défense pour un système de lutte anti-drone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Unmanned airspace",
+   "lien": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/aeronous-wins-nis-37-million-israeli-ministry-of-defense-counter-drone-order/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": true,
+   "titre": "États-Unis - Oshkosh Defense sélectionné pour une plateforme de véhicule autonome CAML",
+   "cat": "programme",
+   "domaine": "Terrestre",
+   "pays": [
+    840
+   ],
+   "resume": "L'armée américaine a choisi Oshkosh Defense pour construire une plateforme de véhicule autonome destinée au lanceur CAML-medium. Cette plateforme de mobilité autonome gère la base de conduite autonome sans équipage ou optionnellement pilotée ainsi que la palette de munitions.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Breaking Defense",
+   "lien": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
    "statut": "à vérifier"
   }
  ]
