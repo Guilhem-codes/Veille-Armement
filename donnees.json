@@ -3323,6 +3323,45 @@
    "summary": "L3Harris a décroché un contrat IDIQ de 500 millions de dollars auprès de l'US Army pour la fourniture de capteurs anti-drone WESCAM.",
    "source": "GovCon Wire",
    "url": "https://www.govconwire.com/articles/l3harris-army-wescam-counter-uas-idiq-jiatf-401"
+  },
+  {
+   "id": "a-250",
+   "date": "2026-12-11",
+   "pays": [
+    380
+   ],
+   "cat": "programme",
+   "domaine": "Naval",
+   "title": "Italie - OCCAR - Sous-marins U212 NFS",
+   "summary": "L'OCCAR a signé le neuvième amendement au contrat relatif aux sous-marins italiens U212 NFS.",
+   "source": "Baird Maritime",
+   "url": "https://www.bairdmaritime.com/security/naval/naval-submersibles/u212-nfs-submarine-contract-amendment"
+  },
+  {
+   "id": "a-251",
+   "date": "2026-12-11",
+   "pays": [
+    250
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "France - MBDA et DGA - MdCN Mk2",
+   "summary": "La Direction générale de l'Armement (DGA) et MBDA ont signé le contrat de développement et de production du missile de croisière naval MdCN Mk2. Cette nouvelle génération de missile, destinée aux frégates et sous-marins d'attaque français, offre une portée supérieure à 1 000 kilomètres.",
+   "source": "Mer et Marine",
+   "url": "https://www.meretmarine.com/fr/defense/mbda-et-la-direction-generale-de-l-armement-dga-signent-le-contrat-de-developpement-et-de-production"
+  },
+  {
+   "id": "a-252",
+   "date": "2026-12-11",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "États-Unis - Northrop Grumman : essai en vol du missile SiAW depuis un F-16 et un F-35A",
+   "summary": "Le nouveau missile air-sol SiAW développé par Northrop Grumman pour l'US Air Force a passé avec succès un test en vol après avoir été tiré depuis un chasseur F-16. L'essai a permis de valider les fonctions critiques de guidage, de navigation et d'exécution de mission, tout en préparant son intégration sur le F-35A.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/northrop-grumman-says-siaw-missile-designed-to-strike-enemy-launchers-passed-key-flight-test-from-f-16-fighter/"
   }
  ]
 }
