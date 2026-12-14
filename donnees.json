@@ -4075,6 +4075,33 @@
    "summary": "L'Australie a attribué à Viasat un contrat de 53 millions de dollars pour assurer la maintenance d'une station sol satellite reliant les réseaux militaires australiens aux systèmes de communication par satellite.",
    "source": "The Defense Post",
    "url": "https://thedefensepost.com/2026/12/08/viasat-australian-satellite-ground-station/"
+  },
+  {
+   "id": "a-306",
+   "date": "2026-12-08",
+   "pays": [
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Chine - Nouveaux drones de frappe de type automobile",
+   "summary": "La Chine a dévoilé de nouveaux drones d'attaque conçus et construits comme des voitures, pouvant être assemblés en 15 minutes ou moins. Les responsables affirment que la production pourrait atteindre 100 000 unités par an.",
+   "source": "UNITED24 Media",
+   "url": "https://united24media.com/world/china-unveils-new-drones-built-like-cars-and-says-production-could-reach-100000-a-year-25054"
+  },
+  {
+   "id": "a-307",
+   "date": "2026-12-08",
+   "pays": [
+    643,
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Russie : Révélation du missile-drone S-71M en Chine",
+   "summary": "La Russie a dévoilé en Chine le missile-drone S-71M doté d'une portée de 370 miles et d'une ogive de 500 livres.",
+   "source": "Interesting Engineering",
+   "url": "https://interestingengineering.com/military/russia-s71m-drone-missile-china-zhuhai-airshow"
   }
  ]
 }

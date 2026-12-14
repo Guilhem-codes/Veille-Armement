@@ -2,29 +2,6 @@
  "mise_a_jour": "2026-12-14",
  "propositions": [
   {
-   "date": "2026-12-08",
-   "date_incertaine": false,
-   "titre": "Chine - Nouveaux drones de frappe de type automobile",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    156
-   ],
-   "resume": "La Chine a dévoilé de nouveaux drones d'attaque conçus et construits comme des voitures, pouvant être assemblés en 15 minutes ou moins. Les responsables affirment que la production pourrait atteindre 100 000 unités par an.",
-   "incomplet": false,
-   "src": "C",
-   "media": "UNITED24 Media",
-   "lien": "https://united24media.com/world/china-unveils-new-drones-built-like-cars-and-says-production-could-reach-100000-a-year-25054",
-   "autres_liens": [
-    {
-     "media": "South China Morning Post",
-     "lien": "https://amp.scmp.com/news/china/military/article/3377361/china-reveals-cloud-shadow-strike-drones-can-be-built-cars-15-minutes-or-less"
-    }
-   ],
-   "ajoute_le": "2026-12-09",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-07",
    "date_incertaine": false,
    "titre": "États-Unis : Contrat de 24,7 millions de dollars pour les bateaux-drones Chaser de la Garde côtière",
@@ -41,25 +18,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-09",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-08",
-   "date_incertaine": false,
-   "titre": "Russie : Révélation du missile-drone S-71M en Chine",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    643,
-    156
-   ],
-   "resume": "La Russie a dévoilé en Chine le missile-drone S-71M doté d'une portée de 370 miles et d'une ogive de 500 livres.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Interesting Engineering",
-   "lien": "https://interestingengineering.com/military/russia-s71m-drone-missile-china-zhuhai-airshow",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-09",
-   "statut": "valide"
   },
   {
    "date": "2026-12-07",
