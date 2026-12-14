@@ -3443,6 +3443,33 @@
    "summary": "Un chasseur Mirage 2000 français a effectué un vol d'essai équipé d'un programme d'intelligence artificielle développé par la DGA. Ce système écoute les instructions tactiques, les transcrit en temps réel et en extrait les mots-clés afin d'alléger la charge de travail des pilotes.",
    "source": "The Defence Blog – Military and Defense News",
    "url": "https://defence-blog.com/france-tests-voice-recognition-ai-on-mirage-2000-fighter/"
+  },
+  {
+   "id": "a-259",
+   "date": "2026-12-11",
+   "pays": [
+    704,
+    250
+   ],
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "title": "Vietnam/France : Viettel signe un accord de coopération avec une filiale d'Airbus",
+   "summary": "L'entreprise vietnamienne Viettel a signé un accord de coopération dans l'industrie des hélicoptères avec une filiale d'Airbus.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/markets/emerging/vietnams-viettel-signs-helicopter-industry-cooperation-deal-with-airbus-unit-2026-12-11/"
+  },
+  {
+   "id": "a-260",
+   "date": "2026-12-11",
+   "pays": [
+    804
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Ukraine : Reactive Drone dévoile le mini-drone Kazhan Mini S",
+   "summary": "L'entreprise Reactive Drone a dévoilé son nouveau mini-drone nommé Kazhan Mini S. Cet appareil dispose d'une portée de 50 kilomètres et d'une connectivité Starlink.",
+   "source": "Мілітарний",
+   "url": "https://militarnyi.com/en/news/50-km-range-starlink-reactive-drone-kazhan-mini-s-drone/"
   }
  ]
 }

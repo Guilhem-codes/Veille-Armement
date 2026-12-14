@@ -1013,61 +1013,6 @@
   {
    "date": "2026-12-11",
    "date_incertaine": false,
-   "titre": "Vietnam/France : Viettel signe un accord de coopération avec une filiale d'Airbus",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    704,
-    250
-   ],
-   "resume": "L'entreprise vietnamienne Viettel a signé un accord de coopération dans l'industrie des hélicoptères avec une filiale d'Airbus.",
-   "incomplet": true,
-   "src": "A",
-   "media": "Reuters",
-   "lien": "https://www.reuters.com/markets/emerging/vietnams-viettel-signs-helicopter-industry-cooperation-deal-with-airbus-unit-2026-12-11/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "Ukraine : Reactive Drone dévoile le mini-drone Kazhan Mini S",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    804
-   ],
-   "resume": "L'entreprise Reactive Drone a dévoilé son nouveau mini-drone nommé Kazhan Mini S. Cet appareil dispose d'une portée de 50 kilomètres et d'une connectivité Starlink.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Мілітарний",
-   "lien": "https://militarnyi.com/en/news/50-km-range-starlink-reactive-drone-kazhan-mini-s-drone/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "États-Unis : Oshkosh Defense retenu comme seconde source de production pour le JLTV",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    840
-   ],
-   "resume": "Le Corps des Marines américain a attribué à Oshkosh Defense un contrat d'une valeur de 152 millions de dollars pour devenir la seconde source de production des véhicules blindés JLTV.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/u-s-marine-corps-selects-oshkosh-defense-as-second-production-source-for-jltv-in-152-million-contract/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
    "titre": "Inde : Contrat de modernisation d'avions des garde-côtes avec HAL",
    "cat": "vente",
    "domaine": "Aéronautique",
