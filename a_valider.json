@@ -640,80 +640,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "Suède - FMV signe un accord de maintenance pour le FPL 100",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    752
-   ],
-   "resume": "L'Administration suédoise des matériels de défense (FMV) a signé un accord de maintenance concernant l'aéronef FPL 100. Cet accord garantit le soutien logistique et technique de cet équipement.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Nordic Defence Sector",
-   "lien": "https://nordicdefencesector.com/en/article/fmv-signs-maintenance-contract-for-fpl-100",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-11",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-10",
-   "date_incertaine": true,
-   "titre": "Corée du Sud / Pérou - HD Hyundai en passe de conclure un accord de sous-marins de 1,5 milliard de dollars",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    410,
-    604
-   ],
-   "resume": "L'industriel HD Hyundai est sur le point de finaliser un contrat de sous-marins évalué à 1,5 milliard de dollars avec le Pérou, alors que Séoul et Lima s'apprêtent à tenir des discussions de défense la semaine prochaine.",
-   "incomplet": false,
-   "src": "C",
-   "media": "KED Global",
-   "lien": "https://www.kedglobal.com/aerospace-defense/newsView/ked202612100009",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-11",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "États-Unis - Contrat de construction de chasseurs F-16 par Lockheed Martin",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin a signé un nouveau contrat pour construire des chasseurs F-16 dans son usine de Greenville pour un pays étranger. Aucun détail financier ou quantitatif précis n'est mentionné dans l'article.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Post and Courier",
-   "lien": "https://www.postandcourier.com/greenville/business/lockheed-martin-peru-fight-jets-contract-f16/article_c86ea58c-37ef-4ad7-8010-0c1cafd9861b.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-11",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni - Choix d'Anduril pour développer des drones 'loyal wingman' pour les Apache",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    826,
-    840
-   ],
-   "resume": "Le Royaume-Uni a sélectionné l'entreprise Anduril afin de développer des drones de type 'loyal wingman' destinés à opérer avec les hélicoptères Apache. L'annonce a été rapportée par Reuters.",
-   "incomplet": false,
-   "src": "A",
-   "media": "Reuters",
-   "lien": "https://www.reuters.com/business/aerospace-defense/uk-picks-anduril-develop-apache-loyal-wingman-drones-2026-12-10/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-11",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-09",
    "date_incertaine": false,
    "titre": "États-Unis/Roumanie : Changement de commandement sur le site Aegis Ashore",
@@ -731,42 +657,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-12",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "France : Vol d'essai d'un drone propulsé par une batterie thermique",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    250
-   ],
-   "resume": "La Direction générale de l'armement (DGA) a annoncé la réalisation de premiers vols réussis du démonstrateur POWER. Ce drone utilise une batterie thermique à usage unique, habituellement réservée aux missiles et aux fusées spatiales, en remplacement des traditionnelles batteries lithium-ion.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/france-flies-drone-on-missile-style-thermal-battery/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "Rheinmetall : Dévoilement d'un nouveau véhicule lance-missiles de défense aérienne",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    276
-   ],
-   "resume": "L'industriel Rheinmetall a dévoilé pour la première fois son nouveau véhicule lance-missiles de défense aérienne.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Rheinmetall",
-   "lien": "https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-10-rheinmetall-unveils-its-new-air-defence-missile-vehicle-for-the-first-time",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-09",
