@@ -4,24 +4,6 @@
   {
    "date": "2026-12-08",
    "date_incertaine": false,
-   "titre": "États-Unis - Systèmes d'imagerie pour sous-marins Lockheed Martin",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin a remporté une commande de 31 millions de dollars de la part de l'US Navy pour des systèmes d'imagerie destinés aux sous-marins.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Military Aerospace",
-   "lien": "https://www.militaryaerospace.com/sensors/article/55423562/lockheed-martin-wins-31-million-navy-submarine-imaging-systems-order",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-09",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-08",
-   "date_incertaine": false,
    "titre": "Pologne et Ukraine concluent un accord de production de drones",
    "cat": "programme",
    "domaine": "Drones",
