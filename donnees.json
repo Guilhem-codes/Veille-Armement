@@ -3403,6 +3403,46 @@
    "summary": "Le ministère indien de la Défense a signé un contrat avec l'entreprise Hindustan Aeronautics Limited (HAL) pour l'acquisition de systèmes optiques et infrarouges avancés (Electro Optical Infra).",
    "source": "News On AIR",
    "url": "https://newsonair.gov.in/defence-ministry-signs-contract-with-hal-for-procurement-installation-integration-of-upgraded-eo-ir-system-on-32-indian-coast-guard-dornier-aircraft/"
+  },
+  {
+   "id": "a-256",
+   "date": "2026-12-11",
+   "pays": [
+    250
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "France - MBDA : signature d'un contrat pour un nouveau missile de croisière naval",
+   "summary": "MBDA a signé un contrat avec l'armée française pour le développement et la fourniture de son nouveau missile de croisière naval destiné à la frappe dans la profondeur.",
+   "source": "Yahoo Actualités",
+   "url": "https://fr.news.yahoo.com/frappe-profondeur-mbda-signe-contrat-125036864.html"
+  },
+  {
+   "id": "a-257",
+   "date": "2026-12-11",
+   "pays": [
+    616,
+    840
+   ],
+   "cat": "programme",
+   "domaine": "Terrestre",
+   "title": "Pologne - HSW : accord pour la production locale de transmissions Allison pour le véhicule Borsuk",
+   "summary": "L'entreprise polonaise Huta Stalowa Wola (HSW) a conclu un accord pour produire sur le territoire national les boîtes de vitesses Allison destinées à ses véhicules de combat d'infanterie chenillés Borsuk, assurant ainsi la production domestique d'un composant essentiel de la chaîne cinématique.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/11/polands-hsw-to-build-allison-transmissions-for-borsuk-combat-vehicles/"
+  },
+  {
+   "id": "a-258",
+   "date": "2026-12-11",
+   "pays": [
+    250
+   ],
+   "cat": "nouveau",
+   "domaine": "Électronique",
+   "title": "France : Essai d'une IA de reconnaissance vocale sur Mirage 2000",
+   "summary": "Un chasseur Mirage 2000 français a effectué un vol d'essai équipé d'un programme d'intelligence artificielle développé par la DGA. Ce système écoute les instructions tactiques, les transcrit en temps réel et en extrait les mots-clés afin d'alléger la charge de travail des pilotes.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/france-tests-voice-recognition-ai-on-mirage-2000-fighter/"
   }
  ]
 }

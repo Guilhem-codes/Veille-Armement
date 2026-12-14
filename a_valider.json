@@ -992,43 +992,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "France - MBDA : signature d'un contrat pour un nouveau missile de croisière naval",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    250
-   ],
-   "resume": "MBDA a signé un contrat avec l'armée française pour le développement et la fourniture de son nouveau missile de croisière naval destiné à la frappe dans la profondeur.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Yahoo Actualités",
-   "lien": "https://fr.news.yahoo.com/frappe-profondeur-mbda-signe-contrat-125036864.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "Pologne - HSW : accord pour la production locale de transmissions Allison pour le véhicule Borsuk",
-   "cat": "programme",
-   "domaine": "Terrestre",
-   "pays": [
-    616,
-    840
-   ],
-   "resume": "L'entreprise polonaise Huta Stalowa Wola (HSW) a conclu un accord pour produire sur le territoire national les boîtes de vitesses Allison destinées à ses véhicules de combat d'infanterie chenillés Borsuk, assurant ainsi la production domestique d'un composant essentiel de la chaîne cinématique.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/11/polands-hsw-to-build-allison-transmissions-for-borsuk-combat-vehicles/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-09",
    "date_incertaine": false,
    "titre": "États-Unis/Roumanie : Changement de commandement sur le site Aegis Ashore",
@@ -1046,43 +1009,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-12",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "France : Essai d'une IA de reconnaissance vocale sur Mirage 2000",
-   "cat": "nouveau",
-   "domaine": "Électronique",
-   "pays": [
-    250
-   ],
-   "resume": "Un chasseur Mirage 2000 français a effectué un vol d'essai équipé d'un programme d'intelligence artificielle développé par la DGA. Ce système écoute les instructions tactiques, les transcrit en temps réel et en extrait les mots-clés afin d'alléger la charge de travail des pilotes.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/france-tests-voice-recognition-ai-on-mirage-2000-fighter/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "Pérou : Signature d'un deuxième contrat pour 12 chasseurs F-16 Block 70",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    604,
-    840
-   ],
-   "resume": "Le Pérou a signé un second contrat portant sur l'acquisition de 12 avions de chasse F-16 Block 70 supplémentaires.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Overt Defense -",
-   "lien": "https://www.overtdefense.com/2026/12/11/peru-signs-second-contract-for-12-additional-f-16-block-70-jets/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-11",
