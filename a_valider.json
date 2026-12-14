@@ -604,47 +604,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "États-Unis : Karman décroche un contrat de 300 millions de dollars auprès de L3Harris pour des tuyères de moteurs fusées",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Le fabricant américain Karman Space & Defense a signé un accord à long terme d'une valeur initiale de 300 millions de dollars pour fournir à L3Harris des assemblages de tuyères de moteurs à androgène solide, dans le cadre des efforts américains visant à accélérer la production de missiles.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/10/karman-solid-rocket-motor-nozzles/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-11",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "États-Unis : Contrat de soutien logistique F-35 pour Lockheed Martin",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    840
-   ],
-   "resume": "Le Pentagone a signé un contrat d'une valeur maximale de 3,9 milliards de dollars avec Lockheed Martin afin de fournir un soutien logistique pour les chasseurs F-35 à travers le monde.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/f-35-contract-wave-lockheed-and-pratt-whitney-secure-up-to-6-7-billion-in-three-weeks/",
-   "autres_liens": [
-    {
-     "media": "Defence Industry Europe",
-     "lien": "https://defence-industry.eu/f-35-contract-wave-lockheed-and-pratt-whitney-secure-up-to-6-7-billion-in-three-weeks/"
-    }
-   ],
-   "ajoute_le": "2026-12-11",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-08",
    "date_incertaine": false,
    "titre": "France : Premier vol d'essai d'un Mirage 2000D équipé d'un logiciel d'intelligence artificielle",
@@ -661,24 +620,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-11",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-10",
-   "date_incertaine": true,
-   "titre": "Russie - Renforcement des défenses à Kaliningrad",
-   "cat": "programme",
-   "domaine": "Armement",
-   "pays": [
-    643
-   ],
-   "resume": "Le président russe a annoncé que son pays renforcerait les défenses militaires de l'enclave de Kaliningrad et y déployerait de nouvelles armes, invoquant des menaces occidentales. Aucun détail précis sur les équipements ou les calendriers n'a été fourni dans l'article.",
-   "incomplet": true,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/10/russia-strengthen-kaliningrad/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-11",
-   "statut": "valide"
   },
   {
    "date": "2026-12-10",
