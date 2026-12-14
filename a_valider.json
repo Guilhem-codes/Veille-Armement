@@ -488,42 +488,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "États-Unis : Commande du laser anti-drone LOCUST X3 par l'Air Force pour essais",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'US Air Force a commandé le laser anti-drone LOCUST X3 en vue de le soumettre à des phases de test face à la demande croissante de défense anti-drone.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/u-s-air-force-orders-locust-x3-counter-drone-laser-for-testing-as-demand-for-drone-defense-grows/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "Chine - Dévoilement de deux nouveaux drones de combat",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    156
-   ],
-   "resume": "La Chine a dévoilé deux nouveaux modèles de drones de combat conçus pour être produits en série à grande échelle.",
-   "incomplet": false,
-   "src": "C",
-   "media": "magazine GEO",
-   "lien": "https://www.geo.fr/geopolitique/la-chine-devoile-deux-nouveaux-drones-de-combat-concus-pour-etre-produits-en-masse-234733",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-09",
    "date_incertaine": false,
    "titre": "Pologne - Commande de véhicules terrestres non armés GEREON à ARX Robotics",
@@ -622,79 +586,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "Kratos Defense - Contrat de production de système de défense aérienne",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Kratos Defense & Security Solutions a reçu un contrat de production unitaire d'environ 70 millions de dollars pour un système de défense aérienne.",
-   "incomplet": true,
-   "src": "C",
-   "media": "marketscreener.com",
-   "lien": "https://www.marketscreener.com/news/kratos-defense-security-solutions-inc-receives-approximate-70-million-air-defense-system-single-ce7850d8d880f62d",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-11",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "Rheinmetall - Maquette du futur véhicule de défense aérienne allemand",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    276
-   ],
-   "resume": "Rheinmetall a dévoilé une maquette représentant le futur véhicule de transport de missiles pour la défense aérienne de l'Allemagne.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Breaking Defense",
-   "lien": "https://breakingdefense.com/2026/12/rheinmetall-unveils-mock-up-of-germanys-future-air-defense-missile-vehicle/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-11",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "Anduril - Drones fidèles d'accompagnement pour l'Armée britannique",
-   "cat": "vente",
-   "domaine": "Drones",
-   "pays": [
-    826,
-    840
-   ],
-   "resume": "Anduril a remporté un contrat pour développer des drones autonomes de type \"loyal wingman\" destinés à opérer avec les hélicoptères d'attaque Apache de l'armée britannique.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/anduril-wins-contract-to-develop-autonomous-loyal-wingman-drones-for-british-army-apache-attack-helicopters/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-11",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "Lockheed Martin - Contrat de réseaux remorqués multifonctions pour l'US Navy",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin a remporté un contrat de 40,8 millions de dollars auprès de la marine américaine pour la fourniture de réseaux remorqués multifonctions.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Military Aerospace",
-   "lien": "https://www.militaryaerospace.com/sensors/article/55424221/lockheed-martin-wins-408-million-navy-contract-for-multifunction-towed-arrays",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-11",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-09",
    "date_incertaine": false,
    "titre": "États-Unis : Le détecteur de drones VICTOR V3 de Lighthouse Avionics intégré au marché du Pentagone",
@@ -711,24 +602,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-11",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "États-Unis : BAE Systems modernisera les véhicules de dépannage M88A2 Hercules de l'US Army pour 136,8 millions de dollars",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    840
-   ],
-   "resume": "BAE Systems a obtenu un contrat de 136,8 millions de dollars pour la mise à niveau des véhicules de dépannage M88A2 Hercules de l'US Army.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/bae-systems-to-upgrade-u-s-armys-m88a2-hercules-recovery-vehicles-under-136-8-million-contract/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-11",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-10",

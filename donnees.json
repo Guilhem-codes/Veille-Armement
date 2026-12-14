@@ -3619,6 +3619,72 @@
    "summary": "BAE Systems a décroché un contrat de 136,8 millions de dollars pour construire et moderniser 21 véhicules de dépannage blindés destinés à l'US Army.",
    "source": "The Defense Post",
    "url": "https://thedefensepost.com/2026/12/11/bae-armored-recovery-vehicles-us/"
+  },
+  {
+   "id": "a-272",
+   "date": "2026-12-10",
+   "pays": [
+    840
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "États-Unis : Commande du laser anti-drone LOCUST X3 par l'Air Force pour essais",
+   "summary": "L'US Air Force a commandé le laser anti-drone LOCUST X3 en vue de le soumettre à des phases de test face à la demande croissante de défense anti-drone.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/u-s-air-force-orders-locust-x3-counter-drone-laser-for-testing-as-demand-for-drone-defense-grows/"
+  },
+  {
+   "id": "a-273",
+   "date": "2026-12-10",
+   "pays": [
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Chine - Dévoilement de deux nouveaux drones de combat",
+   "summary": "La Chine a dévoilé deux nouveaux modèles de drones de combat conçus pour être produits en série à grande échelle.",
+   "source": "magazine GEO",
+   "url": "https://www.geo.fr/geopolitique/la-chine-devoile-deux-nouveaux-drones-de-combat-concus-pour-etre-produits-en-masse-234733"
+  },
+  {
+   "id": "a-274",
+   "date": "2026-12-10",
+   "pays": [
+    276
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Rheinmetall - Maquette du futur véhicule de défense aérienne allemand",
+   "summary": "Rheinmetall a dévoilé une maquette représentant le futur véhicule de transport de missiles pour la défense aérienne de l'Allemagne.",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/12/rheinmetall-unveils-mock-up-of-germanys-future-air-defense-missile-vehicle/"
+  },
+  {
+   "id": "a-275",
+   "date": "2026-12-10",
+   "pays": [
+    826,
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Drones",
+   "title": "Anduril - Drones fidèles d'accompagnement pour l'Armée britannique",
+   "summary": "Anduril a remporté un contrat pour développer des drones autonomes de type \"loyal wingman\" destinés à opérer avec les hélicoptères d'attaque Apache de l'armée britannique.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/anduril-wins-contract-to-develop-autonomous-loyal-wingman-drones-for-british-army-apache-attack-helicopters/"
+  },
+  {
+   "id": "a-276",
+   "date": "2026-12-10",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Naval",
+   "title": "Lockheed Martin - Contrat de réseaux remorqués multifonctions pour l'US Navy",
+   "summary": "Lockheed Martin a remporté un contrat de 40,8 millions de dollars auprès de la marine américaine pour la fourniture de réseaux remorqués multifonctions.",
+   "source": "Military Aerospace",
+   "url": "https://www.militaryaerospace.com/sensors/article/55424221/lockheed-martin-wins-408-million-navy-contract-for-multifunction-towed-arrays"
   }
  ]
 }
