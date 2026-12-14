@@ -1011,26 +1011,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "Brésil/Pays-Bas/Autriche/Suède : Premier vol du transporteur C-390 commandé conjointement",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    76,
-    528,
-    40
-   ],
-   "resume": "Embraer a réalisé le premier vol du premier avion de transport C-390 construit dans le cadre d'une commande conjointe passée par les Pays-Bas, l'Autriche et la Suède.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/11/embraer-flies-first-c-390-airlifter-ordered-by-netherlands-austria-sweden/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-10",
    "date_incertaine": false,
    "titre": "France : Vol d'essai d'un drone propulsé par une batterie thermique",
