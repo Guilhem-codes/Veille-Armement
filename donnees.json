@@ -3216,6 +3216,74 @@
    "summary": "L'entreprise Rheinmetall a dévoilé un nouveau véhicule armé de missiles destiné à la défense aérienne.",
    "source": "Asia Pacific Defence Reporter",
    "url": "https://asiapacificdefencereporter.com/posts/rheinmetall-unveils-new-air-defence-missile-vehicle-for-the-first-time"
+  },
+  {
+   "id": "a-242",
+   "date": "2026-12-12",
+   "pays": [
+    392
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Japon : essais réussis pour le missile de croisière Type 12 lancé par navire",
+   "summary": "Le Japon a mené avec succès six tirs d'essai de la version navale de son missile à longue portée Type 12 amélioré, rapprochant l'arme d'une finalisation imminente pour sa marine.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/12/japan-nears-completion-of-ship-launched-type-12-long-range-missile/"
+  },
+  {
+   "id": "a-243",
+   "date": "2026-12-12",
+   "pays": [
+    276,
+    804
+   ],
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "title": "Allemagne et Ukraine : production en série des robots terrestres TerMIT",
+   "summary": "Une coentreprise germano-ukrainienne a débuté la fabrication de véhicules terrestres sans équipage TerMIT en Allemagne pour les forces armées ukrainiennes. Cette production fait suite à une première commande portant sur 2 000 unités de ces véhicules robotisés.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/ukraines-battle-tested-termit-ground-robot-goes-into-production-in-germany-under-2000-unit-order/"
+  },
+  {
+   "id": "a-244",
+   "date": "2026-12-12",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Drones",
+   "title": "États-Unis : Anduril, Palantir et SpaceX retenus pour le concours de flottes de drones du Pentagone",
+   "summary": "Le Pentagone a attribué son concours de flottes de drones d'une valeur de 100 millions de dollars aux entreprises Anduril, Palantir et SpaceX.",
+   "source": "DroneXL",
+   "url": "https://dronexl.co/2026/12/12/pentagon-avo-challenge-winners-anduril-palantir-spacex/"
+  },
+  {
+   "id": "a-245",
+   "date": "2026-12-12",
+   "pays": [
+    158,
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Taïwan : Réception des premiers drones MQ-9B SkyGuardian",
+   "summary": "Taïwan a officiellement accepté ses deux premiers drones de surveillance à longue autonomie MQ-9B SkyGuardian afin de surveiller l'activité autour de l'île.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/12/taiwan-formally-accepts-first-mq-9b-skyguardian-surveillance-drones/"
+  },
+  {
+   "id": "a-246",
+   "date": "2026-12-12",
+   "pays": [
+    246,
+    276
+   ],
+   "cat": "programme",
+   "domaine": "Terrestre",
+   "title": "Finlande - Allemagne : Accord entre Patria, RENK et Diehl Defence pour un prototype terrestre non habité",
+   "summary": "Les entreprises Patria, RENK et Diehl Defence ont conclu un accord pour développer une version non habitée du véhicule blindé TRACKX de Patria. Un prototype opérationnel doit être dévoilé à la mi-2027.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/patria-renk-and-diehl-defence-agree-to-develop-an-uncrewed-prototype-of-the-trackx-armoured-vehicle/"
   }
  ]
 }

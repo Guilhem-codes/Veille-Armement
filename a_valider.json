@@ -1643,43 +1643,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-12",
-   "date_incertaine": false,
-   "titre": "Japon : essais réussis pour le missile de croisière Type 12 lancé par navire",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    392
-   ],
-   "resume": "Le Japon a mené avec succès six tirs d'essai de la version navale de son missile à longue portée Type 12 amélioré, rapprochant l'arme d'une finalisation imminente pour sa marine.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/12/japan-nears-completion-of-ship-launched-type-12-long-range-missile/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-12",
-   "date_incertaine": false,
-   "titre": "Allemagne et Ukraine : production en série des robots terrestres TerMIT",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    276,
-    804
-   ],
-   "resume": "Une coentreprise germano-ukrainienne a débuté la fabrication de véhicules terrestres sans équipage TerMIT en Allemagne pour les forces armées ukrainiennes. Cette production fait suite à une première commande portant sur 2 000 unités de ces véhicules robotisés.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/ukraines-battle-tested-termit-ground-robot-goes-into-production-in-germany-under-2000-unit-order/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-11",
    "date_incertaine": false,
    "titre": "États-Unis : contrat de recherche radar MIMO attribué par l'US Army à l'Université du Kansas",
@@ -1696,42 +1659,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-13",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-12",
-   "date_incertaine": false,
-   "titre": "Kosovo : signature d'un contrat pour un premier système de défense aérienne avec une entreprise américaine",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Le Kosovo a signé un contrat pour l'acquisition de son tout premier système de missile de défense aérienne auprès d'une entreprise américaine.",
-   "incomplet": true,
-   "src": "C",
-   "media": "IntelliNews",
-   "lien": "https://www.intellinews.com/kosovo-signs-contract-for-first-air-defence-missile-system-with-us-company/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-12",
-   "date_incertaine": false,
-   "titre": "États-Unis : Anduril, Palantir et SpaceX retenus pour le concours de flottes de drones du Pentagone",
-   "cat": "vente",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "Le Pentagone a attribué son concours de flottes de drones d'une valeur de 100 millions de dollars aux entreprises Anduril, Palantir et SpaceX.",
-   "incomplet": false,
-   "src": "C",
-   "media": "DroneXL",
-   "lien": "https://dronexl.co/2026/12/12/pentagon-avo-challenge-winners-anduril-palantir-spacex/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "valide"
   },
   {
    "date": "2026-12-11",
@@ -1805,63 +1732,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-13",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-12",
-   "date_incertaine": false,
-   "titre": "France - Espagne : Airbus lance les essais en vol du Tigre Mk III",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    250,
-    724
-   ],
-   "resume": "Airbus a débuté les essais en vol de l'hélicoptère d'attaque Tigre Mk III, une version modernisée développée pour la France et l'Espagne.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/airbus-begins-flight-tests-of-tiger-mk-iii-attack-helicopter-upgraded-for-france-and-spain/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-12",
-   "date_incertaine": false,
-   "titre": "Taïwan : Réception des premiers drones MQ-9B SkyGuardian",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    158,
-    840
-   ],
-   "resume": "Taïwan a officiellement accepté ses deux premiers drones de surveillance à longue autonomie MQ-9B SkyGuardian afin de surveiller l'activité autour de l'île.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/12/taiwan-formally-accepts-first-mq-9b-skyguardian-surveillance-drones/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-12",
-   "date_incertaine": false,
-   "titre": "Finlande - Allemagne : Accord entre Patria, RENK et Diehl Defence pour un prototype terrestre non habité",
-   "cat": "programme",
-   "domaine": "Terrestre",
-   "pays": [
-    246,
-    276
-   ],
-   "resume": "Les entreprises Patria, RENK et Diehl Defence ont conclu un accord pour développer une version non habitée du véhicule blindé TRACKX de Patria. Un prototype opérationnel doit être dévoilé à la mi-2027.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/patria-renk-and-diehl-defence-agree-to-develop-an-uncrewed-prototype-of-the-trackx-armoured-vehicle/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "valide"
   },
   {
    "date": "2026-12-12",
