@@ -3817,6 +3817,101 @@
    "summary": "La société AeroNous a remporté une commande d'une valeur de 37 millions de NIS auprès du ministère israélien de la Défense pour un système de lutte anti-drone.",
    "source": "Unmanned airspace",
    "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/aeronous-wins-nis-37-million-israeli-ministry-of-defense-counter-drone-order/"
+  },
+  {
+   "id": "a-287",
+   "date": "2026-12-09",
+   "pays": [
+    578,
+    410
+   ],
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "title": "Norvège : Commande de simulateurs de K9 auprès de Hanwha pour 51 millions de dollars",
+   "summary": "La Norvège a commandé quatre simulateurs d'entraînement pour les obusiers autopropulsés K9 VIDAR auprès de l'entreprise sud-coréenne Hanwha Aerospace pour un montant de 51 millions de dollars.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/09/norway-k9-howitzer-simulators/"
+  },
+  {
+   "id": "a-288",
+   "date": "2026-12-09",
+   "pays": [
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Chine : Dévoilement de drones d'attaque à fabrication rapide",
+   "summary": "La Chine a dévoilé de nouveaux drones d'attaque dont la construction peut être réalisée en 15 minutes ou moins.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/news/china/military/article/3377361/china-reveals-cloud-shadow-strike-drones-can-be-built-cars-15-minutes-or-less"
+  },
+  {
+   "id": "a-289",
+   "date": "2026-12-09",
+   "pays": [
+    616,
+    276
+   ],
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "title": "Pologne - Commande de véhicules terrestres non armés GEREON à ARX Robotics",
+   "summary": "L'entreprise allemande ARX Robotics livrera plusieurs dizaines de véhicules terrestres non armés (UGV) GEREON aux forces armées polonaises d'ici la fin du mois. Ce contrat, conclu avec le ministère polonais de la Défense, représente sa toute première acquisition d'UGV de taille moyenne pour un usage opérationnel.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/poland-orders-arx-robotics-gereon-uncrewed-ground-vehicles/"
+  },
+  {
+   "id": "a-290",
+   "date": "2026-12-09",
+   "pays": [
+    643,
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Russie - Dévoilement d'un drone kamerouze à longue portée en Chine",
+   "summary": "La Russie a dévoilé en Chine un drone kamikaze doté d'une portée de 621 miles, destiné aux acheteurs mondiaux.",
+   "source": "Interesting Engineering",
+   "url": "https://interestingengineering.com/military/russia-unveils-loitering-munition"
+  },
+  {
+   "id": "a-291",
+   "date": "2026-12-09",
+   "pays": [
+    376,
+    356
+   ],
+   "cat": "programme",
+   "domaine": "Armement",
+   "title": "Israël et Inde - Création d'une coentreprise entre Rafael et Centum pour la production militaire",
+   "summary": "La société israélienne Rafael et la société indienne Centum s'associent pour former une coentreprise dédiée à la production militaire.",
+   "source": "thecradle.co",
+   "url": "https://thecradle.co/articles-id/41517"
+  },
+  {
+   "id": "a-292",
+   "date": "2026-12-09",
+   "pays": [
+    250
+   ],
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "title": "France - Commande d'une étude de levée de risques à ArianeGroup pour des missiles balistiques conventionnels",
+   "summary": "Dans le cadre de la frappe dans la profondeur, la DGA a commandé à ArianeGroup une étude de levée de risques en vue du développement de missiles balistiques conventionnels.",
+   "source": "ArianeGroup",
+   "url": "https://www.ariane.group/actualite/frappe-dans-la-profondeur-la-dga-commande-a-arianegroup-letude-de-levee-de-risques-pour-le-developpement-de-missiles-balistiques-conventionnels/"
+  },
+  {
+   "id": "a-293",
+   "date": "2026-12-09",
+   "pays": [
+    840
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "États-Unis : Le détecteur de drones VICTOR V3 de Lighthouse Avionics intégré au marché du Pentagone",
+   "summary": "L'entreprise américaine Lighthouse Avionics a annoncé mercredi que son système de détection de drones VICTOR V3 a été accepté dans le catalogue en ligne du gouvernement américain Counter-Unmanned Aircraft Systems Marketplace. Cette intégration permet aux unités militaires et aux agences fédérales autorisées de commander cet équipement de lutte anti-drone.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/ohio-firms-passive-drone-detector-joins-pentagons-marketplace/"
   }
  ]
 }
