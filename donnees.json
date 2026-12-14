@@ -3592,6 +3592,33 @@
    "summary": "L'entreprise Carnegie Robotics a décroché un contrat de 605,7 millions de dollars auprès de l'US Army dans le cadre de programmes liés à l'intelligence artificielle physique pour la défense.",
    "source": "AI Insider",
    "url": "https://theaiinsider.tech/2026/12/11/defense-physical-ai-roundup-carnegie-robotics-wins-605-7m-us-army-contract-as-auterion-raises-150m-in-series-c-funding/"
+  },
+  {
+   "id": "a-270",
+   "date": "2026-12-11",
+   "pays": [
+    826,
+    752
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Royaume-Uni - Commande de radars Saab Sea Giraffe 1X pour les USV K3 Scout",
+   "summary": "La Royal Navy britannique a commandé des radars Saab Sea Giraffe 1X pour équiper ses véhicules de surface sans pilote (USV) K3 Scout dédiés à la lutte anti-drone.",
+   "source": "Naval News",
+   "url": "https://www.navalnews.com/naval-news/2026/11/royal-navy-orders-saab-sea-giraffe-1x-radars-for-k3-scout-counter-drone-usvs/"
+  },
+  {
+   "id": "a-271",
+   "date": "2026-12-11",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "title": "États-Unis - Contrat de 136,8 millions de dollars attribué à BAE Systems pour des véhicules de dépannage blindés",
+   "summary": "BAE Systems a décroché un contrat de 136,8 millions de dollars pour construire et moderniser 21 véhicules de dépannage blindés destinés à l'US Army.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/11/bae-armored-recovery-vehicles-us/"
   }
  ]
 }

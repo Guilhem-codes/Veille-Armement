@@ -1101,43 +1101,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni - Contrat de soutien de 3,9 milliards de livres pour BAE Systems",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    826
-   ],
-   "resume": "BAE Systems a décroché un contrat de soutien d'une valeur de 3,9 milliards de livres sterling destiné aux avions de combat de la Royal Air Force.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Yahoo Finance UK",
-   "lien": "https://uk.finance.yahoo.com/news/bae-systems-lands-gbp3-9-121957137.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-14",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni - Commande de radars Saab Sea Giraffe 1X pour les USV K3 Scout",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    826,
-    752
-   ],
-   "resume": "La Royal Navy britannique a commandé des radars Saab Sea Giraffe 1X pour équiper ses véhicules de surface sans pilote (USV) K3 Scout dédiés à la lutte anti-drone.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Naval News",
-   "lien": "https://www.navalnews.com/naval-news/2026/11/royal-navy-orders-saab-sea-giraffe-1x-radars-for-k3-scout-counter-drone-usvs/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-14",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-09",
    "date_incertaine": false,
    "titre": "États-Unis - Entraînement des Marines avec la munition téléopérée Rogue 1",
@@ -1154,24 +1117,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-14",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "États-Unis - Contrat de 136,8 millions de dollars attribué à BAE Systems pour des véhicules de dépannage blindés",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    840
-   ],
-   "resume": "BAE Systems a décroché un contrat de 136,8 millions de dollars pour construire et moderniser 21 véhicules de dépannage blindés destinés à l'US Army.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/11/bae-armored-recovery-vehicles-us/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-14",
-   "statut": "valide"
   },
   {
    "date": "2026-11-null",
