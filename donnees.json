@@ -3018,6 +3018,86 @@
    "summary": "Le ministre pakistanais de la Défense a confirmé que le pays recevra des chasseurs furtifs de cinquième génération chinois J-35. Aucun calendrier de livraison n'a toutefois été communiqué pour cet accord d'acquisition.",
    "source": "The Defense Post",
    "url": "https://thedefensepost.com/2026/12/13/pakistan-minister-backs-china-j-35-deal-but-gives-no-delivery-timeline/"
+  },
+  {
+   "id": "a-227",
+   "date": "2026-12-13",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Armement",
+   "title": "États-Unis : Contrats de 15,3 milliards de dollars attribués à Lockheed, L3Harris et General Dynamics",
+   "summary": "Le Pentagone a attribué des contrats d'une valeur totale de 15,3 milliards de dollars à Lockheed Martin, L3Harris et General Dynamics pour la production d'équipements militaires incluant des avions de chasse, des radios et des chars.",
+   "source": "AL.com",
+   "url": "https://www.al.com/news/2026/12/lockheed-l3harris-general-dynamics-land-153-billion-in-pentagon-contracts.html"
+  },
+  {
+   "id": "a-228",
+   "date": "2026-12-13",
+   "pays": [
+    250,
+    276
+   ],
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "title": "France et Allemagne - Airbus Helicopters : Début des essais en vol du Tigre Mk III",
+   "summary": "Airbus Helicopters a annoncé que l'hélicoptère de combat Tigre Mk III entame sa campagne d'essais en vol. Ce programme modernise les appareils en service pour les forces françaises et allemandes.",
+   "source": "Le Journal de l’Aviation",
+   "url": "https://www.journal-aviation.com/actualites-defense-espace/helicopteres-militaires/airbus-helicopters-le-tigre-mk-iii-entame-ses-essais-en-vol-20261213.html"
+  },
+  {
+   "id": "a-229",
+   "date": "2026-12-13",
+   "pays": [
+    203
+   ],
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "title": "République tchèque : Retard des livraisons de véhicules CV90 suite à des échecs d'essais",
+   "summary": "Les nouveaux véhicules de combat d'infanterie CV90 de l'armée tchèque ont échoué lors de leurs premiers tests réels contre des mines et des engins explosifs improvisés. Cet échec technique repousse les livraisons prévues de plusieurs mois.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/13/blast-trial-flaws-force-czech-army-to-wait-longer-for-cv90s/"
+  },
+  {
+   "id": "a-230",
+   "date": "2026-12-13",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Kosovo et États-Unis : Achat de lance-roquettes guidés par laser pour la défense aérienne",
+   "summary": "Le Kosovo a acheté des lance-roquettes guidés par laser d'origine américaine afin de renforcer les capacités de sa défense aérienne. Les détails précis du montant et du calendrier n'ont pas été entièrement divulgués.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/13/kosovo-buys-us-laser-guided-rocket-launchers-for-its-air-defense/"
+  },
+  {
+   "id": "a-231",
+   "date": "2026-12-13",
+   "pays": [
+    840,
+    528
+   ],
+   "cat": "programme",
+   "domaine": "Drones",
+   "title": "États-Unis - Pays-Bas : Accord industriel de Shield pour le V-BAT et le X-BAT",
+   "summary": "L'entreprise américaine Shield a signé un accord de participation industrielle avec le gouvernement néerlandais. Cet accord prévoit l'approvisionnement de composants pour le drone V-BAT aux Pays-Bas ainsi que le lancement de collaborations de recherche et d'essais sur le chasseur autonome X-BAT.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/u-s-company-shield-signs-industrial-participation-agreement-with-netherlands-covering-v-bat-and-x-bat/"
+  },
+  {
+   "id": "a-232",
+   "date": "2026-12-13",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "title": "États-Unis - Contrat JLTV de 152 millions de dollars attribué à Oshkosh Defense",
+   "summary": "Le Corps des Marines des États-Unis a attribué à Oshkosh Defense un contrat d'une valeur de 152 millions de dollars pour l'établissement d'une seconde source de production de véhicules JLTV.",
+   "source": "defensearabia.com",
+   "url": "https://defensearabia.com/en/us-marine-corps-awards-oshkosh-defense-152-million-jltv-contract-as-second-production-source/"
   }
  ]
 }
