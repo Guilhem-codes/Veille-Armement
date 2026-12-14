@@ -1067,24 +1067,6 @@
   {
    "date": "2026-12-11",
    "date_incertaine": false,
-   "titre": "États-Unis : Kratos décroche un contrat de production pour un système de défense aérienne",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Kratos a décroché un contrat de production d'un montant de près de 70 millions de dollars portant sur un système de défense aérienne.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Defensehere",
-   "lien": "https://defensehere.com/fr/kratos-decroche-un-contrat-de-production-de-pres-de-70-millions-de-dollars-pour-un-systeme-de-defense-aerienne/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
    "titre": "États-Unis - Royaume-Uni : Northrop Grumman reçoit un contrat pour des lance-missiles",
    "cat": "vente",
    "domaine": "Naval",
