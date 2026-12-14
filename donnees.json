@@ -4018,6 +4018,63 @@
    "summary": "Lockheed Martin a remporté une commande de 31 millions de dollars de la part de l'US Navy pour des systèmes d'imagerie destinés aux sous-marins.",
    "source": "Military Aerospace",
    "url": "https://www.militaryaerospace.com/sensors/article/55423562/lockheed-martin-wins-31-million-navy-submarine-imaging-systems-order"
+  },
+  {
+   "id": "a-302",
+   "date": "2026-12-08",
+   "pays": [
+    616,
+    804
+   ],
+   "cat": "programme",
+   "domaine": "Drones",
+   "title": "Pologne et Ukraine concluent un accord de production de drones",
+   "summary": "La Pologne et l'Ukraine ont conclu un accord portant sur la production conjointe de drones. Cet accord bilatéral vise à renforcer les capacités de défense face à la Russie.",
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-polytics/4192979-polishukrainian-drone-production-deal-sends-clear-signal-to-russia-expert.html"
+  },
+  {
+   "id": "a-303",
+   "date": "2026-12-08",
+   "pays": [
+    528,
+    804,
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Les Pays-Bas financent pour 380 millions de dollars d'armes américaines pour l'Ukraine",
+   "summary": "Les Pays-Bas se sont engagés à verser 350 millions d'euros (soit environ 380 millions de dollars) pour l'achat d'armes américaines destinées à l'Ukraine. Cet effort vise à renforcer les défenses aériennes de Kiev pour la saison hivernale.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/08/netherlands-us-weapons-ukraine/"
+  },
+  {
+   "id": "a-304",
+   "date": "2026-12-08",
+   "pays": [
+    804,
+    643
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Ukraine - Drone intercepteur à guidage IA contre drone Geran-5",
+   "summary": "L'Ukraine annonce qu'un drone intercepteur guidé par intelligence artificielle a abattu un drone à réaction russe Geran-5 lors d'une frappe frontale. L'événement s'inscrit dans le cadre du conflit en cours.",
+   "source": "The Kyiv Independent",
+   "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-says-ai-guided-interceptor-drone-downed-russian-jet-powered-geran-5-in-head-on-strike/"
+  },
+  {
+   "id": "a-305",
+   "date": "2026-12-08",
+   "pays": [
+    36,
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Spatial",
+   "title": "Australie - Viasat Contrat de station sol satellite",
+   "summary": "L'Australie a attribué à Viasat un contrat de 53 millions de dollars pour assurer la maintenance d'une station sol satellite reliant les réseaux militaires australiens aux systèmes de communication par satellite.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/08/viasat-australian-satellite-ground-station/"
   }
  ]
 }
