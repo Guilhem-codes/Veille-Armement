@@ -4130,6 +4130,58 @@
    "summary": "Les départements de la défense philippin et vietnamien s'apprêtent à signer cette semaine un pacte de soutien logistique militaire. Il s'agit du premier accord de ce type conclu par les Philippines avec une autre nation d'Asie du Sud-Est.",
    "source": "The Defense Post",
    "url": "https://thedefensepost.com/2026/12/08/philippines-vietnam-military-logistics-pact/"
+  },
+  {
+   "id": "a-310",
+   "date": "2026-12-07",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Drones",
+   "title": "États-Unis : Contrat de 24,7 millions de dollars pour les bateaux-drones Chaser de la Garde côtière",
+   "summary": "Le département de la Sécurité intérieure des États-Unis a attribué à AEVEX un contrat de 24,7 millions de dollars pour fournir des navires de surface sans pilote Chaser à la Garde côtière américaine pour la surveillance maritime. Le contrat comprend un financement initial de 13 millions de dollars et une option d'une valeur de 11,7 millions de dollars.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/u-s-coast-guard-to-get-chaser-drone-boats-in-24-7m-deal/"
+  },
+  {
+   "id": "a-311",
+   "date": "2026-12-07",
+   "pays": [
+    840
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "États-Unis : L3Harris décroche un contrat anti-drone IDIQ de 500 millions de dollars de l'US Army",
+   "summary": "L'armée américaine a attribué à L3Harris un contrat IDIQ d'une valeur de 500 millions de dollars portant sur des systèmes de lutte anti-drone (Counter-UAS).",
+   "source": "L3Harris® Fast. Forward.",
+   "url": "https://www.l3harris.com/newsroom/press-release/2026/12/us-army-awards-l3harris-500m-idiq-counter-uas-contract"
+  },
+  {
+   "id": "a-312",
+   "date": "2026-12-08",
+   "pays": [
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Chine - Dévoilement de drones militaires à charges utiles",
+   "summary": "La Chine a dévoilé de nouveaux drones militaires dotés de charges utiles de 50 et 100 kilogrammes, conçus pour percer les défenses aériennes adverses.",
+   "source": "파이낸셜뉴스",
+   "url": "https://en.fnnews.com/news/202612081824023341"
+  },
+  {
+   "id": "a-313",
+   "date": "2026-12-08",
+   "pays": [
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Chine - Présentation duessaim de drones Atlas AI à Zhuhai",
+   "summary": "La Chine a présenté la version destinée à l'exportation de son essaim de drones dotés d'intelligence artificielle Atlas AI lors du salon aéronautique de Zhuhai.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3377308/china-showcases-export-version-atlas-ai-drone-swarm-zhuhai-air-show"
   }
  ]
 }
