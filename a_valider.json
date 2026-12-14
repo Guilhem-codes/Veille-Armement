@@ -1067,26 +1067,6 @@
   {
    "date": "2026-12-11",
    "date_incertaine": false,
-   "titre": "Portugal - Intensification de la compétition pour le contrat de chasseurs",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    620,
-    250,
-    840
-   ],
-   "resume": "La compétition pour le choix des futurs avions de combat du Portugal s'intensifie, la France, les États-Unis et la Suède étant en lice pour emporter le contrat.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence24.com",
-   "lien": "https://defence24.com/geopolitics/portugals-fighter-jet-competition-intensifies-france-the-us-and-sweden-fight-for-the-contract",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
    "titre": "États-Unis : contrat de recherche radar MIMO attribué par l'US Army à l'Université du Kansas",
    "cat": "programme",
    "domaine": "Électronique",
