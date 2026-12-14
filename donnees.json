@@ -3777,6 +3777,46 @@
    "summary": "La Direction générale de l'armement (DGA) a annoncé la réalisation de premiers vols réussis du démonstrateur POWER. Ce drone utilise une batterie thermique à usage unique, habituellement réservée aux missiles et aux fusées spatiales, en remplacement des traditionnelles batteries lithium-ion.",
    "source": "The Defence Blog – Military and Defense News",
    "url": "https://defence-blog.com/france-flies-drone-on-missile-style-thermal-battery/"
+  },
+  {
+   "id": "a-284",
+   "date": "2026-12-09",
+   "pays": [
+    410,
+    380
+   ],
+   "cat": "programme",
+   "domaine": "Anti-drone",
+   "title": "Corée du Sud et Italie - Coopération Hanwha Systems et Leonardo sur les armes laser",
+   "summary": "L'entreprise sud-coréenne Hanwha Systems et l'italienne Leonardo s'associent pour exporter des armes laser.",
+   "source": "K-VIBE",
+   "url": "https://korean-vibe.com/article/179557944096209"
+  },
+  {
+   "id": "a-285",
+   "date": "2026-12-09",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Anti-drone",
+   "title": "États-Unis - Démonstration du système anti-drone Leonidas d'Epirus",
+   "summary": "L'entreprise Epirus a réalisé une démonstration en direct dans l'Indiana où son arme à micro-ondes de haute puissance Leonidas a neutralisé 29 drones, incluant des essaims et des modèles guidés par fibre optique, devant des responsables de 19 nations.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/epirus-says-its-microwave-weapon-fried-29-drones-in-indiana/"
+  },
+  {
+   "id": "a-286",
+   "date": "2026-12-10",
+   "pays": [
+    376
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Israël - Commande de lutte anti-drone AeroNous par le ministère de la Défense",
+   "summary": "La société AeroNous a remporté une commande d'une valeur de 37 millions de NIS auprès du ministère israélien de la Défense pour un système de lutte anti-drone.",
+   "source": "Unmanned airspace",
+   "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/aeronous-wins-nis-37-million-israeli-ministry-of-defense-counter-drone-order/"
   }
  ]
 }

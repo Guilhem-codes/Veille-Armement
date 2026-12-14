@@ -193,25 +193,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-09",
-   "date_incertaine": false,
-   "titre": "Corée du Sud et Italie - Coopération Hanwha Systems et Leonardo sur les armes laser",
-   "cat": "programme",
-   "domaine": "Anti-drone",
-   "pays": [
-    410,
-    380
-   ],
-   "resume": "L'entreprise sud-coréenne Hanwha Systems et l'italienne Leonardo s'associent pour exporter des armes laser.",
-   "incomplet": false,
-   "src": "C",
-   "media": "K-VIBE",
-   "lien": "https://korean-vibe.com/article/179557944096209",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-09",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-07",
    "date_incertaine": false,
    "titre": "États-Unis : Contrat de 24,7 millions de dollars pour les bateaux-drones Chaser de la Garde côtière",
@@ -284,25 +265,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-09",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-09",
-   "date_incertaine": false,
-   "titre": "Corée du Sud et Italie : Partenariat entre Hanwha Systems et Leonardo pour l'exportation d'armes laser",
-   "cat": "programme",
-   "domaine": "Anti-drone",
-   "pays": [
-    410,
-    380
-   ],
-   "resume": "L'entreprise sud-coréenne Hanwha Systems et l'italienne Leonardo s'associent pour exporter conjointement des armes laser.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Yonhap News Agency",
-   "lien": "https://en.yna.co.kr/view/AEN20261209006300320",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-09",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-08",
@@ -395,60 +357,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-09",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-09",
-   "date_incertaine": false,
-   "titre": "États-Unis - Démonstration du système anti-drone Leonidas d'Epirus",
-   "cat": "nouveau",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Epirus a réalisé une démonstration en direct dans l'Indiana où son arme à micro-ondes de haute puissance Leonidas a neutralisé 29 drones, incluant des essaims et des modèles guidés par fibre optique, devant des responsables de 19 nations.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/epirus-says-its-microwave-weapon-fried-29-drones-in-indiana/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-09",
-   "date_incertaine": false,
-   "titre": "États-Unis - Seconde commande BAE Systems de roquettes APKWS pour la lutte anti-drone",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "BAE Systems a décroché une seconde commande portant sur le système de roquettes guidées APKWS pour des applications de lutte anti-drone, s'inscrivant dans le cadre d'un contrat global de l'US Air Force évalué à 145 millions de dollars.",
-   "incomplet": false,
-   "src": "C",
-   "media": "UASweekly.com",
-   "lien": "https://uasweekly.com/2026/12/09/bae-systems-secures-second-apkws-counter-uas-order-under-145-million-u-s-air-force-contract/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-09",
-   "date_incertaine": false,
-   "titre": "France : La DGA lance la préparation d’un missile balistique conventionnel de frappe",
-   "cat": "programme",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    250
-   ],
-   "resume": "La Direction générale de l'armement (DGA) a lancé la préparation d’un projet de missile balistique conventionnel destiné à la frappe dans la profondeur.",
-   "incomplet": false,
-   "src": "A",
-   "media": "Ministère des Armées",
-   "lien": "https://www.defense.gouv.fr/dga/actualites/dga-lance-preparation-dun-missile-balistique-conventionnel-frappe-profondeur",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-09",
@@ -675,24 +583,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-12",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-10",
-   "date_incertaine": true,
-   "titre": "Israël - Commande de lutte anti-drone AeroNous par le ministère de la Défense",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    376
-   ],
-   "resume": "La société AeroNous a remporté une commande d'une valeur de 37 millions de NIS auprès du ministère israélien de la Défense pour un système de lutte anti-drone.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Unmanned airspace",
-   "lien": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/aeronous-wins-nis-37-million-israeli-ministry-of-defense-counter-drone-order/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "valide"
   },
   {
    "date": "2026-12-09",
