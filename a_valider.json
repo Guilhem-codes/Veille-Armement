@@ -40,25 +40,6 @@
   {
    "date": "2026-12-08",
    "date_incertaine": false,
-   "titre": "Allemagne : Commande de 248 véhicules blindés Patria 6x6 supplémentaires",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    276,
-    246
-   ],
-   "resume": "L'Allemagne a passé une nouvelle commande portant sur 248 véhicules blindés Patria 6x6 supplémentaires.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Envanter Medya",
-   "lien": "https://envantermedya.com/en/germany-orders-248-more-patria-6x6-armored-vehicles/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-09",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-08",
-   "date_incertaine": false,
    "titre": "Philippines et Vietnam - Accord de soutien logistique militaire",
    "cat": "programme",
    "domaine": "Armement",
