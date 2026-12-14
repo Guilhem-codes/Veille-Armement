@@ -1065,79 +1065,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "États-Unis - Royaume-Uni : Northrop Grumman reçoit un contrat pour des lance-missiles",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    840,
-    826
-   ],
-   "resume": "La marine américaine a attribué à Northrop Grumman un contrat de 86,9 millions de dollars pour la fabrication de lance-missiles destinés aux sous-marins nucléaires lanceurs d'engins de classe Columbia américains et Dreadnought britanniques. Les travaux s'étaleront jusqu'au 8 janvier 2032.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/northrop-grumman-gets-86-9m-for-columbia-dreadnought-missile-launchers/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni : BAE Systems remporte un contrat de maintenance pour la flotte de Typhoon",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    826
-   ],
-   "resume": "BAE Systems a remporté un contrat d'une durée de 10 ans et d'un montant de 3,85 milliards de livres sterling pour assurer le maintien en condition opérationnelle de la flotte d'avions de combat Typhoon de la Royal Air Force.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Defense News",
-   "lien": "https://www.defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "États-Unis : Carnegie Robotics décroche un contrat de l'US Army",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Carnegie Robotics a décroché un contrat de 605,7 millions de dollars auprès de l'US Army dans le cadre de programmes liés à l'intelligence artificielle physique pour la défense.",
-   "incomplet": true,
-   "src": "C",
-   "media": "AI Insider",
-   "lien": "https://theaiinsider.tech/2026/12/11/defense-physical-ai-roundup-carnegie-robotics-wins-605-7m-us-army-contract-as-auterion-raises-150m-in-series-c-funding/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": true,
-   "titre": "Royaume-Uni - Contrat de chasseur à réaction pour 3,85 milliards de livres",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    826
-   ],
-   "resume": "Le secrétaire à la Défense britannique a annoncé un nouveau contrat pour un chasseur à réaction d'une valeur de 3,85 milliards de livres sterling. Aucun détail supplémentaire sur l'industriel ou le modèle exact n'est précisé dans le texte.",
-   "incomplet": true,
-   "src": "C",
-   "media": "ITN",
-   "lien": "https://www.itn.co.uk/news/defence-sec-announces-new-ps385-billion-fighter-jet-contract-0",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-10",
    "date_incertaine": true,
    "titre": "Israël - Commande de lutte anti-drone AeroNous par le ministère de la Défense",
@@ -1154,43 +1081,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-13",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": true,
-   "titre": "États-Unis - Oshkosh Defense sélectionné pour une plateforme de véhicule autonome CAML",
-   "cat": "programme",
-   "domaine": "Terrestre",
-   "pays": [
-    840
-   ],
-   "resume": "L'armée américaine a choisi Oshkosh Defense pour construire une plateforme de véhicule autonome destinée au lanceur CAML-medium. Cette plateforme de mobilité autonome gère la base de conduite autonome sans équipage ou optionnellement pilotée ainsi que la palette de munitions.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Breaking Defense",
-   "lien": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "Pérou et États-Unis : Doublement de la commande de chasseurs F-16 auprès de Lockheed Martin",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    604,
-    840
-   ],
-   "resume": "Le Pérou a doublé sa commande de chasseurs F-16 fabriqués par Lockheed Martin à Greenville. Cet accord renforce l'exportation de matériel aéronautique militaire américain vers le pays sud-américain.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Greenville Online",
-   "lien": "https://www.greenvilleonline.com/story/money/business/2026/12/11/peru-doubles-f-16-fighter-jet-order-at-greenville-lockheed-martin/93188736007/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-14",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-09",
