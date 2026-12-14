@@ -1067,24 +1067,6 @@
   {
    "date": "2026-12-11",
    "date_incertaine": false,
-   "titre": "États-Unis : contrat de recherche radar MIMO attribué par l'US Army à l'Université du Kansas",
-   "cat": "programme",
-   "domaine": "Électronique",
-   "pays": [
-    840
-   ],
-   "resume": "L'US Army a attribué au Centre de recherche de l'Université du Kansas un contrat d'une valeur maximale de 27,8 millions de dollars pour des services de recherche et développement dans le domaine des radars MIMO et de la détection du spectre électromagnétique. Le contrat s'étend jusqu'au 10 décembre 2031.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/u-s-army-awards-university-of-kansas-27-8m-for-mimo-radar-research/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
    "titre": "États-Unis : Kratos décroche un contrat de production pour un système de défense aérienne",
    "cat": "vente",
    "domaine": "Missiles et défense aérienne",
