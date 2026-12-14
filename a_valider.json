@@ -1013,42 +1013,6 @@
   {
    "date": "2026-12-11",
    "date_incertaine": false,
-   "titre": "Inde : Contrat de modernisation d'avions des garde-côtes avec HAL",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    356
-   ],
-   "resume": "Le ministère de la Défense indien a signé un contrat d'une valeur de 650 crores de roupies avec Hindustan Aeronautics Limited (HAL) pour la modernisation d'appareils destinés aux garde-côtes.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Electronics For You BUSINESS",
-   "lien": "https://www.electronicsforyou.biz/industry-buzz/ministry-of-defence-signs-rs-650-crore-contract-with-hal-for-coast-guard-aircraft-upgrade/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "France : Commande du missile de croisière MdCN Mk2",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    250
-   ],
-   "resume": "La France a officiellement commandé le missile de croisière MdCN Mk2. Ce nouveau modèle est annoncé comme plus furtif et doté d'une portée supérieure à 1 000 kilomètres.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Forum Militaire",
-   "lien": "https://www.forum-militaire.fr/le-tomahawk-americain-a-desormais-un-rival-europeen-sous-contrat-la-france-commande-le-mdcn-mk2-un-missile-de-croisiere-plus-furtif-a-plus-de-1-000-km/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
    "titre": "Brésil/Pays-Bas/Autriche/Suède : Premier vol du transporteur C-390 commandé conjointement",
    "cat": "nouveau",
    "domaine": "Aéronautique",
