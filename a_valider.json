@@ -622,24 +622,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "UK - Contrat de chasseur à réaction de 3,85 milliards de livres",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    826
-   ],
-   "resume": "Le Royaume-Uni a attribué un contrat de 3,85 milliards de livres sterling portant sur des avions de chasse. Selon les déclarations officielles, ce contrat vise à renforcer les capacités de défense du pays.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Sky News",
-   "lien": "https://news.sky.com/story/uks-3-85bn-fighter-jet-contract-will-make-war-less-likely-says-streeting-13622570",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-11",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-10",
    "date_incertaine": false,
    "titre": "Kratos Defense - Contrat de production de système de défense aérienne",
@@ -729,24 +711,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-11",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni : BAE Systems décroche un contrat de 5 milliards de dollars pour le soutien des chasseurs Typhoon",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    826
-   ],
-   "resume": "BAE Systems a remporté un contrat d'une valeur de 5 milliards de dollars visant à assurer le soutien des chasseurs Typhoon de la Royal Air Force britannique.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Bloomberg.com",
-   "lien": "https://www.bloomberg.com/news/articles/2026-12-11/bae-lands-3-85-billion-contract-to-support-uk-typhoon-fighters",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-11",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-10",
