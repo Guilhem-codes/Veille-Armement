@@ -1154,24 +1154,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-12",
-   "date_incertaine": false,
-   "titre": "Airbus - Nouvel avion ravitailleur",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    250
-   ],
-   "resume": "Un nouvel avion ravitailleur militaire d'Airbus a effectué son premier vol, affichant une économie de carburant de 8 %.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Interesting Engineering",
-   "lien": "https://interestingengineering.com/military/airbus-a330-mrtt-completes-maiden-flight",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-11",
    "date_incertaine": false,
    "titre": "France - MBDA et DGA - MdCN Mk2",
@@ -1625,60 +1607,6 @@
   {
    "date": "2026-12-12",
    "date_incertaine": false,
-   "titre": "Lettonie - Entrainement d'un peloton de chasseurs de drones avec des intercepteurs explosifs",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    428
-   ],
-   "resume": "La Lettonie a fait passer un nouveau peloton de la Garde nationale par des exercices de tir réel avec des drones intercepteurs armés d'explosifs. Ces équipements visent à protéger Riga et la frontière orientale contre des drones hostiles.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/12/latvia-trains-new-drone-hunting-platoon-with-live-explosive-interceptors/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-12",
-   "date_incertaine": false,
-   "titre": "États-Unis - Tir réel d'un missile AIM-120 par un drone Fury commandé par un F-15EX",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "L'armée de l'air américaine a utilisé un chasseur F-15EX pour ordonner à un drone YFQ-44 Fury de tirer un missile air-air AIM-120 sur une cible réelle lors de l'exercice Emerald Flag, marquant la première fois qu'un tel drone réalise cette opération.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/u-s-air-force-says-fury-and-vengeance-drones-carried-out-live-fire-and-teamed-with-fighters-at-emerald-flag/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-12",
-   "date_incertaine": false,
-   "titre": "Kosovo - Achat du premier système de défense aérienne EAGLS X aux États-Unis",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Le Kosovo a signé un contrat avec l'entreprise américaine MSI Defense Solutions pour l'acquisition du système de défense aérienne EAGLS X. Annoncé par le ministre de la Défense Ejup Maqedonci, cet accord dote pour la première fois la Force de sécurité du Kosovo d'une capacité de défense aérienne par missiles.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/kosovo-buys-its-first-air-defense-missile-system-from-the-u-s/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-12",
-   "date_incertaine": false,
    "titre": "Allemagne - Projet d'achat record de roquettes Elbit auprès d'Israël",
    "cat": "programme",
    "domaine": "Munitions",
@@ -2082,24 +2010,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-14",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni - BAE Systems : contrat de maintien en condition opérationnelle des Typhoon",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    826
-   ],
-   "resume": "BAE Systems a remporté un contrat de 3,85 milliards de livres sterling pour assurer le soutien et le maintien en condition opérationnelle de la flotte de chasseurs Typhoon de la Royal Air Force britannique.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Israel Defense",
-   "lien": "https://www.israeldefense.co.il/en/node/74050",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-14",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-11",
    "date_incertaine": false,
    "titre": "Pérou et États-Unis : Doublement de la commande de chasseurs F-16 auprès de Lockheed Martin",
@@ -2137,24 +2047,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-13",
-   "date_incertaine": false,
-   "titre": "États-Unis - Premier vol des drones d'accompagnement YFQ-42A en exercice",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "Le drone ailier YFQ-42A Vengeance de l'US Air Force a volé aux côtés de chasseurs pilotés F-16 lors de l'exercice d'essai Emerald Flag en Floride. Le secrétaire de l'Air Force a pris place à bord d'un F-16 pour observer le déroulement de l'opération.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/u-s-air-force-fighter-drones-join-their-first-big-exercise/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-14",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-11",
    "date_incertaine": false,
    "titre": "Royaume-Uni - Contrat de soutien de 3,9 milliards de livres pour BAE Systems",
@@ -2171,24 +2063,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-14",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-13",
-   "date_incertaine": false,
-   "titre": "Inde - Inauguration d'un hub de technologie de drones militaires à l'IIT Kanpur",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    356
-   ],
-   "resume": "Le ministre de la Défense indien, Rajnath Singh, doit inaugurer un pôle technologique dédié aux drones militaires au sein de l'Institut indien de technologie (IIT) de Kanpur.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Hindustan Times",
-   "lien": "https://www.hindustantimes.com/videos/defence-minister-rajnath-singh-to-unveil-indias-military-drone-technology-hub-at-iit-kanpur-101797178189804.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-14",
-   "statut": "valide"
   },
   {
    "date": "2026-12-11",
@@ -2208,42 +2082,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-14",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-13",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni - Contrat de maintenance de 4,6 milliards d'euros pour les avions Typhoon",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    826
-   ],
-   "resume": "Le Royaume-Uni a signé un contrat de 4,6 milliards d'euros pour assurer l'entretien de ses chasseurs Typhoon sur une période de dix ans. Ce montant représente une hausse importante par rapport aux coûts de maintenance précédents.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Forum Militaire",
-   "lien": "https://www.forum-militaire.fr/le-rival-du-rafale-coute-toujours-plus-cher-a-garder-en-vol-le-royaume-uni-signe-46-milliards-deuros-pour-entretenir-ses-typhoon-dix-ans-presque-le-double-davant/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-14",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-13",
-   "date_incertaine": false,
-   "titre": "États-Unis - Sélection d'Oshkosh Defense pour le programme CAML Medium",
-   "cat": "programme",
-   "domaine": "Terrestre",
-   "pays": [
-    840
-   ],
-   "resume": "L'US Army a choisi Oshkosh Defense pour participer au développement du véhicule autonome destiné au programme Common Autonomous Multi-Domain Launcher (CAML) Medium.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/u-s-army-selects-oshkosh-defense-for-autonomous-mobility-platform-under-caml-medium-program/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-14",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-09",

@@ -3098,6 +3098,84 @@
    "summary": "Le Corps des Marines des États-Unis a attribué à Oshkosh Defense un contrat d'une valeur de 152 millions de dollars pour l'établissement d'une seconde source de production de véhicules JLTV.",
    "source": "defensearabia.com",
    "url": "https://defensearabia.com/en/us-marine-corps-awards-oshkosh-defense-152-million-jltv-contract-as-second-production-source/"
+  },
+  {
+   "id": "a-233",
+   "date": "2026-12-12",
+   "pays": [
+    250
+   ],
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "title": "Airbus - Nouvel avion ravitailleur",
+   "summary": "Un nouvel avion ravitailleur militaire d'Airbus a effectué son premier vol, affichant une économie de carburant de 8 %.",
+   "source": "Interesting Engineering",
+   "url": "https://interestingengineering.com/military/airbus-a330-mrtt-completes-maiden-flight"
+  },
+  {
+   "id": "a-234",
+   "date": "2026-12-12",
+   "pays": [
+    428
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Lettonie - Entrainement d'un peloton de chasseurs de drones avec des intercepteurs explosifs",
+   "summary": "La Lettonie a fait passer un nouveau peloton de la Garde nationale par des exercices de tir réel avec des drones intercepteurs armés d'explosifs. Ces équipements visent à protéger Riga et la frontière orientale contre des drones hostiles.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/12/latvia-trains-new-drone-hunting-platoon-with-live-explosive-interceptors/"
+  },
+  {
+   "id": "a-235",
+   "date": "2026-12-12",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "États-Unis - Tir réel d'un missile AIM-120 par un drone Fury commandé par un F-15EX",
+   "summary": "L'armée de l'air américaine a utilisé un chasseur F-15EX pour ordonner à un drone YFQ-44 Fury de tirer un missile air-air AIM-120 sur une cible réelle lors de l'exercice Emerald Flag, marquant la première fois qu'un tel drone réalise cette opération.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/u-s-air-force-says-fury-and-vengeance-drones-carried-out-live-fire-and-teamed-with-fighters-at-emerald-flag/"
+  },
+  {
+   "id": "a-236",
+   "date": "2026-12-14",
+   "pays": [
+    826
+   ],
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "title": "Royaume-Uni - BAE Systems : contrat de maintien en condition opérationnelle des Typhoon",
+   "summary": "BAE Systems a remporté un contrat de 3,85 milliards de livres sterling pour assurer le soutien et le maintien en condition opérationnelle de la flotte de chasseurs Typhoon de la Royal Air Force britannique.",
+   "source": "Israel Defense",
+   "url": "https://www.israeldefense.co.il/en/node/74050"
+  },
+  {
+   "id": "a-237",
+   "date": "2026-12-13",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "États-Unis - Premier vol des drones d'accompagnement YFQ-42A en exercice",
+   "summary": "Le drone ailier YFQ-42A Vengeance de l'US Air Force a volé aux côtés de chasseurs pilotés F-16 lors de l'exercice d'essai Emerald Flag en Floride. Le secrétaire de l'Air Force a pris place à bord d'un F-16 pour observer le déroulement de l'opération.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/u-s-air-force-fighter-drones-join-their-first-big-exercise/"
+  },
+  {
+   "id": "a-238",
+   "date": "2026-12-13",
+   "pays": [
+    356
+   ],
+   "cat": "programme",
+   "domaine": "Drones",
+   "title": "Inde - Inauguration d'un hub de technologie de drones militaires à l'IIT Kanpur",
+   "summary": "Le ministre de la Défense indien, Rajnath Singh, doit inaugurer un pôle technologique dédié aux drones militaires au sein de l'Institut indien de technologie (IIT) de Kanpur.",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/videos/defence-minister-rajnath-singh-to-unveil-indias-military-drone-technology-hub-at-iit-kanpur-101797178189804.html"
   }
  ]
 }
