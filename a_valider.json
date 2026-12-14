@@ -731,24 +731,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni : Anduril UK sélectionné pour construire les drones d'accompagnement Apache dans le cadre du projet Nyx",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    826
-   ],
-   "resume": "La Grande-Bretagne a choisi Anduril UK pour construire des drones dits 'wingman' destinés à accompagner les hélicoptères Apache, à travers un contrat de 27 millions de livres sterling dans le cadre du projet Nyx.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The SOFX Report",
-   "lien": "https://www.sofx.com/britain-picks-anduril-uk-to-build-apache-wingman-drones-under-27m-project-nyx-deal/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-11",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-10",
    "date_incertaine": false,
    "titre": "États-Unis : Karman décroche un contrat de 300 millions de dollars auprès de L3Harris pour des tuyères de moteurs fusées",
@@ -1008,96 +990,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-11",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "États-Unis - Oshkosh Defense - JLTV",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    840
-   ],
-   "resume": "L'US Marine Corps a attribué un contrat de 152 millions de dollars à Oshkosh Defense, sélectionné comme second fabricant pour le véhicule tactique léger JLTV. Ces camions doivent équiper des unités pour des systèmes de défense aérienne et de missiles anti-navires.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/u-s-marine-corps-selects-oshkosh-defense-as-second-production-source-for-jltv-in-152-million-contract/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "États-Unis - Raytheon - Radar LTAMDS",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Raytheon a achevé l'agrandissement de son usine d'Andover dans le Massachusetts, d'un montant de 53 millions de dollars et d'une superficie d'environ 2 100 mètres carrés. Cet investissement vise à accélérer la production du radar LTAMDS destiné à remplacer celui des batteries Patriot de l'US Army.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/raytheon-expands-massachusetts-plant-to-build-more-ltamds/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni - RAF - Maintenance des Typhoon",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    826
-   ],
-   "resume": "La Royal Air Force a conclu un contrat de maintenance de 3,85 milliards de livres sterling pour ses avions de combat Typhoon, intégrant l'utilisation de l'intelligence artificielle et de lasers.",
-   "incomplet": false,
-   "src": "B",
-   "media": "BBC",
-   "lien": "https://www.bbc.com/news/articles/c5m2lj1e89pwo",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "États-Unis - L3Harris - Capteurs anti-drone WESCAM",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L3Harris a décroché un contrat IDIQ de 500 millions de dollars auprès de l'US Army pour la fourniture de capteurs anti-drone WESCAM.",
-   "incomplet": false,
-   "src": "A",
-   "media": "GovCon Wire",
-   "lien": "https://www.govconwire.com/articles/l3harris-army-wescam-counter-uas-idiq-jiatf-401",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "Allemagne - Rheinmetall - Véhicule lance-missiles",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    276
-   ],
-   "resume": "Rheinmetall a dévoilé un nouveau véhicule lance-missiles destiné à la branche de défense aérienne de l'armée de terre allemande.",
-   "incomplet": true,
-   "src": "B",
-   "media": "Defense News",
-   "lien": "https://www.defensenews.com/global/europe/2026/12/11/rheinmetall-unveils-missile-vehicle-for-germanys-revived-army-air-defense-branch/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-11",

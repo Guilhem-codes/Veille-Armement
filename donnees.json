@@ -3284,6 +3284,45 @@
    "summary": "Les entreprises Patria, RENK et Diehl Defence ont conclu un accord pour développer une version non habitée du véhicule blindé TRACKX de Patria. Un prototype opérationnel doit être dévoilé à la mi-2027.",
    "source": "Defence Industry Europe",
    "url": "https://defence-industry.eu/patria-renk-and-diehl-defence-agree-to-develop-an-uncrewed-prototype-of-the-trackx-armoured-vehicle/"
+  },
+  {
+   "id": "a-247",
+   "date": "2026-12-11",
+   "pays": [
+    826
+   ],
+   "cat": "programme",
+   "domaine": "Drones",
+   "title": "Royaume-Uni : Anduril UK sélectionné pour construire les drones d'accompagnement Apache dans le cadre du projet Nyx",
+   "summary": "La Grande-Bretagne a choisi Anduril UK pour construire des drones dits 'wingman' destinés à accompagner les hélicoptères Apache, à travers un contrat de 27 millions de livres sterling dans le cadre du projet Nyx.",
+   "source": "The SOFX Report",
+   "url": "https://www.sofx.com/britain-picks-anduril-uk-to-build-apache-wingman-drones-under-27m-project-nyx-deal/"
+  },
+  {
+   "id": "a-248",
+   "date": "2026-12-11",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "États-Unis - Raytheon - Radar LTAMDS",
+   "summary": "Raytheon a achevé l'agrandissement de son usine d'Andover dans le Massachusetts, d'un montant de 53 millions de dollars et d'une superficie d'environ 2 100 mètres carrés. Cet investissement vise à accélérer la production du radar LTAMDS destiné à remplacer celui des batteries Patriot de l'US Army.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/raytheon-expands-massachusetts-plant-to-build-more-ltamds/"
+  },
+  {
+   "id": "a-249",
+   "date": "2026-12-11",
+   "pays": [
+    840
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "États-Unis - L3Harris - Capteurs anti-drone WESCAM",
+   "summary": "L3Harris a décroché un contrat IDIQ de 500 millions de dollars auprès de l'US Army pour la fourniture de capteurs anti-drone WESCAM.",
+   "source": "GovCon Wire",
+   "url": "https://www.govconwire.com/articles/l3harris-army-wescam-counter-uas-idiq-jiatf-401"
   }
  ]
 }
