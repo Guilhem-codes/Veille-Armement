@@ -40,25 +40,6 @@
   {
    "date": "2026-12-08",
    "date_incertaine": false,
-   "titre": "Philippines et Vietnam - Accord de soutien logistique militaire",
-   "cat": "programme",
-   "domaine": "Armement",
-   "pays": [
-    608,
-    704
-   ],
-   "resume": "Les départements de la défense philippin et vietnamien s'apprêtent à signer cette semaine un pacte de soutien logistique militaire. Il s'agit du premier accord de ce type conclu par les Philippines avec une autre nation d'Asie du Sud-Est.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/08/philippines-vietnam-military-logistics-pact/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-09",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-08",
-   "date_incertaine": false,
    "titre": "Pérou et Lockheed Martin - Contrat de 24 chasseurs F-16 Block 70",
    "cat": "vente",
    "domaine": "Aéronautique",
