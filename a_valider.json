@@ -1,23 +1,4 @@
 {
  "mise_a_jour": "2026-12-14",
- "propositions": [
-  {
-   "date": "2026-11-null",
-   "date_incertaine": false,
-   "titre": "États-Unis - Essai d'un kit de transformation autonome sur un hélicoptère Black Hawk",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    840
-   ],
-   "resume": "L'US Army a fait voler en novembre un hélicoptère UH-60L Black Hawk équipé d'un kit d'autonomie, baptisé RUC-60. L'appareil a effectué une mission de deux heures à Huntsville, en Alabama, en réalisant le vol et l'atterrissage sans intervention d'un pilote sur les commandes.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/u-s-army-tests-kit-that-turns-old-black-hawks-into-drones/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-14",
-   "statut": "valide"
-  }
- ]
+ "propositions": []
 }
