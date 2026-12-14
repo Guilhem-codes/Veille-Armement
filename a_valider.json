@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-13",
+ "mise_a_jour": "2026-12-14",
  "propositions": [
   {
    "date": "2026-12-08",
@@ -2116,6 +2116,438 @@
    "lien": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/",
    "autres_liens": [],
    "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "Allemagne - Israël : contrat d'armement de 7 milliards d'euros avec Elbit",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    276,
+    376
+   ],
+   "resume": "L'Allemagne s'apprête à approuver un contrat d'armement record de 7 milliards d'euros avec l'entreprise israélienne Elbit Systems, malgré une opposition politique intérieure. Ce contrat porte sur des équipements de défense, qualifiés tantôt de contrat d'armement global, tantôt d'accord relatif à des missiles.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Ynetnews",
+   "lien": "https://www.ynetnews.com/business/article/h1zkwcngxe",
+   "autres_liens": [
+    {
+     "media": "Palestine Chronicle",
+     "lien": "https://www.palestinechronicle.com/germany-nears-e7-billion-missile-deal-with-israeli-arms-maker-elbit-report/"
+    }
+   ],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "États-Unis - Helsing : première commande de drones HX-2 pour les forces spéciales",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    840,
+    276
+   ],
+   "resume": "L'entreprise Helsing a remporté sa première commande américaine portant sur des drones de frappe HX-2 construits aux États-Unis. Ces équipements sont destinés aux forces spéciales américaines.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The SOFX Report",
+   "lien": "https://www.sofx.com/helsing-wins-first-u-s-order-for-american-built-hx-2-drones-for-special-operators/",
+   "autres_liens": [
+    {
+     "media": "The Defense Post",
+     "lien": "https://thedefensepost.com/2026/12/13/us-special-forces-to-get-helsing-hx-2-strike-drones-in-first-us-order/"
+    }
+   ],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Vietnam - Viettel : lancement du laser CUAV-HEL et du dispositif VCU5-EMP",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    704
+   ],
+   "resume": "L'entreprise Viettel a lancé le système laser anti-drone CUAV-HEL ainsi que le dispositif anti-drone à impulsion électromagnétique VCU5-EMP. Ces innovations ont été présentées lors du salon Defense Exhibition 2026.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Vietnam.vn",
+   "lien": "https://www.vietnam.vn/fr/viettel-ra-mat-laser-cuav-hel-va-xung-dien-tu-vcu5-emp-chong-uav-tai-trien-lam-quoc-phong-2026",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "Pakistan - Chine : confirmation de l'acquisition de chasseurs J-35",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    586,
+    156
+   ],
+   "resume": "Le ministre pakistanais de la Défense a confirmé que le pays recevra des chasseurs furtifs de cinquième génération chinois J-35. Aucun calendrier de livraison n'a toutefois été communiqué pour cet accord d'acquisition.",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/13/pakistan-minister-backs-china-j-35-deal-but-gives-no-delivery-timeline/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni - BAE Systems : contrat de maintien en condition opérationnelle des Typhoon",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    826
+   ],
+   "resume": "BAE Systems a remporté un contrat de 3,85 milliards de livres sterling pour assurer le soutien et le maintien en condition opérationnelle de la flotte de chasseurs Typhoon de la Royal Air Force britannique.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Israel Defense",
+   "lien": "https://www.israeldefense.co.il/en/node/74050",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "États-Unis : Contrats de 15,3 milliards de dollars attribués à Lockheed, L3Harris et General Dynamics",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    840
+   ],
+   "resume": "Le Pentagone a attribué des contrats d'une valeur totale de 15,3 milliards de dollars à Lockheed Martin, L3Harris et General Dynamics pour la production d'équipements militaires incluant des avions de chasse, des radios et des chars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "AL.com",
+   "lien": "https://www.al.com/news/2026/12/lockheed-l3harris-general-dynamics-land-153-billion-in-pentagon-contracts.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "France et Allemagne - Airbus Helicopters : Début des essais en vol du Tigre Mk III",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    250,
+    276
+   ],
+   "resume": "Airbus Helicopters a annoncé que l'hélicoptère de combat Tigre Mk III entame sa campagne d'essais en vol. Ce programme modernise les appareils en service pour les forces françaises et allemandes.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Le Journal de l’Aviation",
+   "lien": "https://www.journal-aviation.com/actualites-defense-espace/helicopteres-militaires/airbus-helicopters-le-tigre-mk-iii-entame-ses-essais-en-vol-20261213.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "République tchèque : Retard des livraisons de véhicules CV90 suite à des échecs d'essais",
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "pays": [
+    203
+   ],
+   "resume": "Les nouveaux véhicules de combat d'infanterie CV90 de l'armée tchèque ont échoué lors de leurs premiers tests réels contre des mines et des engins explosifs improvisés. Cet échec technique repousse les livraisons prévues de plusieurs mois.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/13/blast-trial-flaws-force-czech-army-to-wait-longer-for-cv90s/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Pérou et États-Unis : Doublement de la commande de chasseurs F-16 auprès de Lockheed Martin",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    604,
+    840
+   ],
+   "resume": "Le Pérou a doublé sa commande de chasseurs F-16 fabriqués par Lockheed Martin à Greenville. Cet accord renforce l'exportation de matériel aéronautique militaire américain vers le pays sud-américain.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Greenville Online",
+   "lien": "https://www.greenvilleonline.com/story/money/business/2026/12/11/peru-doubles-f-16-fighter-jet-order-at-greenville-lockheed-martin/93188736007/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "Kosovo et États-Unis : Achat de lance-roquettes guidés par laser pour la défense aérienne",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "Le Kosovo a acheté des lance-roquettes guidés par laser d'origine américaine afin de renforcer les capacités de sa défense aérienne. Les détails précis du montant et du calendrier n'ont pas été entièrement divulgués.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/13/kosovo-buys-us-laser-guided-rocket-launchers-for-its-air-defense/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "États-Unis - Pays-Bas : Accord industriel de Shield pour le V-BAT et le X-BAT",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    840,
+    528
+   ],
+   "resume": "L'entreprise américaine Shield a signé un accord de participation industrielle avec le gouvernement néerlandais. Cet accord prévoit l'approvisionnement de composants pour le drone V-BAT aux Pays-Bas ainsi que le lancement de collaborations de recherche et d'essais sur le chasseur autonome X-BAT.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/u-s-company-shield-signs-industrial-participation-agreement-with-netherlands-covering-v-bat-and-x-bat/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "États-Unis - Test de drones imprimés en 3D par les Marines",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "Des Marines américains ont assemblé, imprimé en 3D et fait voler un petit drone lors d'une démonstration chronométrée à la base de Camp Pendleton, en Californie. Cet essai a eu lieu dans le cadre de l'exercice Steel Knight 26 de la 1ère division des Marines.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/u-s-marines-test-3d-printed-drones-they-built-themselves/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat JLTV de 152 millions de dollars attribué à Oshkosh Defense",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    840
+   ],
+   "resume": "Le Corps des Marines des États-Unis a attribué à Oshkosh Defense un contrat d'une valeur de 152 millions de dollars pour l'établissement d'une seconde source de production de véhicules JLTV.",
+   "incomplet": false,
+   "src": "C",
+   "media": "defensearabia.com",
+   "lien": "https://defensearabia.com/en/us-marine-corps-awards-oshkosh-defense-152-million-jltv-contract-as-second-production-source/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "Allemagne - Projet d'achat de roquettes d'artillerie Elbit pour 7,6 milliards de dollars",
+   "cat": "programme",
+   "domaine": "Munitions",
+   "pays": [
+    276,
+    376
+   ],
+   "resume": "L'Allemagne a progressé vers l'acquisition de munitions de roquettes d'artillerie conçues par l'entreprise israélienne Elbit Systems. Le montant de cet achat potentiel s'élève à plus de 7 milliards d'euros, soit environ 7,6 milliards de dollars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/13/germany-plans-7-6-billion-buy-of-elbit-designed-rockets-report/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "États-Unis - Premier vol des drones d'accompagnement YFQ-42A en exercice",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "Le drone ailier YFQ-42A Vengeance de l'US Air Force a volé aux côtés de chasseurs pilotés F-16 lors de l'exercice d'essai Emerald Flag en Floride. Le secrétaire de l'Air Force a pris place à bord d'un F-16 pour observer le déroulement de l'opération.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/u-s-air-force-fighter-drones-join-their-first-big-exercise/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni - Contrat de soutien de 3,9 milliards de livres pour BAE Systems",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    826
+   ],
+   "resume": "BAE Systems a décroché un contrat de soutien d'une valeur de 3,9 milliards de livres sterling destiné aux avions de combat de la Royal Air Force.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Yahoo Finance UK",
+   "lien": "https://uk.finance.yahoo.com/news/bae-systems-lands-gbp3-9-121957137.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "Inde - Inauguration d'un hub de technologie de drones militaires à l'IIT Kanpur",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    356
+   ],
+   "resume": "Le ministre de la Défense indien, Rajnath Singh, doit inaugurer un pôle technologique dédié aux drones militaires au sein de l'Institut indien de technologie (IIT) de Kanpur.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Hindustan Times",
+   "lien": "https://www.hindustantimes.com/videos/defence-minister-rajnath-singh-to-unveil-indias-military-drone-technology-hub-at-iit-kanpur-101797178189804.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni - Commande de radars Saab Sea Giraffe 1X pour les USV K3 Scout",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    826,
+    752
+   ],
+   "resume": "La Royal Navy britannique a commandé des radars Saab Sea Giraffe 1X pour équiper ses véhicules de surface sans pilote (USV) K3 Scout dédiés à la lutte anti-drone.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Naval News",
+   "lien": "https://www.navalnews.com/naval-news/2026/11/royal-navy-orders-saab-sea-giraffe-1x-radars-for-k3-scout-counter-drone-usvs/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni - Contrat de maintenance de 4,6 milliards d'euros pour les avions Typhoon",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    826
+   ],
+   "resume": "Le Royaume-Uni a signé un contrat de 4,6 milliards d'euros pour assurer l'entretien de ses chasseurs Typhoon sur une période de dix ans. Ce montant représente une hausse importante par rapport aux coûts de maintenance précédents.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Forum Militaire",
+   "lien": "https://www.forum-militaire.fr/le-rival-du-rafale-coute-toujours-plus-cher-a-garder-en-vol-le-royaume-uni-signe-46-milliards-deuros-pour-entretenir-ses-typhoon-dix-ans-presque-le-double-davant/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "États-Unis - Sélection d'Oshkosh Defense pour le programme CAML Medium",
+   "cat": "programme",
+   "domaine": "Terrestre",
+   "pays": [
+    840
+   ],
+   "resume": "L'US Army a choisi Oshkosh Defense pour participer au développement du véhicule autonome destiné au programme Common Autonomous Multi-Domain Launcher (CAML) Medium.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/u-s-army-selects-oshkosh-defense-for-autonomous-mobility-platform-under-caml-medium-program/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "États-Unis - Entraînement des Marines avec la munition téléopérée Rogue 1",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "Des Marines américains de la Fox Company se sont entraînés avec la munition téléopérée Rogue 1 le 9 décembre à Camp Pendleton, en Californie, lors de l'exercice Steel Knight 26. Le corps des Marines a décrit la Rogue 1 comme sa toute dernière munition vagabonde.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/u-s-marines-train-with-rogue-1-kamikaze-drone-in-california/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat de 136,8 millions de dollars attribué à BAE Systems pour des véhicules de dépannage blindés",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    840
+   ],
+   "resume": "BAE Systems a décroché un contrat de 136,8 millions de dollars pour construire et moderniser 21 véhicules de dépannage blindés destinés à l'US Army.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/11/bae-armored-recovery-vehicles-us/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-null",
+   "date_incertaine": false,
+   "titre": "États-Unis - Essai d'un kit de transformation autonome sur un hélicoptère Black Hawk",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "L'US Army a fait voler en novembre un hélicoptère UH-60L Black Hawk équipé d'un kit d'autonomie, baptisé RUC-60. L'appareil a effectué une mission de deux heures à Huntsville, en Alabama, en réalisant le vol et l'atterrissage sans intervention d'un pilote sur les commandes.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/u-s-army-tests-kit-that-turns-old-black-hawks-into-drones/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
    "statut": "à vérifier"
   }
  ]
