@@ -1605,25 +1605,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-12",
-   "date_incertaine": false,
-   "titre": "Allemagne - Projet d'achat record de roquettes Elbit auprès d'Israël",
-   "cat": "programme",
-   "domaine": "Munitions",
-   "pays": [
-    276,
-    376
-   ],
-   "resume": "L'Allemagne avance vers la conclusion d'un accord d'armement record estimé à 7 milliards d'euros portant sur l'achat de roquettes fabriquées par l'entreprise israélienne Elbit Systems.",
-   "incomplet": true,
-   "src": "C",
-   "media": "The Jerusalem Post",
-   "lien": "https://www.jpost.com/defense-and-tech/article-917927",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-11",
    "date_incertaine": false,
    "titre": "Airbus - Premier vol du ravitailleur nouvelle génération A330 MRTT+",
@@ -1660,61 +1641,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-13",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-12",
-   "date_incertaine": false,
-   "titre": "Canada et Inde - Signature d'un accord de défense lors de la visite de Narendra Modi",
-   "cat": "vente",
-   "domaine": "Armement",
-   "pays": [
-    124,
-    356
-   ],
-   "resume": "Le Canada et l'Inde ont conclu des discussions commerciales et signé un accord de défense à l'occasion de la visite du Premier ministre Narendra Modi à Ottawa.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Yahoo! Finance Canada",
-   "lien": "https://ca.finance.yahoo.com/news/indian-prime-minister-narendra-modi-110019893.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-12",
-   "date_incertaine": false,
-   "titre": "Chine : dévoilement d'un nouveau navire de guerre modulaire pour drones pentamarans",
-   "cat": "nouveau",
-   "domaine": "Naval",
-   "pays": [
-    156
-   ],
-   "resume": "La Chine a dévoilé un nouveau navire de guerre modulaire pour drones long de 187 pieds, doté de cinq coques et d'un déplacement de 463 tonnes.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Interesting Engineering",
-   "lien": "https://interestingengineering.com/military/china-flying-blade-drone-warship",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-12",
-   "date_incertaine": false,
-   "titre": "Rheinmetall : dévoilement d'un nouveau véhicule de missiles de défense aérienne",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    276
-   ],
-   "resume": "L'entreprise Rheinmetall a dévoilé un nouveau véhicule armé de missiles destiné à la défense aérienne.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Asia Pacific Defence Reporter",
-   "lien": "https://asiapacificdefencereporter.com/posts/rheinmetall-unveils-new-air-defence-missile-vehicle-for-the-first-time",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "valide"
   },
   {
    "date": "2026-12-12",
