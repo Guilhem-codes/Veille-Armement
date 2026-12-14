@@ -1029,24 +1029,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "États-Unis : Contrat de 70 millions de dollars pour Kratos dans le cadre d'un programme de défense aérienne",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Kratos a décroché un contrat d'une valeur de 70 millions de dollars pour fabriquer du matériel destiné à un programme de défense aérienne non divulgué.",
-   "incomplet": true,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/11/kratos-hardware-air-defense-program/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-10",
    "date_incertaine": false,
    "titre": "Rheinmetall : Dévoilement d'un nouveau véhicule lance-missiles de défense aérienne",
@@ -1081,79 +1063,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-12",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "Pérou - Lockheed Martin : Doublement de la commande de chasseurs F-16",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    604,
-    840
-   ],
-   "resume": "Le Pérou a doublé sa commande de chasseurs F-16 auprès de l'industriel Lockheed Martin à Greenville.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Hilton Head Island Packet",
-   "lien": "https://www.islandpacket.com/news/state/south-carolina/article318508628.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "Ukraine : Dévoilement de deux nouveaux drones d'attaque connectés par Starlink",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    804
-   ],
-   "resume": "L'Ukraine a dévoilé deux nouveaux modèles de drones d'attaque caractérisés par une portée étendue et l'intégration d'une connectivité par satellite Starlink.",
-   "incomplet": false,
-   "src": "C",
-   "media": "L'Indépendant",
-   "lien": "https://www.lindependant.fr/2026/12/11/guerre-en-ukraine-dotes-dune-connectivite-par-satellite-starlink-et-dune-portee-etendue-lukraine-devoile-deux-nouveaux-drones-dattaque-13696285.php",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "États-Unis : Contrats de 87 millions de dollars pour Critical Materials Group dans la modernisation des énergétiques",
-   "cat": "programme",
-   "domaine": "Munitions",
-   "pays": [
-    840
-   ],
-   "resume": "La startup texane Critical Materials Group a décroché 87 millions de dollars de contrats auprès du gouvernement américain afin de moderniser la production de matériaux énergétiques de nouvelle génération destinés aux munitions.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/11/critical-materials-us-energetics-production/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-12",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "Airbus - Premier vol du ravitailleur nouvelle génération A330 MRTT+",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    250
-   ],
-   "resume": "L'avion ravitailleur de nouvelle génération Airbus A330 MRTT+ a effectué son premier vol.",
-   "incomplet": false,
-   "src": "C",
-   "media": "MiGFlug",
-   "lien": "https://migflug.com/afterburner/airbus-a330-mrtt-plus-first-flight-toulouse-thailand-2026/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-11",

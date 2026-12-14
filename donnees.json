@@ -3498,6 +3498,45 @@
    "summary": "Embraer a réalisé le premier vol du premier avion de transport C-390 construit dans le cadre d'une commande conjointe passée par les Pays-Bas, l'Autriche et la Suède.",
    "source": "The Defense Post",
    "url": "https://thedefensepost.com/2026/12/11/embraer-flies-first-c-390-airlifter-ordered-by-netherlands-austria-sweden/"
+  },
+  {
+   "id": "a-263",
+   "date": "2026-12-11",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "États-Unis : Contrat de 70 millions de dollars pour Kratos dans le cadre d'un programme de défense aérienne",
+   "summary": "L'entreprise Kratos a décroché un contrat d'une valeur de 70 millions de dollars pour fabriquer du matériel destiné à un programme de défense aérienne non divulgué.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/11/kratos-hardware-air-defense-program/"
+  },
+  {
+   "id": "a-264",
+   "date": "2026-12-11",
+   "pays": [
+    804
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Ukraine : Dévoilement de deux nouveaux drones d'attaque connectés par Starlink",
+   "summary": "L'Ukraine a dévoilé deux nouveaux modèles de drones d'attaque caractérisés par une portée étendue et l'intégration d'une connectivité par satellite Starlink.",
+   "source": "L'Indépendant",
+   "url": "https://www.lindependant.fr/2026/12/11/guerre-en-ukraine-dotes-dune-connectivite-par-satellite-starlink-et-dune-portee-etendue-lukraine-devoile-deux-nouveaux-drones-dattaque-13696285.php"
+  },
+  {
+   "id": "a-265",
+   "date": "2026-12-11",
+   "pays": [
+    840
+   ],
+   "cat": "programme",
+   "domaine": "Munitions",
+   "title": "États-Unis : Contrats de 87 millions de dollars pour Critical Materials Group dans la modernisation des énergétiques",
+   "summary": "La startup texane Critical Materials Group a décroché 87 millions de dollars de contrats auprès du gouvernement américain afin de moderniser la production de matériaux énergétiques de nouvelle génération destinés aux munitions.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/11/critical-materials-us-energetics-production/"
   }
  ]
 }
