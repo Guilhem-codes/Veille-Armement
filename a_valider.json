@@ -2145,30 +2145,6 @@
   {
    "date": "2026-12-14",
    "date_incertaine": false,
-   "titre": "États-Unis - Helsing : première commande de drones HX-2 pour les forces spéciales",
-   "cat": "vente",
-   "domaine": "Drones",
-   "pays": [
-    840,
-    276
-   ],
-   "resume": "L'entreprise Helsing a remporté sa première commande américaine portant sur des drones de frappe HX-2 construits aux États-Unis. Ces équipements sont destinés aux forces spéciales américaines.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The SOFX Report",
-   "lien": "https://www.sofx.com/helsing-wins-first-u-s-order-for-american-built-hx-2-drones-for-special-operators/",
-   "autres_liens": [
-    {
-     "media": "The Defense Post",
-     "lien": "https://thedefensepost.com/2026/12/13/us-special-forces-to-get-helsing-hx-2-strike-drones-in-first-us-order/"
-    }
-   ],
-   "ajoute_le": "2026-12-14",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-14",
-   "date_incertaine": false,
    "titre": "Vietnam - Viettel : lancement du laser CUAV-HEL et du dispositif VCU5-EMP",
    "cat": "antidrone",
    "domaine": "Anti-drone",
