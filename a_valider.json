@@ -622,25 +622,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni / États-Unis - Anduril développe des drones pour les hélicoptères Apache",
-   "cat": "vente",
-   "domaine": "Drones",
-   "pays": [
-    826,
-    840
-   ],
-   "resume": "L'armée britannique a engagé la filiale britannique d'Anduril pour développer des drones autonomes de type « loyal wingman ». Ces appareils voleront en amont des hélicoptères d'attaque Apache pour détecter les menaces et aider les équipages à cibler leurs objectifs.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/anduril-wins-contract-to-develop-autonomous-loyal-wingman-drones-for-british-army-apache-attack-helicopters/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-11",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-09",
    "date_incertaine": false,
    "titre": "Corée du Sud - Hanwha dévoile sept prototypes de véhicules blindés",
@@ -657,79 +638,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-11",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-10",
-   "date_incertaine": true,
-   "titre": "Ukraine - Nouvelle entreprise de défense dévoile un drone similaire au Molniya russe",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    804,
-    643
-   ],
-   "resume": "Une entreprise de défense ukrainienne a dévoilé un nouveau drone dont la conception est similaire à celle du drone russe Molniya. Aucun détail technique supplémentaire ni calendrier de production n'est fourni.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Gwara Media",
-   "lien": "https://gwaramedia.com/en/ukrainian-defense-company-unveils-drone-similar-to-russias-molniya/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-11",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "États-Unis - Contrat de capteurs anti-drone de 500 millions de dollars pour L3Harris",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L3Harris a décroché un contrat d'une valeur de 500 millions de dollars auprès de l'Armée américaine pour la fourniture de capteurs destinés à la lutte anti-drone.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Israel Defense",
-   "lien": "https://www.israeldefense.co.il/en/node/73924",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-11",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "États-Unis - Kratos remporte un contrat de 70 millions de dollars pour du matériel de défense aérienne",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Kratos Defense & Security Solutions a remporté un contrat d'une valeur de 70 millions de dollars portant sur la fourniture de matériel destiné à la défense aérienne.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Investing.com",
-   "lien": "https://www.investing.com/news/company-news/kratos-wins-70m-contract-for-air-defense-hardware-93CH-5079309",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-11",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "Vietnam - Viettel dévoile plus de 110 nouveaux produits de défense",
-   "cat": "nouveau",
-   "domaine": "Armement",
-   "pays": [
-    704
-   ],
-   "resume": "L'entreprise Viettel a dévoilé plus de 110 nouveaux produits de défense lors de l'exposition internationale de défense du Vietnam en 2026. L'événement met en avant de nouvelles innovations technologiques nationales.",
-   "incomplet": false,
-   "src": "C",
-   "media": "PR Newswire",
-   "lien": "https://www.prnewswire.com/news-releases/viettel-unveils-over-110-new-products-at-vietnam-international-defence-expo-2026-302963627.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-11",
-   "statut": "valide"
   },
   {
    "date": "2026-12-10",

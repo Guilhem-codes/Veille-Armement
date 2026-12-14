@@ -3711,6 +3711,33 @@
    "summary": "Le président russe a annoncé que son pays renforcerait les défenses militaires de l'enclave de Kaliningrad et y déployerait de nouvelles armes, invoquant des menaces occidentales. Aucun détail précis sur les équipements ou les calendriers n'a été fourni dans l'article.",
    "source": "The Defense Post",
    "url": "https://thedefensepost.com/2026/12/10/russia-strengthen-kaliningrad/"
+  },
+  {
+   "id": "a-279",
+   "date": "2026-12-10",
+   "pays": [
+    804,
+    643
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Ukraine - Nouvelle entreprise de défense dévoile un drone similaire au Molniya russe",
+   "summary": "Une entreprise de défense ukrainienne a dévoilé un nouveau drone dont la conception est similaire à celle du drone russe Molniya. Aucun détail technique supplémentaire ni calendrier de production n'est fourni.",
+   "source": "Gwara Media",
+   "url": "https://gwaramedia.com/en/ukrainian-defense-company-unveils-drone-similar-to-russias-molniya/"
+  },
+  {
+   "id": "a-280",
+   "date": "2026-12-10",
+   "pays": [
+    704
+   ],
+   "cat": "nouveau",
+   "domaine": "Armement",
+   "title": "Vietnam - Viettel dévoile plus de 110 nouveaux produits de défense",
+   "summary": "L'entreprise Viettel a dévoilé plus de 110 nouveaux produits de défense lors de l'exposition internationale de défense du Vietnam en 2026. L'événement met en avant de nouvelles innovations technologiques nationales.",
+   "source": "PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/viettel-unveils-over-110-new-products-at-vietnam-international-defence-expo-2026-302963627.html"
   }
  ]
 }
