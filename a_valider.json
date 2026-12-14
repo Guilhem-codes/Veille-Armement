@@ -1696,43 +1696,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-13",
-   "date_incertaine": false,
-   "titre": "Israël - Projet d'acquisition d'un million de drones d'attaque par Tsahal",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    376
-   ],
-   "resume": "Les Forces de défense israéliennes (Tsahal) prévoient d'acquérir un million de drones d'attaque au cours des trois prochaines années.",
-   "incomplet": false,
-   "src": "C",
-   "media": "CTech",
-   "lien": "https://www.calcalistech.com/ctechnews/article/jqyg11bu5",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-13",
-   "date_incertaine": false,
-   "titre": "Corée du Sud - Poursuite de négociations pour une vente de sous-marins au Pérou",
-   "cat": "programme",
-   "domaine": "Naval",
-   "pays": [
-    410,
-    604
-   ],
-   "resume": "La Corée du Sud poursuit une démarche commerciale en Amérique latine visant à conclure un accord de 1,5 milliard de dollars avec le Pérou pour la fourniture de sous-marins.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Businesskorea",
-   "lien": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283584",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-11",
    "date_incertaine": false,
    "titre": "Airbus - Premier vol du ravitailleur nouvelle génération A330 MRTT+",
@@ -2117,67 +2080,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-13",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-13",
-   "date_incertaine": false,
-   "titre": "Allemagne - Israël : contrat d'armement de 7 milliards d'euros avec Elbit",
-   "cat": "vente",
-   "domaine": "Armement",
-   "pays": [
-    276,
-    376
-   ],
-   "resume": "L'Allemagne s'apprête à approuver un contrat d'armement record de 7 milliards d'euros avec l'entreprise israélienne Elbit Systems, malgré une opposition politique intérieure. Ce contrat porte sur des équipements de défense, qualifiés tantôt de contrat d'armement global, tantôt d'accord relatif à des missiles.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Ynetnews",
-   "lien": "https://www.ynetnews.com/business/article/h1zkwcngxe",
-   "autres_liens": [
-    {
-     "media": "Palestine Chronicle",
-     "lien": "https://www.palestinechronicle.com/germany-nears-e7-billion-missile-deal-with-israeli-arms-maker-elbit-report/"
-    }
-   ],
-   "ajoute_le": "2026-12-14",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-14",
-   "date_incertaine": false,
-   "titre": "Vietnam - Viettel : lancement du laser CUAV-HEL et du dispositif VCU5-EMP",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    704
-   ],
-   "resume": "L'entreprise Viettel a lancé le système laser anti-drone CUAV-HEL ainsi que le dispositif anti-drone à impulsion électromagnétique VCU5-EMP. Ces innovations ont été présentées lors du salon Defense Exhibition 2026.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Vietnam.vn",
-   "lien": "https://www.vietnam.vn/fr/viettel-ra-mat-laser-cuav-hel-va-xung-dien-tu-vcu5-emp-chong-uav-tai-trien-lam-quoc-phong-2026",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-14",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-13",
-   "date_incertaine": false,
-   "titre": "Pakistan - Chine : confirmation de l'acquisition de chasseurs J-35",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    586,
-    156
-   ],
-   "resume": "Le ministre pakistanais de la Défense a confirmé que le pays recevra des chasseurs furtifs de cinquième génération chinois J-35. Aucun calendrier de livraison n'a toutefois été communiqué pour cet accord d'acquisition.",
-   "incomplet": true,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/13/pakistan-minister-backs-china-j-35-deal-but-gives-no-delivery-timeline/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-14",
-   "statut": "valide"
   },
   {
    "date": "2026-12-14",

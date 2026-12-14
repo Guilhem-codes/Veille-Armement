@@ -2950,6 +2950,74 @@
    "summary": "L'entreprise Helsing a remporté sa première commande américaine portant sur des drones de frappe HX-2 construits aux États-Unis. Ces équipements sont destinés aux forces spéciales américaines.",
    "source": "The SOFX Report",
    "url": "https://www.sofx.com/helsing-wins-first-u-s-order-for-american-built-hx-2-drones-for-special-operators/"
+  },
+  {
+   "id": "a-222",
+   "date": "2026-12-13",
+   "pays": [
+    376
+   ],
+   "cat": "programme",
+   "domaine": "Drones",
+   "title": "Israël - Projet d'acquisition d'un million de drones d'attaque par Tsahal",
+   "summary": "Les Forces de défense israéliennes (Tsahal) prévoient d'acquérir un million de drones d'attaque au cours des trois prochaines années.",
+   "source": "CTech",
+   "url": "https://www.calcalistech.com/ctechnews/article/jqyg11bu5"
+  },
+  {
+   "id": "a-223",
+   "date": "2026-12-13",
+   "pays": [
+    410,
+    604
+   ],
+   "cat": "programme",
+   "domaine": "Naval",
+   "title": "Corée du Sud - Poursuite de négociations pour une vente de sous-marins au Pérou",
+   "summary": "La Corée du Sud poursuit une démarche commerciale en Amérique latine visant à conclure un accord de 1,5 milliard de dollars avec le Pérou pour la fourniture de sous-marins.",
+   "source": "Businesskorea",
+   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283584"
+  },
+  {
+   "id": "a-224",
+   "date": "2026-12-13",
+   "pays": [
+    276,
+    376
+   ],
+   "cat": "vente",
+   "domaine": "Armement",
+   "title": "Allemagne - Israël : contrat d'armement de 7 milliards d'euros avec Elbit",
+   "summary": "L'Allemagne s'apprête à approuver un contrat d'armement record de 7 milliards d'euros avec l'entreprise israélienne Elbit Systems, malgré une opposition politique intérieure. Ce contrat porte sur des équipements de défense, qualifiés tantôt de contrat d'armement global, tantôt d'accord relatif à des missiles.",
+   "source": "Ynetnews",
+   "url": "https://www.ynetnews.com/business/article/h1zkwcngxe"
+  },
+  {
+   "id": "a-225",
+   "date": "2026-12-14",
+   "pays": [
+    704
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Vietnam - Viettel : lancement du laser CUAV-HEL et du dispositif VCU5-EMP",
+   "summary": "L'entreprise Viettel a lancé le système laser anti-drone CUAV-HEL ainsi que le dispositif anti-drone à impulsion électromagnétique VCU5-EMP. Ces innovations ont été présentées lors du salon Defense Exhibition 2026.",
+   "source": "Vietnam.vn",
+   "url": "https://www.vietnam.vn/fr/viettel-ra-mat-laser-cuav-hel-va-xung-dien-tu-vcu5-emp-chong-uav-tai-trien-lam-quoc-phong-2026"
+  },
+  {
+   "id": "a-226",
+   "date": "2026-12-13",
+   "pays": [
+    586,
+    156
+   ],
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "title": "Pakistan - Chine : confirmation de l'acquisition de chasseurs J-35",
+   "summary": "Le ministre pakistanais de la Défense a confirmé que le pays recevra des chasseurs furtifs de cinquième génération chinois J-35. Aucun calendrier de livraison n'a toutefois été communiqué pour cet accord d'acquisition.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/13/pakistan-minister-backs-china-j-35-deal-but-gives-no-delivery-timeline/"
   }
  ]
 }
