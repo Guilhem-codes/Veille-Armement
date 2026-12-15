@@ -1,4 +1,631 @@
 {
- "mise_a_jour": "2026-12-14",
- "propositions": []
+ "mise_a_jour": "2026-12-15",
+ "propositions": [
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "États-Unis - Turquie : Négociations pour l'achat de chasseurs F-35",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840,
+    792
+   ],
+   "resume": "Le président Donald Trump a déclaré que la Turquie souhaite acquérir un nombre important d'avions de chasse furtifs F-35. Washington et Ankara mènent actuellement des négociations en vue d'un accord.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/trump-says-turkey-wants-a-large-number-of-f-35-stealth-fighters-as-washington-and-ankara-negotiate-deal/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Portugal - Essai du système anti-drone ForceShield avec missiles LMM",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    620
+   ],
+   "resume": "Le système anti-drone ForceShield, armé de missiles LMM, a été testé avec succès au Portugal. L'essai démontre les capacités opérationnelles de ce système de défense.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Мілітарний",
+   "lien": "https://militarnyi.com/en/news/forceshield-anti-drone-system-lmm-missiles-tested-portugal/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "États-Unis - Livraison de munitions rôdeuses miniaturisées aux Marines",
+   "cat": "nouveau",
+   "domaine": "Munitions",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Heaviside va livrer des systèmes de munitions rôdeuses miniaturisées au Corps des Marines des États-Unis. Aucun détail financier ou calendrier précis n'a été communiqué.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Aero-News Network",
+   "lien": "https://www.aero-news.net/index.cfm?do=main.textpost&id=659B6CAD-9875-48AB-B944-EC9301904651",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Espagne - Dévoilement d'une nouvelle variante de frégate de défense aérienne",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    724
+   ],
+   "resume": "Un constructeur naval espagnol a dévoilé une nouvelle variante de frégate de défense aérienne et antimissile dotée de 64 cellules de lancement vertical. Le nom du modèle n'est pas précisé dans le communiqué initial.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Baird Maritime",
+   "lien": "https://www.bairdmaritime.com/security/naval/naval-ships/navantia-f110-missile-defence-variant",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Israël - Attribution d'un contrat de 500 millions de dollars à Elbit Systems",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    376
+   ],
+   "resume": "Israël a attribué à l'entreprise Elbit un contrat d'une valeur de 500 millions de dollars. La nature exacte des systèmes de défense commandés n'a pas été divulguée.",
+   "incomplet": true,
+   "src": "C",
+   "media": "CTech",
+   "lien": "https://www.calcalistech.com/ctechnews/article/ye77l91o3",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Vietnam - Annonce d'achats massifs d'équipements de défense américains",
+   "cat": "programme",
+   "domaine": "Armement",
+   "pays": [
+    704,
+    840
+   ],
+   "resume": "Selon Donald Trump, le Vietnam s'apprête à éliminer les droits de douane sur la quasi-totalité des exportations américaines et à acheter un montant record d'équipements de défense aux États-Unis. Aucun détail sur les contrats spécifiques n'est fourni.",
+   "incomplet": true,
+   "src": "B",
+   "media": "Anadolu Ajansı",
+   "lien": "https://aa.com.tr/en/asia-pacific/vietnam-to-eliminate-tariffs-on-almost-all-us-exports-buy-record-amount-of-us-defense-equipment-trump/4159119",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni - Signature d'un contrat de 600 millions de livres pour l'expansion du site sous-marin de Rolls-Royce",
+   "cat": "programme",
+   "domaine": "Naval",
+   "pays": [
+    826
+   ],
+   "resume": "Rolls-Royce a signé un accord d'une valeur de 600 millions de livres sterling pour l'agrandissement de son site de production de sous-marins. Ce plan d'investissement vise à renforcer les capacités industrielles de défense britanniques.",
+   "incomplet": false,
+   "src": "B",
+   "media": "BBC",
+   "lien": "https://www.bbc.com/news/articles/crd618ldw781o",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat de 606 millions de dollars pour des véhicules de transport autonomes attribué à Carnegie Robotics",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    840
+   ],
+   "resume": "L'armée américaine a attribué un contrat de 606 millions de dollars à Carnegie Robotics pour la fourniture de véhicules de transport autonomes. Ce contrat s'inscrit dans le cadre de la modernisation logistique terrestre.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Military Aerospace",
+   "lien": "https://www.militaryaerospace.com/uncrewed/article/55424729/army-awards-606-million-autonomous-transport-vehicle-contract-to-carnegie-robotics",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Tahiti Nui Helicopters - Commande de quatre hélicoptères Airbus H135",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    258,
+    250
+   ],
+   "resume": "L'entreprise Tahiti Nui Helicopters a passé commande de quatre hélicoptères Airbus H135 pour des opérations multi-missions. Ces appareils viendront renforcer la flotte de l'opérateur.",
+   "incomplet": false,
+   "src": "C",
+   "media": "AerialFire",
+   "lien": "https://aerialfiremag.com/2026/12/14/tahiti-nui-helicopters-orders-four-airbus-h135s-for-multi-mission-operations/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Airbus - Premier vol de l'hélicoptère d'attaque modernisé Tiger Mk III",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    250,
+    276
+   ],
+   "resume": "Airbus a réalisé le premier vol de la version modernisée de son hélicoptère d'attaque, le Tiger Mk III. Cet essai marque une étape importante dans le programme de mise à niveau de l'appareil.",
+   "incomplet": false,
+   "src": "C",
+   "media": "MiGFlug",
+   "lien": "https://migflug.com/afterburner/tiger-mk-iii-first-flight-airbus-helicopters-marignane-2026/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "Quantum Systems - Livraison de 10 000 drones à l'Ukraine",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    276,
+    804
+   ],
+   "resume": "L'entreprise Quantum Systems a achevé de manière anticipée la livraison de 10 000 drones à l'Ukraine, un objectif atteint en l'espace de 10 mois.",
+   "incomplet": false,
+   "src": "C",
+   "media": "www.trendingtopics.eu",
+   "lien": "https://www.trendingtopics.eu/10000-drones-in-10-months-quantum-systems-delivers-early-to-ukraine/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "France - Sélection de huit équipes européennes pour des drones intercepteurs",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    250
+   ],
+   "resume": "La France a sélectionné huit équipes européennes pour développer de nouveaux projets de drones intercepteurs dans le cadre de ses initiatives de défense anti-drone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "AeroTime",
+   "lien": "https://www.aerotime.aero/articles/france-elisa-interceptor-drone-eight-teams",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Brésil - Approbation d'un plan d'achat de batteries de défense antiaérienne",
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    76
+   ],
+   "resume": "Le Brésil a approuvé un plan visant à acquérir 12 batteries de défense antiaérienne à moyenne et longue portée destinées à son armée de terre, sa marine et son armée de l'air afin de protéger ses sites stratégiques et ses troupes.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/14/brazil-groundwork-air-defenses/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "États-Unis et Arabie saoudite - F-35",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840,
+    682
+   ],
+   "resume": "Les États-Unis et l'Arabie saoudite sont parvenus à un accord portant sur l'achat potentiel de jusqu'à 48 chasseurs F-35 selon un rapport de presse.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Ynetnews",
+   "lien": "https://www.ynetnews.com/article/bkfeyjpg7l",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "JIATF-401 et D-Fend Solutions - Contrat anti-drone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840,
+    376
+   ],
+   "resume": "La JIATF-401 a attribué à D-Fend Solutions un contrat potentiel de 200 millions de dollars pour des équipements de lutte anti-drone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defense Daily",
+   "lien": "https://www.defensedaily.com/jiatf-401-awards-d-fend-solutions-potential-200-million-counter-drone-contract/unmanned-systems/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "US Marine Corps et Heaviside - Munition rôdeuse TYR",
+   "cat": "vente",
+   "domaine": "Munitions",
+   "pays": [
+    840
+   ],
+   "resume": "Le Corps des Marines des États-Unis a sélectionné la munition rôdeuse TYR de Heaviside dans le cadre de son programme Organic Precision Fires – Medium.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/u-s-marine-corps-selects-heavisides-tyr-loitering-munition-for-organic-precision-fires-medium-program/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Rafael - Missile de croisière SUPER ICE",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    376
+   ],
+   "resume": "L'industriel Rafael a dévoilé son nouveau missile de croisière baptisé SUPER ICE.",
+   "incomplet": false,
+   "src": "C",
+   "media": "FW-MAG Future Warfare Magazine",
+   "lien": "https://www.fw-mag.com/shownews/1406/rafael-unveils-its-new-super-ice-cruise-missile",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni et Rolls-Royce - Réacteurs de sous-marins",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    826
+   ],
+   "resume": "Le Royaume-Uni a attribué à Rolls-Royce un contrat de 773 millions de dollars visant à étendre la production de cœurs de réacteurs pour sous-marins.",
+   "incomplet": false,
+   "src": "A",
+   "media": "Reuters",
+   "lien": "https://www.reuters.com/business/aerospace-defense/uk-awards-rolls-royce-773-million-contract-expand-submarine-reactor-core-2026-12-14/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "États-Unis : Oshkosh Defense sélectionné comme second fournisseur de JLTV pour le Corps des Marines",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    840
+   ],
+   "resume": "Oshkosh Defense a obtenu un contrat pour servir de second fournisseur de véhicules JLTV pour le Corps des Marines des États-Unis. L'entreprise a proposé une offre de transition pour livrer les véhicules en moins d'un an, en raison des retards accumulés par son concurrent AM General.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Breaking Defense",
+   "lien": "https://breakingdefense.com/2026/12/oshkosh-defense-tapped-as-second-jltv-supplier-for-marine-corps-firm-says/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Pays-Bas : Achat du système de navigation anti-brouillage GPS de Collins Aerospace",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    528,
+    840
+   ],
+   "resume": "Les Pays-Bas ont sélectionné le système de navigation de Collins Aerospace destiné aux véhicules militaires pour maintenir les capacités opérationnelles en cas de brouillage ou d'usurpation du GPS. Le pays devient ainsi le premier acheteur étranger de ce programme de l'armée américaine.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/14/netherlands-navigation-gps-jamming/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "États-Unis : Le Corps des Marines choisit les munitions rôdeuses TYR d'Heaviside Industries",
+   "cat": "vente",
+   "domaine": "Munitions",
+   "pays": [
+    840
+   ],
+   "resume": "La startup de défense Heaviside Industries a annoncé que le Corps des Marines des États-Unis a sélectionné sa munition rôdeuse TYR pour la première phase du programme Organic Precision Fires-Medium (OPF-M). Les livraisons de ces munitions miniaturisées sont prévues pour 2027.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/u-s-marine-corps-to-get-tyr-attack-drones-in-2027/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "États-Unis : Le drone FQ-44 dirigé par un F-15EX tire un missile AIM-120 sur une cible réelle",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "Dans le cadre d'une étape majeure pour le programme de drones CCA (Collaborative Combat Aircraft), un F-15EX a ordonné à un drone FQ-44 de tirer un missile AIM-120 sur une cible réelle.",
+   "incomplet": false,
+   "src": "B",
+   "media": "TWZ",
+   "lien": "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "États-Unis : D-Fend Solutions remporte un contrat anti-drone IDIQ de 200 millions de dollars",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "D-Fend Solutions a remporté un contrat à bons de commande multiples (IDIQ) d'une valeur de 200 millions de dollars auprès de la JIATF 401 pour des solutions de lutte anti-drone.",
+   "incomplet": false,
+   "src": "A",
+   "media": "GovCon Wire",
+   "lien": "https://www.govconwire.com/articles/d-fend-solutions-jiatf-401-counter-drone-idiq-contract",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Brésil : Préparation de l'acquisition de nouveaux systèmes de défense aérienne",
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    76
+   ],
+   "resume": "Le Brésil pose les bases pour l'acquisition de nouveaux équipements de défense aérienne destinés à contrer les avions, les missiles et les drones.",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3T243SXBMYTh1N1RDMWV2bWxYeWRlRmVfdWlsZmxvb3dfTEZKbUlxNG1MNEQwOVJDQ0RfTmJkWWp2RE9WbWtyRm1UVWpZSlhPRTVxMXdwX0ZlWFBsc0VFcjhzdHNPQVVjSmZEc3Y2MEstOWp3a1RaUQ?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Israël : Elbit Systems décroche un contrat de 500 millions de dollars pour un système laser aéroporté",
+   "cat": "vente",
+   "domaine": "Anti-drone",
+   "pays": [
+    376
+   ],
+   "resume": "Israël a attribué à Elbit Systems un contrat d'une valeur de 500 millions de dollars pour le développement et la fourniture d'un système laser monté sur aéronef.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Haaretz",
+   "lien": "https://www.haaretz.com/israel-news/israel-security/2026-12-14/ty-article/.premium/israel-awards-elbit-500-million-contract-for-aircraft-mounted-laser-system/000001a2-7403-dfbc-abab-fcbf887e0000",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "USMC sélectionne Anduril, Heaviside et Teledyne pour l'Organic Precision Fires-Medium",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "Le Corps des Marines américain a sélectionné les entreprises Anduril, Heaviside et Teledyne dans le cadre du programme Organic Precision Fires-Medium. Cette sélection vise à développer et fournir des munitions rôdeuses de taille moyenne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defense Daily",
+   "lien": "https://www.defensedaily.com/marine-corps-selects-anduril-heaviside-and-teledyne-for-organic-precision-fires-medium/navy-usmc/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "La France teste un drone à batterie thermique pour des missions d'interception",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    250
+   ],
+   "resume": "La France teste un nouveau drone propulsé par une batterie thermique destiné à des missions d'interception. Cet essai s'inscrit dans le cadre des innovations technologiques pour la défense aérienne et la lutte anti-drone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Aerospace Global News",
+   "lien": "https://aerospaceglobalnews.com/news/france-power-thermal-battery-drone/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Israël attribue un contrat de 500 millions de dollars à Elbit Systems",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    376
+   ],
+   "resume": "Le ministère israélien de la Défense a attribué à Elbit Systems un contrat d'une valeur d'environ 500 millions de dollars. Ce contrat porte sur la fourniture de solutions de défense avancées non spécifiées.",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/14/israel-elbit-contract/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Rolls-Royce signe un contrat de 600 millions de livres pour les sous-marins AUKUS",
+   "cat": "programme",
+   "domaine": "Naval",
+   "pays": [
+    826,
+    36,
+    840
+   ],
+   "resume": "Rolls-Royce Submarines a signé un contrat de 600 millions de livres sterling avec le ministère britannique de la Défense. Ce financement permettra d'étendre le site de Raynesway à Derby pour concevoir et construire des réacteurs destinés aux sous-marins nucléaires du programme AUKUS.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/rolls-royce-says-600-million-deal-will-help-it-develop-world-leading-nuclear-technology-for-aukus-submarines/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "La Suisse commande un système de défense aérienne allemand",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    756,
+    276
+   ],
+   "resume": "La Suisse renforce ses capacités de défense en passant une nouvelle commande portant sur un système de défense aérienne allemand. Aucun détail financier précis n'est mentionné dans l'article.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Defence24.com",
+   "lien": "https://defence24.com/armed-forces/a-new-order-for-a-german-air-defence-system-switzerland-is-arming-itself",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "La Chine dévoile les détails opérationnels du missile hypersonique YJ-20",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a rendu public de nouveaux détails concernant les capacités opérationnelles de son missile hypersonique YJ-20. L'annonce fournit des précisions sur l'utilisation et la mise en œuvre de cette arme.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Israel Defense",
+   "lien": "https://www.israeldefense.co.il/en/node/74096",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Le Brésil s'intéresse aux drones Bayraktar TB3 avec un contrat attendu en mars 2027",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    76,
+    792
+   ],
+   "resume": "Le Brésil manifeste son intérêt pour l'acquisition de drones Bayraktar TB3 de fabrication turque. La signature d'un contrat officiel est actuellement attendue pour le mois de mars 2027.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Azərtac",
+   "lien": "https://azertag.az/en/xeber/brazil_eyes_bayraktar_tb3_drones_contract_expected_in_march_2027-4552206",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "Pologne - Drones Vector AI de Quantum Systems",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    616,
+    276
+   ],
+   "resume": "L'agence d'armement polonaise a signé un contrat avec le fabricant allemand Quantum Systems pour l'acquisition de plusieurs dizaines de drones de reconnaissance Vector AI. Les livraisons doivent intervenir avant la fin de l'année, marquant l'entrée de l'entreprise sur le marché de la défense polonais.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/german-drone-maker-quantum-systems-enters-polish-market/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Nigeria - Drones de combat Akıncı",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    566,
+    792
+   ],
+   "resume": "L'armée nigériane a acquis six drones de combat Akıncı auprès de la Turquie.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Military Africa",
+   "lien": "https://www.military.africa/2026/12/nigerian-army-acquires-six-akinci-combat-drones/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  }
+ ]
 }
