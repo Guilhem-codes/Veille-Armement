@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-15",
+ "mise_a_jour": "2026-12-16",
  "propositions": [
   {
    "date": "2026-12-14",
@@ -625,6 +625,581 @@
    "lien": "https://www.military.africa/2026/12/nigerian-army-acquires-six-akinci-combat-drones/",
    "autres_liens": [],
    "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "États-Unis - BAE Systems : certification du module GPS M-Code",
+   "cat": "nouveau",
+   "domaine": "Spatial",
+   "pays": [
+    840,
+    826
+   ],
+   "resume": "L'U.S. Space Force a certifié la sécurité du module MTM (Modernized Terrestrial Module) de BAE Systems, qui constitue le moteur des récepteurs GPS militaires de nouvelle génération de l'entreprise. Cette certification ouvre la voie à des tests plus larges de récepteurs GPS résistants au brouillage.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/u-s-space-force-certifies-bae-systems-m-code-module-clearing-way-for-wider-anti-jam-gps-testing/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "Pologne - MACRO-SYSTEM : acquisition de robots terrestres armés GOBLIN",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    616
+   ],
+   "resume": "La Pologne achète six robots terrestres à six roues GOBLIN capables de transporter une mitrailleuse lourde, des munitions ou d'évacuer des blessés. Le contrat, d'une valeur d'environ 9 millions de dollars (37 millions de PLN), a été signé mardi avec l'entreprise MACRO-SYSTEM basée à Varsovie, constituant les premiers véhicules terrestres sans pilote de combat du pays.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/poland-buys-its-first-combat-ground-drones-in-9-million-deal/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "États-Unis / Israël - Contrat anti-drone pour l'armée américaine",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840,
+    376
+   ],
+   "resume": "Une entreprise israélienne de défense anti-drone a remporté un contrat de 200 millions de dollars auprès de l'armée américaine pour des équipements de lutte anti-drone (counter-UAS).",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Jerusalem Post",
+   "lien": "https://www.jpost.com/defense-and-tech/article-918264",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "OTAN - RTX et MBDA : commande de missiles Patriot",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840,
+    250,
+    276
+   ],
+   "resume": "L'OTAN a passé une commande de 2,7 milliards de dollars pour des intercepteurs Patriot auprès d'une coentreprise regroupant RTX et MBDA.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Breaking Defense",
+   "lien": "https://breakingdefense.com/2026/12/nato-places-2-7-billion-order-for-patriot-interceptors-from-rtx-mbda-joint-venture/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Pérou / Corée du Sud - HD Hyundai : accord pour l'exportation de sous-marins",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    604,
+    410
+   ],
+   "resume": "HD Hyundai s'approche de sa première exportation de sous-marins à l'étranger dans le cadre d'un accord avec le Pérou d'une valeur pouvant atteindre 1,48 milliard de dollars.",
+   "incomplet": true,
+   "src": "C",
+   "media": "iMarine",
+   "lien": "https://www.imarinenews.com/41928.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "États-Unis - Oshkosh Defense : contrat de véhicules tactiques pour l'US Marine Corps",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    840
+   ],
+   "resume": "Oshkosh Defense a été sélectionné pour un contrat de 152 millions de dollars visant à fabriquer des véhicules tactiques destinés au Corps des Marines des États-Unis.",
+   "incomplet": false,
+   "src": "A",
+   "media": "WPR",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVm5YTWpQdkxYeWgwQlNHT3lMalc4WkFBaEpLZ2kzWG9GM2doQjQ2SnZaYWZHWjBhaFpUOU01XzZ5TmV3Y3JzZ05wNHdac2tibU1UaTdFaGFDeGM4WnZaTF9TRXBnWmdQSk1MWHhzZl8tVW4xX0x0anhVYktqVDZBQnRiLVRjY2gwVTMtWUVWREl4ZVFBVUNN?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Espagne / France / Allemagne - Airbus : premiers essais en vol du Tigre MkIII",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    724,
+    250,
+    276
+   ],
+   "resume": "Airbus a débuté les essais en vol de l'hélicoptère d'attaque Tigre MkIII, qui sera utilisé par les forces armées espagnoles et françaises.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Ejércitos",
+   "lien": "https://www.ejercitos.org/en/airbus-begins-flight-testing-of-the-tiger-mkiii-attack-helicopter-which-will-be-used-by-the-spanish-and-french-armed-forces/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "Allemagne - Rheinmetall : commande d'unités médicales Role 2B",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    276
+   ],
+   "resume": "L'Allemagne a commandé 16 unités médicales Role 2B supplémentaires auprès de l'entreprise Rheinmetall.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Overt Defense -",
+   "lien": "https://www.overtdefense.com/2026/12/15/germany-orders-16-more-role-2b-medical-units-from-rheinmetall/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "Japon : Terra Drone renforce la production locale de drones intercepteurs",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    392
+   ],
+   "resume": "L'entreprise Terra Drone renforce la production nationale de drones intercepteurs en localisant les équipements de communication critiques. Elle a notamment développé un émetteur de fabrication japonaise destiné à ces équipements.",
+   "incomplet": false,
+   "src": "C",
+   "media": "sUAS News",
+   "lien": "https://www.suasnews.com/2026/12/terra-drone-strengthens-domestic-production-of-interceptor-drones-by-localizing-critical-communications-equipment/",
+   "autres_liens": [
+    {
+     "media": "DroneDJ",
+     "lien": "https://dronedj.com/2026/12/15/terra-drone-b1-interceptor-japan/"
+    }
+   ],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "Belgique : La Défense dévoile ses moyens de lutte contre les drones",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    56
+   ],
+   "resume": "La Défense belge a dévoilé publiquement ses moyens et équipements actuels dédiés à la lutte contre les drones.",
+   "incomplet": false,
+   "src": "C",
+   "media": "L'Echo",
+   "lien": "https://www.lecho.be/entreprises/defense-aeronautique/la-defense-devoile-ses-moyens-de-lutte-contre-les-drones/10709590.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "Arabie saoudite et États-Unis : Accord préliminaire pour 48 chasseurs F-35",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    682,
+    840
+   ],
+   "resume": "L'Arabie saoudite a franchi une étape décisive en signant une lettre d'offre et d'acceptation (LOA) pour l'acquisition potentielle de 48 avions de combat furtifs F-35. Cette signature ouvre la voie à des discussions formelles en vue d'un contrat avec le fabricant Lockheed Martin.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Мілітарний",
+   "lien": "https://militarnyi.com/en/news/saudi-arabia-final-step-before-f-35-deal/",
+   "autres_liens": [
+    {
+     "media": "The Defense Post",
+     "lien": "https://thedefensepost.com/2026/12/15/saudi-arabia-clears-f35-hurdle/"
+    }
+   ],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "OTAN : Commandes massives de missiles intercepteurs de défense aérienne",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    56
+   ],
+   "resume": "Face à une pénurie prolongée de missiles de défense aérienne, l'OTAN a passé des commandes de missiles intercepteurs représentant une valeur de plusieurs milliards d'euros.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Українські Національні Новини (УНН)",
+   "lien": "https://unn.ua/en/news/europe-prepares-for-a-prolonged-shortage-of-air-defense-missiles-nato-has-ordered-interceptors-worth-billions-of-euros",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "États-Unis : Essais de lasers à haute énergie contre les essaims de drones",
+   "cat": "nouveau",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'armée américaine a testé des lasers à haute énergie contre des essaims de drones. Ces essais signalent sa disposition à acquérir de tels systèmes auprès de l'industrie de défense.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/u-s-military-tests-high-energy-lasers-against-drone-swarms-signals-readiness-to-buy-from-industry/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2025-12-08",
+   "date_incertaine": false,
+   "titre": "États-Unis : Essai en vol à haute vitesse pour le missile HAVOC",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Ursa Major, basée au Colorado, a réalisé un test en vol à haute vitesse de son système de missile HAVOC depuis le centre de vol de la Wallops de la NASA en Virginie. Ce vol financé sur fonds propres a démontré l'intégration du véhicule à haute vitesse et permis de collecter des données pour la phase suivante du programme.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/havoc-missile-completes-high-speed-flight-test-at-wallops/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "Allemagne - Contrat de 2,4 milliards d'euros pour 400 missiles Patriot",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    276,
+    840
+   ],
+   "resume": "L'Allemagne a approuvé un accord de 2,4 milliards d'euros pour l'acquisition de 400 missiles de défense aérienne Patriot. La coentreprise COMLOG, soutenue par RTX, s'est également vue attribuer un contrat similaire de 2,42 milliards d'euros par l'OTAN pour ces missiles.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Overt Defense -",
+   "lien": "https://www.overtdefense.com/2026/12/15/germany-approves-e2-4-billion-deal-for-400-patriot-air-defense-missiles/",
+   "autres_liens": [
+    {
+     "media": "TradingView",
+     "lien": "https://www.tradingview.com/news/stocktwits:c50ed169e094b:0-rtx-backed-comlog-wins-2-42b-nato-patriot-missile-contract-here-are-the-takeaways/"
+    }
+   ],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Vietnam - Accord d'achat d'équipements de défense américains",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    704,
+    840
+   ],
+   "resume": "Selon une annonce, le Vietnam va éliminer les tarifs douaniers sur la quasi-totalité des exportations américaines et acheter un montant record d'équipements de défense aux États-Unis.",
+   "incomplet": true,
+   "src": "B",
+   "media": "Anadolu Ajansı",
+   "lien": "https://www.aa.com.tr/en/asia-pacific/vietnam-to-eliminate-tariffs-on-almost-all-us-exports-buy-record-amount-of-us-defense-equipment-trump/4159119",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni - Contrat de 600 millions de livres pour Rolls-Royce lié aux sous-marins nucléaires",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    826
+   ],
+   "resume": "Rolls-Royce a remporté un contrat de 600 millions de livres sterling pour les sous-marins nucléaires, permettant la création de 1 170 emplois à Derby.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The European Magazine",
+   "lien": "https://the-european.eu/story-71016/rolls-royce-wins-600m-nuclear-submarine-deal-creating-1170-jobs-in-derby.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "États-Unis - Extension du programme d'avion à grande vitesse Hermeus par le Pentagone",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "Le Pentagone et la Defense Innovation Unit (DIU) ont étendu le programme de l'entreprise Hermeus visant à développer des aéronefs militaires à grande vitesse. La modification de contrat attribue 921 millions de dollars supplémentaires, portant le plafond total à 1,15 milliard de dollars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "AeroTime",
+   "lien": "https://www.aerotime.aero/articles/pentagon-hermeus-high-speed-military-aircraft",
+   "autres_liens": [
+    {
+     "media": "Breaking Defense",
+     "lien": "https://breakingdefense.com/2026/12/diu-awards-hermeus-921-million-for-high-speed-aircraft-work/"
+    }
+   ],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "Vietnam - Contrats de plus d'un milliard de dollars pour l'industrie de défense",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    704
+   ],
+   "resume": "Des contrats d'une valeur totale de plus d'un milliard de dollars ont été conclus, marquant une étape importante pour le développement de l'industrie de défense vietnamienne.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Vietnam.vn",
+   "lien": "https://www.vietnam.vn/fr/hon-1-ty-usd-hop-dong-va-buoc-tien-cua-cong-nghiep-quoc-phong-viet-nam",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "États-Unis - Tests de lasers à haute énergie contre des essaims de drones",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'armée américaine a testé des armes à laser à haute énergie contre des essaims de drones lors d'un événement d'essais à tir réel d'une semaine dans l'Utah. Quatre entreprises ont reçu des contrats d'un million de dollars du Département de la Guerre à la suite de ces essais.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/u-s-military-tests-high-energy-lasers-against-drone-swarms-signals-readiness-to-buy-from-industry/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "Allemagne et Lituanie - Livraison de milliers de drones d'attaque HX-2 par Helsing",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    276,
+    440
+   ],
+   "resume": "L'entreprise de défense allemande Helsing a annoncé que des milliers de drones d'attaque HX-2 quittent ses usines à destination de la brigade blindée allemande stationnée en Lituanie. Ces armements sont destinés à la Panzerbrigade 45 sur le flanc oriental de l'OTAN.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/german-brigade-in-lithuania-to-get-thousands-of-hx-2-attack-drones/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "Arabie saoudite - Préparation de négociations de contrat pour des chasseurs F-35",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    682,
+    840
+   ],
+   "resume": "L'Arabie saoudite a franchi les derniers obstacles institutionnels et s'apprête à entamer des négociations de contrat avec Lockheed Martin pour l'acquisition potentielle d'avions de combat F-35.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/15/saudi-arabia-clears-f35-hurdle/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "Japon : Terra Drone développe un émetteur pour drones intercepteurs",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    392
+   ],
+   "resume": "L'entreprise Terra Drone a développé un émetteur de fabrication japonaise destiné aux drones intercepteurs. Cet équipement vise à renforcer les capacités nationales dans le domaine des technologies anti-drone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "DroneXL",
+   "lien": "https://dronexl.co/2026/12/15/terra-drone-terra-link-one-interceptor-drone-transmitter/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "États-Unis : Lockheed Martin réalise le premier vol d'essai du PrSM Increment 4",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "Lockheed Martin a effectué avec succès le premier vol d'essai en conditions réelles de son missile PrSM Increment 4. Le tir a été réalisé depuis un lanceur HIMARS.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/lockheed-martin-conducts-first-flight-test-of-prsm-increment-4-offering-launching-from-himars/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "OTAN : Commande de missiles Patriot pour 2,67 milliards de dollars",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    276,
+    528,
+    724
+   ],
+   "resume": "L'agence d'acquisition de l'OTAN a attribué un contrat de 2,67 milliards de dollars à l'entreprise COMLOG, une coentreprise entre Raytheon et MBDA, pour l'achat de missiles intercepteurs Patriot GEM-T. Cette commande groupée concerne l'Allemagne, les Pays-Bas, l'Espagne et la Suède, les missiles devant être assemblés en Bavière.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/nato-agency-orders-2-67b-in-patriot-missiles-for-four-allies/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "Italie : Leonardo dévoile le système anti-drone Falcon Shield ER",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    380
+   ],
+   "resume": "Leonardo a dévoilé le Falcon Shield ER, qui constitue la couche de lutte anti-drone de l'architecture de défense aérienne Michelangelo Dome. Ce nouveau système renforce l'offre de l'industriel dans la protection contre les menaces aériennes sans pilote.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/leonardo-unveils-falcon-shield-er-the-counter-drone-layer-of-the-michelangelo-dome-air-defence-architecture/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Inde : NewSpace teste un drone à propulsion par réaction",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    356
+   ],
+   "resume": "L'entreprise NewSpace a réalisé des essais avec un drone propulsé par réacteur destiné aux futures missions de combat des forces armées indiennes.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Mathrubhumi English",
+   "lien": "https://english.mathrubhumi.com/defence/newspace-jet-powered-combat-drone-flight-testing-india-pni3hace",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "Allemagne : Commande de 248 véhicules blindés Patria 6x6 supplémentaires",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    276,
+    246
+   ],
+   "resume": "L'Allemagne a passé une commande de 248 véhicules blindés de transport de troupes Patria 6x6 supplémentaires. Le montant de ce contrat s'élève à plus de 500 millions d'euros.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Israel Defense",
+   "lien": "https://www.israeldefense.co.il/en/node/74101",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Suède : Saab livre le premier bateau de combat CB90 CX",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    752
+   ],
+   "resume": "Saab a livré le premier bateau de combat CB90 CX à la Suède. Cette livraison s'inscrit dans le cadre d'une commande globale portant sur 36 embarcations de ce type.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Watch",
+   "lien": "https://thedefensewatch.com/military-ordnance/saab-cb90-cx-combat-boat-sweden-delivery/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "États-Unis : Lancement de 8 programmes Drone Dominance",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "Hegseth a annoncé le lancement de 8 axes et lignes de produits sous le nom de Drone Dominance. Aucun détail chiffré ni calendrier précis n'a été fourni dans cet article.",
+   "incomplet": true,
+   "src": "B",
+   "media": "Breaking Defense",
+   "lien": "https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
    "statut": "à vérifier"
   }
  ]
