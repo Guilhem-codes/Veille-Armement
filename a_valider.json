@@ -223,25 +223,6 @@
   {
    "date": "2026-12-14",
    "date_incertaine": false,
-   "titre": "Pays-Bas : Achat du système de navigation anti-brouillage GPS de Collins Aerospace",
-   "cat": "vente",
-   "domaine": "Électronique",
-   "pays": [
-    528,
-    840
-   ],
-   "resume": "Les Pays-Bas ont sélectionné le système de navigation de Collins Aerospace destiné aux véhicules militaires pour maintenir les capacités opérationnelles en cas de brouillage ou d'usurpation du GPS. Le pays devient ainsi le premier acheteur étranger de ce programme de l'armée américaine.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/14/netherlands-navigation-gps-jamming/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-14",
-   "date_incertaine": false,
    "titre": "États-Unis : Le Corps des Marines choisit les munitions rôdeuses TYR d'Heaviside Industries",
    "cat": "vente",
    "domaine": "Munitions",
