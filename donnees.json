@@ -4319,6 +4319,46 @@
    "summary": "L'entreprise de défense allemande Helsing a annoncé que des milliers de drones d'attaque HX-2 quittent ses usines à destination de la brigade blindée allemande stationnée en Lituanie. Ces armements sont destinés à la Panzerbrigade 45 sur le flanc oriental de l'OTAN.",
    "source": "The Defence Blog – Military and Defense News",
    "url": "https://defence-blog.com/german-brigade-in-lithuania-to-get-thousands-of-hx-2-attack-drones/"
+  },
+  {
+   "id": "a-324",
+   "date": "2026-12-15",
+   "pays": [
+    840,
+    376
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "États-Unis / Israël - Contrat anti-drone pour l'armée américaine",
+   "summary": "Une entreprise israélienne de défense anti-drone a remporté un contrat de 200 millions de dollars auprès de l'armée américaine pour des équipements de lutte anti-drone (counter-UAS).",
+   "source": "The Jerusalem Post",
+   "url": "https://www.jpost.com/defense-and-tech/article-918264"
+  },
+  {
+   "id": "a-325",
+   "date": "2026-12-15",
+   "pays": [
+    392
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Japon : Terra Drone renforce la production locale de drones intercepteurs",
+   "summary": "L'entreprise Terra Drone renforce la production nationale de drones intercepteurs en localisant les équipements de communication critiques. Elle a notamment développé un émetteur de fabrication japonaise destiné à ces équipements.",
+   "source": "sUAS News",
+   "url": "https://www.suasnews.com/2026/12/terra-drone-strengthens-domestic-production-of-interceptor-drones-by-localizing-critical-communications-equipment/"
+  },
+  {
+   "id": "a-326",
+   "date": "2026-12-15",
+   "pays": [
+    840
+   ],
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "title": "États-Unis - Extension du programme d'avion à grande vitesse Hermeus par le Pentagone",
+   "summary": "Le Pentagone et la Defense Innovation Unit (DIU) ont étendu le programme de l'entreprise Hermeus visant à développer des aéronefs militaires à grande vitesse. La modification de contrat attribue 921 millions de dollars supplémentaires, portant le plafond total à 1,15 milliard de dollars.",
+   "source": "AeroTime",
+   "url": "https://www.aerotime.aero/articles/pentagon-hermeus-high-speed-military-aircraft"
   }
  ]
 }

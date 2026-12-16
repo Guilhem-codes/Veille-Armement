@@ -609,25 +609,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-15",
-   "date_incertaine": false,
-   "titre": "États-Unis / Israël - Contrat anti-drone pour l'armée américaine",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840,
-    376
-   ],
-   "resume": "Une entreprise israélienne de défense anti-drone a remporté un contrat de 200 millions de dollars auprès de l'armée américaine pour des équipements de lutte anti-drone (counter-UAS).",
-   "incomplet": true,
-   "src": "C",
-   "media": "The Jerusalem Post",
-   "lien": "https://www.jpost.com/defense-and-tech/article-918264",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-14",
    "date_incertaine": false,
    "titre": "Espagne / France / Allemagne - Airbus : premiers essais en vol du Tigre MkIII",
@@ -646,29 +627,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-16",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-15",
-   "date_incertaine": false,
-   "titre": "Japon : Terra Drone renforce la production locale de drones intercepteurs",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    392
-   ],
-   "resume": "L'entreprise Terra Drone renforce la production nationale de drones intercepteurs en localisant les équipements de communication critiques. Elle a notamment développé un émetteur de fabrication japonaise destiné à ces équipements.",
-   "incomplet": false,
-   "src": "C",
-   "media": "sUAS News",
-   "lien": "https://www.suasnews.com/2026/12/terra-drone-strengthens-domestic-production-of-interceptor-drones-by-localizing-critical-communications-equipment/",
-   "autres_liens": [
-    {
-     "media": "DroneDJ",
-     "lien": "https://dronedj.com/2026/12/15/terra-drone-b1-interceptor-japan/"
-    }
-   ],
-   "ajoute_le": "2026-12-16",
-   "statut": "valide"
   },
   {
    "date": "2026-12-15",
@@ -784,29 +742,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-16",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-15",
-   "date_incertaine": false,
-   "titre": "États-Unis - Extension du programme d'avion à grande vitesse Hermeus par le Pentagone",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    840
-   ],
-   "resume": "Le Pentagone et la Defense Innovation Unit (DIU) ont étendu le programme de l'entreprise Hermeus visant à développer des aéronefs militaires à grande vitesse. La modification de contrat attribue 921 millions de dollars supplémentaires, portant le plafond total à 1,15 milliard de dollars.",
-   "incomplet": false,
-   "src": "C",
-   "media": "AeroTime",
-   "lien": "https://www.aerotime.aero/articles/pentagon-hermeus-high-speed-military-aircraft",
-   "autres_liens": [
-    {
-     "media": "Breaking Defense",
-     "lien": "https://breakingdefense.com/2026/12/diu-awards-hermeus-921-million-for-high-speed-aircraft-work/"
-    }
-   ],
-   "ajoute_le": "2026-12-16",
-   "statut": "valide"
   },
   {
    "date": "2026-12-15",
