@@ -2,43 +2,6 @@
  "mise_a_jour": "2026-12-16",
  "propositions": [
   {
-   "date": "2026-12-14",
-   "date_incertaine": false,
-   "titre": "États-Unis - Turquie : Négociations pour l'achat de chasseurs F-35",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    840,
-    792
-   ],
-   "resume": "Le président Donald Trump a déclaré que la Turquie souhaite acquérir un nombre important d'avions de chasse furtifs F-35. Washington et Ankara mènent actuellement des négociations en vue d'un accord.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/trump-says-turkey-wants-a-large-number-of-f-35-stealth-fighters-as-washington-and-ankara-negotiate-deal/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-14",
-   "date_incertaine": false,
-   "titre": "Portugal - Essai du système anti-drone ForceShield avec missiles LMM",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    620
-   ],
-   "resume": "Le système anti-drone ForceShield, armé de missiles LMM, a été testé avec succès au Portugal. L'essai démontre les capacités opérationnelles de ce système de défense.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Мілітарний",
-   "lien": "https://militarnyi.com/en/news/forceshield-anti-drone-system-lmm-missiles-tested-portugal/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-15",
    "date_incertaine": false,
    "titre": "États-Unis - Livraison de munitions rôdeuses miniaturisées aux Marines",
@@ -629,24 +592,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-15",
-   "date_incertaine": false,
-   "titre": "OTAN : Commandes massives de missiles intercepteurs de défense aérienne",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    56
-   ],
-   "resume": "Face à une pénurie prolongée de missiles de défense aérienne, l'OTAN a passé des commandes de missiles intercepteurs représentant une valeur de plusieurs milliards d'euros.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Українські Національні Новини (УНН)",
-   "lien": "https://unn.ua/en/news/europe-prepares-for-a-prolonged-shortage-of-air-defense-missiles-nato-has-ordered-interceptors-worth-billions-of-euros",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "valide"
-  },
-  {
    "date": "2025-12-08",
    "date_incertaine": false,
    "titre": "États-Unis : Essai en vol à haute vitesse pour le missile HAVOC",
@@ -663,30 +608,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-16",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-15",
-   "date_incertaine": false,
-   "titre": "Allemagne - Contrat de 2,4 milliards d'euros pour 400 missiles Patriot",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    276,
-    840
-   ],
-   "resume": "L'Allemagne a approuvé un accord de 2,4 milliards d'euros pour l'acquisition de 400 missiles de défense aérienne Patriot. La coentreprise COMLOG, soutenue par RTX, s'est également vue attribuer un contrat similaire de 2,42 milliards d'euros par l'OTAN pour ces missiles.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Overt Defense -",
-   "lien": "https://www.overtdefense.com/2026/12/15/germany-approves-e2-4-billion-deal-for-400-patriot-air-defense-missiles/",
-   "autres_liens": [
-    {
-     "media": "TradingView",
-     "lien": "https://www.tradingview.com/news/stocktwits:c50ed169e094b:0-rtx-backed-comlog-wins-2-42b-nato-patriot-missile-contract-here-are-the-takeaways/"
-    }
-   ],
-   "ajoute_le": "2026-12-16",
-   "statut": "valide"
   },
   {
    "date": "2026-12-14",

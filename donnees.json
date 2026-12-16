@@ -4372,6 +4372,60 @@
    "summary": "La Défense belge a dévoilé publiquement ses moyens et équipements actuels dédiés à la lutte contre les drones.",
    "source": "L'Echo",
    "url": "https://www.lecho.be/entreprises/defense-aeronautique/la-defense-devoile-ses-moyens-de-lutte-contre-les-drones/10709590.html"
+  },
+  {
+   "id": "a-328",
+   "date": "2026-12-14",
+   "pays": [
+    840,
+    792
+   ],
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "title": "États-Unis - Turquie : Négociations pour l'achat de chasseurs F-35",
+   "summary": "Le président Donald Trump a déclaré que la Turquie souhaite acquérir un nombre important d'avions de chasse furtifs F-35. Washington et Ankara mènent actuellement des négociations en vue d'un accord.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/trump-says-turkey-wants-a-large-number-of-f-35-stealth-fighters-as-washington-and-ankara-negotiate-deal/"
+  },
+  {
+   "id": "a-329",
+   "date": "2026-12-14",
+   "pays": [
+    620
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Portugal - Essai du système anti-drone ForceShield avec missiles LMM",
+   "summary": "Le système anti-drone ForceShield, armé de missiles LMM, a été testé avec succès au Portugal. L'essai démontre les capacités opérationnelles de ce système de défense.",
+   "source": "Мілітарний",
+   "url": "https://militarnyi.com/en/news/forceshield-anti-drone-system-lmm-missiles-tested-portugal/"
+  },
+  {
+   "id": "a-330",
+   "date": "2026-12-15",
+   "pays": [
+    56
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "OTAN : Commandes massives de missiles intercepteurs de défense aérienne",
+   "summary": "Face à une pénurie prolongée de missiles de défense aérienne, l'OTAN a passé des commandes de missiles intercepteurs représentant une valeur de plusieurs milliards d'euros.",
+   "source": "Українські Національні Новини (УНН)",
+   "url": "https://unn.ua/en/news/europe-prepares-for-a-prolonged-shortage-of-air-defense-missiles-nato-has-ordered-interceptors-worth-billions-of-euros"
+  },
+  {
+   "id": "a-331",
+   "date": "2026-12-15",
+   "pays": [
+    276,
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Allemagne - Contrat de 2,4 milliards d'euros pour 400 missiles Patriot",
+   "summary": "L'Allemagne a approuvé un accord de 2,4 milliards d'euros pour l'acquisition de 400 missiles de défense aérienne Patriot. La coentreprise COMLOG, soutenue par RTX, s'est également vue attribuer un contrat similaire de 2,42 milliards d'euros par l'OTAN pour ces missiles.",
+   "source": "Overt Defense -",
+   "url": "https://www.overtdefense.com/2026/12/15/germany-approves-e2-4-billion-deal-for-400-patriot-air-defense-missiles/"
   }
  ]
 }
