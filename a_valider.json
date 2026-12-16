@@ -628,44 +628,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-15",
-   "date_incertaine": false,
-   "titre": "OTAN - RTX et MBDA : commande de missiles Patriot",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840,
-    250,
-    276
-   ],
-   "resume": "L'OTAN a passé une commande de 2,7 milliards de dollars pour des intercepteurs Patriot auprès d'une coentreprise regroupant RTX et MBDA.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Breaking Defense",
-   "lien": "https://breakingdefense.com/2026/12/nato-places-2-7-billion-order-for-patriot-interceptors-from-rtx-mbda-joint-venture/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-15",
-   "date_incertaine": false,
-   "titre": "États-Unis - Oshkosh Defense : contrat de véhicules tactiques pour l'US Marine Corps",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    840
-   ],
-   "resume": "Oshkosh Defense a été sélectionné pour un contrat de 152 millions de dollars visant à fabriquer des véhicules tactiques destinés au Corps des Marines des États-Unis.",
-   "incomplet": false,
-   "src": "A",
-   "media": "WPR",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVm5YTWpQdkxYeWgwQlNHT3lMalc4WkFBaEpLZ2kzWG9GM2doQjQ2SnZaYWZHWjBhaFpUOU01XzZ5TmV3Y3JzZ05wNHdac2tibU1UaTdFaGFDeGM4WnZaTF9TRXBnWmdQSk1MWHhzZl8tVW4xX0x0anhVYktqVDZBQnRiLVRjY2gwVTMtWUVWREl4ZVFBVUNN?oc=5",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-14",
    "date_incertaine": false,
    "titre": "Espagne / France / Allemagne - Airbus : premiers essais en vol du Tigre MkIII",
@@ -684,24 +646,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-16",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-15",
-   "date_incertaine": false,
-   "titre": "Allemagne - Rheinmetall : commande d'unités médicales Role 2B",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    276
-   ],
-   "resume": "L'Allemagne a commandé 16 unités médicales Role 2B supplémentaires auprès de l'entreprise Rheinmetall.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Overt Defense -",
-   "lien": "https://www.overtdefense.com/2026/12/15/germany-orders-16-more-role-2b-medical-units-from-rheinmetall/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-15",
