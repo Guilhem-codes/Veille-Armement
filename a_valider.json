@@ -691,30 +691,6 @@
   {
    "date": "2026-12-15",
    "date_incertaine": false,
-   "titre": "Arabie saoudite et États-Unis : Accord préliminaire pour 48 chasseurs F-35",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    682,
-    840
-   ],
-   "resume": "L'Arabie saoudite a franchi une étape décisive en signant une lettre d'offre et d'acceptation (LOA) pour l'acquisition potentielle de 48 avions de combat furtifs F-35. Cette signature ouvre la voie à des discussions formelles en vue d'un contrat avec le fabricant Lockheed Martin.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Мілітарний",
-   "lien": "https://militarnyi.com/en/news/saudi-arabia-final-step-before-f-35-deal/",
-   "autres_liens": [
-    {
-     "media": "The Defense Post",
-     "lien": "https://thedefensepost.com/2026/12/15/saudi-arabia-clears-f35-hurdle/"
-    }
-   ],
-   "ajoute_le": "2026-12-16",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-15",
-   "date_incertaine": false,
    "titre": "OTAN : Commandes massives de missiles intercepteurs de défense aérienne",
    "cat": "vente",
    "domaine": "Missiles et défense aérienne",
