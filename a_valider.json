@@ -461,26 +461,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-14",
-   "date_incertaine": false,
-   "titre": "Espagne / France / Allemagne - Airbus : premiers essais en vol du Tigre MkIII",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    724,
-    250,
-    276
-   ],
-   "resume": "Airbus a débuté les essais en vol de l'hélicoptère d'attaque Tigre MkIII, qui sera utilisé par les forces armées espagnoles et françaises.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Ejércitos",
-   "lien": "https://www.ejercitos.org/en/airbus-begins-flight-testing-of-the-tiger-mkiii-attack-helicopter-which-will-be-used-by-the-spanish-and-french-armed-forces/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "rejete"
-  },
-  {
    "date": "2025-12-08",
    "date_incertaine": false,
    "titre": "États-Unis : Essai en vol à haute vitesse pour le missile HAVOC",
@@ -627,24 +607,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-16",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-14",
-   "date_incertaine": false,
-   "titre": "Suède : Saab livre le premier bateau de combat CB90 CX",
-   "cat": "nouveau",
-   "domaine": "Naval",
-   "pays": [
-    752
-   ],
-   "resume": "Saab a livré le premier bateau de combat CB90 CX à la Suède. Cette livraison s'inscrit dans le cadre d'une commande globale portant sur 36 embarcations de ce type.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Watch",
-   "lien": "https://thedefensewatch.com/military-ordnance/saab-cb90-cx-combat-boat-sweden-delivery/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "valide"
   },
   {
    "date": "2026-12-15",
