@@ -313,24 +313,6 @@
   {
    "date": "2026-12-14",
    "date_incertaine": false,
-   "titre": "La France teste un drone à batterie thermique pour des missions d'interception",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    250
-   ],
-   "resume": "La France teste un nouveau drone propulsé par une batterie thermique destiné à des missions d'interception. Cet essai s'inscrit dans le cadre des innovations technologiques pour la défense aérienne et la lutte anti-drone.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Aerospace Global News",
-   "lien": "https://aerospaceglobalnews.com/news/france-power-thermal-battery-drone/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-14",
-   "date_incertaine": false,
    "titre": "Israël attribue un contrat de 500 millions de dollars à Elbit Systems",
    "cat": "vente",
    "domaine": "Armement",

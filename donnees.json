@@ -4534,6 +4534,19 @@
    "summary": "La Chine a rendu public de nouveaux détails concernant les capacités opérationnelles de son missile hypersonique YJ-20. L'annonce fournit des précisions sur l'utilisation et la mise en œuvre de cette arme.",
    "source": "Israel Defense",
    "url": "https://www.israeldefense.co.il/en/node/74096"
+  },
+  {
+   "id": "a-340",
+   "date": "2026-12-14",
+   "pays": [
+    250
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "La France teste un drone à batterie thermique pour des missions d'interception",
+   "summary": "La France teste un nouveau drone propulsé par une batterie thermique destiné à des missions d'interception. Cet essai s'inscrit dans le cadre des innovations technologiques pour la défense aérienne et la lutte anti-drone.",
+   "source": "Aerospace Global News",
+   "url": "https://aerospaceglobalnews.com/news/france-power-thermal-battery-drone/"
   }
  ]
 }
