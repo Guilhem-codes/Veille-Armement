@@ -186,25 +186,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-15",
-   "date_incertaine": false,
-   "titre": "Quantum Systems - Livraison de 10 000 drones à l'Ukraine",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    276,
-    804
-   ],
-   "resume": "L'entreprise Quantum Systems a achevé de manière anticipée la livraison de 10 000 drones à l'Ukraine, un objectif atteint en l'espace de 10 mois.",
-   "incomplet": false,
-   "src": "C",
-   "media": "www.trendingtopics.eu",
-   "lien": "https://www.trendingtopics.eu/10000-drones-in-10-months-quantum-systems-delivers-early-to-ukraine/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-14",
    "date_incertaine": false,
    "titre": "France - Sélection de huit équipes européennes pour des drones intercepteurs",
@@ -630,24 +611,6 @@
   {
    "date": "2026-12-15",
    "date_incertaine": false,
-   "titre": "Pologne - MACRO-SYSTEM : acquisition de robots terrestres armés GOBLIN",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    616
-   ],
-   "resume": "La Pologne achète six robots terrestres à six roues GOBLIN capables de transporter une mitrailleuse lourde, des munitions ou d'évacuer des blessés. Le contrat, d'une valeur d'environ 9 millions de dollars (37 millions de PLN), a été signé mardi avec l'entreprise MACRO-SYSTEM basée à Varsovie, constituant les premiers véhicules terrestres sans pilote de combat du pays.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/poland-buys-its-first-combat-ground-drones-in-9-million-deal/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-15",
-   "date_incertaine": false,
    "titre": "États-Unis / Israël - Contrat anti-drone pour l'armée américaine",
    "cat": "antidrone",
    "domaine": "Anti-drone",
@@ -683,25 +646,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-16",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "Pérou / Corée du Sud - HD Hyundai : accord pour l'exportation de sous-marins",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    604,
-    410
-   ],
-   "resume": "HD Hyundai s'approche de sa première exportation de sous-marins à l'étranger dans le cadre d'un accord avec le Pérou d'une valeur pouvant atteindre 1,48 milliard de dollars.",
-   "incomplet": true,
-   "src": "C",
-   "media": "iMarine",
-   "lien": "https://www.imarinenews.com/41928.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "valide"
   },
   {
    "date": "2026-12-15",
@@ -1109,24 +1053,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-16",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "Inde : NewSpace teste un drone à propulsion par réaction",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    356
-   ],
-   "resume": "L'entreprise NewSpace a réalisé des essais avec un drone propulsé par réacteur destiné aux futures missions de combat des forces armées indiennes.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Mathrubhumi English",
-   "lien": "https://english.mathrubhumi.com/defence/newspace-jet-powered-combat-drone-flight-testing-india-pni3hace",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "valide"
   },
   {
    "date": "2026-12-15",
