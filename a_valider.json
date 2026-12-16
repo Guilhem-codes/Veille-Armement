@@ -628,25 +628,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "États-Unis - BAE Systems : certification du module GPS M-Code",
-   "cat": "nouveau",
-   "domaine": "Spatial",
-   "pays": [
-    840,
-    826
-   ],
-   "resume": "L'U.S. Space Force a certifié la sécurité du module MTM (Modernized Terrestrial Module) de BAE Systems, qui constitue le moteur des récepteurs GPS militaires de nouvelle génération de l'entreprise. Cette certification ouvre la voie à des tests plus larges de récepteurs GPS résistants au brouillage.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/u-s-space-force-certifies-bae-systems-m-code-module-clearing-way-for-wider-anti-jam-gps-testing/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-15",
    "date_incertaine": false,
    "titre": "Pologne - MACRO-SYSTEM : acquisition de robots terrestres armés GOBLIN",
