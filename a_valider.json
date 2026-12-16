@@ -425,42 +425,6 @@
   {
    "date": "2026-12-15",
    "date_incertaine": false,
-   "titre": "Japon : Terra Drone développe un émetteur pour drones intercepteurs",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    392
-   ],
-   "resume": "L'entreprise Terra Drone a développé un émetteur de fabrication japonaise destiné aux drones intercepteurs. Cet équipement vise à renforcer les capacités nationales dans le domaine des technologies anti-drone.",
-   "incomplet": false,
-   "src": "C",
-   "media": "DroneXL",
-   "lien": "https://dronexl.co/2026/12/15/terra-drone-terra-link-one-interceptor-drone-transmitter/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-15",
-   "date_incertaine": false,
-   "titre": "États-Unis : Lockheed Martin réalise le premier vol d'essai du PrSM Increment 4",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin a effectué avec succès le premier vol d'essai en conditions réelles de son missile PrSM Increment 4. Le tir a été réalisé depuis un lanceur HIMARS.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/lockheed-martin-conducts-first-flight-test-of-prsm-increment-4-offering-launching-from-himars/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-15",
-   "date_incertaine": false,
    "titre": "OTAN : Commande de missiles Patriot pour 2,67 milliards de dollars",
    "cat": "vente",
    "domaine": "Missiles et défense aérienne",
@@ -477,24 +441,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-16",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-15",
-   "date_incertaine": false,
-   "titre": "Italie : Leonardo dévoile le système anti-drone Falcon Shield ER",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    380
-   ],
-   "resume": "Leonardo a dévoilé le Falcon Shield ER, qui constitue la couche de lutte anti-drone de l'architecture de défense aérienne Michelangelo Dome. Ce nouveau système renforce l'offre de l'industriel dans la protection contre les menaces aériennes sans pilote.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/leonardo-unveils-falcon-shield-er-the-counter-drone-layer-of-the-michelangelo-dome-air-defence-architecture/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "valide"
   },
   {
    "date": "2026-12-15",
