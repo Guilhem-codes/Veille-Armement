@@ -499,25 +499,6 @@
   {
    "date": "2026-12-15",
    "date_incertaine": false,
-   "titre": "Allemagne : Commande de 248 véhicules blindés Patria 6x6 supplémentaires",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    276,
-    246
-   ],
-   "resume": "L'Allemagne a passé une commande de 248 véhicules blindés de transport de troupes Patria 6x6 supplémentaires. Le montant de ce contrat s'élève à plus de 500 millions d'euros.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Israel Defense",
-   "lien": "https://www.israeldefense.co.il/en/node/74101",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-15",
-   "date_incertaine": false,
    "titre": "États-Unis : Lancement de 8 programmes Drone Dominance",
    "cat": "programme",
    "domaine": "Drones",
