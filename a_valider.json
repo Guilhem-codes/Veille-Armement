@@ -367,43 +367,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-14",
-   "date_incertaine": false,
-   "titre": "La Suisse commande un système de défense aérienne allemand",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    756,
-    276
-   ],
-   "resume": "La Suisse renforce ses capacités de défense en passant une nouvelle commande portant sur un système de défense aérienne allemand. Aucun détail financier précis n'est mentionné dans l'article.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Defence24.com",
-   "lien": "https://defence24.com/armed-forces/a-new-order-for-a-german-air-defence-system-switzerland-is-arming-itself",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-14",
-   "date_incertaine": false,
-   "titre": "La Chine dévoile les détails opérationnels du missile hypersonique YJ-20",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    156
-   ],
-   "resume": "La Chine a rendu public de nouveaux détails concernant les capacités opérationnelles de son missile hypersonique YJ-20. L'annonce fournit des précisions sur l'utilisation et la mise en œuvre de cette arme.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Israel Defense",
-   "lien": "https://www.israeldefense.co.il/en/node/74096",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-12",
    "date_incertaine": false,
    "titre": "Pologne - Drones Vector AI de Quantum Systems",
