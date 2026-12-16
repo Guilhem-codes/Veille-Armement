@@ -4426,6 +4426,32 @@
    "summary": "L'Allemagne a approuvé un accord de 2,4 milliards d'euros pour l'acquisition de 400 missiles de défense aérienne Patriot. La coentreprise COMLOG, soutenue par RTX, s'est également vue attribuer un contrat similaire de 2,42 milliards d'euros par l'OTAN pour ces missiles.",
    "source": "Overt Defense -",
    "url": "https://www.overtdefense.com/2026/12/15/germany-approves-e2-4-billion-deal-for-400-patriot-air-defense-missiles/"
+  },
+  {
+   "id": "a-332",
+   "date": "2026-12-14",
+   "pays": [
+    724
+   ],
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "title": "Espagne - Dévoilement d'une nouvelle variante de frégate de défense aérienne",
+   "summary": "Un constructeur naval espagnol a dévoilé une nouvelle variante de frégate de défense aérienne et antimissile dotée de 64 cellules de lancement vertical. Le nom du modèle n'est pas précisé dans le communiqué initial.",
+   "source": "Baird Maritime",
+   "url": "https://www.bairdmaritime.com/security/naval/naval-ships/navantia-f110-missile-defence-variant"
+  },
+  {
+   "id": "a-333",
+   "date": "2026-12-14",
+   "pays": [
+    76
+   ],
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Brésil - Approbation d'un plan d'achat de batteries de défense antiaérienne",
+   "summary": "Le Brésil a approuvé un plan visant à acquérir 12 batteries de défense antiaérienne à moyenne et longue portée destinées à son armée de terre, sa marine et son armée de l'air afin de protéger ses sites stratégiques et ses troupes.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/14/brazil-groundwork-air-defenses/"
   }
  ]
 }

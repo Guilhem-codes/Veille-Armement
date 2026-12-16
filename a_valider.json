@@ -22,24 +22,6 @@
   {
    "date": "2026-12-14",
    "date_incertaine": false,
-   "titre": "Espagne - Dévoilement d'une nouvelle variante de frégate de défense aérienne",
-   "cat": "nouveau",
-   "domaine": "Naval",
-   "pays": [
-    724
-   ],
-   "resume": "Un constructeur naval espagnol a dévoilé une nouvelle variante de frégate de défense aérienne et antimissile dotée de 64 cellules de lancement vertical. Le nom du modèle n'est pas précisé dans le communiqué initial.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Baird Maritime",
-   "lien": "https://www.bairdmaritime.com/security/naval/naval-ships/navantia-f110-missile-defence-variant",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-14",
-   "date_incertaine": false,
    "titre": "Israël - Attribution d'un contrat de 500 millions de dollars à Elbit Systems",
    "cat": "vente",
    "domaine": "Électronique",
@@ -132,25 +114,6 @@
   {
    "date": "2026-12-14",
    "date_incertaine": false,
-   "titre": "Airbus - Premier vol de l'hélicoptère d'attaque modernisé Tiger Mk III",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    250,
-    276
-   ],
-   "resume": "Airbus a réalisé le premier vol de la version modernisée de son hélicoptère d'attaque, le Tiger Mk III. Cet essai marque une étape importante dans le programme de mise à niveau de l'appareil.",
-   "incomplet": false,
-   "src": "C",
-   "media": "MiGFlug",
-   "lien": "https://migflug.com/afterburner/tiger-mk-iii-first-flight-airbus-helicopters-marignane-2026/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-14",
-   "date_incertaine": false,
    "titre": "France - Sélection de huit équipes européennes pour des drones intercepteurs",
    "cat": "antidrone",
    "domaine": "Anti-drone",
@@ -165,24 +128,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-15",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-14",
-   "date_incertaine": false,
-   "titre": "Brésil - Approbation d'un plan d'achat de batteries de défense antiaérienne",
-   "cat": "programme",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    76
-   ],
-   "resume": "Le Brésil a approuvé un plan visant à acquérir 12 batteries de défense antiaérienne à moyenne et longue portée destinées à son armée de terre, sa marine et son armée de l'air afin de protéger ses sites stratégiques et ses troupes.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/14/brazil-groundwork-air-defenses/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "valide"
   },
   {
    "date": "2026-12-14",
