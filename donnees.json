@@ -4479,6 +4479,34 @@
    "summary": "Saab a livré le premier bateau de combat CB90 CX à la Suède. Cette livraison s'inscrit dans le cadre d'une commande globale portant sur 36 embarcations de ce type.",
    "source": "The Defense Watch",
    "url": "https://thedefensewatch.com/military-ordnance/saab-cb90-cx-combat-boat-sweden-delivery/"
+  },
+  {
+   "id": "a-336",
+   "date": "2026-12-14",
+   "pays": [
+    76,
+    792
+   ],
+   "cat": "programme",
+   "domaine": "Drones",
+   "title": "Le Brésil s'intéresse aux drones Bayraktar TB3 avec un contrat attendu en mars 2027",
+   "summary": "Le Brésil manifeste son intérêt pour l'acquisition de drones Bayraktar TB3 de fabrication turque. La signature d'un contrat officiel est actuellement attendue pour le mois de mars 2027.",
+   "source": "Azərtac",
+   "url": "https://azertag.az/en/xeber/brazil_eyes_bayraktar_tb3_drones_contract_expected_in_march_2027-4552206"
+  },
+  {
+   "id": "a-337",
+   "date": "2026-12-14",
+   "pays": [
+    566,
+    792
+   ],
+   "cat": "vente",
+   "domaine": "Drones",
+   "title": "Nigeria - Drones de combat Akıncı",
+   "summary": "L'armée nigériane a acquis six drones de combat Akıncı auprès de la Turquie.",
+   "source": "Military Africa",
+   "url": "https://www.military.africa/2026/12/nigerian-army-acquires-six-akinci-combat-drones/"
   }
  ]
 }
