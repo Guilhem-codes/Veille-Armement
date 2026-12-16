@@ -132,25 +132,6 @@
   {
    "date": "2026-12-14",
    "date_incertaine": false,
-   "titre": "États-Unis et Arabie saoudite - F-35",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    840,
-    682
-   ],
-   "resume": "Les États-Unis et l'Arabie saoudite sont parvenus à un accord portant sur l'achat potentiel de jusqu'à 48 chasseurs F-35 selon un rapport de presse.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Ynetnews",
-   "lien": "https://www.ynetnews.com/article/bkfeyjpg7l",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-14",
-   "date_incertaine": false,
    "titre": "JIATF-401 et D-Fend Solutions - Contrat anti-drone",
    "cat": "antidrone",
    "domaine": "Anti-drone",
