@@ -811,62 +811,6 @@
   {
    "date": "2026-12-15",
    "date_incertaine": false,
-   "titre": "États-Unis - Tests de lasers à haute énergie contre des essaims de drones",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'armée américaine a testé des armes à laser à haute énergie contre des essaims de drones lors d'un événement d'essais à tir réel d'une semaine dans l'Utah. Quatre entreprises ont reçu des contrats d'un million de dollars du Département de la Guerre à la suite de ces essais.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/u-s-military-tests-high-energy-lasers-against-drone-swarms-signals-readiness-to-buy-from-industry/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-15",
-   "date_incertaine": false,
-   "titre": "Allemagne et Lituanie - Livraison de milliers de drones d'attaque HX-2 par Helsing",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    276,
-    440
-   ],
-   "resume": "L'entreprise de défense allemande Helsing a annoncé que des milliers de drones d'attaque HX-2 quittent ses usines à destination de la brigade blindée allemande stationnée en Lituanie. Ces armements sont destinés à la Panzerbrigade 45 sur le flanc oriental de l'OTAN.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/german-brigade-in-lithuania-to-get-thousands-of-hx-2-attack-drones/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-15",
-   "date_incertaine": false,
-   "titre": "Arabie saoudite - Préparation de négociations de contrat pour des chasseurs F-35",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    682,
-    840
-   ],
-   "resume": "L'Arabie saoudite a franchi les derniers obstacles institutionnels et s'apprête à entamer des négociations de contrat avec Lockheed Martin pour l'acquisition potentielle d'avions de combat F-35.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/15/saudi-arabia-clears-f35-hurdle/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-15",
-   "date_incertaine": false,
    "titre": "Japon : Terra Drone développe un émetteur pour drones intercepteurs",
    "cat": "antidrone",
    "domaine": "Anti-drone",
