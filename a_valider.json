@@ -631,24 +631,6 @@
   {
    "date": "2026-12-15",
    "date_incertaine": false,
-   "titre": "Belgique : La Défense dévoile ses moyens de lutte contre les drones",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    56
-   ],
-   "resume": "La Défense belge a dévoilé publiquement ses moyens et équipements actuels dédiés à la lutte contre les drones.",
-   "incomplet": false,
-   "src": "C",
-   "media": "L'Echo",
-   "lien": "https://www.lecho.be/entreprises/defense-aeronautique/la-defense-devoile-ses-moyens-de-lutte-contre-les-drones/10709590.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-15",
-   "date_incertaine": false,
    "titre": "OTAN : Commandes massives de missiles intercepteurs de défense aérienne",
    "cat": "vente",
    "domaine": "Missiles et défense aérienne",
