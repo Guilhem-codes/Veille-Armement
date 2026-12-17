@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-16",
+ "mise_a_jour": "2026-12-17",
  "propositions": [
   {
    "date": "2026-12-15",
@@ -458,6 +458,525 @@
    "lien": "https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines/",
    "autres_liens": [],
    "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "France et Ukraine - Intercepteur anti-balistique Freyja",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    250,
+    804
+   ],
+   "resume": "Le président français a annoncé que le premier essai en vol de l'intercepteur anti-balistique européen-ukrainien Freyja, destiné à contrer les missiles balistiques russes, aura lieu au début de l'année 2027.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/16/freyja-ballistic-interceptor/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-17",
+   "date_incertaine": false,
+   "titre": "Danemark et Norvège - Missiles Joint Strike Missile pour F-35",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    208,
+    578
+   ],
+   "resume": "Le Danemark a signé un contrat d'une valeur d'environ 2,4 milliards couronnes norvégiennes avec l'entreprise Kongsberg pour l'acquisition du missile Joint Strike Missile (JSM) destiné à armer ses chasseurs F-35 Lightning II.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/kongsberg-says-denmark-has-signed-a-contract-for-joint-strike-missile-to-arm-its-f-35-lightning-ii-fighters/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Inde - Essai du char léger Zorawar",
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "pays": [
+    356,
+    840
+   ],
+   "resume": "L'Inde a transporté son nouveau char léger Zorawar à bord d'un avion C-17 de fabrication américaine pour le livrer sur un aéroport situé à 3 239 mètres d'altitude dans l'Himalaya, près de la frontière chinoise.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/india-flies-new-zorawar-light-tank-to-the-himalayas-in-c-17/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni - Contrat de réacteurs pour sous-marins Rolls Royce",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    826
+   ],
+   "resume": "Rolls-Royce a remporté un contrat de 600 millions de livres sterling portant sur les réacteurs de sous-marins avec la Royal Navy.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Motley Fool",
+   "lien": "https://www.fool.com/investing/2026/12/16/rolls-royce-wins-600-million-pound-submarine-reactor-contract-with-the-royal-navy/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "France : La DGA lance la préparation d'un missile balistique conventionnel",
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    250
+   ],
+   "resume": "La Direction générale de l'armement (DGA) française a lancé la préparation d'un programme de missile balistique conventionnel destiné à la frappe dans la profondeur.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Mer et Marine",
+   "lien": "https://www.meretmarine.com/fr/defense/la-dga-lance-la-preparation-d-un-missile-balistique-conventionnel-de-frappe-dans-la-profondeur/?long_form=49217",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Danemark - Kongsberg : Commande de missiles Joint Strike Missile pour les F-35",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    208,
+    578
+   ],
+   "resume": "Le Danemark a signé un contrat d'environ 2,4 milliards de couronnes norvégiennes, soit 237,5 millions de dollars, pour l'achat de missiles Joint Strike Missile (JSM) auprès de Kongsberg afin d'armer ses chasseurs F-35.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/16/denmark-joint-strike-missiles/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : Shinhung Tech dévoile un système de protection anti-drone pour véhicules",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    410
+   ],
+   "resume": "À l'occasion du salon K-DEX 2026, l'entreprise Shinhung Tech a dévoilé un nouveau système de protection anti-drone destiné aux véhicules militaires.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Asian Military Review",
+   "lien": "https://www.asianmilitaryreview.com/2026/12/k-dex-2026-shinhung-tech-unveils-drone-protection-system-for-vehicles/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "États-Unis - DroneShield : Livraison d'équipements anti-drones à l'US Air Force",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    36,
+    840
+   ],
+   "resume": "L'entreprise DroneShield a livré des équipements de lutte anti-drone au commandement de l'US Air Force au Moyen-Orient.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/16/droneshield-counter-drone-equipment/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "États-Unis - Heaviside : Livraison de munitions rôdeuses miniaturisées aux Marines",
+   "cat": "nouveau",
+   "domaine": "Munitions",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Heaviside va livrer des systèmes de munitions rôdeuses miniaturisées au corps des Marines américains.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Aero-News Network",
+   "lien": "https://aero-news.net/index.cfm?do=main.textpost&id=659B6CAD-9875-48AB-B944-EC9301904651",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Le Danemark commande des missiles JSM pour 2,4 milliards de couronnes norvégiennes",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    208,
+    578
+   ],
+   "resume": "Le Danemark a passé commande de missiles Naval Strike Missile (JSM) pour un montant de 2,4 milliards de couronnes norvégiennes.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Nordic Defence Sector",
+   "lien": "https://nordicdefencesector.com/fr/article/denmark-orders-jsm-for-24-billion-nok",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Rheinmetall : commande du système de défense antiaérienne Skyranger 35 par un client international",
+   "cat": "vente",
+   "domaine": "Anti-drone",
+   "pays": [
+    276
+   ],
+   "resume": "L'entreprise Rheinmetall a remporté une commande portant sur son système de défense antiaérienne mobile à courte portée Skyranger 35 de la part d'un client international non divulgué.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/16/rheinmetall-skyranger-order/",
+   "autres_liens": [
+    {
+     "media": "Оборонка",
+     "lien": "https://oboronka.mezha.ua/en/rheinmetall-otrimav-zamovlennya-na-skyranger-35-318313/"
+    }
+   ],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Leidos décroche des contrats pour des drones sous-marins et des prototypes de surveillance pour l'armée américaine",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "La société Leidos a remporté deux nouveaux contrats auprès de l'armée américaine, l'un concernant des drones sous-marins pour la Marine et l'autre des prototypes de surveillance aérienne mobile pour l'Armée de terre.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/leidos-clinches-new-u-s-navy-and-army-deals-as-its-missile-sensor-advances-in-precision-strike-tests/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "Rheinmetall : évaluation réussie du véhicule de ravitaillement sans pilote MUSKOX pour l'armée américaine",
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "pays": [
+    840,
+    276
+   ],
+   "resume": "American Rheinmetall a annoncé que son véhicule terrestre sans pilote MUSKOX a achevé avec succès une évaluation pour l'armée américaine, visant à ravitailler les troupes de première ligne.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/rheinmetall-tests-uncrewed-supply-vehicle-for-u-s-army/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "La Finlande renforce sa frontière avec un nouveau système anti-drone de 76 millions d'euros",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    246
+   ],
+   "resume": "La Finlande renforce la sécurité de sa frontière face aux menaces de drones en se dotant d'un nouveau système anti-drone évalué à 76 millions d'euros.",
+   "incomplet": false,
+   "src": "C",
+   "media": "dukagjini.com",
+   "lien": "https://www.dukagjini.com/en/2026/12/fears-russian-drones-finland-strengthens-border-eu76-anti-drone/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Ursa Major réalise un nouvel essai en vol pour son projet de missile hypersonique",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Ursa Major a mené un nouvel essai en vol dans le cadre de son projet de missile hypersonique d'une valeur de 3 millions de dollars.",
+   "incomplet": false,
+   "src": "B",
+   "media": "TWZ",
+   "lien": "https://www.twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Ukraine : Skyfall lance la production de drones au Danemark",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    804,
+    208
+   ],
+   "resume": "L'entreprise ukrainienne Skyfall s'apprête à lancer la production de drones au Danemark. Ce projet marque une nouvelle étape dans la coopération industrielle entre les deux pays pour la fabrication d'équipements sans pilote.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defender Media",
+   "lien": "https://thedefender.media/en/2026/12/skyfall-denmark-production/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Inde : Contrat de 660 crores de roupies avec BrahMos Aerospace pour la Marine",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    356
+   ],
+   "resume": "Le ministère de la Défense indien a signé un contrat d'une valeur de 660 milliards de roupies avec BrahMos Aerospace destiné à la Marine. Cet accord renforce l'armement et les capacités navales du pays.",
+   "incomplet": false,
+   "src": "A",
+   "media": "News On AIR",
+   "lien": "https://newsonair.gov.in/defence-ministry-signs-%E2%82%B9660-crore-contract-with-brahmos-aerospace-for-navy/?noshow=1",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-17",
+   "date_incertaine": false,
+   "titre": "Turquie et Égypte : Signature d'une feuille de route de coopération de défense",
+   "cat": "programme",
+   "domaine": "Armement",
+   "pays": [
+    792,
+    818
+   ],
+   "resume": "La Turquie et l'Égypte ont signé une feuille de route pour la coopération en matière de défense lors d'une rencontre au Caire. Cet accord ouvre un nouveau chapitre dans les relations militaires bilatérales entre les deux nations.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Turkey",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOEFDb0tfcU0wQ0lZTDlMQlU3eW1qa09wSUgxd3gtS3REeDZ3ZXh3UFRoY3Z0cXVELUsxYm55cmdPdlFCMEdPUjBBR2Znd2pOZnZtNUJnckdTZnRFaVhZQURnZGVkNjkxaS1wQmFyNUJyU2dyVVRSUV91R3NkM0hQYzJpRGJodVhhSGF1dVV3RTNObnVHaGxHZDRIZWFMbkNnQllsM1lmQ3BjejdKY2JkTmI3YmdVaTBrM2Vqc2JwSXNtVXRYamxnOG4xQUlzQ3FpVXRuWUVxcEU1S1h4?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Allemagne : Approbation de 15 contrats d'armement pour 20,7 milliards d'euros",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    276
+   ],
+   "resume": "Le gouvernement allemand a approuvé 15 contrats d'armement d'un montant total de 20,7 milliards d'euros au profit de ses forces armées. Ces investissements s'inscrivent dans le cadre de la modernisation et du renforcement de la Bundeswehr.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Demócrata",
+   "lien": "https://www.democrata.es/fr/economie/l-allemagne-approuve-15-contrats-d-armement-pour-20-700-milliards-en-faveur-de-ses-forces-armees/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Pays-Bas : Commande de radars GM200 MM/C supplémentaires à Thales",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    528,
+    250
+   ],
+   "resume": "Les Pays-Bas ont commandé des radars multi-missions GM200 MM/C supplémentaires auprès de l'entreprise Thales. Cette acquisition permet à l'Armée de l'air royale néerlandaise de continuer à étendre et moderniser ses défenses aériennes intégrées.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/thales-to-deliver-additional-gm200-mm-c-radars-to-royal-netherlands-air-force-for-integrated-air-defence/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Nouvelle-Zélande : Essais du bateau-drone rapide SM300 par la Marine",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    554
+   ],
+   "resume": "La Marine royale néo-zélandaise a testé un bateau-drone de conception locale, le SM300, capable d'atteindre une vitesse de 90 km/h sur l'eau. Ces essais menés sur le lac Moawhango visent à évaluer l'utilisation de navires non armés rapides pour la surveillance maritime et l'interception.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/new-zealand-navy-tests-high-speed-drone-boat-for-interception/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-17",
+   "date_incertaine": false,
+   "titre": "États-Unis : Annonce du plan de drones 'Elite 8' de 11,7 milliards de dollars par le Pentagone",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "Le Pentagone, sous l'impulsion de Pete Hegseth, a dévoilé un plan de drones de 11,7 milliards de dollars baptisé 'Elite 8'. L'objectif visé est de ramener les délais d'approvisionnement à quelques semaines.",
+   "incomplet": false,
+   "src": "C",
+   "media": "BigGo Finance",
+   "lien": "https://finance.biggo.com/news/ce1b4b1f-9bfb-458f-8649-9432832cb372",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "États-Unis : Attribution d'un contrat anti-drone de 200 millions de dollars à une filiale de Motorola Solutions",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "Une filiale de Motorola Solutions a remporté un contrat d'une valeur maximale de 200 millions de dollars portant sur des équipements de lutte anti-drone pour les forces américaines.",
+   "incomplet": false,
+   "src": "C",
+   "media": "StreetInsider",
+   "lien": "https://www.streetinsider.com/Corporate+News/Motorola+Solutions+unit+wins+up+to+%24200M+U.S.+counter-drone+contract/27484617.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Grèce : Inauguration d'une usine de drones près d'Athènes",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    300
+   ],
+   "resume": "La Grèce a inauguré une nouvelle usine de fabrication de drones à proximité d'Athènes. Cette installation industrielle renforce les capacités locales de production de systèmes sans pilote.",
+   "incomplet": false,
+   "src": "A",
+   "media": "Reuters",
+   "lien": "https://www.reuters.com/business/aerospace-defense/greece-inaugurates-drone-factory-near-athens-2026-12-16/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "États-Unis : Oshkosh Defense décroche un contrat de 152 millions de dollars pour des JLTV du Corps des Marines",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Oshkosh Defense a obtenu un contrat de 152 millions de dollars auprès du Corps des Marines des États-Unis pour la fourniture de véhicules tactiques légers JLTV.",
+   "incomplet": false,
+   "src": "C",
+   "media": "ExecutiveGov",
+   "lien": "https://www.executivegov.com/articles/oshkosh-defense-secures-marine-corps-jltv-contract",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Allemagne - Rheinmetall dévoile la maquette du véhicule de défense aérienne Boxer FlaRakPz",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    276
+   ],
+   "resume": "Rheinmetall a dévoilé une maquette de son véhicule de défense aérienne Boxer FlaRakPz armé de missiles. Ce nouveau modèle complète la gamme des blindés Boxer pour des missions antiaériennes.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Overt Defense -",
+   "lien": "https://www.overtdefense.com/2026/12/16/rheinmetall-unveils-mock-up-of-the-boxer-flarakpz-air-defense-missile-vehicle/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Danemark - Contrat de 238 millions de dollars pour des missiles Joint Strike Missiles pour les F-35",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    208
+   ],
+   "resume": "Le Danemark a signé un contrat d'une valeur de 238 millions de dollars portant sur l'acquisition de missiles Joint Strike Missiles (JSM) destinés à armer ses chasseurs F-35.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/16/denmark-joint-strike-missiles/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-17",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni - Rolls-Royce décroche un contrat de 600 millions de livres sterling avec le ministère de la Défense",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    826
+   ],
+   "resume": "Rolls-Royce a obtenu un contrat de 600 millions de livres sterling auprès du ministère de la Défense britannique pour étendre la production de réacteurs pour sous-marins.",
+   "incomplet": false,
+   "src": "C",
+   "media": "BigGo Finance",
+   "lien": "https://finance.biggo.com/news/2187f8b3-5e49-4791-a21a-6850e053fb23",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
    "statut": "à vérifier"
   }
  ]
