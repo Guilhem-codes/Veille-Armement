@@ -4736,6 +4736,72 @@
    "summary": "L'entreprise Marcurius a décroché un contrat de 28 millions de dollars auprès du Département de la Défense américain (DoD) pour la fourniture de véhicules de surface sans pilote (USV).",
    "source": "Military Embedded Systems",
    "url": "https://militaryembedded.com/unmanned/payloads/usvs-from-marcurius-garner-company-28-million-dod-contract"
+  },
+  {
+   "id": "a-355",
+   "date": "2026-12-16",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Drones",
+   "title": "Leidos décroche des contrats pour des drones sous-marins et des prototypes de surveillance pour l'armée américaine",
+   "summary": "La société Leidos a remporté deux nouveaux contrats auprès de l'armée américaine, l'un concernant des drones sous-marins pour la Marine et l'autre des prototypes de surveillance aérienne mobile pour l'Armée de terre.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/leidos-clinches-new-u-s-navy-and-army-deals-as-its-missile-sensor-advances-in-precision-strike-tests/"
+  },
+  {
+   "id": "a-356",
+   "date": "2026-12-16",
+   "pays": [
+    246
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "La Finlande renforce sa frontière avec un nouveau système anti-drone de 76 millions d'euros",
+   "summary": "La Finlande renforce la sécurité de sa frontière face aux menaces de drones en se dotant d'un nouveau système anti-drone évalué à 76 millions d'euros.",
+   "source": "dukagjini.com",
+   "url": "https://www.dukagjini.com/en/2026/12/fears-russian-drones-finland-strengthens-border-eu76-anti-drone/"
+  },
+  {
+   "id": "a-357",
+   "date": "2026-12-16",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Ursa Major réalise un nouvel essai en vol pour son projet de missile hypersonique",
+   "summary": "L'entreprise Ursa Major a mené un nouvel essai en vol dans le cadre de son projet de missile hypersonique d'une valeur de 3 millions de dollars.",
+   "source": "TWZ",
+   "url": "https://www.twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test"
+  },
+  {
+   "id": "a-358",
+   "date": "2026-12-16",
+   "pays": [
+    804,
+    208
+   ],
+   "cat": "vente",
+   "domaine": "Drones",
+   "title": "Ukraine : Skyfall lance la production de drones au Danemark",
+   "summary": "L'entreprise ukrainienne Skyfall s'apprête à lancer la production de drones au Danemark. Ce projet marque une nouvelle étape dans la coopération industrielle entre les deux pays pour la fabrication d'équipements sans pilote.",
+   "source": "Defender Media",
+   "url": "https://thedefender.media/en/2026/12/skyfall-denmark-production/"
+  },
+  {
+   "id": "a-359",
+   "date": "2026-12-16",
+   "pays": [
+    276
+   ],
+   "cat": "vente",
+   "domaine": "Armement",
+   "title": "Allemagne : Approbation de 15 contrats d'armement pour 20,7 milliards d'euros",
+   "summary": "Le gouvernement allemand a approuvé 15 contrats d'armement d'un montant total de 20,7 milliards d'euros au profit de ses forces armées. Ces investissements s'inscrivent dans le cadre de la modernisation et du renforcement de la Bundeswehr.",
+   "source": "Demócrata",
+   "url": "https://www.democrata.es/fr/economie/l-allemagne-approuve-15-contrats-d-armement-pour-20-700-milliards-en-faveur-de-ses-forces-armees/"
   }
  ]
 }

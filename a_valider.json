@@ -651,24 +651,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "Leidos décroche des contrats pour des drones sous-marins et des prototypes de surveillance pour l'armée américaine",
-   "cat": "vente",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "La société Leidos a remporté deux nouveaux contrats auprès de l'armée américaine, l'un concernant des drones sous-marins pour la Marine et l'autre des prototypes de surveillance aérienne mobile pour l'Armée de terre.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/leidos-clinches-new-u-s-navy-and-army-deals-as-its-missile-sensor-advances-in-precision-strike-tests/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-15",
    "date_incertaine": false,
    "titre": "Rheinmetall : évaluation réussie du véhicule de ravitaillement sans pilote MUSKOX pour l'armée américaine",
@@ -686,97 +668,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-17",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "La Finlande renforce sa frontière avec un nouveau système anti-drone de 76 millions d'euros",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    246
-   ],
-   "resume": "La Finlande renforce la sécurité de sa frontière face aux menaces de drones en se dotant d'un nouveau système anti-drone évalué à 76 millions d'euros.",
-   "incomplet": false,
-   "src": "C",
-   "media": "dukagjini.com",
-   "lien": "https://www.dukagjini.com/en/2026/12/fears-russian-drones-finland-strengthens-border-eu76-anti-drone/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "Ursa Major réalise un nouvel essai en vol pour son projet de missile hypersonique",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Ursa Major a mené un nouvel essai en vol dans le cadre de son projet de missile hypersonique d'une valeur de 3 millions de dollars.",
-   "incomplet": false,
-   "src": "B",
-   "media": "TWZ",
-   "lien": "https://www.twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "Ukraine : Skyfall lance la production de drones au Danemark",
-   "cat": "vente",
-   "domaine": "Drones",
-   "pays": [
-    804,
-    208
-   ],
-   "resume": "L'entreprise ukrainienne Skyfall s'apprête à lancer la production de drones au Danemark. Ce projet marque une nouvelle étape dans la coopération industrielle entre les deux pays pour la fabrication d'équipements sans pilote.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defender Media",
-   "lien": "https://thedefender.media/en/2026/12/skyfall-denmark-production/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "Inde : Contrat de 660 crores de roupies avec BrahMos Aerospace pour la Marine",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    356
-   ],
-   "resume": "Le ministère de la Défense indien a signé un contrat d'une valeur de 660 milliards de roupies avec BrahMos Aerospace destiné à la Marine. Cet accord renforce l'armement et les capacités navales du pays.",
-   "incomplet": false,
-   "src": "A",
-   "media": "News On AIR",
-   "lien": "https://newsonair.gov.in/defence-ministry-signs-%E2%82%B9660-crore-contract-with-brahmos-aerospace-for-navy/?noshow=1",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "Allemagne : Approbation de 15 contrats d'armement pour 20,7 milliards d'euros",
-   "cat": "vente",
-   "domaine": "Armement",
-   "pays": [
-    276
-   ],
-   "resume": "Le gouvernement allemand a approuvé 15 contrats d'armement d'un montant total de 20,7 milliards d'euros au profit de ses forces armées. Ces investissements s'inscrivent dans le cadre de la modernisation et du renforcement de la Bundeswehr.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Demócrata",
-   "lien": "https://www.democrata.es/fr/economie/l-allemagne-approuve-15-contrats-d-armement-pour-20-700-milliards-en-faveur-de-ses-forces-armees/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
   },
   {
    "date": "2026-12-16",
