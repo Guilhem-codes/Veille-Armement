@@ -980,24 +980,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-18",
-   "date_incertaine": false,
-   "titre": "HII : Record de commande pour les drones navals",
-   "cat": "vente",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Huntington Ingalls Industries (HII) a enregistré sa plus importante commande étrangère pour son activité de drones maritimes au cours de ses 25 ans d'histoire.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/huntington-ingalls-industries-says-its-sea-drone-business-landed-largest-foreign-order-in-25-year-history/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-17",
    "date_incertaine": false,
    "titre": "Lockheed Martin : Essai du guidage du missile PAC-3 Edge",
