@@ -1312,5 +1312,282 @@
   "fiabilite": "B",
   "note": "Portée de tir maximale 4 km ; altitude non donnée. La fiche pays indique 14 batteries. Commande de 40 systèmes avec livraisons prévues pour 2022. Variante antidrone 2025 (KORKUT 100/25 SB) mentionnée.",
   "verifier": false
+ },
+ {
+  "id": "s-350-vityaz",
+  "nom": "S-350 Vityaz",
+  "type": "moyenne",
+  "archetype": "solair-lanceur",
+  "pays": 643,
+  "fabricant": "Almaz-Antey",
+  "annee_service": null,
+  "statut": "en service",
+  "specs": {
+   "portee_km": 120,
+   "altitude_max_m": 30000,
+   "missile": "9M96 et 9M100",
+   "capteur": "Radar à balayage électronique",
+   "cibles": "Avions, missiles de croisière, drones",
+   "equipage": null
+  },
+  "description": "Système sol-air russe de moyenne portée destiné à remplacer le S-300 ; peu de systèmes sont opérationnels.",
+  "utilisateurs": [
+   643
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/S-350_Vityaz"
+  ],
+  "fiabilite": "C",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "S-350 Vityaz",
+  "maj": "2026-12-18",
+  "alias": [
+   "S-350",
+   "Vityaz"
+  ]
+ },
+ {
+  "id": "tor-m2",
+  "nom": "9K331 Tor-M2",
+  "type": "courte",
+  "archetype": "solair-lanceur",
+  "pays": 643,
+  "fabricant": "Almaz-Antey",
+  "annee_service": 2012,
+  "statut": "en service",
+  "specs": {
+   "portee_km": 12,
+   "altitude_max_m": 10000,
+   "missile": "9M338",
+   "capteur": "Radar de détection et de poursuite sur véhicule",
+   "cibles": "Avions, hélicoptères, drones, missiles",
+   "equipage": 3
+  },
+  "description": "Système sol-air de courte portée automoteur, très répandu en Russie et vendu à l'Iran, à l'Égypte et à l'Algérie.",
+  "utilisateurs": [
+   643,
+   364,
+   12,
+   818,
+   156
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tor_missile_system"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Tor missile system",
+  "maj": "2026-12-18",
+  "alias": [
+   "Tor-M2",
+   "Tor-M1",
+   "Tor"
+  ]
+ },
+ {
+  "id": "2k22-tunguska",
+  "nom": "2K22 Tunguska",
+  "type": "courte",
+  "archetype": "solair-canon",
+  "pays": 643,
+  "fabricant": "KBP Tula",
+  "annee_service": 1982,
+  "statut": "en service",
+  "specs": {
+   "portee_km": 8,
+   "altitude_max_m": 3500,
+   "missile": "9M311 et canons 30 mm",
+   "capteur": "Radar de veille et de poursuite",
+   "cibles": "Avions et hélicoptères volant bas",
+   "equipage": 4
+  },
+  "description": "Système sol-air mixte à canons et missiles, qui existe aussi en version modernisée Pantsir.",
+  "utilisateurs": [
+   643,
+   356,
+   504,
+   760
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/2K22_Tunguska"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "2K22 Tunguska",
+  "maj": "2026-12-18",
+  "alias": [
+   "Tunguska"
+  ]
+ },
+ {
+  "id": "hisar-o",
+  "nom": "Aselsan HİSAR-O",
+  "type": "moyenne",
+  "archetype": "solair-lanceur",
+  "pays": 792,
+  "fabricant": "Aselsan et Roketsan",
+  "annee_service": 2022,
+  "statut": "en service",
+  "specs": {
+   "portee_km": 25,
+   "altitude_max_m": null,
+   "missile": "HİSAR-O",
+   "capteur": "Radar à balayage électronique",
+   "cibles": "Avions, hélicoptères, drones",
+   "equipage": null
+  },
+  "description": "Système sol-air turc de moyenne portée, dont une version à portée étendue est annoncée.",
+  "utilisateurs": [
+   792
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hisar_(missile)"
+  ],
+  "fiabilite": "C",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Hisar (missile)",
+  "maj": "2026-12-18",
+  "alias": [
+   "HİSAR-O",
+   "Hisar"
+  ]
+ },
+ {
+  "id": "siper",
+  "nom": "Aselsan/Roketsan SİPER",
+  "type": "longue",
+  "archetype": "solair-lanceur",
+  "pays": 792,
+  "fabricant": "Roketsan et Aselsan",
+  "annee_service": 2025,
+  "statut": "en essais",
+  "specs": {
+   "portee_km": 100,
+   "altitude_max_m": null,
+   "missile": "SİPER Block 1",
+   "capteur": "Radar à balayage électronique",
+   "cibles": "Avions, missiles",
+   "equipage": null
+  },
+  "description": "Système sol-air turc de longue portée appelé à remplacer l'achat russe S-400 ; les premières livraisons sont annoncées.",
+  "utilisateurs": [
+   792
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/SIPER_(air_defense_system)"
+  ],
+  "fiabilite": "C",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "SIPER (air defense system)",
+  "maj": "2026-12-18",
+  "alias": [
+   "SİPER",
+   "SIPER"
+  ]
+ },
+ {
+  "id": "khordad-15",
+  "nom": "Khordad-15",
+  "type": "longue",
+  "archetype": "solair-lanceur",
+  "pays": 364,
+  "fabricant": "Iran Aerospace Industries Organization",
+  "annee_service": 2019,
+  "statut": "en service",
+  "specs": {
+   "portee_km": 120,
+   "altitude_max_m": null,
+   "missile": "Sayyad-4B",
+   "capteur": "Radar Kashef",
+   "cibles": "Avions, drones",
+   "equipage": null
+  },
+  "description": "Système sol-air iranien de longue portée présenté en 2019, dont les performances restent à confirmer.",
+  "utilisateurs": [
+   364
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Khordad-15"
+  ],
+  "fiabilite": "C",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Khordad-15",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "type-03-chu-sam",
+  "nom": "Type 03 Chū-SAM",
+  "type": "moyenne",
+  "archetype": "solair-lanceur",
+  "pays": 392,
+  "fabricant": "Mitsubishi Electric et Toshiba",
+  "annee_service": 2005,
+  "statut": "en service",
+  "specs": {
+   "portee_km": 50,
+   "altitude_max_m": null,
+   "missile": "Type 03",
+   "capteur": "Radar à balayage électronique",
+   "cibles": "Avions, missiles",
+   "equipage": null
+  },
+  "description": "Système sol-air japonais de moyenne portée destiné à remplacer le Hawk.",
+  "utilisateurs": [
+   392
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Type_03_Chū-SAM"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Type 03 Chū-SAM",
+  "maj": "2026-12-18",
+  "alias": [
+   "Chu-SAM"
+  ]
+ },
+ {
+  "id": "pechora-2m",
+  "nom": "S-125 Pechora-2M",
+  "type": "moyenne",
+  "archetype": "solair-lanceur",
+  "pays": 643,
+  "fabricant": "Almaz-Antey",
+  "annee_service": 2002,
+  "statut": "en service",
+  "specs": {
+   "portee_km": 35,
+   "altitude_max_m": 20000,
+   "missile": "V-601PD",
+   "capteur": "Radar P-18 modernisé",
+   "cibles": "Avions et drones",
+   "equipage": null
+  },
+  "description": "Modernisation russe du S-125 soviétique, en service dans de nombreux pays.",
+  "utilisateurs": [
+   643,
+   760,
+   818,
+   356
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/S-125_Neva/Pechora"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "S-125 Neva/Pechora",
+  "maj": "2026-12-18",
+  "alias": [
+   "Pechora",
+   "S-125"
+  ]
  }
 ]
