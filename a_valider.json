@@ -2,24 +2,6 @@
  "mise_a_jour": "2026-12-18",
  "propositions": [
   {
-   "date": "2026-12-15",
-   "date_incertaine": false,
-   "titre": "États-Unis - Livraison de munitions rôdeuses miniaturisées aux Marines",
-   "cat": "nouveau",
-   "domaine": "Munitions",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Heaviside va livrer des systèmes de munitions rôdeuses miniaturisées au Corps des Marines des États-Unis. Aucun détail financier ou calendrier précis n'a été communiqué.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Aero-News Network",
-   "lien": "https://www.aero-news.net/index.cfm?do=main.textpost&id=659B6CAD-9875-48AB-B944-EC9301904651",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-14",
    "date_incertaine": false,
    "titre": "Israël - Attribution d'un contrat de 500 millions de dollars à Elbit Systems",
@@ -407,24 +389,6 @@
   {
    "date": "2026-12-15",
    "date_incertaine": false,
-   "titre": "Royaume-Uni - Contrat de 600 millions de livres pour Rolls-Royce lié aux sous-marins nucléaires",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    826
-   ],
-   "resume": "Rolls-Royce a remporté un contrat de 600 millions de livres sterling pour les sous-marins nucléaires, permettant la création de 1 170 emplois à Derby.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The European Magazine",
-   "lien": "https://the-european.eu/story-71016/rolls-royce-wins-600m-nuclear-submarine-deal-creating-1170-jobs-in-derby.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-15",
-   "date_incertaine": false,
    "titre": "OTAN : Commande de missiles Patriot pour 2,67 milliards de dollars",
    "cat": "vente",
    "domaine": "Missiles et défense aérienne",
@@ -533,43 +497,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-17",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "Danemark - Kongsberg : Commande de missiles Joint Strike Missile pour les F-35",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    208,
-    578
-   ],
-   "resume": "Le Danemark a signé un contrat d'environ 2,4 milliards de couronnes norvégiennes, soit 237,5 millions de dollars, pour l'achat de missiles Joint Strike Missile (JSM) auprès de Kongsberg afin d'armer ses chasseurs F-35.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/16/denmark-joint-strike-missiles/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "Corée du Sud : Shinhung Tech dévoile un système de protection anti-drone pour véhicules",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    410
-   ],
-   "resume": "À l'occasion du salon K-DEX 2026, l'entreprise Shinhung Tech a dévoilé un nouveau système de protection anti-drone destiné aux véhicules militaires.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Asian Military Review",
-   "lien": "https://www.asianmilitaryreview.com/2026/12/k-dex-2026-shinhung-tech-unveils-drone-protection-system-for-vehicles/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
   },
   {
    "date": "2026-12-16",
@@ -741,42 +668,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-17",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "États-Unis : Oshkosh Defense décroche un contrat de 152 millions de dollars pour des JLTV du Corps des Marines",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Oshkosh Defense a obtenu un contrat de 152 millions de dollars auprès du Corps des Marines des États-Unis pour la fourniture de véhicules tactiques légers JLTV.",
-   "incomplet": false,
-   "src": "C",
-   "media": "ExecutiveGov",
-   "lien": "https://www.executivegov.com/articles/oshkosh-defense-secures-marine-corps-jltv-contract",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "Allemagne - Rheinmetall dévoile la maquette du véhicule de défense aérienne Boxer FlaRakPz",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    276
-   ],
-   "resume": "Rheinmetall a dévoilé une maquette de son véhicule de défense aérienne Boxer FlaRakPz armé de missiles. Ce nouveau modèle complète la gamme des blindés Boxer pour des missions antiaériennes.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Overt Defense -",
-   "lien": "https://www.overtdefense.com/2026/12/16/rheinmetall-unveils-mock-up-of-the-boxer-flarakpz-air-defense-missile-vehicle/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
   },
   {
    "date": "2026-12-16",
