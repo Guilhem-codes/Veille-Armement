@@ -6,7 +6,7 @@
 3. Demande à Gemini (offre gratuite) de trier et structurer les articles retenus.
 4. Écrit les PROPOSITIONS dans a_valider.json. Rien n'est ajouté à donnees.json.
 """
-import json, os, re, sys, time, datetime as dt
+import collections, json, os, re, sys, time, datetime as dt
 import urllib.parse, urllib.request
 import feedparser
 try:
@@ -16,6 +16,7 @@ except Exception:
 
 JOURS = 3             # on regarde les articles des 3 derniers jours
 MAX_ARTICLES = 60     # plafond d'articles envoyés au modèle par exécution
+PAR_SOURCE = 4        # plafond d'articles d'un même média par exécution (évite qu'un site domine le fil)
 PAR_REQUETE = 10      # articles par requête au modèle
 MAX_REQUETES = 6      # plafond de requêtes au modèle par exécution (quota gratuit)
 MODELES = [os.environ.get("GEMINI_MODEL", "gemini-flash-lite-latest"), "gemini-flash-latest"]
@@ -26,6 +27,18 @@ FLUX = [
     "https://thedefensepost.com/feed/",
     "https://defence-industry.eu/feed/",
     "https://defence-blog.com/feed/",
+    # médias spécialisés ajoutés (v3) : un flux qui répond mal est simplement ignoré et signalé dans le journal
+    "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml",
+    "https://www.navalnews.com/feed/",
+    "https://www.twz.com/feed",
+    "https://www.opex360.com/feed/",
+    "https://www.military.africa/feed/",
+    "https://zona-militar.com/feed/",
+    "https://defencesecurityasia.com/feed/",
+    "https://idrw.org/feed/",
+    "https://www.airforce-technology.com/feed/",
+    "https://www.army-technology.com/feed/",
+    "https://www.naval-technology.com/feed/",
 ]
 def gnews(q, hl="en-US", gl="US", ceid="US:en"):
     return "https://news.google.com/rss/search?q=%s&hl=%s&gl=%s&ceid=%s" % (urllib.parse.quote(q + " when:3d"), hl, gl, ceid)
@@ -40,13 +53,30 @@ FLUX += [gnews(q) for q in [
 FLUX += [gnews(q, "fr", "FR", "FR:fr") for q in [
     "contrat armement", "commande Rafale", "drone militaire", "lutte anti-drone", "industrie de défense contrat", "DGA commande", "avion de combat commande",
 ]]
+# v3 : rééquilibrage géographique et linguistique (le fil était très centré sur les États-Unis)
+FLUX += [gnews(q, "es-419", "MX", "MX:es-419") for q in ["contrato defensa drones", "adquisición aviones militares", "fragata submarino contrato", "sistema antidrones"]]
+FLUX += [gnews(q, "pt-BR", "BR", "BR:pt-419") for q in ["contrato defesa Força Aérea", "drones militares aquisição", "blindados Exército compra"]]
+FLUX += [gnews(q, "tr", "TR", "TR:tr") for q in ["savunma sanayii ihracat sözleşme", "SİHA İHA teslimat", "Baykar ihracat"]]
+FLUX += [gnews(q, "de", "DE", "DE:de") for q in ["Rüstung Auftrag Bundeswehr Bestellung", "Drohnen Bundeswehr Vertrag"]]
+FLUX += [gnews(q, "en-IN", "IN", "IN:en") for q in ["India defence deal drones", "DRDO test missile OR drone"]]
+FLUX += [gnews(q, "ja", "JP", "JP:ja") for q in ["防衛装備 契約 ドローン"]]
+FLUX += [gnews(q, "ko", "KR", "KR:ko") for q in ["방산 수출 계약"]]
+FLUX += [gnews(q, "en-ZA", "ZA", "ZA:en") for q in ["Africa military drones acquisition", "African air force new aircraft deal"]]
+FLUX += [gnews(q, "en-AU", "AU", "AU:en") for q in ["Indo-Pacific defence contract drones", "Australia Japan Philippines Indonesia defence acquisition"]]
 
 SUJET = re.compile(r"(aircraft|fighter|jet\b|drone|uav|ucav|unmanned|missile|air defen[cs]e|counter-drone|counter-uas|c-uas|anti-drone|frigate|submarine|destroyer|corvette|"
     r"tank|armou?red|howitzer|artillery|munition|radar|weapon|arms\b|defen[cs]e|military|helicopter|rifle|warship|torpedo|"
-    r"avion de combat|armement|chasseur|drone|sous-marin|frégate|char |blindé|hélicoptère|défense|militaire|missile|munition)", re.I)
+    r"avion de combat|armement|chasseur|drone|sous-marin|frégate|char |blindé|hélicoptère|défense|militaire|missile|munition|"
+    r"dron(?:es)?\b|misil|aeronave|avion(?:es)? (?:de combate|militar)|fragata|submarino|blindado|defensa|defesa|míssil|"
+    r"savunma|siha|iha\b|füze|silah|zırhlı|"
+    r"rüstung|drohne|kampfjet|panzer|fregatte|u-boot|"
+    r"防衛|ドローン|無人機|방산|무인기|미사일)", re.I)
 EVT = re.compile(r"(contract|order|deal|sign|unveil|reveal|launch|deliver|procure|export|test|first flight|enter|commission|award|acquire|acquisition|develop|"
     r"inaugurat|produc|buy|purchase|select|choose|agreement|"
-    r"contrat|commande|dévoil|devoil|livraison|exporte|essai|premier vol|mise en service|acquisition|signe|lance|choisit|accord)", re.I)
+    r"contrat|commande|dévoil|devoil|livraison|exporte|essai|premier vol|mise en service|acquisition|signe|lance|choisit|accord|"
+    r"contrato|adquisici|compra|firma|entrega|aquisi|sözleşme|ihracat|teslimat|anlaşma|"
+    r"vertrag|auftrag|bestell|lieferung|beschaff|"
+    r"契約|導入|納入|계약|수출|도입)", re.I)
 class MOTS:
     @staticmethod
     def search(t): return bool(SUJET.search(t) and EVT.search(t))
@@ -103,12 +133,25 @@ def collecter():
                             media=nettoyer(getattr(e, "source", {}).get("title", "")) or f.feed.get("title", ""),
                             publie=dt.datetime(*d[:6]).strftime("%Y-%m-%d") if d else ""))
         print("OK %3d retenus sur %3d lus : %s" % (n, len(f.entries), u[:110]))
-    out.sort(key=lambda a: a["rang"])
-    return out
+    return equilibrer(out)
+
+def equilibrer(arts):
+    """Plafonne le nombre d'articles par média puis fait tourner les sources : sans cela, quelques sites très prolifiques
+    (ou les requêtes en anglais sur les États-Unis) remplissent à eux seuls les %d places disponibles.""" % MAX_ARTICLES
+    cle = lambda a: (a["media"] or urllib.parse.urlparse(a["lien"]).netloc).strip().lower()
+    compte, garde, tour = collections.Counter(), [], {}
+    for a in sorted(arts, key=lambda a: a["rang"]):
+        k = cle(a)
+        if compte[k] >= PAR_SOURCE: continue
+        compte[k] += 1; tour[id(a)] = compte[k]; garde.append(a)
+    garde.sort(key=lambda a: (tour[id(a)], a["rang"]))
+    print("équilibrage : %d articles retenus sur %d, %d médias différents" % (len(garde), len(arts), len(compte)))
+    return garde
 
 PROMPT = """Tu aides à tenir une veille mondiale sur l'armement, l'aéronautique militaire, les drones militaires et la lutte anti-drone (ventes, contrats, annonces de programmes, innovations, nouveaux modèles, livraisons, entrées en service, essais).
 Retiens un article seulement s'il décrit un FAIT PRÉCIS et récent : contrat ou commande signés, vente ou exportation, accord d'achat ou de coopération industrielle, annonce d'un programme, dévoilement d'un nouveau modèle ou prototype, premier vol, essai notable, livraison, entrée en service, production en série, innovation technique, choix d'un équipement par un État.
 EXCLUS : comptes rendus d'opérations (frappes, pertes, bilans de combat), analyses d'opinion sans fait nouveau, cours de Bourse, résultats financiers sans contrat précis, budgets généraux sans équipement nommé, jeux vidéo, fiction, rappels d'événements anciens, simples rumeurs sans source identifiée (sauf si l'article le dit clairement, alors écris-le dans "resume").
+LANGUES : les articles peuvent être en anglais, français, espagnol, portugais, turc, allemand, japonais, coréen ou autre ; écris toujours le titre et le résumé en français.
 DOUBLONS : si plusieurs articles décrivent le même fait, ne produis qu'UN objet et mets dans "autres" la liste des numéros des autres articles.
 DATES : "date" est la date du FAIT, pas celle de la publication. Chaque article indique sa date de publication et son jour de la semaine ; calcule la date réelle si l'article dit « hier », « jeudi », etc. Si tu ne peux pas la déduire, mets null.
 Réponds UNIQUEMENT par un tableau JSON, un objet par fait retenu, avec ces champs :
