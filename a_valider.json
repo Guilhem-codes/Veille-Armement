@@ -816,24 +816,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "États-Unis : Annonce du plan de drones 'Elite 8' de 11,7 milliards de dollars par le Pentagone",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "Le Pentagone, sous l'impulsion de Pete Hegseth, a dévoilé un plan de drones de 11,7 milliards de dollars baptisé 'Elite 8'. L'objectif visé est de ramener les délais d'approvisionnement à quelques semaines.",
-   "incomplet": false,
-   "src": "C",
-   "media": "BigGo Finance",
-   "lien": "https://finance.biggo.com/news/ce1b4b1f-9bfb-458f-8649-9432832cb372",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-16",
    "date_incertaine": false,
    "titre": "États-Unis : Attribution d'un contrat anti-drone de 200 millions de dollars à une filiale de Motorola Solutions",
@@ -1101,62 +1083,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-18",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Allemagne et États-Unis : Raytheon décroche un contrat Patriot de 1,9 milliard de dollars",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840,
-    276
-   ],
-   "resume": "La société Raytheon (RTX) a remporté un contrat d'une valeur de 1,9 milliard de dollars portant sur des systèmes de défense aérienne Patriot destinés à l'Allemagne.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Seeking Alpha",
-   "lien": "https://seekingalpha.com/news/4683886-rtx-s-raytheon-wins-1_9b-patriot-air-defense-contract-for-germany",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni : Sierra Nevada Corporation décroche 453 millions de livres de contrats du MoD",
-   "cat": "vente",
-   "domaine": "Armement",
-   "pays": [
-    826,
-    840
-   ],
-   "resume": "Le ministère de la Défense britannique a attribué pour 453 millions de livres sterling de contrats à l'entreprise Sierra Nevada Corporation. L'article ne détaille pas la nature exacte des équipements fournis.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Action on Armed Violence - AOAV",
-   "lien": "https://aoav.org.uk/2026/sierra-nevada-corporation-ministry-of-defence-contracts/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "États-Unis : Marcurius obtient un contrat de 28 millions de dollars du DoD pour des drones de surface",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Marcurius a décroché un contrat de 28 millions de dollars auprès du Département de la Défense américain (DoD) pour la fourniture de véhicules de surface sans pilote (USV).",
-   "incomplet": false,
-   "src": "C",
-   "media": "Military Embedded Systems",
-   "lien": "https://militaryembedded.com/unmanned/payloads/usvs-from-marcurius-garner-company-28-million-dod-contract",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
   },
   {
    "date": "2026-12-17",

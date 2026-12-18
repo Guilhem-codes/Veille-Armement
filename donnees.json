@@ -4695,6 +4695,47 @@
    "summary": "Israël a augmenté ses licences d'exportation concernant les systèmes de lutte anti-drone à destination de l'Ukraine. Les détails sur les volumes et les modèles précis ne sont pas communiqués.",
    "source": "Мілітарний",
    "url": "https://militarnyi.com/en/news/israel-export-licenses-anti-drone-systems-ukraine/"
+  },
+  {
+   "id": "a-352",
+   "date": "2026-12-17",
+   "pays": [
+    840,
+    276
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Allemagne et États-Unis : Raytheon décroche un contrat Patriot de 1,9 milliard de dollars",
+   "summary": "La société Raytheon (RTX) a remporté un contrat d'une valeur de 1,9 milliard de dollars portant sur des systèmes de défense aérienne Patriot destinés à l'Allemagne.",
+   "source": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4683886-rtx-s-raytheon-wins-1_9b-patriot-air-defense-contract-for-germany"
+  },
+  {
+   "id": "a-353",
+   "date": "2026-12-17",
+   "pays": [
+    826,
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Armement",
+   "title": "Royaume-Uni : Sierra Nevada Corporation décroche 453 millions de livres de contrats du MoD",
+   "summary": "Le ministère de la Défense britannique a attribué pour 453 millions de livres sterling de contrats à l'entreprise Sierra Nevada Corporation. L'article ne détaille pas la nature exacte des équipements fournis.",
+   "source": "Action on Armed Violence - AOAV",
+   "url": "https://aoav.org.uk/2026/sierra-nevada-corporation-ministry-of-defence-contracts/"
+  },
+  {
+   "id": "a-354",
+   "date": "2026-12-17",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Naval",
+   "title": "États-Unis : Marcurius obtient un contrat de 28 millions de dollars du DoD pour des drones de surface",
+   "summary": "L'entreprise Marcurius a décroché un contrat de 28 millions de dollars auprès du Département de la Défense américain (DoD) pour la fourniture de véhicules de surface sans pilote (USV).",
+   "source": "Military Embedded Systems",
+   "url": "https://militaryembedded.com/unmanned/payloads/usvs-from-marcurius-garner-company-28-million-dod-contract"
   }
  ]
 }
