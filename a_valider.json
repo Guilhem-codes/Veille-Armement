@@ -1015,25 +1015,6 @@
   {
    "date": "2026-12-17",
    "date_incertaine": false,
-   "titre": "États-Unis / Ukraine - Production des drones maritimes K3 SCOUT aux États-Unis",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    840,
-    804
-   ],
-   "resume": "La production des drones maritimes K3 SCOUT, utilisés par l'Ukraine contre la marine russe, va débuter aux États-Unis.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Мілітарний",
-   "lien": "https://militarnyi.com/en/news/k3-scout-ukraine-attack-russian-navy-in-usa/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
    "titre": "France - La DGA commande une nouvelle version du missile SCALP à MBDA",
    "cat": "vente",
    "domaine": "Missiles et défense aérienne",
@@ -1048,25 +1029,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-18",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Pays-Bas et Belgique - Extension de contrat pour des radars de défense aérienne Thales",
-   "cat": "vente",
-   "domaine": "Électronique",
-   "pays": [
-    528,
-    56
-   ],
-   "resume": "Les Pays-Bas ont signé une extension de contrat pour l'acquisition de radars multi-missions Thales GM200 MM/C supplémentaires afin d'assurer une détection précoce des menaces aériennes, dans le cadre d'un achat conjoint avec la Belgique.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/17/netherlands-air-defense-radars/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
   },
   {
    "date": "2026-12-17",

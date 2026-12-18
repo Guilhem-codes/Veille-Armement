@@ -4910,6 +4910,34 @@
    "summary": "L'Iran a dévoilé un nouveau drone de combat équipé d'intelligence artificielle, au milieu de tensions géographiques croissantes.",
    "source": "Middle East Eye",
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-retaliation-could-extend-beyond-middle-east-it-unveils-ai"
+  },
+  {
+   "id": "a-368",
+   "date": "2026-12-17",
+   "pays": [
+    840,
+    804
+   ],
+   "cat": "programme",
+   "domaine": "Drones",
+   "title": "États-Unis / Ukraine - Production des drones maritimes K3 SCOUT aux États-Unis",
+   "summary": "La production des drones maritimes K3 SCOUT, utilisés par l'Ukraine contre la marine russe, va débuter aux États-Unis.",
+   "source": "Мілітарний",
+   "url": "https://militarnyi.com/en/news/k3-scout-ukraine-attack-russian-navy-in-usa/"
+  },
+  {
+   "id": "a-369",
+   "date": "2026-12-17",
+   "pays": [
+    528,
+    56
+   ],
+   "cat": "vente",
+   "domaine": "Électronique",
+   "title": "Pays-Bas et Belgique - Extension de contrat pour des radars de défense aérienne Thales",
+   "summary": "Les Pays-Bas ont signé une extension de contrat pour l'acquisition de radars multi-missions Thales GM200 MM/C supplémentaires afin d'assurer une détection précoce des menaces aériennes, dans le cadre d'un achat conjoint avec la Belgique.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/17/netherlands-air-defense-radars/"
   }
  ]
 }
