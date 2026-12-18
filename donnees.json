@@ -4828,6 +4828,48 @@
    "summary": "Rheinmetall a dévoilé une maquette de son véhicule de défense aérienne Boxer FlaRakPz armé de missiles. Ce nouveau modèle complète la gamme des blindés Boxer pour des missions antiaériennes.",
    "source": "Overt Defense -",
    "url": "https://www.overtdefense.com/2026/12/16/rheinmetall-unveils-mock-up-of-the-boxer-flarakpz-air-defense-missile-vehicle/"
+  },
+  {
+   "id": "a-362",
+   "date": "2026-12-16",
+   "pays": [
+    250,
+    804
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "France et Ukraine - Intercepteur anti-balistique Freyja",
+   "summary": "Le président français a annoncé que le premier essai en vol de l'intercepteur anti-balistique européen-ukrainien Freyja, destiné à contrer les missiles balistiques russes, aura lieu au début de l'année 2027.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/16/freyja-ballistic-interceptor/"
+  },
+  {
+   "id": "a-363",
+   "date": "2026-12-16",
+   "pays": [
+    356,
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "title": "Inde - Essai du char léger Zorawar",
+   "summary": "L'Inde a transporté son nouveau char léger Zorawar à bord d'un avion C-17 de fabrication américaine pour le livrer sur un aéroport situé à 3 239 mètres d'altitude dans l'Himalaya, près de la frontière chinoise.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/india-flies-new-zorawar-light-tank-to-the-himalayas-in-c-17/"
+  },
+  {
+   "id": "a-364",
+   "date": "2026-12-15",
+   "pays": [
+    840,
+    276
+   ],
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "title": "Rheinmetall : évaluation réussie du véhicule de ravitaillement sans pilote MUSKOX pour l'armée américaine",
+   "summary": "American Rheinmetall a annoncé que son véhicule terrestre sans pilote MUSKOX a achevé avec succès une évaluation pour l'armée américaine, visant à ravitailler les troupes de première ligne.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/rheinmetall-tests-uncrewed-supply-vehicle-for-u-s-army/"
   }
  ]
 }

@@ -4,24 +4,6 @@
   {
    "date": "2026-12-14",
    "date_incertaine": false,
-   "titre": "Israël - Attribution d'un contrat de 500 millions de dollars à Elbit Systems",
-   "cat": "vente",
-   "domaine": "Électronique",
-   "pays": [
-    376
-   ],
-   "resume": "Israël a attribué à l'entreprise Elbit un contrat d'une valeur de 500 millions de dollars. La nature exacte des systèmes de défense commandés n'a pas été divulguée.",
-   "incomplet": true,
-   "src": "C",
-   "media": "CTech",
-   "lien": "https://www.calcalistech.com/ctechnews/article/ye77l91o3",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-14",
-   "date_incertaine": false,
    "titre": "Vietnam - Annonce d'achats massifs d'équipements de défense américains",
    "cat": "programme",
    "domaine": "Armement",
@@ -387,82 +369,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-15",
-   "date_incertaine": false,
-   "titre": "OTAN : Commande de missiles Patriot pour 2,67 milliards de dollars",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    276,
-    528,
-    724
-   ],
-   "resume": "L'agence d'acquisition de l'OTAN a attribué un contrat de 2,67 milliards de dollars à l'entreprise COMLOG, une coentreprise entre Raytheon et MBDA, pour l'achat de missiles intercepteurs Patriot GEM-T. Cette commande groupée concerne l'Allemagne, les Pays-Bas, l'Espagne et la Suède, les missiles devant être assemblés en Bavière.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/nato-agency-orders-2-67b-in-patriot-missiles-for-four-allies/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-15",
-   "date_incertaine": false,
-   "titre": "États-Unis : Lancement de 8 programmes Drone Dominance",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "Hegseth a annoncé le lancement de 8 axes et lignes de produits sous le nom de Drone Dominance. Aucun détail chiffré ni calendrier précis n'a été fourni dans cet article.",
-   "incomplet": true,
-   "src": "B",
-   "media": "Breaking Defense",
-   "lien": "https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-16",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "France et Ukraine - Intercepteur anti-balistique Freyja",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    250,
-    804
-   ],
-   "resume": "Le président français a annoncé que le premier essai en vol de l'intercepteur anti-balistique européen-ukrainien Freyja, destiné à contrer les missiles balistiques russes, aura lieu au début de l'année 2027.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/16/freyja-ballistic-interceptor/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "Inde - Essai du char léger Zorawar",
-   "cat": "nouveau",
-   "domaine": "Terrestre",
-   "pays": [
-    356,
-    840
-   ],
-   "resume": "L'Inde a transporté son nouveau char léger Zorawar à bord d'un avion C-17 de fabrication américaine pour le livrer sur un aéroport situé à 3 239 mètres d'altitude dans l'Himalaya, près de la frontière chinoise.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/india-flies-new-zorawar-light-tank-to-the-himalayas-in-c-17/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-16",
    "date_incertaine": false,
    "titre": "Royaume-Uni - Contrat de réacteurs pour sous-marins Rolls Royce",
@@ -576,25 +482,6 @@
    ],
    "ajoute_le": "2026-12-17",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-15",
-   "date_incertaine": false,
-   "titre": "Rheinmetall : évaluation réussie du véhicule de ravitaillement sans pilote MUSKOX pour l'armée américaine",
-   "cat": "nouveau",
-   "domaine": "Terrestre",
-   "pays": [
-    840,
-    276
-   ],
-   "resume": "American Rheinmetall a annoncé que son véhicule terrestre sans pilote MUSKOX a achevé avec succès une évaluation pour l'armée américaine, visant à ravitailler les troupes de première ligne.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/rheinmetall-tests-uncrewed-supply-vehicle-for-u-s-army/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
   },
   {
    "date": "2026-12-16",
