@@ -4938,6 +4938,19 @@
    "summary": "Les Pays-Bas ont signé une extension de contrat pour l'acquisition de radars multi-missions Thales GM200 MM/C supplémentaires afin d'assurer une détection précoce des menaces aériennes, dans le cadre d'un achat conjoint avec la Belgique.",
    "source": "The Defense Post",
    "url": "https://thedefensepost.com/2026/12/17/netherlands-air-defense-radars/"
+  },
+  {
+   "id": "a-370",
+   "date": "2026-12-17",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "États-Unis - Lockheed Martin teste un nouveau chercheur pour le PAC-3 Edge",
+   "summary": "Lockheed Martin a testé un nouveau dispositif de recherche (seeker) pour le PAC-3 Edge dans le cadre du développement de son intercepteur de nouvelle génération destiné à l'U.S. Army.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/lockheed-martin-tests-new-seeker-for-pac-3-edge-as-it-develops-next-generation-interceptor-for-u-s-army/"
   }
  ]
 }
