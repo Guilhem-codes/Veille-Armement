@@ -2486,5 +2486,343 @@
   "fiabilite": "B",
   "note": "Masse max non donnée (poids brut 13 155 kg listé). Autonomie 5 h et plus. Utilisateurs en service : Thaïlande (2), Pologne (2 ex-Émirats, 2024), Ukraine (2). Suède et Émirats : anciens utilisateurs ; Pakistan et Arabie saoudite apparaissent dans la section Saab 2000 (non retenus).",
   "verifier": false
+ },
+ {
+  "id": "saab-jas-39e",
+  "nom": "Saab JAS 39E Gripen",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 752,
+  "fabricant": "Saab",
+  "annee_service": 2021,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 8.6,
+   "longueur_m": 15.2,
+   "masse_max_kg": 16500,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 2205,
+   "rayon_km": null,
+   "plafond_m": 15240,
+   "equipage": 1,
+   "propulsion": "1 turboréacteur GE F414"
+  },
+  "description": "Version améliorée du Gripen à radar AESA, commandée par la Suède, le Brésil et la Thaïlande ; elle succède aux versions C et D.",
+  "utilisateurs": [
+   752,
+   76,
+   764,
+   170
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saab_JAS_39_Gripen"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Saab JAS 39 Gripen",
+  "maj": "2026-12-18",
+  "alias": [
+   "Gripen E",
+   "Gripen"
+  ]
+ },
+ {
+  "id": "kai-kf-21-boramae",
+  "nom": "KAI KF-21 Boramae",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 410,
+  "fabricant": "KAI",
+  "annee_service": 2026,
+  "statut": "en production initiale",
+  "specs": {
+   "envergure_m": 11.2,
+   "longueur_m": 16.9,
+   "masse_max_kg": 25400,
+   "charge_utile_kg": 7700,
+   "vitesse_kmh": 2200,
+   "rayon_km": null,
+   "plafond_m": null,
+   "equipage": 1,
+   "propulsion": "2 turboréacteurs GE F414"
+  },
+  "description": "Chasseur coréen de génération 4,5 développé avec l'Indonésie, dont la production est lancée.",
+  "utilisateurs": [
+   410,
+   360
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/KAI_KF-21_Boramae"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "KAI KF-21 Boramae",
+  "maj": "2026-12-18",
+  "alias": [
+   "KF-21"
+  ]
+ },
+ {
+  "id": "tai-kaan",
+  "nom": "TUSAŞ KAAN",
+  "type": "chasse",
+  "archetype": "avion-chasseur-furtif",
+  "pays": 792,
+  "fabricant": "TUSAŞ",
+  "annee_service": null,
+  "statut": "en développement",
+  "specs": {
+   "envergure_m": null,
+   "longueur_m": 21,
+   "masse_max_kg": null,
+   "charge_utile_kg": null,
+   "vitesse_kmh": null,
+   "rayon_km": null,
+   "plafond_m": null,
+   "equipage": 1,
+   "propulsion": "2 turboréacteurs (provisoirement GE F110)"
+  },
+  "description": "Chasseur furtif turc dont le premier vol a eu lieu en février 2024 ; le moteur national n'est pas encore prêt.",
+  "utilisateurs": [
+   792
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/TAI_TF_Kaan"
+  ],
+  "fiabilite": "C",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "TAI TF Kaan",
+  "maj": "2026-12-18",
+  "alias": [
+   "KAAN",
+   "TF-X"
+  ]
+ },
+ {
+  "id": "boeing-f-47",
+  "nom": "Boeing F-47",
+  "type": "chasse",
+  "archetype": "avion-chasseur-furtif",
+  "pays": 840,
+  "fabricant": "Boeing",
+  "annee_service": null,
+  "statut": "en développement",
+  "specs": {
+   "envergure_m": null,
+   "longueur_m": null,
+   "masse_max_kg": null,
+   "charge_utile_kg": null,
+   "vitesse_kmh": null,
+   "rayon_km": null,
+   "plafond_m": null,
+   "equipage": 1,
+   "propulsion": "Non communiqué"
+  },
+  "description": "Chasseur de supériorité aérienne de sixième génération annoncé en mars 2025 au titre du programme NGAD ; les caractéristiques restent secrètes.",
+  "utilisateurs": [
+   840
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boeing_F-47"
+  ],
+  "fiabilite": "C",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Boeing F-47",
+  "maj": "2026-12-18",
+  "alias": [
+   "F-47",
+   "NGAD"
+  ]
+ },
+ {
+  "id": "chengdu-jf-17",
+  "nom": "PAC/CAC JF-17 Thunder",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 586,
+  "fabricant": "Pakistan Aeronautical Complex et Chengdu",
+  "annee_service": 2007,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 9.5,
+   "longueur_m": 14.9,
+   "masse_max_kg": 12700,
+   "charge_utile_kg": 3600,
+   "vitesse_kmh": 1900,
+   "rayon_km": null,
+   "plafond_m": 16920,
+   "equipage": 1,
+   "propulsion": "1 turboréacteur Klimov RD-93"
+  },
+  "description": "Chasseur léger pakistano-chinois, exporté vers le Myanmar, le Nigeria et l'Azerbaïdjan.",
+  "utilisateurs": [
+   586,
+   104,
+   566,
+   31
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/PAC_JF-17_Thunder"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "PAC JF-17 Thunder",
+  "maj": "2026-12-18",
+  "alias": [
+   "JF-17"
+  ]
+ },
+ {
+  "id": "mitsubishi-f-2",
+  "nom": "Mitsubishi F-2",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 392,
+  "fabricant": "Mitsubishi Heavy Industries",
+  "annee_service": 2000,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 10.8,
+   "longueur_m": 15.5,
+   "masse_max_kg": 22100,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 2124,
+   "rayon_km": null,
+   "plafond_m": null,
+   "equipage": 1,
+   "propulsion": "1 turboréacteur GE F110"
+  },
+  "description": "Chasseur japonais dérivé du F-16, à radar AESA, en cours de retrait.",
+  "utilisateurs": [
+   392
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mitsubishi_F-2"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Mitsubishi F-2",
+  "maj": "2026-12-18",
+  "alias": [
+   "F-2"
+  ]
+ },
+ {
+  "id": "tai-hurjet",
+  "nom": "TUSAŞ Hürjet",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 792,
+  "fabricant": "TUSAŞ",
+  "annee_service": null,
+  "statut": "en développement",
+  "specs": {
+   "envergure_m": 9.8,
+   "longueur_m": 13.3,
+   "masse_max_kg": null,
+   "charge_utile_kg": null,
+   "vitesse_kmh": null,
+   "rayon_km": null,
+   "plafond_m": null,
+   "equipage": 2,
+   "propulsion": "1 turboréacteur"
+  },
+  "description": "Avion d'entraînement avancé et d'appui léger turc, commandé par l'Espagne.",
+  "utilisateurs": [
+   792,
+   724
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/TAI_Hürjet"
+  ],
+  "fiabilite": "C",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "TAI Hürjet",
+  "maj": "2026-12-18",
+  "alias": [
+   "Hürjet"
+  ]
+ },
+ {
+  "id": "leonardo-m-346",
+  "nom": "Leonardo M-346 Master",
+  "type": "chasse",
+  "archetype": "avion-chasseur",
+  "pays": 380,
+  "fabricant": "Leonardo",
+  "annee_service": 2004,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 9.7,
+   "longueur_m": 11.5,
+   "masse_max_kg": 9600,
+   "charge_utile_kg": null,
+   "vitesse_kmh": 1090,
+   "rayon_km": null,
+   "plafond_m": 13700,
+   "equipage": 2,
+   "propulsion": "2 turboréacteurs"
+  },
+  "description": "Avion d'entraînement avancé et d'attaque léger, vendu à Israël, à Singapour et à la Pologne.",
+  "utilisateurs": [
+   380,
+   376,
+   702,
+   616
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alenia_Aermacchi_M-346_Master"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Alenia Aermacchi M-346 Master",
+  "maj": "2026-12-18",
+  "alias": [
+   "M-346"
+  ]
+ },
+ {
+  "id": "lockheed-c-5m",
+  "nom": "Lockheed Martin C-5M Super Galaxy",
+  "type": "transport",
+  "archetype": "avion-transport",
+  "pays": 840,
+  "fabricant": "Lockheed Martin",
+  "annee_service": 2009,
+  "statut": "en service",
+  "specs": {
+   "envergure_m": 67.9,
+   "longueur_m": 75.5,
+   "masse_max_kg": 381000,
+   "charge_utile_kg": 122500,
+   "vitesse_kmh": 919,
+   "rayon_km": null,
+   "plafond_m": 10900,
+   "equipage": 7,
+   "propulsion": "4 turboréacteurs GE CF6"
+  },
+  "description": "Gros porteur de l'US Air Force, version modernisée du C-5.",
+  "utilisateurs": [
+   840
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lockheed_C-5_Galaxy"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Lockheed C-5 Galaxy",
+  "maj": "2026-12-18",
+  "alias": [
+   "C-5M"
+  ]
  }
 ]
