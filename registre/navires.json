@@ -1,0 +1,1214 @@
+[
+ {
+  "id": "cvn-78-gerald-r-ford",
+  "nom": "Classe Gerald R. Ford (CVN-78)",
+  "type": "pa",
+  "archetype": "navire-pa",
+  "pays": 840,
+  "fabricant": "HII (Newport News Shipbuilding)",
+  "annee_service": 2017,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 337,
+   "deplacement_t": 100000,
+   "vitesse_noeuds": 30,
+   "equipage": "environ 2 600 (hors groupe aérien)",
+   "propulsion": "2 réacteurs nucléaires A1B",
+   "armement_principal": "Aucune artillerie lourde ; défense rapprochée ESSM, RAM, Phalanx ; 75 aéronefs environ"
+  },
+  "description": "Porte-avions à propulsion nucléaire de nouvelle génération, catapultes électromagnétiques (EMALS) et brins d'arrêt avancés. Le premier de série est en service depuis 2017.",
+  "utilisateurs": [
+   840
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gerald_R._Ford-class_aircraft_carrier"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Gerald R. Ford-class aircraft carrier",
+  "maj": "2026-12-18",
+  "alias": [
+   "Gerald R. Ford",
+   "USS Gerald R. Ford"
+  ]
+ },
+ {
+  "id": "cvn-68-nimitz",
+  "nom": "Classe Nimitz (CVN-68)",
+  "type": "pa",
+  "archetype": "navire-pa",
+  "pays": 840,
+  "fabricant": "HII (Newport News Shipbuilding)",
+  "annee_service": 1975,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 333,
+   "deplacement_t": 100000,
+   "vitesse_noeuds": 30,
+   "equipage": "environ 3 200 (hors groupe aérien)",
+   "propulsion": "2 réacteurs nucléaires A4W",
+   "armement_principal": "Défense rapprochée ESSM, RAM, Phalanx ; 60 à 70 aéronefs"
+  },
+  "description": "Dix porte-avions à propulsion nucléaire, ossature de l'aéronavale américaine depuis les années 1970 ; les unités sont progressivement remplacées par la classe Ford.",
+  "utilisateurs": [
+   840
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nimitz-class_aircraft_carrier"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Nimitz-class aircraft carrier",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "r91-charles-de-gaulle",
+  "nom": "Charles de Gaulle (R91)",
+  "type": "pa",
+  "archetype": "navire-pa",
+  "pays": 250,
+  "fabricant": "Naval Group (DCNS)",
+  "annee_service": 2001,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 261.5,
+   "deplacement_t": 42500,
+   "vitesse_noeuds": 27,
+   "equipage": "environ 1 350 (hors groupe aérien)",
+   "propulsion": "2 réacteurs nucléaires K15",
+   "armement_principal": "Missiles Aster 15, Mistral ; environ 30 aéronefs (Rafale M, E-2C)"
+  },
+  "description": "Seul porte-avions à propulsion nucléaire hors des États-Unis, mis en service en 2001. Catapultes à vapeur.",
+  "utilisateurs": [
+   250
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_aircraft_carrier_Charles_de_Gaulle"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "French aircraft carrier Charles de Gaulle",
+  "maj": "2026-12-18",
+  "alias": [
+   "Charles de Gaulle"
+  ]
+ },
+ {
+  "id": "cv-queen-elizabeth",
+  "nom": "Classe Queen Elizabeth (R08)",
+  "type": "pa",
+  "archetype": "navire-pa",
+  "pays": 826,
+  "fabricant": "Aircraft Carrier Alliance (BAE Systems, Babcock, Thales)",
+  "annee_service": 2017,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 280,
+   "deplacement_t": 65000,
+   "vitesse_noeuds": 25,
+   "equipage": "environ 700 (hors groupe aérien)",
+   "propulsion": "Propulsion électrique intégrée (2 turbines à gaz MT30, 4 diesels)",
+   "armement_principal": "Phalanx, canons 30 mm ; chasseurs F-35B à décollage court"
+  },
+  "description": "Deux porte-avions britanniques (HMS Queen Elizabeth et HMS Prince of Wales) à décollage court et appontage vertical, conçus pour le F-35B.",
+  "utilisateurs": [
+   826
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Queen_Elizabeth-class_aircraft_carrier"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Queen Elizabeth-class aircraft carrier",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "cv-type-003-fujian",
+  "nom": "Type 003 Fujian",
+  "type": "pa",
+  "archetype": "navire-pa",
+  "pays": 156,
+  "fabricant": "Jiangnan Shipyard",
+  "annee_service": 2025,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 316,
+   "deplacement_t": 80000,
+   "vitesse_noeuds": 30,
+   "equipage": null,
+   "propulsion": "Propulsion classique (vapeur ou turbines, à confirmer)",
+   "armement_principal": "Catapultes électromagnétiques ; chasseurs J-15T, J-35, KJ-600 annoncés"
+  },
+  "description": "Troisième porte-avions chinois et premier doté de catapultes électromagnétiques. Les caractéristiques publiques restent partielles.",
+  "utilisateurs": [
+   156
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chinese_aircraft_carrier_Fujian"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage. Date de mise en service et déplacement à confirmer, la Chine publie peu de données.",
+  "verifier": true,
+  "wiki": "Chinese aircraft carrier Fujian",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "cv-type-002-shandong",
+  "nom": "Type 002 Shandong",
+  "type": "pa",
+  "archetype": "navire-pa",
+  "pays": 156,
+  "fabricant": "Dalian Shipbuilding",
+  "annee_service": 2019,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 315,
+   "deplacement_t": 66000,
+   "vitesse_noeuds": 31,
+   "equipage": null,
+   "propulsion": "Propulsion classique",
+   "armement_principal": "Tremplin ; chasseurs J-15"
+  },
+  "description": "Premier porte-avions chinois construit dans le pays, dérivé du Liaoning, avec tremplin de décollage.",
+  "utilisateurs": [
+   156
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chinese_aircraft_carrier_Shandong"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Chinese aircraft carrier Shandong",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "ins-vikrant",
+  "nom": "INS Vikrant (IAC-1)",
+  "type": "pa",
+  "archetype": "navire-pa",
+  "pays": 356,
+  "fabricant": "Cochin Shipyard",
+  "annee_service": 2022,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 262,
+   "deplacement_t": 45000,
+   "vitesse_noeuds": 28,
+   "equipage": "environ 1 600",
+   "propulsion": "4 turbines à gaz LM2500",
+   "armement_principal": "Barak 8 (MRSAM), canons de 76 mm ; MiG-29K et hélicoptères"
+  },
+  "description": "Premier porte-avions conçu et construit en Inde, à tremplin, mis en service en 2022.",
+  "utilisateurs": [
+   356
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/INS_Vikrant_(2013)"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "INS Vikrant (2013)",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "tcg-anadolu",
+  "nom": "TCG Anadolu (L-400)",
+  "type": "pa",
+  "archetype": "navire-pa",
+  "pays": 792,
+  "fabricant": "Sedef Shipyard (navire dérivé du Juan Carlos I)",
+  "annee_service": 2023,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 231,
+   "deplacement_t": 27000,
+   "vitesse_noeuds": 21,
+   "equipage": "environ 1 200 (équipage et troupes embarquées)",
+   "propulsion": "Diesel-électrique",
+   "armement_principal": "Canons de 25 mm, missiles ; drones Bayraktar TB3 et hélicoptères"
+  },
+  "description": "Navire d'assaut amphibie turc exploité comme porte-drones : le Bayraktar TB3 y est conçu pour décoller et apponter.",
+  "utilisateurs": [
+   792
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/TCG_Anadolu"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "TCG Anadolu",
+  "maj": "2026-12-18",
+  "alias": [
+   "Anadolu"
+  ]
+ },
+ {
+  "id": "ddg-51-arleigh-burke",
+  "nom": "Classe Arleigh Burke (DDG-51)",
+  "type": "destroyer",
+  "archetype": "navire-destroyer",
+  "pays": 840,
+  "fabricant": "HII (Ingalls) et General Dynamics (Bath Iron Works)",
+  "annee_service": 1991,
+  "statut": "production",
+  "specs": {
+   "longueur_m": 155,
+   "deplacement_t": 9200,
+   "vitesse_noeuds": 30,
+   "equipage": "environ 320",
+   "propulsion": "4 turbines à gaz LM2500",
+   "armement_principal": "90 à 96 cellules VLS (SM-2, SM-3, SM-6, Tomahawk), canon de 127 mm ; radar SPY-1 ou SPY-6"
+  },
+  "description": "Plus de soixante-dix destroyers Aegis en service ; la version Flight III reçoit le radar SPY-6. Colonne vertébrale des flottes de surface américaines.",
+  "utilisateurs": [
+   840
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arleigh_Burke-class_destroyer"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Arleigh Burke-class destroyer",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "ddg-1000-zumwalt",
+  "nom": "Classe Zumwalt (DDG-1000)",
+  "type": "destroyer",
+  "archetype": "navire-destroyer",
+  "pays": 840,
+  "fabricant": "General Dynamics (Bath Iron Works)",
+  "annee_service": 2016,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 190,
+   "deplacement_t": 15600,
+   "vitesse_noeuds": 30,
+   "equipage": "environ 150",
+   "propulsion": "Propulsion électrique intégrée",
+   "armement_principal": "80 cellules VLS ; canons AGS de 155 mm inutilisables faute de munitions, adaptation aux missiles hypersoniques en cours"
+  },
+  "description": "Trois destroyers furtifs à coque inhabituelle, série réduite d'une trentaine de navires prévus à trois. Plate-forme d'essai pour les armes hypersoniques.",
+  "utilisateurs": [
+   840
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zumwalt-class_destroyer"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Zumwalt-class destroyer",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "type-055-renhai",
+  "nom": "Type 055 (Renhai)",
+  "type": "destroyer",
+  "archetype": "navire-destroyer",
+  "pays": 156,
+  "fabricant": "Dalian Shipbuilding et Jiangnan Shipyard",
+  "annee_service": 2020,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 180,
+   "deplacement_t": 13000,
+   "vitesse_noeuds": 30,
+   "equipage": "environ 300",
+   "propulsion": "4 turbines à gaz",
+   "armement_principal": "112 cellules VLS (missiles antiaériens, antinavires YJ-18, missiles de croisière), canon de 130 mm"
+  },
+  "description": "Grand destroyer-croiseur chinois, le plus puissant bâtiment de surface de la marine de l'APL après les porte-avions. Plusieurs unités sont en service.",
+  "utilisateurs": [
+   156
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Type_055_destroyer"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Type 055 destroyer",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "type-052d",
+  "nom": "Type 052D (Luyang III)",
+  "type": "destroyer",
+  "archetype": "navire-destroyer",
+  "pays": 156,
+  "fabricant": "Dalian Shipbuilding et Jiangnan Shipyard",
+  "annee_service": 2014,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 157,
+   "deplacement_t": 7500,
+   "vitesse_noeuds": 30,
+   "equipage": "environ 280",
+   "propulsion": "Turbines à gaz et diesels (CODOG)",
+   "armement_principal": "64 cellules VLS (HHQ-9, YJ-18), canon de 130 mm"
+  },
+  "description": "Destroyer à radar à réseau actif, produit en série à partir de 2014 pour la marine chinoise.",
+  "utilisateurs": [
+   156
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Type_052D_destroyer"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Type 052D destroyer",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "kdx-iii-sejong",
+  "nom": "Classe Sejong le Grand (KDX-III)",
+  "type": "destroyer",
+  "archetype": "navire-destroyer",
+  "pays": 410,
+  "fabricant": "HD Hyundai Heavy Industries et Hanwha Ocean",
+  "annee_service": 2008,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 165.9,
+   "deplacement_t": 10000,
+   "vitesse_noeuds": 30,
+   "equipage": "environ 300",
+   "propulsion": "Turbines à gaz (COGAG)",
+   "armement_principal": "128 cellules VLS, système Aegis, canon de 127 mm"
+  },
+  "description": "Trois destroyers Aegis sud-coréens, parmi les plus armés de leur catégorie. La version Batch II ajoute la capacité antimissile balistique.",
+  "utilisateurs": [
+   410
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sejong_the_Great-class_destroyer"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Sejong the Great-class destroyer",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "type-45-daring",
+  "nom": "Type 45 (classe Daring)",
+  "type": "destroyer",
+  "archetype": "navire-destroyer",
+  "pays": 826,
+  "fabricant": "BAE Systems et Vosper Thornycroft",
+  "annee_service": 2009,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 152.4,
+   "deplacement_t": 8500,
+   "vitesse_noeuds": 30,
+   "equipage": "environ 190",
+   "propulsion": "Propulsion électrique intégrée (turbines à gaz WR-21)",
+   "armement_principal": "48 cellules Sylver A50 (missiles Aster 15 et 30), canon de 114 mm"
+  },
+  "description": "Six destroyers de défense aérienne britanniques équipés du système PAAMS (Sea Viper), conçus pour la protection de flotte.",
+  "utilisateurs": [
+   826
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Type_45_destroyer"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Type 45 destroyer",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "maya-class",
+  "nom": "Classe Maya",
+  "type": "destroyer",
+  "archetype": "navire-destroyer",
+  "pays": 392,
+  "fabricant": "Japan Marine United",
+  "annee_service": 2020,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 170,
+   "deplacement_t": 8200,
+   "vitesse_noeuds": 30,
+   "equipage": "environ 300",
+   "propulsion": "Turbines à gaz (COGLAG)",
+   "armement_principal": "96 cellules VLS, système Aegis, canon de 127 mm"
+  },
+  "description": "Destroyers Aegis japonais capables de défense antimissile balistique, dérivés de la classe Atago.",
+  "utilisateurs": [
+   392
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maya-class_destroyer"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Maya-class destroyer",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "fremm",
+  "nom": "FREMM (Aquitaine, Bergamini)",
+  "type": "fregate",
+  "archetype": "navire-fregate",
+  "pays": 250,
+  "fabricant": "Naval Group et Fincantieri",
+  "annee_service": 2012,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 142,
+   "deplacement_t": 6000,
+   "vitesse_noeuds": 27,
+   "equipage": "environ 110 à 145",
+   "propulsion": "Diesel et turbine à gaz (CODLOG)",
+   "armement_principal": "16 cellules Sylver A70 (missiles de croisière Scalp Naval, Exocet), 16 cellules A43 (Aster 15/30), canon de 76 mm"
+  },
+  "description": "Frégate multi-missions franco-italienne. La version française inclut une capacité de frappe terrestre ; construite aussi pour le Maroc et l'Égypte.",
+  "utilisateurs": [
+   250,
+   380,
+   504,
+   818
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/FREMM_multipurpose_frigate"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "FREMM multipurpose frigate",
+  "maj": "2026-12-18",
+  "alias": [
+   "FREMM"
+  ]
+ },
+ {
+  "id": "horizon",
+  "nom": "Classe Horizon (Forbin, Doria)",
+  "type": "fregate",
+  "archetype": "navire-fregate",
+  "pays": 250,
+  "fabricant": "Naval Group et Fincantieri",
+  "annee_service": 2008,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 153.5,
+   "deplacement_t": 7050,
+   "vitesse_noeuds": 29,
+   "equipage": "environ 200",
+   "propulsion": "Diesels et turbines à gaz (CODOG)",
+   "armement_principal": "48 cellules Sylver (Aster 15 et 30), canons de 76 mm, missiles Exocet"
+  },
+  "description": "Quatre frégates de défense aérienne, deux françaises et deux italiennes, issues d'un programme conjoint.",
+  "utilisateurs": [
+   250,
+   380
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Horizon-class_frigate"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Horizon-class frigate",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "type-26",
+  "nom": "Type 26 (City-class)",
+  "type": "fregate",
+  "archetype": "navire-fregate",
+  "pays": 826,
+  "fabricant": "BAE Systems",
+  "annee_service": null,
+  "statut": "en construction",
+  "specs": {
+   "longueur_m": 149.9,
+   "deplacement_t": 6900,
+   "vitesse_noeuds": 26,
+   "equipage": "environ 160",
+   "propulsion": "CODLOG (turbine à gaz, moteurs électriques, diesels)",
+   "armement_principal": "24 cellules Mk 41, 48 silos de missiles CAMM, canon de 127 mm"
+  },
+  "description": "Frégate anti-sous-marine britannique, première unité attendue vers la fin des années 2020. Son dessin est repris par le Canada et l'Australie pour d'autres classes.",
+  "utilisateurs": [
+   826
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Type_26_frigate"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Type 26 frigate",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "f124-sachsen",
+  "nom": "Classe Sachsen (F124)",
+  "type": "fregate",
+  "archetype": "navire-fregate",
+  "pays": 276,
+  "fabricant": "Blohm+Voss, Thyssen Nordseewerke",
+  "annee_service": 2004,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 143,
+   "deplacement_t": 5800,
+   "vitesse_noeuds": 29,
+   "equipage": "environ 240",
+   "propulsion": "CODAG (turbine à gaz et diesels)",
+   "armement_principal": "32 cellules Mk 41 (SM-2, ESSM), canon de 76 mm"
+  },
+  "description": "Trois frégates de défense aérienne allemandes dotées du radar APAR.",
+  "utilisateurs": [
+   276
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sachsen-class_frigate"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Sachsen-class frigate",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "f125-baden-wurttemberg",
+  "nom": "Classe Baden-Württemberg (F125)",
+  "type": "fregate",
+  "archetype": "navire-fregate",
+  "pays": 276,
+  "fabricant": "NVL, Blohm+Voss, Fr. Lürssen",
+  "annee_service": 2019,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 149.5,
+   "deplacement_t": 7200,
+   "vitesse_noeuds": 26,
+   "equipage": "environ 120",
+   "propulsion": "CODLAG",
+   "armement_principal": "Canon de 127 mm, missiles RBS-15, canons télé-opérés"
+  },
+  "description": "Quatre frégates conçues pour de longs déploiements avec un équipage réduit ; entrées en service retardées par des problèmes de construction.",
+  "utilisateurs": [
+   276
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baden-Württemberg-class_frigate"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Baden-Württemberg-class frigate",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "visby",
+  "nom": "Classe Visby",
+  "type": "fregate",
+  "archetype": "navire-fregate",
+  "pays": 752,
+  "fabricant": "Saab Kockums",
+  "annee_service": 2009,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 72.7,
+   "deplacement_t": 640,
+   "vitesse_noeuds": 35,
+   "equipage": "environ 43",
+   "propulsion": "Turbines à gaz et diesels (CODAG)",
+   "armement_principal": "Canon de 57 mm, missiles RBS-15, torpilles"
+  },
+  "description": "Corvettes furtives en composites de carbone, conçues pour la guerre côtière en mer Baltique.",
+  "utilisateurs": [
+   752
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Visby-class_corvette"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Visby-class corvette",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "istanbul-class",
+  "nom": "Classe İstanbul (MİLGEM, frégate)",
+  "type": "fregate",
+  "archetype": "navire-fregate",
+  "pays": 792,
+  "fabricant": "Istanbul Naval Shipyard et ASFAT",
+  "annee_service": 2024,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 113.2,
+   "deplacement_t": 3000,
+   "vitesse_noeuds": 29,
+   "equipage": "environ 130",
+   "propulsion": "CODAG",
+   "armement_principal": "Missiles antiaériens et antinavires turcs, canon de 76 mm, lanceurs verticaux"
+  },
+  "description": "Frégate turque issue du programme MİLGEM, l'un des projets phares de l'industrie navale nationale.",
+  "utilisateurs": [
+   792
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/İstanbul-class_frigate"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "İstanbul-class frigate",
+  "maj": "2026-12-18",
+  "alias": [
+   "TCG Istanbul"
+  ]
+ },
+ {
+  "id": "ada-class",
+  "nom": "Classe Ada (MİLGEM, corvette)",
+  "type": "fregate",
+  "archetype": "navire-fregate",
+  "pays": 792,
+  "fabricant": "Istanbul Naval Shipyard (Tuzla)",
+  "annee_service": 2011,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 99.5,
+   "deplacement_t": 2400,
+   "vitesse_noeuds": 29,
+   "equipage": "environ 100",
+   "propulsion": "CODAD (diesels)",
+   "armement_principal": "Canon de 76 mm, missiles Harpoon, cellules Mk 41 ou lanceurs"
+  },
+  "description": "Corvette anti-sous-marine turque ; des dérivés ont été construits ou commandés pour le Pakistan et l'Ukraine.",
+  "utilisateurs": [
+   792
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ada-class_corvette"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Ada-class corvette",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "type-054a",
+  "nom": "Type 054A (Jiangkai II)",
+  "type": "fregate",
+  "archetype": "navire-fregate",
+  "pays": 156,
+  "fabricant": "Hudong-Zhonghua, Huangpu",
+  "annee_service": 2008,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 134,
+   "deplacement_t": 4000,
+   "vitesse_noeuds": 27,
+   "equipage": "environ 165",
+   "propulsion": "Diesels (CODAD)",
+   "armement_principal": "32 cellules VLS (HHQ-16), YJ-83, canon de 76 mm"
+  },
+  "description": "Frégate produite à plus de trente exemplaires ; une version exportée au Pakistan (Type 054A/P).",
+  "utilisateurs": [
+   156,
+   586
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Type_054A_frigate"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Type 054A frigate",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "admiral-gorshkov-22350",
+  "nom": "Classe Amiral Gorchkov (projet 22350)",
+  "type": "fregate",
+  "archetype": "navire-fregate",
+  "pays": 643,
+  "fabricant": "Severnaya Verf",
+  "annee_service": 2018,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 135,
+   "deplacement_t": 4500,
+   "vitesse_noeuds": 29,
+   "equipage": "environ 210",
+   "propulsion": "CODAG",
+   "armement_principal": "16 à 32 cellules UKSK (Kalibr, Oniks, Zircon), missiles antiaériens Redut"
+  },
+  "description": "Frégate russe polyvalente, premier bâtiment russe à emporter le missile hypersonique Zircon.",
+  "utilisateurs": [
+   643
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Admiral_Gorshkov-class_frigate"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Admiral Gorshkov-class frigate",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "mogami-30ffm",
+  "nom": "Classe Mogami (30FFM)",
+  "type": "fregate",
+  "archetype": "navire-fregate",
+  "pays": 392,
+  "fabricant": "Mitsubishi Heavy Industries",
+  "annee_service": 2022,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 133,
+   "deplacement_t": 5500,
+   "vitesse_noeuds": 30,
+   "equipage": "environ 90",
+   "propulsion": "CODAG",
+   "armement_principal": "Canon de 127 mm, 16 cellules VLS, missiles antinavires ; drones sous-marins"
+  },
+  "description": "Frégate japonaise polyvalente à équipage réduit. Une version améliorée a été retenue par l'Australie pour sa future flotte de frégates.",
+  "utilisateurs": [
+   392
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mogami-class_frigate"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage. Choix australien annoncé en 2025 : vérifier l'état du contrat.",
+  "verifier": true,
+  "wiki": "Mogami-class frigate",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "gowind-2500",
+  "nom": "Gowind 2500",
+  "type": "fregate",
+  "archetype": "navire-fregate",
+  "pays": 250,
+  "fabricant": "Naval Group",
+  "annee_service": 2012,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 102,
+   "deplacement_t": 2500,
+   "vitesse_noeuds": 25,
+   "equipage": "environ 65",
+   "propulsion": "Diesels (CODAD)",
+   "armement_principal": "Missiles Exocet et Mica VL, canon de 76 mm"
+  },
+  "description": "Corvette modulaire exportée vers l'Égypte, les Émirats arabes unis et la Malaisie ; l'Adroit en est le prototype français.",
+  "utilisateurs": [
+   250,
+   818,
+   784,
+   458
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gowind-class_corvette"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Gowind-class corvette",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "sa-ar-6",
+  "nom": "Classe Sa'ar 6",
+  "type": "fregate",
+  "archetype": "navire-fregate",
+  "pays": 276,
+  "fabricant": "Thyssenkrupp Marine Systems (conception israélienne)",
+  "annee_service": 2021,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 90,
+   "deplacement_t": 1900,
+   "vitesse_noeuds": 28,
+   "equipage": "environ 70",
+   "propulsion": "CODAD",
+   "armement_principal": "Système C-Dome (Iron Dome naval), Barak 8, canon de 76 mm"
+  },
+  "description": "Corvettes israéliennes dont le rôle est la protection des plates-formes gazières en Méditerranée orientale.",
+  "utilisateurs": [
+   376
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sa'ar_6-class_corvette"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Sa'ar 6-class corvette",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "type-022-houbei",
+  "nom": "Type 022 (Houbei)",
+  "type": "patrouilleur",
+  "archetype": "navire-patrouilleur",
+  "pays": 156,
+  "fabricant": "Wuchang, Qiuxin, Jiangnan",
+  "annee_service": 2004,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 42.6,
+   "deplacement_t": 220,
+   "vitesse_noeuds": 36,
+   "equipage": "12",
+   "propulsion": "Catamaran à pénétration de vagues, diesels et jets d'eau",
+   "armement_principal": "8 missiles antinavires YJ-83"
+  },
+  "description": "Plus de soixante petits catamarans lance-missiles, conçus pour des attaques en essaim contre des navires plus grands.",
+  "utilisateurs": [
+   156
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Type_022_missile_boat"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Type 022 missile boat",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "ssn-774-virginia",
+  "nom": "Classe Virginia (SSN-774)",
+  "type": "sous-marin",
+  "archetype": "sous-marin",
+  "pays": 840,
+  "fabricant": "General Dynamics Electric Boat et HII",
+  "annee_service": 2004,
+  "statut": "production",
+  "specs": {
+   "longueur_m": 115,
+   "deplacement_t": 7900,
+   "vitesse_noeuds": 25,
+   "equipage": "environ 135",
+   "propulsion": "Réacteur nucléaire S9G",
+   "armement_principal": "Torpilles Mk 48, missiles Tomahawk ; Virginia Payload Module pour 40 missiles",
+   "profondeur_m": null
+  },
+  "description": "Sous-marin nucléaire d'attaque, quatre tubes lance-torpilles et 12 cellules verticales ; les versions récentes ajoutent un module de missiles supplémentaires. Une vingtaine d'unités sont en service.",
+  "utilisateurs": [
+   840
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Virginia-class_submarine"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Virginia-class submarine",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "ssbn-826-columbia",
+  "nom": "Classe Columbia (SSBN-826)",
+  "type": "sous-marin",
+  "archetype": "sous-marin",
+  "pays": 840,
+  "fabricant": "General Dynamics Electric Boat et HII",
+  "annee_service": null,
+  "statut": "en construction",
+  "specs": {
+   "longueur_m": 171,
+   "deplacement_t": 20800,
+   "vitesse_noeuds": null,
+   "equipage": "environ 155",
+   "propulsion": "Réacteur nucléaire S1B, propulsion électrique",
+   "armement_principal": "16 missiles balistiques Trident II D5LE",
+   "profondeur_m": null
+  },
+  "description": "Futur sous-marin lanceur d'engins américain, destiné à remplacer la classe Ohio. Le calendrier a glissé et les premières livraisons sont attendues à la fin des années 2020.",
+  "utilisateurs": [
+   840
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Columbia-class_submarine"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Columbia-class submarine",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "astute",
+  "nom": "Classe Astute",
+  "type": "sous-marin",
+  "archetype": "sous-marin",
+  "pays": 826,
+  "fabricant": "BAE Systems",
+  "annee_service": 2010,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 97,
+   "deplacement_t": 7400,
+   "vitesse_noeuds": 30,
+   "equipage": "environ 98",
+   "propulsion": "Réacteur nucléaire PWR2",
+   "armement_principal": "Torpilles Spearfish, missiles Tomahawk",
+   "profondeur_m": null
+  },
+  "description": "Sept sous-marins nucléaires d'attaque britanniques.",
+  "utilisateurs": [
+   826
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Astute-class_submarine"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Astute-class submarine",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "suffren-barracuda",
+  "nom": "Classe Suffren (Barracuda)",
+  "type": "sous-marin",
+  "archetype": "sous-marin",
+  "pays": 250,
+  "fabricant": "Naval Group",
+  "annee_service": 2022,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 99.4,
+   "deplacement_t": 5300,
+   "vitesse_noeuds": 25,
+   "equipage": "environ 60",
+   "propulsion": "Réacteur nucléaire K15",
+   "armement_principal": "Missiles de croisière naval (MdCN), Exocet SM39, torpilles F21",
+   "profondeur_m": null
+  },
+  "description": "Sous-marin nucléaire d'attaque français de nouvelle génération, remplaçant des classes Rubis. Sa version à propulsion classique (Shortfin Barracuda) avait été choisie par l'Australie en 2016 avant d'être abandonnée en 2021.",
+  "utilisateurs": [
+   250
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Suffren-class_submarine"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Suffren-class submarine",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "type-212a",
+  "nom": "Type 212A",
+  "type": "sous-marin",
+  "archetype": "sous-marin",
+  "pays": 276,
+  "fabricant": "Thyssenkrupp Marine Systems",
+  "annee_service": 2005,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 56,
+   "deplacement_t": 1830,
+   "vitesse_noeuds": 20,
+   "equipage": "27",
+   "propulsion": "Diesel-électrique avec propulsion indépendante de l'air (pile à combustible)",
+   "armement_principal": "Torpilles DM2A4 ; capacité de missiles IDAS en développement",
+   "profondeur_m": null
+  },
+  "description": "Sous-marin classique à propulsion hors air par pile à combustible, très discret en plongée ; exploité par l'Allemagne et l'Italie.",
+  "utilisateurs": [
+   276,
+   380
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Type_212_submarine"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Type 212 submarine",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "soryu",
+  "nom": "Classe Sōryū",
+  "type": "sous-marin",
+  "archetype": "sous-marin",
+  "pays": 392,
+  "fabricant": "Mitsubishi Heavy Industries et Kawasaki",
+  "annee_service": 2009,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 84,
+   "deplacement_t": 4200,
+   "vitesse_noeuds": 20,
+   "equipage": "65",
+   "propulsion": "Diesel-électrique avec moteurs Stirling (AIP)",
+   "armement_principal": "Torpilles de 533 mm, missiles Harpoon",
+   "profondeur_m": null
+  },
+  "description": "Douze sous-marins japonais ; les derniers exemplaires passent aux batteries lithium-ion (classe Taigei ensuite).",
+  "utilisateurs": [
+   392
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sōryū-class_submarine"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Sōryū-class submarine",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "kilo-636",
+  "nom": "Projet 636.3 (Kilo amélioré)",
+  "type": "sous-marin",
+  "archetype": "sous-marin",
+  "pays": 643,
+  "fabricant": "Admiralty Shipyards",
+  "annee_service": 2004,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 73.8,
+   "deplacement_t": 3100,
+   "vitesse_noeuds": 20,
+   "equipage": "52",
+   "propulsion": "Diesel-électrique",
+   "armement_principal": "Torpilles de 533 mm, missiles Kalibr",
+   "profondeur_m": null
+  },
+  "description": "Sous-marin classique silencieux, exporté vers l'Algérie, la Chine et le Viêt Nam ; la version russe tire des missiles Kalibr.",
+  "utilisateurs": [
+   643,
+   12,
+   156,
+   704
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kilo-class_submarine"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Kilo-class submarine",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "yasen-m-885m",
+  "nom": "Projet 885M Iassen-M",
+  "type": "sous-marin",
+  "archetype": "sous-marin",
+  "pays": 643,
+  "fabricant": "Sevmash",
+  "annee_service": 2021,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 139,
+   "deplacement_t": 13800,
+   "vitesse_noeuds": 31,
+   "equipage": "environ 64",
+   "propulsion": "Réacteur nucléaire",
+   "armement_principal": "32 missiles de croisière (Kalibr, Oniks, Zircon), torpilles",
+   "profondeur_m": null
+  },
+  "description": "Sous-marin nucléaire d'attaque et lanceur de missiles de croisière, le plus récent de la flotte russe.",
+  "utilisateurs": [
+   643
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yasen-class_submarine"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Yasen-class submarine",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "scorpene",
+  "nom": "Classe Scorpène",
+  "type": "sous-marin",
+  "archetype": "sous-marin",
+  "pays": 250,
+  "fabricant": "Naval Group",
+  "annee_service": 2005,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 70,
+   "deplacement_t": 1750,
+   "vitesse_noeuds": 20,
+   "equipage": "31",
+   "propulsion": "Diesel-électrique (version AIP optionnelle)",
+   "armement_principal": "Torpilles F21, missiles Exocet SM39",
+   "profondeur_m": null
+  },
+  "description": "Sous-marin d'exportation français, en service en Inde (classe Kalvari), au Chili, en Malaisie et au Brésil (classe Riachuelo).",
+  "utilisateurs": [
+   250,
+   356,
+   152,
+   458,
+   76
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scorpène-class_submarine"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Scorpène-class submarine",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "kss-iii-dosan-ahn-changho",
+  "nom": "KSS-III (Dosan Ahn Changho)",
+  "type": "sous-marin",
+  "archetype": "sous-marin",
+  "pays": 410,
+  "fabricant": "Hanwha Ocean et HD Hyundai",
+  "annee_service": 2021,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 83.5,
+   "deplacement_t": null,
+   "vitesse_noeuds": 20,
+   "equipage": "50",
+   "propulsion": "Diesel-électrique avec pile à combustible (AIP)",
+   "armement_principal": "6 cellules verticales pour missiles balistiques Hyunmoo-4-4, torpilles",
+   "profondeur_m": null
+  },
+  "description": "Premier sous-marin sud-coréen capable de lancer des missiles balistiques ; trois exemplaires du lot 1.",
+  "utilisateurs": [
+   410
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dosan_Ahn_Changho-class_submarine"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Dosan Ahn Changho-class submarine",
+  "maj": "2026-12-18"
+ }
+]
