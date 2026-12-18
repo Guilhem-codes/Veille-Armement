@@ -2275,5 +2275,403 @@
   "fiabilite": "B",
   "note": "Portées : Mk-I 37,5 km (retenu), Enhanced 45 km, Mk-II 60 km, guidé 75-80 km, LRGR-120 120 km, Mk-IV 200-300 km. Premier régiment : février 2000 ; deux premiers régiments en 2010 d'après d'autres passages -> année null. Cadence : 8 roquettes en 44 s (infobox) contre 12 par lanceur (texte). Vitesse du lanceur 80 km/h. Arménie : trois variantes reçues (Shant). France : évaluation (nov. 2024).",
   "verifier": false
+ },
+ {
+  "id": "type-10-tk",
+  "nom": "Type 10",
+  "type": "char",
+  "archetype": "terre-char",
+  "pays": 392,
+  "fabricant": "Mitsubishi Heavy Industries",
+  "annee_service": 2012,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 9.4,
+   "largeur_m": 3.2,
+   "hauteur_m": 2.3,
+   "masse_kg": 44000,
+   "equipage": 3,
+   "armement_principal": "Canon à âme lisse de 120 mm",
+   "vitesse_kmh": 70,
+   "autonomie_km": null,
+   "propulsion": "Moteur diesel 1 200 ch"
+  },
+  "description": "Char de combat japonais léger pour un char de sa génération, à suspension hydropneumatique.",
+  "utilisateurs": [
+   392
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Type_10"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Type 10",
+  "maj": "2026-12-18",
+  "alias": [
+   "Type 10"
+  ]
+ },
+ {
+  "id": "k21",
+  "nom": "K21",
+  "type": "vci",
+  "archetype": "terre-vci",
+  "pays": 410,
+  "fabricant": "Hanwha Aerospace",
+  "annee_service": 2009,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 7.0,
+   "largeur_m": 3.4,
+   "hauteur_m": 2.7,
+   "masse_kg": 25000,
+   "equipage": 3,
+   "armement_principal": "Canon automatique de 40 mm",
+   "vitesse_kmh": 70,
+   "autonomie_km": 450,
+   "propulsion": "Moteur diesel Doosan 750 ch"
+  },
+  "description": "Véhicule de combat d'infanterie amphibie coréen.",
+  "utilisateurs": [
+   410
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/K21"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "K21",
+  "maj": "2026-12-18",
+  "alias": [
+   "K21"
+  ]
+ },
+ {
+  "id": "patria-amv",
+  "nom": "Patria AMV",
+  "type": "blinde-roues",
+  "archetype": "terre-blinde-roues",
+  "pays": 246,
+  "fabricant": "Patria",
+  "annee_service": 2004,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 7.7,
+   "largeur_m": 2.8,
+   "hauteur_m": 2.0,
+   "masse_kg": 26000,
+   "equipage": 3,
+   "armement_principal": "Canon de 30 mm ou tourelle à mitrailleuse",
+   "vitesse_kmh": 100,
+   "autonomie_km": 600,
+   "propulsion": "Moteur diesel 8×8"
+  },
+  "description": "Véhicule blindé à roues 8×8 modulaire, utilisé par plusieurs armées, dont la Finlande, la Pologne, la Slovénie et les Émirats.",
+  "utilisateurs": [
+   246,
+   616,
+   705,
+   191,
+   784,
+   392
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patria_AMV"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Patria AMV",
+  "maj": "2026-12-18",
+  "alias": [
+   "Patria AMV",
+   "AMV"
+  ]
+ },
+ {
+  "id": "otokar-cobra-ii",
+  "nom": "Otokar Cobra II",
+  "type": "blinde-roues",
+  "archetype": "terre-blinde-roues",
+  "pays": 792,
+  "fabricant": "Otokar",
+  "annee_service": 2014,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 5.4,
+   "largeur_m": 2.5,
+   "hauteur_m": 2.2,
+   "masse_kg": 8300,
+   "equipage": 2,
+   "armement_principal": "Mitrailleuse téléopérée",
+   "vitesse_kmh": 100,
+   "autonomie_km": 700,
+   "propulsion": "Moteur diesel 4×4"
+  },
+  "description": "Véhicule blindé léger turc 4×4, exporté en nombre.",
+  "utilisateurs": [
+   792,
+   268,
+   348,
+   860
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Otokar_Cobra_II"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Otokar Cobra II",
+  "maj": "2026-12-18",
+  "alias": [
+   "Cobra II"
+  ]
+ },
+ {
+  "id": "oshkosh-jltv",
+  "nom": "Oshkosh JLTV",
+  "type": "blinde-roues",
+  "archetype": "terre-blinde-roues",
+  "pays": 840,
+  "fabricant": "Oshkosh Defense",
+  "annee_service": 2019,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 6.2,
+   "largeur_m": 2.6,
+   "hauteur_m": 2.6,
+   "masse_kg": 6400,
+   "equipage": 4,
+   "armement_principal": "Selon version",
+   "vitesse_kmh": 110,
+   "autonomie_km": 500,
+   "propulsion": "Moteur diesel 4×4"
+  },
+  "description": "Véhicule tactique léger remplaçant le Humvee dans l'armée américaine.",
+  "utilisateurs": [
+   840,
+   826,
+   440,
+   705,
+   376
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joint_Light_Tactical_Vehicle"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Joint Light Tactical Vehicle",
+  "maj": "2026-12-18",
+  "alias": [
+   "JLTV"
+  ]
+ },
+ {
+  "id": "rch-155",
+  "nom": "RCH 155",
+  "type": "artillerie",
+  "archetype": "terre-artillerie-auto",
+  "pays": 276,
+  "fabricant": "KNDS (KMW et Nexter)",
+  "annee_service": 2026,
+  "statut": "en production initiale",
+  "specs": {
+   "longueur_m": null,
+   "largeur_m": null,
+   "hauteur_m": null,
+   "masse_kg": null,
+   "equipage": 2,
+   "armement_principal": "Obusier de 155 mm L52",
+   "vitesse_kmh": null,
+   "autonomie_km": null,
+   "propulsion": "Châssis 8×8 Boxer",
+   "calibre_mm": 155,
+   "portee_km": 40,
+   "cadence": "8 coups par minute"
+  },
+  "description": "Obusier automoteur sur châssis Boxer, commandé par l'Allemagne, le Royaume-Uni et d'autres pays.",
+  "utilisateurs": [
+   276,
+   826
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/RCH_155"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "RCH 155",
+  "maj": "2026-12-18",
+  "alias": [
+   "RCH 155"
+  ]
+ },
+ {
+  "id": "krab",
+  "nom": "AHS Krab",
+  "type": "artillerie",
+  "archetype": "terre-artillerie-auto",
+  "pays": 616,
+  "fabricant": "Huta Stalowa Wola",
+  "annee_service": 2008,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": null,
+   "largeur_m": null,
+   "hauteur_m": null,
+   "masse_kg": 48000,
+   "equipage": 5,
+   "armement_principal": "Obusier de 155 mm L52",
+   "vitesse_kmh": 60,
+   "autonomie_km": null,
+   "propulsion": "Châssis de K9 ou propre",
+   "calibre_mm": 155,
+   "portee_km": 40,
+   "cadence": "6 coups par minute"
+  },
+  "description": "Obusier automoteur polonais, livré à l'Ukraine.",
+  "utilisateurs": [
+   616,
+   804
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/AHS_Krab"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "AHS Krab",
+  "maj": "2026-12-18",
+  "alias": [
+   "Krab"
+  ]
+ },
+ {
+  "id": "2s35-koalitsiya-sv",
+  "nom": "2S35 Koalitsiya-SV",
+  "type": "artillerie",
+  "archetype": "terre-artillerie-auto",
+  "pays": 643,
+  "fabricant": "Uraltransmash",
+  "annee_service": null,
+  "statut": "en service limité",
+  "specs": {
+   "longueur_m": null,
+   "largeur_m": null,
+   "hauteur_m": null,
+   "masse_kg": 48000,
+   "equipage": 3,
+   "armement_principal": "Obusier de 152 mm",
+   "vitesse_kmh": null,
+   "autonomie_km": null,
+   "propulsion": "Châssis T-90",
+   "calibre_mm": 152,
+   "portee_km": 70,
+   "cadence": "10 coups par minute"
+  },
+  "description": "Obusier automoteur russe très peu produit ; les chiffres de portée sont des déclarations russes.",
+  "utilisateurs": [
+   643
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/2S35_Koalitsiya-SV"
+  ],
+  "fiabilite": "C",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "2S35 Koalitsiya-SV",
+  "maj": "2026-12-18",
+  "alias": [
+   "Koalitsiya"
+  ]
+ },
+ {
+  "id": "tos-1a",
+  "nom": "TOS-1A Solntsepyok",
+  "type": "artillerie",
+  "archetype": "terre-lance-roquettes",
+  "pays": 643,
+  "fabricant": "Omsktransmash",
+  "annee_service": 1999,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": null,
+   "largeur_m": null,
+   "hauteur_m": null,
+   "masse_kg": 44000,
+   "equipage": 3,
+   "armement_principal": "24 tubes de 220 mm à charge thermobarique",
+   "vitesse_kmh": 60,
+   "autonomie_km": null,
+   "propulsion": "Châssis T-72",
+   "calibre_mm": 220,
+   "portee_km": 6,
+   "cadence": "Salve de 24 roquettes"
+  },
+  "description": "Lance-roquettes lourd russe à roquettes thermobariques, utilisé en Syrie et en Ukraine.",
+  "utilisateurs": [
+   643,
+   398,
+   31,
+   368
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/TOS-1"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "TOS-1",
+  "maj": "2026-12-18",
+  "alias": [
+   "TOS-1A"
+  ]
+ },
+ {
+  "id": "bm-30-smerch",
+  "nom": "BM-30 Smerch",
+  "type": "artillerie",
+  "archetype": "terre-lance-roquettes",
+  "pays": 643,
+  "fabricant": "Motovilikha",
+  "annee_service": 1987,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": null,
+   "largeur_m": null,
+   "hauteur_m": null,
+   "masse_kg": 43700,
+   "equipage": 4,
+   "armement_principal": "12 tubes de 300 mm",
+   "vitesse_kmh": 60,
+   "autonomie_km": null,
+   "propulsion": "Châssis MAZ-543",
+   "calibre_mm": 300,
+   "portee_km": 90,
+   "cadence": "12 roquettes en 38 secondes"
+  },
+  "description": "Lance-roquettes multiple lourd à longue portée, exporté en Inde, en Algérie, au Koweït et ailleurs.",
+  "utilisateurs": [
+   643,
+   356,
+   12,
+   414,
+   784
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/BM-30_Smerch"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "BM-30 Smerch",
+  "maj": "2026-12-18",
+  "alias": [
+   "Smerch",
+   "BM-30"
+  ]
  }
 ]
