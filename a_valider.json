@@ -1071,43 +1071,6 @@
   {
    "date": "2026-12-17",
    "date_incertaine": false,
-   "titre": "Allemagne - Airbus remporte un contrat pour deux satellites infrarouges de défense antimissile",
-   "cat": "vente",
-   "domaine": "Spatial",
-   "pays": [
-    276,
-    250
-   ],
-   "resume": "La Bundeswehr a commandé à Airbus Defence and Space deux satellites équipés de capteurs infrarouges destinés à la surveillance des missiles balistiques depuis l'orbite géostationnaire.",
-   "incomplet": false,
-   "src": "A",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/airbus-wins-bundeswehr-contract-for-two-infrared-satellites-to-detect-ballistic-missiles-from-space/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Inde - Une startup développe une arme laser anti-drone de 51 kW",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    356
-   ],
-   "resume": "La startup indienne Olee Space a dévoilé et testé un système d'arme laser de 51 kilowatts capable de détruire un drone en quelques secondes lors d'un essai réalisé ce mois-ci.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/former-tutors-startup-builds-laser-weapon-to-kill-drones/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
    "titre": "Allemagne et Israël - Contrat de missiles de 5 milliards de dollars",
    "cat": "vente",
    "domaine": "Missiles et défense aérienne",
@@ -1123,24 +1086,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-18",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Iran - Dévoilement d'un drone de combat doté d'intelligence artificielle",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    364
-   ],
-   "resume": "L'Iran a dévoilé un nouveau drone de combat équipé d'intelligence artificielle, au milieu de tensions géographiques croissantes.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Middle East Eye",
-   "lien": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-retaliation-could-extend-beyond-middle-east-it-unveils-ai",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
   },
   {
    "date": "2026-12-17",

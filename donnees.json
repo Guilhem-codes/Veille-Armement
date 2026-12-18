@@ -4870,6 +4870,46 @@
    "summary": "American Rheinmetall a annoncé que son véhicule terrestre sans pilote MUSKOX a achevé avec succès une évaluation pour l'armée américaine, visant à ravitailler les troupes de première ligne.",
    "source": "The Defence Blog – Military and Defense News",
    "url": "https://defence-blog.com/rheinmetall-tests-uncrewed-supply-vehicle-for-u-s-army/"
+  },
+  {
+   "id": "a-365",
+   "date": "2026-12-17",
+   "pays": [
+    276,
+    250
+   ],
+   "cat": "vente",
+   "domaine": "Spatial",
+   "title": "Allemagne - Airbus remporte un contrat pour deux satellites infrarouges de défense antimissile",
+   "summary": "La Bundeswehr a commandé à Airbus Defence and Space deux satellites équipés de capteurs infrarouges destinés à la surveillance des missiles balistiques depuis l'orbite géostationnaire.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/airbus-wins-bundeswehr-contract-for-two-infrared-satellites-to-detect-ballistic-missiles-from-space/"
+  },
+  {
+   "id": "a-366",
+   "date": "2026-12-17",
+   "pays": [
+    356
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Inde - Une startup développe une arme laser anti-drone de 51 kW",
+   "summary": "La startup indienne Olee Space a dévoilé et testé un système d'arme laser de 51 kilowatts capable de détruire un drone en quelques secondes lors d'un essai réalisé ce mois-ci.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/former-tutors-startup-builds-laser-weapon-to-kill-drones/"
+  },
+  {
+   "id": "a-367",
+   "date": "2026-12-17",
+   "pays": [
+    364
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Iran - Dévoilement d'un drone de combat doté d'intelligence artificielle",
+   "summary": "L'Iran a dévoilé un nouveau drone de combat équipé d'intelligence artificielle, au milieu de tensions géographiques croissantes.",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-retaliation-could-extend-beyond-middle-east-it-unveils-ai"
   }
  ]
 }
