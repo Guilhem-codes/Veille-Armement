@@ -480,25 +480,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Danemark et Norvège - Missiles Joint Strike Missile pour F-35",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    208,
-    578
-   ],
-   "resume": "Le Danemark a signé un contrat d'une valeur d'environ 2,4 milliards couronnes norvégiennes avec l'entreprise Kongsberg pour l'acquisition du missile Joint Strike Missile (JSM) destiné à armer ses chasseurs F-35 Lightning II.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/kongsberg-says-denmark-has-signed-a-contract-for-joint-strike-missile-to-arm-its-f-35-lightning-ii-fighters/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-16",
    "date_incertaine": false,
    "titre": "Inde - Essai du char léger Zorawar",
@@ -780,25 +761,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Turquie et Égypte : Signature d'une feuille de route de coopération de défense",
-   "cat": "programme",
-   "domaine": "Armement",
-   "pays": [
-    792,
-    818
-   ],
-   "resume": "La Turquie et l'Égypte ont signé une feuille de route pour la coopération en matière de défense lors d'une rencontre au Caire. Cet accord ouvre un nouveau chapitre dans les relations militaires bilatérales entre les deux nations.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Turkey",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOEFDb0tfcU0wQ0lZTDlMQlU3eW1qa09wSUgxd3gtS3REeDZ3ZXh3UFRoY3Z0cXVELUsxYm55cmdPdlFCMEdPUjBBR2Znd2pOZnZtNUJnckdTZnRFaVhZQURnZGVkNjkxaS1wQmFyNUJyU2dyVVRSUV91R3NkM0hQYzJpRGJodVhhSGF1dVV3RTNObnVHaGxHZDRIZWFMbkNnQllsM1lmQ3BjejdKY2JkTmI3YmdVaTBrM2Vqc2JwSXNtVXRYamxnOG4xQUlzQ3FpVXRuWUVxcEU1S1h4?oc=5",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-16",
    "date_incertaine": false,
    "titre": "Allemagne : Approbation de 15 contrats d'armement pour 20,7 milliards d'euros",
@@ -1000,48 +962,6 @@
   {
    "date": "2026-12-17",
    "date_incertaine": false,
-   "titre": "Corée du Sud : Ajustement du contrat de développement du KF-21",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    410
-   ],
-   "resume": "La Corée du Sud a ajusté le contrat final de développement de son chasseur KF-21 pour le porter à 4,9 milliards de dollars.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/17/south-korea-kf-21-fighter-development/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Allemagne et Israël : Accord d'armement de 5 milliards de dollars",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    276,
-    376
-   ],
-   "resume": "L'Allemagne se tourne vers Israël dans le cadre d'un contrat d'armement de 5 milliards de dollars. Cet accord comprend notamment la mise en place d'un atelier de missiles associant les entreprises Elbit Systems et Diehl.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Israel Hayom",
-   "lien": "https://www.israelhayom.com/2026/12/17/germany-turns-to-israel-in-5-billion-arms-deal/",
-   "autres_liens": [
-    {
-     "media": "Breaking Defense",
-     "lien": "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal/"
-    }
-   ],
-   "ajoute_le": "2026-12-18",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
    "titre": "D-Fend : Contrat anti-drone pour le Pentagone",
    "cat": "antidrone",
    "domaine": "Anti-drone",
@@ -1057,24 +977,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-18",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "US Marine Corps : Attributions de contrats pour des munitions rôdeuses",
-   "cat": "vente",
-   "domaine": "Munitions",
-   "pays": [
-    840
-   ],
-   "resume": "Le Corps des Marines des États-Unis a attribué trois contrats dans le cadre de son programme de munitions rôdeuses.",
-   "incomplet": true,
-   "src": "B",
-   "media": "Janes Defence Intelligence",
-   "lien": "https://www.janes.com/defence-intelligence-insights/defence-news/land/us-marine-corps-awards-three-contracts-for-loitering-munition-programme",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-17",
@@ -1203,98 +1105,6 @@
   {
    "date": "2026-12-17",
    "date_incertaine": false,
-   "titre": "Allemagne - Achat de six jets Bombardier Global 8000",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    276,
-    124
-   ],
-   "resume": "L'Allemagne a mandaté Lufthansa Technik pour acquérir et modifier six jets d'affaires Bombardier Global 8000 destinés à transporter les dirigeants politiques et les troupes de l'armée de l'air allemande.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/17/germany-bombardier-jets/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Corée du Sud - Réduction de la valeur du contrat du chasseur KF-21",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    410
-   ],
-   "resume": "La Corée du Sud a réduit la valeur financière de son contrat concernant l'avion de chasse KF-21 de 15,7 %.",
-   "incomplet": false,
-   "src": "C",
-   "media": "IntelliNews",
-   "lien": "https://www.intellinews.com/south-korea-cuts-kf-21-fighter-jet-contract-value-by-15-7/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "États-Unis : Pete Hegseth dévoile de nouvelles lignes de drones Elite 8 et de lutte anti-drone",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "Pete Hegseth a dévoilé de nouvelles lignes de drones dénommées Elite 8 ainsi que des équipements de lutte anti-drone (Counter-UAS). Aucun détail financier ou quantitatif n'est précisé dans l'article.",
-   "incomplet": true,
-   "src": "C",
-   "media": "MiGFlug",
-   "lien": "https://migflug.com/afterburner/drone-dominance-hegseth-elite-8-product-lines-2026/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "États-Unis : Dzyne remporte un contrat anti-drone de 500 millions de dollars de l'Armée américaine",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Dzyne a remporté un contrat d'une valeur de 500 millions de dollars attribué par l'Armée de terre américaine dans le domaine de la lutte anti-drone, à l'issue d'une compétition ayant impliqué 76 offres.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Clearance Jobs",
-   "lien": "https://news.clearancejobs.com/2026/12/17/dzyne-wins-500-million-army-counter-drone-contract-after-76-bids/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Israël et Ukraine : Augmentation des licences d'exportation pour les systèmes anti-drones",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    376,
-    804
-   ],
-   "resume": "Israël a augmenté ses licences d'exportation concernant les systèmes de lutte anti-drone à destination de l'Ukraine. Les détails sur les volumes et les modèles précis ne sont pas communiqués.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Мілітарний",
-   "lien": "https://militarnyi.com/en/news/israel-export-licenses-anti-drone-systems-ukraine/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
    "titre": "Allemagne et États-Unis : Raytheon décroche un contrat Patriot de 1,9 milliard de dollars",
    "cat": "vente",
    "domaine": "Missiles et défense aérienne",
@@ -1329,25 +1139,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-18",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-18",
-   "date_incertaine": false,
-   "titre": "Pérou et Corée du Sud : HD Hyundai Heavy vise un contrat de sous-marins de 1,5 milliard de dollars",
-   "cat": "programme",
-   "domaine": "Naval",
-   "pays": [
-    410,
-    604
-   ],
-   "resume": "L'industriel sud-coréen HD Hyundai Heavy Industries vise un accord de sous-marins d'une valeur estimée à 1,5 milliard de dollars avec le Pérou. Il s'agit d'une perspective et non d'un contrat définitivement signé.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Aju Press",
-   "lien": "https://www.ajupress.com/view/20261218094631225",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-17",
