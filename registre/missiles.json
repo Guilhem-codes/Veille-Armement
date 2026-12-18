@@ -1,0 +1,1751 @@
+[
+ {
+  "id": "9k720-iskander-m",
+  "nom": "9K720 Iskander-M",
+  "type": "balistique",
+  "archetype": "missile-balistique",
+  "pays": 643,
+  "fabricant": "KBM Kolomna",
+  "annee_service": 2006,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 7.3,
+   "masse_kg": 3800,
+   "ogive_kg": 700,
+   "portee_km": 500,
+   "vitesse_mach": null,
+   "guidage": "Inertiel et optique en phase terminale",
+   "propulsion": "Missile à propergol solide"
+  },
+  "description": "Missile balistique de courte portée à trajectoire manœuvrante, monté sur camion. Les chiffres de portée varient selon les sources et la version exportée est réduite.",
+  "utilisateurs": [
+   643,
+   51,
+   112
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/9K720_Iskander"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "9K720 Iskander",
+  "maj": "2026-12-18",
+  "alias": [
+   "Iskander",
+   "Iskander-M"
+  ]
+ },
+ {
+  "id": "kh-47m2-kinzhal",
+  "nom": "Kh-47M2 Kinzhal",
+  "type": "balistique",
+  "archetype": "missile-balistique",
+  "pays": 643,
+  "fabricant": "Bureau Raduga (Rostec)",
+  "annee_service": 2018,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 8,
+   "masse_kg": 4300,
+   "ogive_kg": 480,
+   "portee_km": 2000,
+   "vitesse_mach": 10,
+   "guidage": "Inertiel et autodirecteur",
+   "propulsion": "Missile aéroporté à propergol solide, tiré depuis MiG-31K"
+  },
+  "description": "Missile aéroporté hypersonique dérivé de l'Iskander. Les performances annoncées par la Russie, notamment Mach 10, sont contestées.",
+  "utilisateurs": [
+   643
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-47M2_Kinzhal"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "Kh-47M2 Kinzhal",
+  "maj": "2026-12-18",
+  "alias": [
+   "Kinzhal"
+  ]
+ },
+ {
+  "id": "3m22-zircon",
+  "nom": "3M22 Zircon",
+  "type": "antinavire",
+  "archetype": "missile-antinavire",
+  "pays": 643,
+  "fabricant": "NPO Machinostroyeniya",
+  "annee_service": 2023,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 9,
+   "masse_kg": 3000,
+   "ogive_kg": 300,
+   "portee_km": 1000,
+   "vitesse_mach": 9,
+   "guidage": "Inertiel et autodirecteur actif",
+   "propulsion": "Statoréacteur"
+  },
+  "description": "Missile de croisière hypersonique antinavire et de frappe terrestre. La portée et la vitesse données par la Russie sont des chiffres officiels non vérifiés.",
+  "utilisateurs": [
+   643
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/3M22_Zircon"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "3M22 Zircon",
+  "maj": "2026-12-18",
+  "alias": [
+   "Zircon",
+   "Tsirkon"
+  ]
+ },
+ {
+  "id": "oreshnik",
+  "nom": "RS-26 Oreshnik",
+  "type": "balistique",
+  "archetype": "missile-balistique",
+  "pays": 643,
+  "fabricant": "Institut de thermotechnique de Moscou",
+  "annee_service": 2025,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": null,
+   "masse_kg": null,
+   "ogive_kg": null,
+   "portee_km": 5500,
+   "vitesse_mach": 10,
+   "guidage": "Inertiel",
+   "propulsion": "Missile à propergol solide à plusieurs têtes"
+  },
+  "description": "Missile balistique à portée intermédiaire utilisé pour la première fois en novembre 2024 contre l'Ukraine. Sa portée et ses caractéristiques restent des déclarations russes.",
+  "utilisateurs": [
+   643
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oreshnik_(missile)"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "Oreshnik (missile)",
+  "maj": "2026-12-18",
+  "alias": [
+   "Oreshnik"
+  ]
+ },
+ {
+  "id": "df-26",
+  "nom": "DF-26",
+  "type": "balistique",
+  "archetype": "missile-balistique",
+  "pays": 156,
+  "fabricant": "CASC",
+  "annee_service": 2018,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 14,
+   "masse_kg": 20000,
+   "ogive_kg": 1200,
+   "portee_km": 4000,
+   "vitesse_mach": null,
+   "guidage": "Inertiel et autodirecteur (version antinavire)",
+   "propulsion": "Missile à propergol solide"
+  },
+  "description": "Missile balistique à portée intermédiaire à deux versions, conventionnelle et nucléaire, capable de frapper des cibles terrestres et des navires jusqu'à Guam.",
+  "utilisateurs": [
+   156
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/DF-26"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "DF-26",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "df-41",
+  "nom": "DF-41",
+  "type": "balistique",
+  "archetype": "missile-balistique",
+  "pays": 156,
+  "fabricant": "CASC",
+  "annee_service": 2019,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 21,
+   "masse_kg": 80000,
+   "ogive_kg": null,
+   "portee_km": 12000,
+   "vitesse_mach": null,
+   "guidage": "Inertiel",
+   "propulsion": "Missile intercontinental à propergol solide, mobile"
+  },
+  "description": "Missile balistique intercontinental mobile à têtes multiples, présenté lors du défilé de 2019.",
+  "utilisateurs": [
+   156
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/DF-41"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "DF-41",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "df-21d",
+  "nom": "DF-21D",
+  "type": "antinavire",
+  "archetype": "missile-balistique",
+  "pays": 156,
+  "fabricant": "CASC",
+  "annee_service": 2010,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 10.7,
+   "masse_kg": 14700,
+   "ogive_kg": 600,
+   "portee_km": 1450,
+   "vitesse_mach": null,
+   "guidage": "Inertiel et autodirecteur de fin de trajectoire",
+   "propulsion": "Missile à propergol solide"
+  },
+  "description": "Missile balistique antinavire, surnommé « tueur de porte-avions », conçu pour viser des groupes aéronavals en mer.",
+  "utilisateurs": [
+   156
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/DF-21"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "DF-21",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "mgm-140-atacms",
+  "nom": "MGM-140 ATACMS",
+  "type": "balistique",
+  "archetype": "missile-balistique",
+  "pays": 840,
+  "fabricant": "Lockheed Martin",
+  "annee_service": 1991,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 3.97,
+   "masse_kg": 1670,
+   "ogive_kg": 227,
+   "portee_km": 300,
+   "vitesse_mach": 3,
+   "guidage": "Inertiel et GPS",
+   "propulsion": "Missile à propergol solide tiré depuis M270 ou HIMARS"
+  },
+  "description": "Missile balistique tactique à lancer depuis les lance-roquettes M270 et HIMARS. Les versions varient de 165 à environ 300 km de portée.",
+  "utilisateurs": [
+   840,
+   804,
+   410,
+   792,
+   300
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/MGM-140_ATACMS"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "MGM-140 ATACMS",
+  "maj": "2026-12-18",
+  "alias": [
+   "ATACMS"
+  ]
+ },
+ {
+  "id": "prsm",
+  "nom": "PrSM (Precision Strike Missile)",
+  "type": "balistique",
+  "archetype": "missile-balistique",
+  "pays": 840,
+  "fabricant": "Lockheed Martin",
+  "annee_service": 2023,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": null,
+   "masse_kg": null,
+   "ogive_kg": null,
+   "portee_km": 500,
+   "vitesse_mach": null,
+   "guidage": "Inertiel et GPS",
+   "propulsion": "Missile à propergol solide tiré depuis M270 ou HIMARS"
+  },
+  "description": "Successeur de l'ATACMS, tiré depuis HIMARS et M270, annoncé à plus de 500 km de portée. Les versions suivantes visent des cibles mobiles et des navires.",
+  "utilisateurs": [
+   840
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Precision_Strike_Missile"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Precision Strike Missile",
+  "maj": "2026-12-18",
+  "alias": [
+   "PrSM"
+  ]
+ },
+ {
+  "id": "fateh-110",
+  "nom": "Fateh-110 / Zolfaghar",
+  "type": "balistique",
+  "archetype": "missile-balistique",
+  "pays": 364,
+  "fabricant": "Organisation des industries aérospatiales",
+  "annee_service": 2002,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 8.9,
+   "masse_kg": 3450,
+   "ogive_kg": 500,
+   "portee_km": 300,
+   "vitesse_mach": null,
+   "guidage": "Inertiel, autodirecteur optique sur certaines versions",
+   "propulsion": "Missile à propergol solide"
+  },
+  "description": "Famille de missiles balistiques iraniens à propergol solide ; les variantes Zolfaghar, Fateh-313 et Dezful étendent la portée jusqu'à environ 700 km.",
+  "utilisateurs": [
+   364
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fateh-110"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "Fateh-110",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "agni-v",
+  "nom": "Agni-V",
+  "type": "balistique",
+  "archetype": "missile-balistique",
+  "pays": 356,
+  "fabricant": "DRDO",
+  "annee_service": 2021,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 17.5,
+   "masse_kg": 50000,
+   "ogive_kg": null,
+   "portee_km": 5000,
+   "vitesse_mach": null,
+   "guidage": "Inertiel",
+   "propulsion": "Missile intercontinental à propergol solide, trois étages"
+  },
+  "description": "Missile balistique intercontinental indien, portée officielle supérieure à 5 000 km ; une version à têtes multiples a été testée en 2024.",
+  "utilisateurs": [
+   356
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Agni-V"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "Agni-V",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "m51",
+  "nom": "M51",
+  "type": "balistique",
+  "archetype": "missile-balistique",
+  "pays": 250,
+  "fabricant": "ArianeGroup",
+  "annee_service": 2010,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 12,
+   "masse_kg": 52000,
+   "ogive_kg": null,
+   "portee_km": 9000,
+   "vitesse_mach": null,
+   "guidage": "Inertiel et stellaire",
+   "propulsion": "Missile mer-sol à trois étages, propergol solide"
+  },
+  "description": "Missile balistique mer-sol stratégique des sous-marins nucléaires lanceurs d'engins français ; la portée dépend du nombre de têtes.",
+  "utilisateurs": [
+   250
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/M51_(missile)"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "M51 (missile)",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "trident-ii-d5",
+  "nom": "Trident II D5",
+  "type": "balistique",
+  "archetype": "missile-balistique",
+  "pays": 840,
+  "fabricant": "Lockheed Martin",
+  "annee_service": 1990,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 13.4,
+   "masse_kg": 59000,
+   "ogive_kg": null,
+   "portee_km": 12000,
+   "vitesse_mach": null,
+   "guidage": "Inertiel et stellaire",
+   "propulsion": "Missile mer-sol à trois étages, propergol solide"
+  },
+  "description": "Missile balistique de sous-marin, en service dans les marines américaine et britannique.",
+  "utilisateurs": [
+   840,
+   826
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trident_(missile)"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Trident (missile)",
+  "maj": "2026-12-18",
+  "alias": [
+   "Trident II",
+   "Trident D5"
+  ]
+ },
+ {
+  "id": "lgm-30g-minuteman-iii",
+  "nom": "LGM-30G Minuteman III",
+  "type": "balistique",
+  "archetype": "missile-balistique",
+  "pays": 840,
+  "fabricant": "Boeing",
+  "annee_service": 1970,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 18.2,
+   "masse_kg": 35000,
+   "ogive_kg": null,
+   "portee_km": 13000,
+   "vitesse_mach": 23,
+   "guidage": "Inertiel",
+   "propulsion": "Missile intercontinental à propergol solide, silos"
+  },
+  "description": "Missile balistique intercontinental américain à silo ; son remplacement par le LGM-35 Sentinel est en cours.",
+  "utilisateurs": [
+   840
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/LGM-30_Minuteman"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "LGM-30 Minuteman",
+  "maj": "2026-12-18",
+  "alias": [
+   "Minuteman III"
+  ]
+ },
+ {
+  "id": "bgm-109-tomahawk",
+  "nom": "BGM-109 Tomahawk",
+  "type": "croisiere",
+  "archetype": "missile-croisiere",
+  "pays": 840,
+  "fabricant": "Raytheon",
+  "annee_service": 1983,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 5.56,
+   "masse_kg": 1300,
+   "ogive_kg": 450,
+   "portee_km": 1600,
+   "vitesse_mach": 0.7,
+   "guidage": "Inertiel, GPS, TERCOM et liaison de données",
+   "propulsion": "Turbosoufflante"
+  },
+  "description": "Missile de croisière subsonique tiré depuis des navires et des sous-marins, utilisé pour des frappes de précision à longue distance.",
+  "utilisateurs": [
+   840,
+   826,
+   36,
+   392,
+   528,
+   724
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tomahawk_(missile)"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "Tomahawk (missile)",
+  "maj": "2026-12-18",
+  "alias": [
+   "Tomahawk"
+  ]
+ },
+ {
+  "id": "agm-158-jassm-er",
+  "nom": "AGM-158 JASSM-ER",
+  "type": "croisiere",
+  "archetype": "missile-croisiere",
+  "pays": 840,
+  "fabricant": "Lockheed Martin",
+  "annee_service": 2014,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 4.27,
+   "masse_kg": 1020,
+   "ogive_kg": 450,
+   "portee_km": 925,
+   "vitesse_mach": 0.8,
+   "guidage": "Inertiel, GPS et autodirecteur infrarouge",
+   "propulsion": "Turbosoufflante"
+  },
+  "description": "Missile de croisière aéroporté furtif à longue portée, tiré depuis des chasseurs et bombardiers.",
+  "utilisateurs": [
+   840,
+   36,
+   616,
+   246,
+   528
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-158_JASSM"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": false,
+  "wiki": "AGM-158 JASSM",
+  "maj": "2026-12-18",
+  "alias": [
+   "JASSM",
+   "JASSM-ER"
+  ]
+ },
+ {
+  "id": "storm-shadow-scalp-eg",
+  "nom": "Storm Shadow / SCALP-EG",
+  "type": "croisiere",
+  "archetype": "missile-croisiere",
+  "pays": 826,
+  "fabricant": "MBDA",
+  "annee_service": 2003,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 5.1,
+   "masse_kg": 1300,
+   "ogive_kg": 450,
+   "portee_km": 560,
+   "vitesse_mach": 0.8,
+   "guidage": "Inertiel, GPS, TERCOM et autodirecteur infrarouge",
+   "propulsion": "Turbosoufflante"
+  },
+  "description": "Missile de croisière aéroporté franco-britannique, fourni notamment à l'Ukraine, tiré depuis Rafale, Typhoon, Tornado et Su-24.",
+  "utilisateurs": [
+   826,
+   250,
+   380,
+   300,
+   818,
+   784,
+   682,
+   634,
+   804
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Storm_Shadow"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Storm Shadow",
+  "maj": "2026-12-18",
+  "alias": [
+   "SCALP",
+   "Storm Shadow",
+   "SCALP-EG"
+  ]
+ },
+ {
+  "id": "taurus-kepd-350",
+  "nom": "Taurus KEPD 350",
+  "type": "croisiere",
+  "archetype": "missile-croisiere",
+  "pays": 276,
+  "fabricant": "Taurus Systems (MBDA et Saab)",
+  "annee_service": 2005,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 5.0,
+   "masse_kg": 1400,
+   "ogive_kg": 481,
+   "portee_km": 500,
+   "vitesse_mach": 0.9,
+   "guidage": "Inertiel, GPS, TERCOM et reconnaissance d'image infrarouge",
+   "propulsion": "Turbosoufflante"
+  },
+  "description": "Missile de croisière aéroporté germano-suédois à ogive perforante. L'Ukraine en réclame mais Berlin a refusé d'en livrer.",
+  "utilisateurs": [
+   276,
+   724,
+   410
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Taurus_KEPD_350"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Taurus KEPD 350",
+  "maj": "2026-12-18",
+  "alias": [
+   "Taurus"
+  ]
+ },
+ {
+  "id": "3m14-kalibr",
+  "nom": "3M14 / 3M54 Kalibr",
+  "type": "croisiere",
+  "archetype": "missile-croisiere",
+  "pays": 643,
+  "fabricant": "NPO Novator",
+  "annee_service": null,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 8.2,
+   "masse_kg": 1770,
+   "ogive_kg": 450,
+   "portee_km": 2500,
+   "vitesse_mach": null,
+   "guidage": "Inertiel, GLONASS et autodirecteur radar (version antinavire)",
+   "propulsion": "Turbosoufflante puis moteur-fusée pour la phase terminale"
+  },
+  "description": "Famille de missiles de croisière tirés depuis des navires et sous-marins ; la version antiterrestre est souvent annoncée à plus de 1 500 km.",
+  "utilisateurs": [
+   643
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kalibr_(missile_family)"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "Kalibr (missile family)",
+  "maj": "2026-12-18",
+  "alias": [
+   "Kalibr"
+  ]
+ },
+ {
+  "id": "kh-101",
+  "nom": "Kh-101 / Kh-555",
+  "type": "croisiere",
+  "archetype": "missile-croisiere",
+  "pays": 643,
+  "fabricant": "Bureau Raduga (Rostec)",
+  "annee_service": 2012,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 7.45,
+   "masse_kg": 2400,
+   "ogive_kg": 400,
+   "portee_km": 2500,
+   "vitesse_mach": 0.7,
+   "guidage": "Inertiel, GLONASS et reconnaissance optique",
+   "propulsion": "Turbosoufflante"
+  },
+  "description": "Missile de croisière aéroporté russe tiré par les bombardiers Tu-95 et Tu-160, très utilisé contre l'Ukraine.",
+  "utilisateurs": [
+   643
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-101"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "Kh-101",
+  "maj": "2026-12-18",
+  "alias": [
+   "Kh-101",
+   "Kh-555"
+  ]
+ },
+ {
+  "id": "babur-hatf-vii",
+  "nom": "Babur (Hatf-VII)",
+  "type": "croisiere",
+  "archetype": "missile-croisiere",
+  "pays": 586,
+  "fabricant": "NESCOM",
+  "annee_service": 2005,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 6.2,
+   "masse_kg": 1500,
+   "ogive_kg": 450,
+   "portee_km": 700,
+   "vitesse_mach": 0.7,
+   "guidage": "Inertiel, GPS et TERCOM",
+   "propulsion": "Turbosoufflante"
+  },
+  "description": "Missile de croisière pakistanais à moyenne portée, lancé du sol ; des versions navale et sous-marine sont signalées.",
+  "utilisateurs": [
+   586
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Babur_(missile)"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "Babur (missile)",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "flamingo-fp-5",
+  "nom": "FP-5 Flamingo",
+  "type": "croisiere",
+  "archetype": "missile-croisiere",
+  "pays": 804,
+  "fabricant": "Fire Point",
+  "annee_service": 2025,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": null,
+   "masse_kg": 6000,
+   "ogive_kg": 1150,
+   "portee_km": 3000,
+   "vitesse_mach": null,
+   "guidage": "Inertiel et GNSS",
+   "propulsion": "Turboréacteur"
+  },
+  "description": "Missile de croisière ukrainien présenté en 2025, annoncé à 3 000 km de portée avec une ogive de plus d'une tonne. Les chiffres viennent du constructeur et de l'État ukrainien.",
+  "utilisateurs": [
+   804
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/FP-5_Flamingo"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "FP-5 Flamingo",
+  "maj": "2026-12-18",
+  "alias": [
+   "Flamingo"
+  ]
+ },
+ {
+  "id": "brahmos",
+  "nom": "BrahMos (PJ-10)",
+  "type": "antinavire",
+  "archetype": "missile-antinavire",
+  "pays": 356,
+  "fabricant": "BrahMos Aerospace (Inde et Russie)",
+  "annee_service": 2006,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 8.4,
+   "masse_kg": 2900,
+   "ogive_kg": 300,
+   "portee_km": 290,
+   "vitesse_mach": 2.8,
+   "guidage": "Inertiel et autodirecteur radar actif",
+   "propulsion": "Statoréacteur à propulsion liquide"
+  },
+  "description": "Missile de croisière supersonique antinavire et de frappe terrestre, développé conjointement par l'Inde et la Russie. La version exportée vers les Philippines a été livrée en 2024.",
+  "utilisateurs": [
+   356,
+   643,
+   608
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/BrahMos"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "BrahMos",
+  "maj": "2026-12-18",
+  "alias": [
+   "BrahMos"
+  ]
+ },
+ {
+  "id": "rgm-84-harpoon",
+  "nom": "RGM-84 / AGM-84 Harpoon",
+  "type": "antinavire",
+  "archetype": "missile-antinavire",
+  "pays": 840,
+  "fabricant": "Boeing",
+  "annee_service": 1977,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 4.6,
+   "masse_kg": 690,
+   "ogive_kg": 221,
+   "portee_km": 124,
+   "vitesse_mach": 0.85,
+   "guidage": "Inertiel et autodirecteur radar actif",
+   "propulsion": "Turboréacteur"
+  },
+  "description": "Missile antinavire subsonique lancé depuis navires, sous-marins, avions et batteries côtières, l'un des plus répandus au monde (versions jusqu'à environ 280 km).",
+  "utilisateurs": [
+   840,
+   392,
+   410,
+   158,
+   792,
+   300
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harpoon_(missile)"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Harpoon (missile)",
+  "maj": "2026-12-18",
+  "alias": [
+   "Harpoon"
+  ]
+ },
+ {
+  "id": "exocet-mm40-b3",
+  "nom": "MM40 Exocet Block 3",
+  "type": "antinavire",
+  "archetype": "missile-antinavire",
+  "pays": 250,
+  "fabricant": "MBDA",
+  "annee_service": 2010,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 5.8,
+   "masse_kg": 780,
+   "ogive_kg": 165,
+   "portee_km": 200,
+   "vitesse_mach": 0.9,
+   "guidage": "Inertiel et autodirecteur radar actif",
+   "propulsion": "Moteur-fusée puis turboréacteur"
+  },
+  "description": "Missile antinavire subsonique rasant la surface, version côtière et navale de la famille Exocet connue depuis les années 1970.",
+  "utilisateurs": [
+   250,
+   76,
+   152,
+   818,
+   300,
+   504
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Exocet"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Exocet",
+  "maj": "2026-12-18",
+  "alias": [
+   "Exocet"
+  ]
+ },
+ {
+  "id": "naval-strike-missile",
+  "nom": "Naval Strike Missile (NSM)",
+  "type": "antinavire",
+  "archetype": "missile-antinavire",
+  "pays": 578,
+  "fabricant": "Kongsberg",
+  "annee_service": 2012,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 3.95,
+   "masse_kg": 407,
+   "ogive_kg": 125,
+   "portee_km": 185,
+   "vitesse_mach": 0.9,
+   "guidage": "Inertiel, GPS et autodirecteur infrarouge",
+   "propulsion": "Turboréacteur"
+  },
+  "description": "Missile antinavire et de frappe terrestre furtif, tiré depuis navires et batteries côtières ; l'US Navy et l'US Marine Corps l'ont adopté.",
+  "utilisateurs": [
+   578,
+   840,
+   616,
+   276,
+   724,
+   36,
+   458
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Naval_Strike_Missile"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Naval Strike Missile",
+  "maj": "2026-12-18",
+  "alias": [
+   "NSM"
+  ]
+ },
+ {
+  "id": "p-800-oniks",
+  "nom": "P-800 Oniks (Yakhont)",
+  "type": "antinavire",
+  "archetype": "missile-antinavire",
+  "pays": 643,
+  "fabricant": "NPO Machinostroyeniya",
+  "annee_service": 2002,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 8.9,
+   "masse_kg": 3000,
+   "ogive_kg": 250,
+   "portee_km": 300,
+   "vitesse_mach": 2.5,
+   "guidage": "Inertiel et autodirecteur radar actif",
+   "propulsion": "Statoréacteur"
+  },
+  "description": "Missile antinavire supersonique tiré du sol, de navires, sous-marins ou avions ; exporté vers la Syrie et le Viêt Nam.",
+  "utilisateurs": [
+   643,
+   760,
+   704
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/P-800_Oniks"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "P-800 Oniks",
+  "maj": "2026-12-18",
+  "alias": [
+   "Oniks",
+   "Yakhont"
+  ]
+ },
+ {
+  "id": "yj-18",
+  "nom": "YJ-18",
+  "type": "antinavire",
+  "archetype": "missile-antinavire",
+  "pays": 156,
+  "fabricant": "CASIC",
+  "annee_service": 2015,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": null,
+   "masse_kg": null,
+   "ogive_kg": 300,
+   "portee_km": 540,
+   "vitesse_mach": 3,
+   "guidage": "Inertiel et autodirecteur radar",
+   "propulsion": "Missile subsonique puis phase terminale supersonique"
+  },
+  "description": "Missile antinavire chinois à phase terminale supersonique, tiré depuis des sous-marins et des destroyers.",
+  "utilisateurs": [
+   156
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/YJ-18"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "YJ-18",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "agm-158c-lrasm",
+  "nom": "AGM-158C LRASM",
+  "type": "antinavire",
+  "archetype": "missile-antinavire",
+  "pays": 840,
+  "fabricant": "Lockheed Martin",
+  "annee_service": 2018,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 4.27,
+   "masse_kg": 1100,
+   "ogive_kg": 450,
+   "portee_km": 560,
+   "vitesse_mach": 0.8,
+   "guidage": "Inertiel, GPS et autodirecteur infrarouge multimode",
+   "propulsion": "Turbosoufflante"
+  },
+  "description": "Missile antinavire furtif à longue portée dérivé du JASSM, conçu pour pénétrer les défenses de flottes.",
+  "utilisateurs": [
+   840,
+   36
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-158C_LRASM"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "AGM-158C LRASM",
+  "maj": "2026-12-18",
+  "alias": [
+   "LRASM"
+  ]
+ },
+ {
+  "id": "rbs-15",
+  "nom": "RBS-15 (Mk3)",
+  "type": "antinavire",
+  "archetype": "missile-antinavire",
+  "pays": 752,
+  "fabricant": "Saab",
+  "annee_service": 1985,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 4.33,
+   "masse_kg": 800,
+   "ogive_kg": 200,
+   "portee_km": 200,
+   "vitesse_mach": 0.9,
+   "guidage": "Inertiel et autodirecteur radar actif",
+   "propulsion": "Turboréacteur"
+  },
+  "description": "Missile antinavire et de frappe terrestre suédois, utilisé par plusieurs marines baltes et la marine allemande.",
+  "utilisateurs": [
+   752,
+   276,
+   246,
+   616
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/RBS-15"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "RBS-15",
+  "maj": "2026-12-18",
+  "alias": [
+   "RBS-15"
+  ]
+ },
+ {
+  "id": "neptune-r-360",
+  "nom": "R-360 Neptune",
+  "type": "antinavire",
+  "archetype": "missile-antinavire",
+  "pays": 804,
+  "fabricant": "Luch Design Bureau",
+  "annee_service": 2021,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 5.05,
+   "masse_kg": 870,
+   "ogive_kg": 150,
+   "portee_km": 280,
+   "vitesse_mach": 0.8,
+   "guidage": "Inertiel et autodirecteur radar",
+   "propulsion": "Turboréacteur"
+  },
+  "description": "Missile antinavire côtier ukrainien dérivé du Kh-35, crédité du naufrage du croiseur Moskva en 2022 ; des versions de frappe terrestre à portée accrue ont été testées.",
+  "utilisateurs": [
+   804
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/R-360_Neptune"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "R-360 Neptune",
+  "maj": "2026-12-18",
+  "alias": [
+   "Neptune"
+  ]
+ },
+ {
+  "id": "aim-120-amraam",
+  "nom": "AIM-120 AMRAAM",
+  "type": "airair",
+  "archetype": "missile-airair",
+  "pays": 840,
+  "fabricant": "Raytheon",
+  "annee_service": 1991,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 3.65,
+   "masse_kg": 152,
+   "ogive_kg": 23,
+   "portee_km": 105,
+   "vitesse_mach": 4,
+   "guidage": "Inertiel, liaison de données et autodirecteur radar actif",
+   "propulsion": "Moteur-fusée"
+  },
+  "description": "Missile air-air de moyenne portée à guidage actif, en service dans une quarantaine de pays ; la version D atteint environ 180 km.",
+  "utilisateurs": [
+   840,
+   826,
+   276,
+   392,
+   410,
+   792
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/AIM-120_AMRAAM"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "AIM-120 AMRAAM",
+  "maj": "2026-12-18",
+  "alias": [
+   "AMRAAM"
+  ]
+ },
+ {
+  "id": "aim-9x-sidewinder",
+  "nom": "AIM-9X Sidewinder",
+  "type": "airair",
+  "archetype": "missile-airair",
+  "pays": 840,
+  "fabricant": "Raytheon",
+  "annee_service": 2003,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 3.02,
+   "masse_kg": 85,
+   "ogive_kg": 9.4,
+   "portee_km": 35,
+   "vitesse_mach": 2.5,
+   "guidage": "Autodirecteur infrarouge imageur",
+   "propulsion": "Moteur-fusée"
+  },
+  "description": "Missile air-air de courte portée à tête infrarouge et vecteur de poussée, dernier d'une lignée en service depuis les années 1950.",
+  "utilisateurs": [
+   840,
+   392,
+   410,
+   792,
+   616
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/AIM-9_Sidewinder"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "AIM-9 Sidewinder",
+  "maj": "2026-12-18",
+  "alias": [
+   "AIM-9X",
+   "Sidewinder"
+  ]
+ },
+ {
+  "id": "meteor",
+  "nom": "MBDA Meteor",
+  "type": "airair",
+  "archetype": "missile-airair",
+  "pays": 826,
+  "fabricant": "MBDA",
+  "annee_service": 2016,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 3.65,
+   "masse_kg": 185,
+   "ogive_kg": null,
+   "portee_km": 100,
+   "vitesse_mach": 4,
+   "guidage": "Inertiel, liaison de données et autodirecteur radar actif",
+   "propulsion": "Statoréacteur à propergol solide"
+  },
+  "description": "Missile air-air à statoréacteur, d'une zone de non-échappatoire plus large que les modèles à moteur-fusée classique.",
+  "utilisateurs": [
+   826,
+   250,
+   276,
+   380,
+   724,
+   752,
+   356
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Meteor_(missile)"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Meteor (missile)",
+  "maj": "2026-12-18",
+  "alias": [
+   "Meteor"
+  ]
+ },
+ {
+  "id": "mica",
+  "nom": "MICA",
+  "type": "airair",
+  "archetype": "missile-airair",
+  "pays": 250,
+  "fabricant": "MBDA",
+  "annee_service": 1996,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 3.1,
+   "masse_kg": 112,
+   "ogive_kg": 12,
+   "portee_km": 80,
+   "vitesse_mach": 4,
+   "guidage": "Inertiel et autodirecteur radar actif ou infrarouge",
+   "propulsion": "Moteur-fusée à vecteur de poussée"
+  },
+  "description": "Missile air-air français à deux versions de guidage, radar actif ou infrarouge, emporté par le Rafale et le Mirage 2000.",
+  "utilisateurs": [
+   250,
+   784,
+   634,
+   818,
+   356,
+   300
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/MICA_(missile)"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "MICA (missile)",
+  "maj": "2026-12-18",
+  "alias": [
+   "MICA"
+  ]
+ },
+ {
+  "id": "r-77-rvv-ae",
+  "nom": "R-77 (RVV-AE)",
+  "type": "airair",
+  "archetype": "missile-airair",
+  "pays": 643,
+  "fabricant": "Bureau Vympel",
+  "annee_service": 1994,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 3.6,
+   "masse_kg": 175,
+   "ogive_kg": 22.5,
+   "portee_km": 80,
+   "vitesse_mach": 4,
+   "guidage": "Inertiel et autodirecteur radar actif",
+   "propulsion": "Moteur-fusée"
+  },
+  "description": "Missile air-air russe de moyenne portée, concurrent de l'AIM-120, en service notamment dans les Su-27 et MiG-29.",
+  "utilisateurs": [
+   643,
+   356,
+   156
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/R-77"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "R-77",
+  "maj": "2026-12-18",
+  "alias": [
+   "R-77",
+   "RVV-AE"
+  ]
+ },
+ {
+  "id": "r-37m",
+  "nom": "R-37M",
+  "type": "airair",
+  "archetype": "missile-airair",
+  "pays": 643,
+  "fabricant": "Bureau Vympel",
+  "annee_service": 2018,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 4.2,
+   "masse_kg": 510,
+   "ogive_kg": 60,
+   "portee_km": 300,
+   "vitesse_mach": 6,
+   "guidage": "Inertiel et autodirecteur radar actif",
+   "propulsion": "Moteur-fusée"
+  },
+  "description": "Missile air-air russe à très longue portée, destiné à frapper avions radars et ravitailleurs ; employé contre l'Ukraine.",
+  "utilisateurs": [
+   643
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/R-37_(missile)"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "R-37 (missile)",
+  "maj": "2026-12-18",
+  "alias": [
+   "R-37M"
+  ]
+ },
+ {
+  "id": "pl-15",
+  "nom": "PL-15",
+  "type": "airair",
+  "archetype": "missile-airair",
+  "pays": 156,
+  "fabricant": "Institut de recherche de l'Académie aérospatiale de Luoyang",
+  "annee_service": 2016,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 4.0,
+   "masse_kg": 210,
+   "ogive_kg": null,
+   "portee_km": 200,
+   "vitesse_mach": 5,
+   "guidage": "Inertiel et autodirecteur radar actif à balayage électronique",
+   "propulsion": "Moteur-fusée à double poussée"
+  },
+  "description": "Missile air-air chinois à longue portée, exporté vers le Pakistan sous la désignation PL-15E, avec une portée réduite.",
+  "utilisateurs": [
+   156,
+   586
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/PL-15"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "PL-15",
+  "maj": "2026-12-18"
+ },
+ {
+  "id": "iris-t",
+  "nom": "IRIS-T",
+  "type": "airair",
+  "archetype": "missile-airair",
+  "pays": 276,
+  "fabricant": "Diehl Defence",
+  "annee_service": 2005,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 2.94,
+   "masse_kg": 87.4,
+   "ogive_kg": 11.4,
+   "portee_km": 25,
+   "vitesse_mach": 3,
+   "guidage": "Autodirecteur infrarouge imageur",
+   "propulsion": "Moteur-fusée à vecteur de poussée"
+  },
+  "description": "Missile air-air de courte portée ; il est la base des systèmes sol-air IRIS-T SLM et SLX livrés à l'Ukraine et à plusieurs pays européens.",
+  "utilisateurs": [
+   276,
+   40,
+   300,
+   380,
+   578,
+   752,
+   724
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/IRIS-T"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "IRIS-T",
+  "maj": "2026-12-18",
+  "alias": [
+   "IRIS-T"
+  ]
+ },
+ {
+  "id": "astra-mk1",
+  "nom": "Astra Mk1",
+  "type": "airair",
+  "archetype": "missile-airair",
+  "pays": 356,
+  "fabricant": "DRDO",
+  "annee_service": 2022,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 3.57,
+   "masse_kg": 154,
+   "ogive_kg": 15,
+   "portee_km": 110,
+   "vitesse_mach": 4.5,
+   "guidage": "Inertiel et autodirecteur radar actif",
+   "propulsion": "Moteur-fusée à propergol solide"
+  },
+  "description": "Missile air-air indien de moyenne portée, intégré aux Su-30MKI et au Tejas.",
+  "utilisateurs": [
+   356
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Astra_(missile)"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "Astra (missile)",
+  "maj": "2026-12-18",
+  "alias": [
+   "Astra"
+  ]
+ },
+ {
+  "id": "fgm-148-javelin",
+  "nom": "FGM-148 Javelin",
+  "type": "antichar",
+  "archetype": "missile-antichar",
+  "pays": 840,
+  "fabricant": "Raytheon et Lockheed Martin",
+  "annee_service": 1996,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 1.1,
+   "masse_kg": 22.3,
+   "ogive_kg": 8.4,
+   "portee_km": 2.5,
+   "vitesse_mach": null,
+   "guidage": "Autodirecteur infrarouge imageur, tir « tire et oublie »",
+   "propulsion": "Moteur-fusée à deux étages"
+  },
+  "description": "Missile antichar portable à attaque par le haut, utilisé en grand nombre par l'Ukraine à partir de 2022.",
+  "utilisateurs": [
+   840,
+   804,
+   826,
+   36
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/FGM-148_Javelin"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "FGM-148 Javelin",
+  "maj": "2026-12-18",
+  "alias": [
+   "Javelin"
+  ]
+ },
+ {
+  "id": "nlaw",
+  "nom": "NLAW",
+  "type": "antichar",
+  "archetype": "missile-antichar",
+  "pays": 826,
+  "fabricant": "Saab Dynamics",
+  "annee_service": 2009,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 1.0,
+   "masse_kg": 12.5,
+   "ogive_kg": null,
+   "portee_km": 0.8,
+   "vitesse_mach": null,
+   "guidage": "Visée sur ligne de mire prédite, attaque par le haut",
+   "propulsion": "Moteur-fusée"
+  },
+  "description": "Arme antichar légère à courte portée, développée par la Suède et le Royaume-Uni et largement livrée à l'Ukraine.",
+  "utilisateurs": [
+   826,
+   752,
+   246,
+   804
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/NLAW"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "NLAW",
+  "maj": "2026-12-18",
+  "alias": [
+   "NLAW"
+  ]
+ },
+ {
+  "id": "spike-lr-lr2",
+  "nom": "Spike LR / LR2 / NLOS",
+  "type": "antichar",
+  "archetype": "missile-antichar",
+  "pays": 376,
+  "fabricant": "Rafael Advanced Defense Systems",
+  "annee_service": 2000,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 1.2,
+   "masse_kg": 13,
+   "ogive_kg": null,
+   "portee_km": 5.5,
+   "vitesse_mach": null,
+   "guidage": "Autodirecteur infrarouge ou optique avec liaison de données",
+   "propulsion": "Moteur-fusée"
+  },
+  "description": "Famille de missiles antichars à longue portée et à guidage par fibre optique ou liaison radio, exportée dans plus de trente pays ; la version NLOS dépasse 25 km.",
+  "utilisateurs": [
+   376,
+   276,
+   724,
+   616,
+   528,
+   380
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spike_(missile)"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Spike (missile)",
+  "maj": "2026-12-18",
+  "alias": [
+   "Spike"
+  ]
+ },
+ {
+  "id": "9m133-kornet",
+  "nom": "9M133 Kornet",
+  "type": "antichar",
+  "archetype": "missile-antichar",
+  "pays": 643,
+  "fabricant": "KBP Tula",
+  "annee_service": 1998,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 1.2,
+   "masse_kg": 27,
+   "ogive_kg": null,
+   "portee_km": 5.5,
+   "vitesse_mach": null,
+   "guidage": "Guidage par faisceau laser",
+   "propulsion": "Moteur-fusée"
+  },
+  "description": "Missile antichar russe à guidage laser, large diffusion dans les armées proches de la Russie et chez des groupes armés ; plusieurs versions, jusqu'à environ 8 km.",
+  "utilisateurs": [
+   643,
+   356,
+   12,
+   760
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/9M133_Kornet"
+  ],
+  "fiabilite": "C",
+  "note": "Portée et vitesse annoncées par le constructeur ou l'État ; elles ne sont pas vérifiables de manière indépendante.",
+  "verifier": true,
+  "wiki": "9M133 Kornet",
+  "maj": "2026-12-18",
+  "alias": [
+   "Kornet"
+  ]
+ },
+ {
+  "id": "agm-114-hellfire",
+  "nom": "AGM-114 Hellfire",
+  "type": "antichar",
+  "archetype": "missile-antichar",
+  "pays": 840,
+  "fabricant": "Lockheed Martin",
+  "annee_service": 1984,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 1.63,
+   "masse_kg": 49,
+   "ogive_kg": 9,
+   "portee_km": 8,
+   "vitesse_mach": null,
+   "guidage": "Laser semi-actif ou radar à ondes millimétriques",
+   "propulsion": "Moteur-fusée"
+  },
+  "description": "Missile air-sol de précision tiré depuis hélicoptères et drones armés comme le MQ-9 ; il équipe la plupart des plates-formes occidentales.",
+  "utilisateurs": [
+   840,
+   826,
+   376,
+   528,
+   380
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-114_Hellfire"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "AGM-114 Hellfire",
+  "maj": "2026-12-18",
+  "alias": [
+   "Hellfire"
+  ]
+ },
+ {
+  "id": "umtas",
+  "nom": "Roketsan UMTAS / L-UMTAS",
+  "type": "antichar",
+  "archetype": "missile-antichar",
+  "pays": 792,
+  "fabricant": "Roketsan",
+  "annee_service": 2018,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 1.8,
+   "masse_kg": 37.5,
+   "ogive_kg": 8,
+   "portee_km": 8,
+   "vitesse_mach": null,
+   "guidage": "Autodirecteur infrarouge imageur ou laser semi-actif",
+   "propulsion": "Moteur-fusée"
+  },
+  "description": "Missile antichar turc tiré par les hélicoptères T129 ATAK et par des drones comme le Bayraktar Akıncı ; la version L-UMTAS atteint environ 10 km.",
+  "utilisateurs": [
+   792
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/UMTAS"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "UMTAS",
+  "maj": "2026-12-18",
+  "alias": [
+   "UMTAS"
+  ]
+ },
+ {
+  "id": "mam-l",
+  "nom": "Roketsan MAM-L",
+  "type": "antichar",
+  "archetype": "missile-antichar",
+  "pays": 792,
+  "fabricant": "Roketsan",
+  "annee_service": 2020,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 1.0,
+   "masse_kg": 22,
+   "ogive_kg": null,
+   "portee_km": 8,
+   "vitesse_mach": null,
+   "guidage": "Laser semi-actif, version GPS en développement",
+   "propulsion": "Munition guidée à voilure planante"
+  },
+  "description": "Munition guidée de précision conçue pour le Bayraktar TB2 et d'autres drones armés ; elle a été utilisée dès les conflits en Syrie, Libye et Haut-Karabakh.",
+  "utilisateurs": [
+   792
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/MAM-L"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "MAM-L",
+  "maj": "2026-12-18",
+  "alias": [
+   "MAM-L",
+   "MAM-C"
+  ]
+ },
+ {
+  "id": "brimstone",
+  "nom": "MBDA Brimstone",
+  "type": "antichar",
+  "archetype": "missile-antichar",
+  "pays": 826,
+  "fabricant": "MBDA",
+  "annee_service": 2005,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 1.8,
+   "masse_kg": 50,
+   "ogive_kg": 6.3,
+   "portee_km": 20,
+   "vitesse_mach": 1.3,
+   "guidage": "Radar à ondes millimétriques, laser semi-actif",
+   "propulsion": "Moteur-fusée"
+  },
+  "description": "Missile air-sol antichar de précision tiré par avions et drones ; les Brimstone ont été fournis à l'Ukraine.",
+  "utilisateurs": [
+   826,
+   804,
+   682
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brimstone_(missile)"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Brimstone (missile)",
+  "maj": "2026-12-18",
+  "alias": [
+   "Brimstone"
+  ]
+ },
+ {
+  "id": "stugna-p",
+  "nom": "Stugna-P",
+  "type": "antichar",
+  "archetype": "missile-antichar",
+  "pays": 804,
+  "fabricant": "Luch Design Bureau",
+  "annee_service": 2011,
+  "statut": "en service",
+  "specs": {
+   "longueur_m": 1.5,
+   "masse_kg": 32,
+   "ogive_kg": null,
+   "portee_km": 5,
+   "vitesse_mach": null,
+   "guidage": "Guidage par faisceau laser",
+   "propulsion": "Moteur-fusée"
+  },
+  "description": "Système antichar ukrainien à guidage laser monté sur trépied ou sur véhicule, largement utilisé sur le front depuis 2014.",
+  "utilisateurs": [
+   804
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stugna-P"
+  ],
+  "fiabilite": "B",
+  "note": "Fiche établie à partir d'articles Wikipédia (CC BY-SA) et de l'état des connaissances de l'assistant ; chiffres arrondis, à confirmer à la source avant tout usage.",
+  "verifier": true,
+  "wiki": "Stugna-P",
+  "maj": "2026-12-18",
+  "alias": [
+   "Stugna-P"
+  ]
+ }
+]
