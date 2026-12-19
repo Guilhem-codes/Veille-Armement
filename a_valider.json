@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-18",
+ "mise_a_jour": "2026-12-19",
  "propositions": [
   {
    "date": "2026-12-14",
@@ -1047,6 +1047,410 @@
    "lien": "https://defence-industry.eu/anduril-industries-says-fury-combat-drone-is-ready-for-scaled-production-at-ohios-arsenal-1-facility/",
    "autres_liens": [],
    "ajoute_le": "2026-12-18",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-19",
+   "date_incertaine": false,
+   "titre": "Australie : Boeing achève l'usine des drones MQ-28 Ghost Bat",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    36,
+    840
+   ],
+   "resume": "Boeing a achevé la construction de son usine dédiée au drone de combat MQ-28 Ghost Bat à Toowoomba, dans le Queensland. Le début de la production des aéronefs sans pilote sur ce site est prévu pour le début de l'année 2027.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/boeing-says-australian-mq-28-ghost-bat-factory-is-complete-with-production-to-start-in-early-2027/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-18",
+   "date_incertaine": false,
+   "titre": "France : Réception du troisième avion léger de renseignement VADOR",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    250
+   ],
+   "resume": "L'armée de l'Air et de l'Espace a reçu son troisième Avion léger de surveillance et de renseignement (ALSR) VADOR. Cet appareil complète les capacités apportées par les drones MALE MQ-9A Reaper et les autres moyens de guerre électronique.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Zone Militaire",
+   "lien": "https://www.opex360.com/2026/12/18/larmee-de-lair-de-lespace-a-enfin-recu-son-troisieme-avion-leger-de-renseignement-vador/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-18",
+   "date_incertaine": false,
+   "titre": "États-Unis : Livraison du 27e sous-marin nucléaire de la classe Virginia",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Huntington Ingalls Industries a livré le sous-marin nucléaire d'attaque Arkansas à l'Armada des États-Unis. Il s'agit du 27e submersible de la classe Virginia remis à la marine américaine, qui attend encore 22 autres unités des variantes Block IV.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Zona Militar",
+   "lien": "https://www.zona-militar.com/2026/12/19/la-armada-de-ee-uu-recibe-su-27-o-submarino-nuclear-de-la-clase-virginia-mientras-aguarda-la-entrega-de-otros-22/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-19",
+   "date_incertaine": false,
+   "titre": "Singapour : Présentation officielle du premier chasseur F-35B",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    702,
+    840
+   ],
+   "resume": "Singapour a officiellement présenté son tout premier avion de combat furtif F-35B Lightning II lors d'une cérémonie au Texas, aux États-Unis. Cette acquisition s'inscrit dans un programme prévoyant 12 F-35B et 8 F-35A pour moderniser sa flotte aérienne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Security Asia",
+   "lien": "https://defencesecurityasia.com/singapura-f-35b-pertama-imbangan-kuasa-udara-asia-tenggara/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-18",
+   "date_incertaine": false,
+   "titre": "Danemark - Contrat pour des systèmes de défense aérienne Eurosam",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    208,
+    250,
+    380
+   ],
+   "resume": "Le Danemark a signé un contrat pour l'acquisition de systèmes de défense aérienne et antimissile auprès d'Eurosam. Aucun détail chiffré précis ou calendrier de livraison n'a été communiqué dans l'immédiat.",
+   "incomplet": true,
+   "src": "B",
+   "media": "Aviation Week",
+   "lien": "https://aviationweek.com/defense/missile-defense-weapons/denmark-signs-contract-eurosam-air-missile-defense-systems",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-18",
+   "date_incertaine": false,
+   "titre": "Ukraine - Dévoilement d'un viseur d'arme permettant de voir dans les coins",
+   "cat": "nouveau",
+   "domaine": "Armement",
+   "pays": [
+    804
+   ],
+   "resume": "L'Ukraine a dévoilé un nouveau modèle de viseur pour fusil qui permet aux soldats de voir et de tirer autour des angles et des coins. Ce dispositif technologique vise à renforcer la sécurité et l'efficacité des troupes en combat urbain.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Defense News",
+   "lien": "https://www.defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Motorola Solutions - Contrat de défense anti-drones",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Motorola Solutions a obtenu un contrat de défense contre les drones d'une valeur maximale de 200 millions de dollars. Ce marché porte sur la fourniture de solutions technologiques destinées à contrer la menace aérienne sans pilote.",
+   "incomplet": false,
+   "src": "C",
+   "media": "TradingView",
+   "lien": "https://es.tradingview.com/news/tradingview:057d1b6d6590b:0/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-19",
+   "date_incertaine": false,
+   "titre": "États-Unis / Israël - Vente d'armes",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    840,
+    376
+   ],
+   "resume": "Le président américain a contourné le Congrès pour accélérer un accord de vente d'armes d'une valeur de 6 milliards de dollars à destination d'Israël. Cette validation intervient en amont d'une visite officielle.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Türkiye Today",
+   "lien": "https://www.turkiyetoday.com/world/trump-overrides-congress-to-rush-6b-arms-deal-to-israel-ahead-of-eisenkot-visit-3234818",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-18",
+   "date_incertaine": false,
+   "titre": "États-Unis : Contrat anti-drone de 500 millions de dollars attribué à DZYNE",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'armée américaine, par l'intermédiaire de la JIATF 401, a attribué un contrat d'une valeur de 500 millions de dollars à l'entreprise DZYNE pour renforcer son arsenal de lutte anti-drone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "DefenseScoop",
+   "lien": "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster/",
+   "autres_liens": [
+    {
+     "media": "Unmanned airspace",
+     "lien": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/jiatf-401-awards-usd500m-contract-to-dzyne/"
+    }
+   ],
+   "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-19",
+   "date_incertaine": false,
+   "titre": "États-Unis : Lockheed Martin remporte un contrat de 34 millions de dollars pour le système de défense de Guam",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "Lockheed Martin a décroché un contrat de 34 millions de dollars concernant le système de défense de Guam.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Machine Maker",
+   "lien": "https://themachinemaker.com/news/lockheed-martin-wins-34-million-guam-defense-system-contract/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-18",
+   "date_incertaine": false,
+   "titre": "Allemagne : La Bundeswehr signe un accord-cadre pour la production en série de munitions SMArt155",
+   "cat": "vente",
+   "domaine": "Munitions",
+   "pays": [
+    276
+   ],
+   "resume": "La Bundeswehr a signé un accord-cadre avec Rheinmetall pour lancer la production en série de la munition d'artillerie guidée de précision SMArt155.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Rheinmetall",
+   "lien": "https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-18-framework-agreement-for-the-series-production-of-the-rheinmetall-smart-155",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-17",
+   "date_incertaine": false,
+   "titre": "Colombie : La Procuraduría demande la suspension d'un contrat de drones pour l'armée",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    170
+   ],
+   "resume": "La Procuraduría colombienne a donné un délai à l'armée pour suspendre un contrat d'acquisition de drones d'un montant de 38,695 milliards de pesos.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Infobae",
+   "lien": "https://www.infobae.com/colombia/2026/12/17/lupa-a-la-compra-de-drones-procuraduria-dio-plazo-al-ejercito-para-suspender-contrato-por-38695-millones/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-19",
+   "date_incertaine": false,
+   "titre": "Brésil : Commande de 16 chasseurs Gripen E supplémentaires pour la FAB",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    76,
+    752
+   ],
+   "resume": "Le Brésil a acheté 16 chasseurs Gripen E supplémentaires, ce qui porte la commande totale de la Force aérienne brésilienne (FAB) à 52 appareils.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Poder Aéreo",
+   "lien": "https://www.aereo.jor.br/2026/12/18/brasil-compra-mais-16-cacas-gripen-e-e-amplia-encomenda-da-fab-para-52-aeronaves/",
+   "autres_liens": [
+    {
+     "media": "Air Data News",
+     "lien": "https://www.airdatanews.com/brazil-orders-16-more-gripen-fighters-expanding-its-future-fleet-to-52-aircraft/"
+    }
+   ],
+   "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-17",
+   "date_incertaine": false,
+   "titre": "Allemagne : Accord d'armement avec Israël de 4,3 milliards d'euros",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    276,
+    376
+   ],
+   "resume": "Un accord d'armement d'un montant de 4,3 milliards d'euros impliquant Israël a été conclu au profit de certains groupes industriels.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Der Aktionär",
+   "lien": "https://www.deraktionaer.de/artikel/aktien/ruestungsdeal-mit-israel-43-milliarden-euro-fuer-diese-konzerne-20474386.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-17",
+   "date_incertaine": false,
+   "titre": "Israël - Vente de missiles à l'Allemagne",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    376,
+    276
+   ],
+   "resume": "L'Israël a signé un accord de 5 milliards de dollars pour fournir des missiles de précision à l'Allemagne, prévoyant également une ligne de production en Allemagne.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Times of Israel",
+   "lien": "https://www.timesofisrael.com/israel-signs-5-billion-deal-to-supply-germany-with-precision-missiles/",
+   "autres_liens": [
+    {
+     "media": "NewsCord",
+     "lien": "https://newscord.org/article/germany-and-israel-sign-5-billion-missile-deal-plan-german-production--Story_20261218_IsraelsElbitSystemsw1ae6e5b5"
+    }
+   ],
+   "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-17",
+   "date_incertaine": false,
+   "titre": "France - Lancement du missile Scalp MK II par la DGA",
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    250
+   ],
+   "resume": "La Direction générale de l'armement (DGA) française a lancé le développement et la production du nouveau missile Scalp MK II.",
+   "incomplet": false,
+   "src": "A",
+   "media": "Ministère des Armées",
+   "lien": "https://www.defense.gouv.fr/dga/actualites/dga-lance-developpement-production-du-missile-scalp-mk-ii",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-18",
+   "date_incertaine": false,
+   "titre": "Brésil - Commande de 16 chasseurs Gripen supplémentaires",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    76,
+    752
+   ],
+   "resume": "Le Brésil a passé une commande de 16 chasseurs Gripen supplémentaires, dont la dernière livraison est prévue pour 2036, soit 22 ans après le premier contrat.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defense Express",
+   "lien": "https://en.defence-ua.com/news/brazil_orders_16_more_gripens_and_will_get_the_last_of_them_only_in_2036_22_years_after_its_first_contract-20798.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-18",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat anti-drone pour DZYNE",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise DZYNE a décroché un contrat d'une valeur de 500 millions de dollars pour fournir des capacités de lutte anti-drone (Counter-UAS) à l'armée américaine.",
+   "incomplet": false,
+   "src": "A",
+   "media": "GovCon Wire",
+   "lien": "https://www.govconwire.com/articles/dzyne-technologies-army-counter-uas-idiq-jiatf-401",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-17",
+   "date_incertaine": false,
+   "titre": "Allemagne et Ukraine - Livraison de 6 000 drones militaires",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    276,
+    804
+   ],
+   "resume": "L'entreprise allemande Helsing va livrer 6 000 drones militaires à l'Ukraine dans le cadre d'un accord de fourniture d'équipements de défense.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Global Banking & Finance Review",
+   "lien": "https://www.globalbankingandfinance.com/germanys-helsing-supply-ukraine-6-000-drones-sueddeutsche/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-18",
+   "date_incertaine": true,
+   "titre": "RTX : Contrat de 1,9 milliard de dollars pour le système Patriot en Europe",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise RTX a décroché un contrat de 1,9 milliard de dollars portant sur le système de défense aérienne Patriot afin de renforcer ses activités de défense en Europe. L'article ne précise pas la date exacte de signature du contrat ni le pays européen acheteur.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Nasdaq",
+   "lien": "https://www.nasdaq.com/articles/can-rtxs-19b-patriot-contract-boost-its-european-defense-business",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-17",
+   "date_incertaine": false,
+   "titre": "Israël : Contrat de 5 milliards de dollars pour la vente de missiles de précision à l'Allemagne",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    376,
+    276
+   ],
+   "resume": "Israël a signé un contrat d'une valeur de 5 milliards de dollars avec l'Allemagne pour lui fournir des missiles de précision. Cet accord majeur consolide la coopération militaire entre les deux pays dans le domaine de la défense aérienne.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Times of Israël",
+   "lien": "https://fr.timesofisrael.com/israel-signe-un-contrat-de-5-mds-de-pour-fournir-des-missiles-de-precision-a-lallemagne/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-19",
    "statut": "à vérifier"
   }
  ]
