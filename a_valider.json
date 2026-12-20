@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-19",
+ "mise_a_jour": "2026-12-20",
  "propositions": [
   {
    "date": "2026-12-14",
@@ -1451,6 +1451,303 @@
    "lien": "https://fr.timesofisrael.com/israel-signe-un-contrat-de-5-mds-de-pour-fournir-des-missiles-de-precision-a-lallemagne/",
    "autres_liens": [],
    "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2025-12-08",
+   "date_incertaine": false,
+   "titre": "Croatie : Présentation du véhicule sans pilote GROM",
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "pays": [
+    191
+   ],
+   "resume": "Le ministre croate de la Défense, Ivan Anušić, a visité une équipe de jeunes ingénieurs le 8 décembre. Ces derniers ont présenté leur dernier projet en robotique, le GROM, une plateforme chenillée sans pilote pesant environ 1,5 tonne métrique.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/croatian-startup-shows-grom-unmanned-vehicle/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-20",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-19",
+   "date_incertaine": true,
+   "titre": "Allemagne : Acquisition de parts dans le groupe KNDS",
+   "cat": "programme",
+   "domaine": "Terrestre",
+   "pays": [
+    276,
+    250
+   ],
+   "resume": "Le gouvernement fédéral allemand a officialisé l'acquisition de parts dans le groupe franco-allemand KNDS. L'opération permet notamment à la famille Bode-Wegmann de se désengager du capital, suite à un accord trouvé entre Paris et Berlin.",
+   "incomplet": true,
+   "src": "B",
+   "media": "Zone Militaire",
+   "lien": "https://www.opex360.com/2026/12/19/berlin-officialise-lacquisition-de-50-du-groupe-franco-allemand-knds/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-20",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": true,
+   "titre": "Inde : Dévoilement du drone à réaction Astra FJ400 par Drogo Aerospace",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    356
+   ],
+   "resume": "L'entreprise de défense Drogo Aerospace, basée à Hyderabad, a introduit un nouveau véhicule aérien sans pilote (UAV) propulsé par un réacteur, baptisé Astra FJ400.",
+   "incomplet": false,
+   "src": "C",
+   "media": "idrw.org",
+   "lien": "https://idrw.org/drogo-aerospace-astra-fj400-jet-powered-uav/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-20",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-19",
+   "date_incertaine": true,
+   "titre": "Corée du Nord : Dévoilement d'un nouveau missile antichar portable",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    408
+   ],
+   "resume": "La Corée du Nord a dévoilé un nouveau missile antichar portable de type tire-et-oublie. Des livraisons de cet équipement à la Russie sont jugées probables.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Military Watch Magazine",
+   "lien": "https://militarywatchmagazine.com/article/nkorea-man-portable-fire-forget-antitank-missile",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-20",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-19",
+   "date_incertaine": true,
+   "titre": "Turquie : Livraison du drone de combat Kizilelma par Baykar",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "L'entreprise turque Baykar a procédé à la livraison du drone de combat Kizilelma. Aucun équivalent européen direct n'existe encore à ce jour sur le marché.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Meta-Defense",
+   "lien": "https://meta-defense.fr/en/2026/12/19/baykar-kizilelma-delivery-no-european-equivalent/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-20",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-18",
+   "date_incertaine": false,
+   "titre": "Allemagne - Achat de systèmes Patriot à RTX",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    276,
+    840
+   ],
+   "resume": "L'Allemagne et la division Raytheon de RTX ont signé un contrat de 1,9 milliard de dollars portant sur l'acquisition d'unités de tir Patriot. Cet achat s'inscrit dans le cadre d'une initiative de défense allemande de 22,16 milliards de dollars.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Defense News",
+   "lien": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-20",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "Turquie et Égypte - Signature d'une feuille de route de défense",
+   "cat": "programme",
+   "domaine": "Armement",
+   "pays": [
+    792,
+    818
+   ],
+   "resume": "La Turquie et l'Égypte ont signé une feuille de route pour la coopération de défense au Caire le 15 décembre. Cet accord fait suite à une lettre d'intention signée en juillet et inclut des discussions sur la construction conjointe de navires de guerre.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Military Africa",
+   "lien": "https://www.military.africa/2026/12/turkiye-egypt-sign-defence-cooperation-roadmap-cairo/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-20",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-19",
+   "date_incertaine": false,
+   "titre": "Brésil - Prolongation de l'accord Embraer et Saab pour les chasseurs Gripen",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    76,
+    752
+   ],
+   "resume": "Embraer et Saab ont prolongé leur accord de coopération afin de poursuivre la production des chasseurs Gripen destinés à l'armée de l'air brésilienne.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Defensehere",
+   "lien": "https://defensehere.com/fr/embraer-et-saab-prolongent-leur-accord-en-vue-de-poursuivre-la-production-de-chasseurs-gripen-pour-larmee-de-lair-bresilienne/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-20",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-17",
+   "date_incertaine": false,
+   "titre": "France - Commande d'une nouvelle version du missile SCALP à MBDA",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    250
+   ],
+   "resume": "La Direction générale de l'armement (DGA) a passé commande auprès de MBDA pour le développement et la fourniture d'une nouvelle version du missile de croisière SCALP.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Zonebourse",
+   "lien": "https://www.zonebourse.com/actualite-bourse/la-dga-commande-une-nouvelle-version-du-missile-scalp-a-mbda-ce7850dcd08ffe2d",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-20",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-18",
+   "date_incertaine": false,
+   "titre": "États-Unis - Livraison du sous-marin USS Arkansas (SSN 800) à l'US Navy",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    840
+   ],
+   "resume": "Le chantier naval Newport News Shipbuilding de HII a livré le sous-marin nucléaire d'attaque de classe Virginia USS Arkansas (SSN 800) à l'US Navy le 18 décembre 2026, après des essais en mer concluants.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Naval News",
+   "lien": "https://www.navalnews.com/naval-news/2026/12/hii-delivers-uss-arkansas-ssn-800-us-navy/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-20",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-17",
+   "date_incertaine": false,
+   "titre": "Allemagne - Commande de munitions de 4,5 milliards d'euros pour l'artillerie",
+   "cat": "vente",
+   "domaine": "Munitions",
+   "pays": [
+    276
+   ],
+   "resume": "L'Allemagne a conclu une commande de munitions d'un montant de 4,5 milliards d'euros destinée à sa nouvelle force d'artillerie roquettes.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defense Update",
+   "lien": "https://defense-update.com/20261217_europuls.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-20",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-17",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni - Contrats de 2,5 milliards de livres avec Thales",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    826,
+    250
+   ],
+   "resume": "Le ministère de la Défense britannique et l'entreprise Thales ont conclu des contrats d'une valeur totale de 2,5 milliards de livres.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Action on Armed Violence - AOAV",
+   "lien": "https://aoav.org.uk/2026/thales-ministry-of-defence-contracts/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-20",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-18",
+   "date_incertaine": false,
+   "titre": "Émirats arabes unis - Livraison du premier avion Praetor 600 par Embraer",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    784,
+    76
+   ],
+   "resume": "Embraer a livré le tout premier avion Praetor 600 à la Force aérienne et de défense aérienne des Émirats arabes unis.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Avi-Go",
+   "lien": "https://avi-go.com/news/articles/c0dcb1f6176b781c97121382d928fe85?lang=pt",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-20",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": false,
+   "titre": "Népal - Demande de drones et d'armements à l'Inde",
+   "cat": "programme",
+   "domaine": "Armement",
+   "pays": [
+    524,
+    356
+   ],
+   "resume": "Le Népal sollicite l'Inde pour l'obtention sous forme de subvention de drones, de fusils de précision et de lance-roquettes.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Moneycontrol.com",
+   "lien": "https://www.moneycontrol.com/news/india/nepal-seeks-drones-sniper-rifles-rocket-launchers-from-india-as-grant-says-report-14107737.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-20",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-19",
+   "date_incertaine": false,
+   "titre": "États-Unis et Israël - Avancée sur un contrat d'armement de 7 milliards de dollars",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    840,
+    376
+   ],
+   "resume": "Les États-Unis font progresser un accord de vente d'armes évalué à 7 milliards de dollars au profit d'Israël.",
+   "incomplet": false,
+   "src": "C",
+   "media": "PressTV",
+   "lien": "https://www.presstv.co.uk/Detail/2026/12/19/783566/trump-administration-advances-7bn-arms-deal-for-israel-despite-democratic-objections",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-20",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-19",
+   "date_incertaine": false,
+   "titre": "Allemagne et Israël - Validation d'un contrat de missiles de 7 milliards d'euros avec Elbit",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    276,
+    376
+   ],
+   "resume": "L'Allemagne a approuvé un contrat de missiles de 7 milliards d'euros avec l'entreprise Elbit Systems, constituant le plus important contrat d'exportation de défense israélien à ce jour.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Times of India",
+   "lien": "https://timesofindia.indiatimes.com/defence/international/germany-clears-7-billion-elbit-missile-deal-largest-ever-israeli-defence-export-contract-report/articleshow/136881840.cms",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-20",
    "statut": "à vérifier"
   }
  ]
