@@ -631,24 +631,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "États-Unis / Anduril Industries - Production en série du drone Fury",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Anduril Industries a annoncé que son drone de combat Fury est prêt pour une production à grande échelle dans son usine Arsenal-1 située dans l'Ohio.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/anduril-industries-says-fury-combat-drone-is-ready-for-scaled-production-at-ohios-arsenal-1-facility/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-16",
    "date_incertaine": false,
    "titre": "Motorola Solutions - Contrat de défense anti-drones",
@@ -690,85 +672,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Colombie : La Procuraduría demande la suspension d'un contrat de drones pour l'armée",
-   "cat": "vente",
-   "domaine": "Drones",
-   "pays": [
-    170
-   ],
-   "resume": "La Procuraduría colombienne a donné un délai à l'armée pour suspendre un contrat d'acquisition de drones d'un montant de 38,695 milliards de pesos.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Infobae",
-   "lien": "https://www.infobae.com/colombia/2026/12/17/lupa-a-la-compra-de-drones-procuraduria-dio-plazo-al-ejercito-para-suspender-contrato-por-38695-millones/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-19",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Allemagne : Accord d'armement avec Israël de 4,3 milliards d'euros",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    276,
-    376
-   ],
-   "resume": "Un accord d'armement d'un montant de 4,3 milliards d'euros impliquant Israël a été conclu au profit de certains groupes industriels.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Der Aktionär",
-   "lien": "https://www.deraktionaer.de/artikel/aktien/ruestungsdeal-mit-israel-43-milliarden-euro-fuer-diese-konzerne-20474386.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-19",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Israël - Vente de missiles à l'Allemagne",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    376,
-    276
-   ],
-   "resume": "L'Israël a signé un accord de 5 milliards de dollars pour fournir des missiles de précision à l'Allemagne, prévoyant également une ligne de production en Allemagne.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Times of Israel",
-   "lien": "https://www.timesofisrael.com/israel-signs-5-billion-deal-to-supply-germany-with-precision-missiles/",
-   "autres_liens": [
-    {
-     "media": "NewsCord",
-     "lien": "https://newscord.org/article/germany-and-israel-sign-5-billion-missile-deal-plan-german-production--Story_20261218_IsraelsElbitSystemsw1ae6e5b5"
-    }
-   ],
-   "ajoute_le": "2026-12-19",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "France - Lancement du missile Scalp MK II par la DGA",
-   "cat": "programme",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    250
-   ],
-   "resume": "La Direction générale de l'armement (DGA) française a lancé le développement et la production du nouveau missile Scalp MK II.",
-   "incomplet": false,
-   "src": "A",
-   "media": "Ministère des Armées",
-   "lien": "https://www.defense.gouv.fr/dga/actualites/dga-lance-developpement-production-du-missile-scalp-mk-ii",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-19",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-18",
    "date_incertaine": false,
    "titre": "États-Unis - Contrat anti-drone pour DZYNE",
@@ -787,25 +690,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Allemagne et Ukraine - Livraison de 6 000 drones militaires",
-   "cat": "vente",
-   "domaine": "Drones",
-   "pays": [
-    276,
-    804
-   ],
-   "resume": "L'entreprise allemande Helsing va livrer 6 000 drones militaires à l'Ukraine dans le cadre d'un accord de fourniture d'équipements de défense.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Global Banking & Finance Review",
-   "lien": "https://www.globalbankingandfinance.com/germanys-helsing-supply-ukraine-6-000-drones-sueddeutsche/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-19",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-18",
    "date_incertaine": true,
    "titre": "RTX : Contrat de 1,9 milliard de dollars pour le système Patriot en Europe",
@@ -822,25 +706,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-19",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Israël : Contrat de 5 milliards de dollars pour la vente de missiles de précision à l'Allemagne",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    376,
-    276
-   ],
-   "resume": "Israël a signé un contrat d'une valeur de 5 milliards de dollars avec l'Allemagne pour lui fournir des missiles de précision. Cet accord majeur consolide la coopération militaire entre les deux pays dans le domaine de la défense aérienne.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Times of Israël",
-   "lien": "https://fr.timesofisrael.com/israel-signe-un-contrat-de-5-mds-de-pour-fournir-des-missiles-de-precision-a-lallemagne/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-19",
-   "statut": "rejete"
   },
   {
    "date": "2025-12-08",
@@ -878,42 +743,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-20",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "France - Commande d'une nouvelle version du missile SCALP à MBDA",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    250
-   ],
-   "resume": "La Direction générale de l'armement (DGA) a passé commande auprès de MBDA pour le développement et la fourniture d'une nouvelle version du missile de croisière SCALP.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Zonebourse",
-   "lien": "https://www.zonebourse.com/actualite-bourse/la-dga-commande-une-nouvelle-version-du-missile-scalp-a-mbda-ce7850dcd08ffe2d",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-20",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Allemagne - Commande de munitions de 4,5 milliards d'euros pour l'artillerie",
-   "cat": "vente",
-   "domaine": "Munitions",
-   "pays": [
-    276
-   ],
-   "resume": "L'Allemagne a conclu une commande de munitions d'un montant de 4,5 milliards d'euros destinée à sa nouvelle force d'artillerie roquettes.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defense Update",
-   "lien": "https://defense-update.com/20261217_europuls.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-20",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-17",

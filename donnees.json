@@ -5543,6 +5543,46 @@
    "summary": "General Dynamics a conclu pour 1,8 milliard de livres sterling de contrats avec le ministère de la Défense britannique.",
    "source": "Action on Armed Violence - AOAV",
    "url": "https://aoav.org.uk/2026/general-dynamics-ministry-of-defence-contracts/"
+  },
+  {
+   "id": "a-415",
+   "date": "2026-12-17",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "États-Unis / Anduril Industries - Production en série du drone Fury",
+   "summary": "L'entreprise Anduril Industries a annoncé que son drone de combat Fury est prêt pour une production à grande échelle dans son usine Arsenal-1 située dans l'Ohio.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/anduril-industries-says-fury-combat-drone-is-ready-for-scaled-production-at-ohios-arsenal-1-facility/"
+  },
+  {
+   "id": "a-416",
+   "date": "2026-12-17",
+   "pays": [
+    170
+   ],
+   "cat": "vente",
+   "domaine": "Drones",
+   "title": "Colombie : La Procuraduría demande la suspension d'un contrat de drones pour l'armée",
+   "summary": "La Procuraduría colombienne a donné un délai à l'armée pour suspendre un contrat d'acquisition de drones d'un montant de 38,695 milliards de pesos.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/colombia/2026/12/17/lupa-a-la-compra-de-drones-procuraduria-dio-plazo-al-ejercito-para-suspender-contrato-por-38695-millones/"
+  },
+  {
+   "id": "a-417",
+   "date": "2026-12-17",
+   "pays": [
+    276,
+    804
+   ],
+   "cat": "vente",
+   "domaine": "Drones",
+   "title": "Allemagne et Ukraine - Livraison de 6 000 drones militaires",
+   "summary": "L'entreprise allemande Helsing va livrer 6 000 drones militaires à l'Ukraine dans le cadre d'un accord de fourniture d'équipements de défense.",
+   "source": "Global Banking & Finance Review",
+   "url": "https://www.globalbankingandfinance.com/germanys-helsing-supply-ukraine-6-000-drones-sueddeutsche/"
   }
  ]
 }
