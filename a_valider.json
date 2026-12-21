@@ -1050,25 +1050,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-19",
-   "date_incertaine": false,
-   "titre": "Australie : Boeing achève l'usine des drones MQ-28 Ghost Bat",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    36,
-    840
-   ],
-   "resume": "Boeing a achevé la construction de son usine dédiée au drone de combat MQ-28 Ghost Bat à Toowoomba, dans le Queensland. Le début de la production des aéronefs sans pilote sur ce site est prévu pour le début de l'année 2027.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/boeing-says-australian-mq-28-ghost-bat-factory-is-complete-with-production-to-start-in-early-2027/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-19",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-18",
    "date_incertaine": false,
    "titre": "France : Réception du troisième avion léger de renseignement VADOR",
@@ -1103,25 +1084,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-19",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-19",
-   "date_incertaine": false,
-   "titre": "Singapour : Présentation officielle du premier chasseur F-35B",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    702,
-    840
-   ],
-   "resume": "Singapour a officiellement présenté son tout premier avion de combat furtif F-35B Lightning II lors d'une cérémonie au Texas, aux États-Unis. Cette acquisition s'inscrit dans un programme prévoyant 12 F-35B et 8 F-35A pour moderniser sa flotte aérienne.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Security Asia",
-   "lien": "https://defencesecurityasia.com/singapura-f-35b-pertama-imbangan-kuasa-udara-asia-tenggara/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-19",
-   "statut": "valide"
   },
   {
    "date": "2026-12-18",
@@ -1180,25 +1142,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-19",
-   "date_incertaine": false,
-   "titre": "États-Unis / Israël - Vente d'armes",
-   "cat": "vente",
-   "domaine": "Armement",
-   "pays": [
-    840,
-    376
-   ],
-   "resume": "Le président américain a contourné le Congrès pour accélérer un accord de vente d'armes d'une valeur de 6 milliards de dollars à destination d'Israël. Cette validation intervient en amont d'une visite officielle.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Türkiye Today",
-   "lien": "https://www.turkiyetoday.com/world/trump-overrides-congress-to-rush-6b-arms-deal-to-israel-ahead-of-eisenkot-visit-3234818",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-19",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-18",
    "date_incertaine": false,
    "titre": "États-Unis : Contrat anti-drone de 500 millions de dollars attribué à DZYNE",
@@ -1220,24 +1163,6 @@
    ],
    "ajoute_le": "2026-12-19",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-19",
-   "date_incertaine": false,
-   "titre": "États-Unis : Lockheed Martin remporte un contrat de 34 millions de dollars pour le système de défense de Guam",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin a décroché un contrat de 34 millions de dollars concernant le système de défense de Guam.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Machine Maker",
-   "lien": "https://themachinemaker.com/news/lockheed-martin-wins-34-million-guam-defense-system-contract/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-19",
-   "statut": "valide"
   },
   {
    "date": "2026-12-18",
@@ -1274,30 +1199,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-19",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-19",
-   "date_incertaine": false,
-   "titre": "Brésil : Commande de 16 chasseurs Gripen E supplémentaires pour la FAB",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    76,
-    752
-   ],
-   "resume": "Le Brésil a acheté 16 chasseurs Gripen E supplémentaires, ce qui porte la commande totale de la Force aérienne brésilienne (FAB) à 52 appareils.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Poder Aéreo",
-   "lien": "https://www.aereo.jor.br/2026/12/18/brasil-compra-mais-16-cacas-gripen-e-e-amplia-encomenda-da-fab-para-52-aeronaves/",
-   "autres_liens": [
-    {
-     "media": "Air Data News",
-     "lien": "https://www.airdatanews.com/brazil-orders-16-more-gripen-fighters-expanding-its-future-fleet-to-52-aircraft/"
-    }
-   ],
-   "ajoute_le": "2026-12-19",
-   "statut": "valide"
   },
   {
    "date": "2026-12-17",
@@ -1470,43 +1371,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-20",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-19",
-   "date_incertaine": true,
-   "titre": "Allemagne : Acquisition de parts dans le groupe KNDS",
-   "cat": "programme",
-   "domaine": "Terrestre",
-   "pays": [
-    276,
-    250
-   ],
-   "resume": "Le gouvernement fédéral allemand a officialisé l'acquisition de parts dans le groupe franco-allemand KNDS. L'opération permet notamment à la famille Bode-Wegmann de se désengager du capital, suite à un accord trouvé entre Paris et Berlin.",
-   "incomplet": true,
-   "src": "B",
-   "media": "Zone Militaire",
-   "lien": "https://www.opex360.com/2026/12/19/berlin-officialise-lacquisition-de-50-du-groupe-franco-allemand-knds/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-20",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-19",
-   "date_incertaine": true,
-   "titre": "Corée du Nord : Dévoilement d'un nouveau missile antichar portable",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    408
-   ],
-   "resume": "La Corée du Nord a dévoilé un nouveau missile antichar portable de type tire-et-oublie. Des livraisons de cet équipement à la Russie sont jugées probables.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Military Watch Magazine",
-   "lien": "https://militarywatchmagazine.com/article/nkorea-man-portable-fire-forget-antitank-missile",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-20",
-   "statut": "valide"
   },
   {
    "date": "2026-12-19",
@@ -1845,61 +1709,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-20",
-   "date_incertaine": false,
-   "titre": "Inde : essai réussi d'un bouclier antimissile balistique",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    356
-   ],
-   "resume": "L'Inde a mené avec succès un test de son bouclier de défense contre les missiles balistiques. Cet essai valide les capacités de interception du système de défense aérienne national.",
-   "incomplet": false,
-   "src": "C",
-   "media": "NDTV Profit",
-   "lien": "https://www.ndtvprofit.com/business/india-successfully-tests-ballistic-missile-shield-313716-10717589?amp=1&akamai-rum=off",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-21",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-20",
-   "date_incertaine": false,
-   "titre": "Corée du Sud et Pérou : extension de la coopération de défense",
-   "cat": "programme",
-   "domaine": "Naval",
-   "pays": [
-    410,
-    604
-   ],
-   "resume": "La Corée du Sud et le Pérou élargissent leur coopération en matière de défense. L'accord vise à promouvoir l'exportation de sous-marins, de chars de combat et d'avions de chasse sud-coréens vers le Pérou.",
-   "incomplet": false,
-   "src": "C",
-   "media": "뉴스투데이",
-   "lien": "https://www.news2day.co.kr/article/20261220500057",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-21",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-20",
-   "date_incertaine": false,
-   "titre": "Russie : dévoilement du système radar Kholm pour la détection de drones",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    643
-   ],
-   "resume": "La Russie a dévoilé le nouveau système radar Kholm spécifiquement conçu pour la détection des drones. Ce dispositif vise à renforcer les capacités de surveillance face aux menaces aériennes sans pilote.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Мілітарний",
-   "lien": "https://militarnyi.com/en/news/russia-unveils-kholm-radar-system-designed-to-detect-drones/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-21",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-19",
    "date_incertaine": false,
    "titre": "Turquie - Vente de 30 hélicoptères ATAK au Pakistan",
@@ -1943,24 +1752,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-20",
-   "date_incertaine": false,
-   "titre": "Chine - Dévoilement et essais en vol d'un nouveau chasseur furtif monomoteur",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    156
-   ],
-   "resume": "La Chine a dévoilé un autre chasseur furtif de cinquième génération lors d'essais en vol, un réacteur monomoteur ayant été aperçu au-dessus de Guizhou.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Military Watch Magazine",
-   "lien": "https://militarywatchmagazine.com/article/china-new-single-engine-fifth-gen",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-21",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-19",
    "date_incertaine": false,
    "titre": "Royaume-Uni - Équipement d'un quad électrique par une firme britannique avec un lance-roquettes",
@@ -1977,42 +1768,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-21",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-20",
-   "date_incertaine": false,
-   "titre": "États-Unis - Attribution d'un contrat d'IA pour drones à Palantir par le Pentagone",
-   "cat": "vente",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Palantir a remporté un contrat du Pentagone portant sur l'intelligence artificielle pour les drones.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Simply Wall St",
-   "lien": "https://simplywall.st/es/stocks/us/software/nasdaq-pltr/palantir-technologies/news/las-acciones-de-palantir-pltr-podrian-estar-sobrevaloradas-e-1",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-21",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-20",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni - Premier contrat de défense britannique pour Valarian",
-   "cat": "vente",
-   "domaine": "Électronique",
-   "pays": [
-    826
-   ],
-   "resume": "Valarian a remporté son premier contrat de défense auprès du Royaume-Uni pour un système souverain de données basé sur l'intelligence artificielle.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Securities.io",
-   "lien": "https://www.securities.io/valarian-wins-first-uk-defence-contract-for-sovereign-ai-data-system/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-21",
-   "statut": "valide"
   },
   {
    "date": "2026-12-18",
