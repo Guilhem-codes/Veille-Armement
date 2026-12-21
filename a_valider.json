@@ -4,43 +4,6 @@
   {
    "date": "2026-12-14",
    "date_incertaine": false,
-   "titre": "Vietnam - Annonce d'achats massifs d'équipements de défense américains",
-   "cat": "programme",
-   "domaine": "Armement",
-   "pays": [
-    704,
-    840
-   ],
-   "resume": "Selon Donald Trump, le Vietnam s'apprête à éliminer les droits de douane sur la quasi-totalité des exportations américaines et à acheter un montant record d'équipements de défense aux États-Unis. Aucun détail sur les contrats spécifiques n'est fourni.",
-   "incomplet": true,
-   "src": "B",
-   "media": "Anadolu Ajansı",
-   "lien": "https://aa.com.tr/en/asia-pacific/vietnam-to-eliminate-tariffs-on-almost-all-us-exports-buy-record-amount-of-us-defense-equipment-trump/4159119",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-14",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni - Signature d'un contrat de 600 millions de livres pour l'expansion du site sous-marin de Rolls-Royce",
-   "cat": "programme",
-   "domaine": "Naval",
-   "pays": [
-    826
-   ],
-   "resume": "Rolls-Royce a signé un accord d'une valeur de 600 millions de livres sterling pour l'agrandissement de son site de production de sous-marins. Ce plan d'investissement vise à renforcer les capacités industrielles de défense britanniques.",
-   "incomplet": false,
-   "src": "B",
-   "media": "BBC",
-   "lien": "https://www.bbc.com/news/articles/crd618ldw781o",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-14",
-   "date_incertaine": false,
    "titre": "États-Unis - Contrat de 606 millions de dollars pour des véhicules de transport autonomes attribué à Carnegie Robotics",
    "cat": "vente",
    "domaine": "Terrestre",
@@ -367,25 +330,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-20",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-15",
-   "date_incertaine": false,
-   "titre": "Turquie et Égypte - Signature d'une feuille de route de défense",
-   "cat": "programme",
-   "domaine": "Armement",
-   "pays": [
-    792,
-    818
-   ],
-   "resume": "La Turquie et l'Égypte ont signé une feuille de route pour la coopération de défense au Caire le 15 décembre. Cet accord fait suite à une lettre d'intention signée en juillet et inclut des discussions sur la construction conjointe de navires de guerre.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Military Africa",
-   "lien": "https://www.military.africa/2026/12/turkiye-egypt-sign-defence-cooperation-roadmap-cairo/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-20",
-   "statut": "rejete"
   },
   {
    "date": "2023-09-01",
