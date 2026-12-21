@@ -4,43 +4,6 @@
   {
    "date": "2026-12-14",
    "date_incertaine": false,
-   "titre": "États-Unis - Contrat de 606 millions de dollars pour des véhicules de transport autonomes attribué à Carnegie Robotics",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    840
-   ],
-   "resume": "L'armée américaine a attribué un contrat de 606 millions de dollars à Carnegie Robotics pour la fourniture de véhicules de transport autonomes. Ce contrat s'inscrit dans le cadre de la modernisation logistique terrestre.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Military Aerospace",
-   "lien": "https://www.militaryaerospace.com/uncrewed/article/55424729/army-awards-606-million-autonomous-transport-vehicle-contract-to-carnegie-robotics",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-14",
-   "date_incertaine": false,
-   "titre": "Tahiti Nui Helicopters - Commande de quatre hélicoptères Airbus H135",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    258,
-    250
-   ],
-   "resume": "L'entreprise Tahiti Nui Helicopters a passé commande de quatre hélicoptères Airbus H135 pour des opérations multi-missions. Ces appareils viendront renforcer la flotte de l'opérateur.",
-   "incomplet": false,
-   "src": "C",
-   "media": "AerialFire",
-   "lien": "https://aerialfiremag.com/2026/12/14/tahiti-nui-helicopters-orders-four-airbus-h135s-for-multi-mission-operations/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-14",
-   "date_incertaine": false,
    "titre": "France - Sélection de huit équipes européennes pour des drones intercepteurs",
    "cat": "antidrone",
    "domaine": "Anti-drone",
