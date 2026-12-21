@@ -5637,6 +5637,60 @@
    "summary": "La Turquie a dévoilé le premier système de missile à propulsion hybride au monde. Ce nouveau système représente une innovation technique majeure dans le domaine des missiles.",
    "source": "TRT World",
    "url": "https://www.trtworld.com/article/e863b501f58f"
+  },
+  {
+   "id": "a-422",
+   "date": "2026-12-17",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Lockheed Martin : Essai du guidage du missile PAC-3 Edge",
+   "summary": "Lockheed Martin a testé avec succès le chercheur de guidage du PAC-3 Edge, un nouvel intercepteur Patriot développé pour l'armée américaine. Le test de compatibilité a eu lieu au champ de tir de White Sands au Nouveau-Mexique.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/lockheed-tests-eyes-of-new-long-range-patriot-missile/"
+  },
+  {
+   "id": "a-423",
+   "date": "2026-12-17",
+   "pays": [
+    840,
+    376
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "D-Fend : Contrat anti-drone pour le Pentagone",
+   "summary": "D-Fend, filiale de Motorola Solutions, a décroché un contrat de lutte anti-drone d'une valeur pouvant atteindre 200 millions de dollars auprès d'une force opérationnelle du Pentagone.",
+   "source": "Inside Unmanned Systems",
+   "url": "https://insideunmannedsystems.com/motorola-solutions-subsidiary-d-fend-wins-up-to-200-million-counter-drone-contract-from-pentagon-task-force/"
+  },
+  {
+   "id": "a-424",
+   "date": "2026-12-17",
+   "pays": [
+    804,
+    56
+   ],
+   "cat": "programme",
+   "domaine": "Drones",
+   "title": "UE et Ukraine - Pacte de défense pour les drones et la défense antimissile",
+   "summary": "L'Union européenne et l'Ukraine ont signé un pacte d'industrie de défense visant à intensifier la production de drones et de systèmes de défense antimissile.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/17/eu-ukraine-defense-industry-pact/"
+  },
+  {
+   "id": "a-425",
+   "date": "2026-12-18",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "RTX : Contrat de 1,9 milliard de dollars pour le système Patriot en Europe",
+   "summary": "L'entreprise RTX a décroché un contrat de 1,9 milliard de dollars portant sur le système de défense aérienne Patriot afin de renforcer ses activités de défense en Europe. L'article ne précise pas la date exacte de signature du contrat ni le pays européen acheteur.",
+   "source": "Nasdaq",
+   "url": "https://www.nasdaq.com/articles/can-rtxs-19b-patriot-contract-boost-its-european-defense-business"
   }
  ]
 }

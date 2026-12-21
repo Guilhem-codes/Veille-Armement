@@ -575,62 +575,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Lockheed Martin : Essai du guidage du missile PAC-3 Edge",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin a testé avec succès le chercheur de guidage du PAC-3 Edge, un nouvel intercepteur Patriot développé pour l'armée américaine. Le test de compatibilité a eu lieu au champ de tir de White Sands au Nouveau-Mexique.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/lockheed-tests-eyes-of-new-long-range-patriot-missile/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "D-Fend : Contrat anti-drone pour le Pentagone",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840,
-    376
-   ],
-   "resume": "D-Fend, filiale de Motorola Solutions, a décroché un contrat de lutte anti-drone d'une valeur pouvant atteindre 200 millions de dollars auprès d'une force opérationnelle du Pentagone.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Inside Unmanned Systems",
-   "lien": "https://insideunmannedsystems.com/motorola-solutions-subsidiary-d-fend-wins-up-to-200-million-counter-drone-contract-from-pentagon-task-force/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "UE et Ukraine - Pacte de défense pour les drones et la défense antimissile",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    804,
-    56
-   ],
-   "resume": "L'Union européenne et l'Ukraine ont signé un pacte d'industrie de défense visant à intensifier la production de drones et de systèmes de défense antimissile.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/17/eu-ukraine-defense-industry-pact/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-16",
    "date_incertaine": false,
    "titre": "Motorola Solutions - Contrat de défense anti-drones",
@@ -647,42 +591,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-19",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-18",
-   "date_incertaine": false,
-   "titre": "États-Unis - Contrat anti-drone pour DZYNE",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise DZYNE a décroché un contrat d'une valeur de 500 millions de dollars pour fournir des capacités de lutte anti-drone (Counter-UAS) à l'armée américaine.",
-   "incomplet": false,
-   "src": "A",
-   "media": "GovCon Wire",
-   "lien": "https://www.govconwire.com/articles/dzyne-technologies-army-counter-uas-idiq-jiatf-401",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-19",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-18",
-   "date_incertaine": true,
-   "titre": "RTX : Contrat de 1,9 milliard de dollars pour le système Patriot en Europe",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise RTX a décroché un contrat de 1,9 milliard de dollars portant sur le système de défense aérienne Patriot afin de renforcer ses activités de défense en Europe. L'article ne précise pas la date exacte de signature du contrat ni le pays européen acheteur.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Nasdaq",
-   "lien": "https://www.nasdaq.com/articles/can-rtxs-19b-patriot-contract-boost-its-european-defense-business",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-19",
-   "statut": "valide"
   },
   {
    "date": "2025-12-08",
