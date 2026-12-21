@@ -1983,24 +1983,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-21",
-   "date_incertaine": false,
-   "titre": "Corée du Sud : remplacement du TACAN importé sur les navires de la marine",
-   "cat": "nouveau",
-   "domaine": "Électronique",
-   "pays": [
-    410
-   ],
-   "resume": "La Korea Airports Corporation a remplacé les équipements TACAN importés par des systèmes nationaux à bord des navires de la marine sud-coréenne. Cette réalisation vise également à soutenir les exportations de défense sud-coréennes.",
-   "incomplet": false,
-   "src": "C",
-   "media": "파이낸셜뉴스",
-   "lien": "https://en.fnnews.com/news/202612211346099349",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-21",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-19",
    "date_incertaine": false,
    "titre": "Allemagne : acquisition de 50 % de KNDS",
