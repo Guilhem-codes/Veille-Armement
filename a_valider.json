@@ -1,23 +1,4 @@
 {
  "mise_a_jour": "2026-12-21",
- "propositions": [
-  {
-   "date": "2026-12-14",
-   "date_incertaine": false,
-   "titre": "États-Unis : D-Fend Solutions remporte un contrat anti-drone IDIQ de 200 millions de dollars",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "D-Fend Solutions a remporté un contrat à bons de commande multiples (IDIQ) d'une valeur de 200 millions de dollars auprès de la JIATF 401 pour des solutions de lutte anti-drone.",
-   "incomplet": false,
-   "src": "A",
-   "media": "GovCon Wire",
-   "lien": "https://www.govconwire.com/articles/d-fend-solutions-jiatf-401-counter-drone-idiq-contract",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "valide"
-  }
- ]
+ "propositions": []
 }
