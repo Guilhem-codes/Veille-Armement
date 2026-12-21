@@ -257,24 +257,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-15",
-   "date_incertaine": false,
-   "titre": "USMC sélectionne Anduril, Heaviside et Teledyne pour l'Organic Precision Fires-Medium",
-   "cat": "vente",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "Le Corps des Marines américain a sélectionné les entreprises Anduril, Heaviside et Teledyne dans le cadre du programme Organic Precision Fires-Medium. Cette sélection vise à développer et fournir des munitions rôdeuses de taille moyenne.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defense Daily",
-   "lien": "https://www.defensedaily.com/marine-corps-selects-anduril-heaviside-and-teledyne-for-organic-precision-fires-medium/navy-usmc/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-14",
    "date_incertaine": false,
    "titre": "Israël attribue un contrat de 500 millions de dollars à Elbit Systems",
@@ -367,78 +349,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-16",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-15",
-   "date_incertaine": false,
-   "titre": "États-Unis - Heaviside : Livraison de munitions rôdeuses miniaturisées aux Marines",
-   "cat": "nouveau",
-   "domaine": "Munitions",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Heaviside va livrer des systèmes de munitions rôdeuses miniaturisées au corps des Marines américains.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Aero-News Network",
-   "lien": "https://aero-news.net/index.cfm?do=main.textpost&id=659B6CAD-9875-48AB-B944-EC9301904651",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "Grèce : Inauguration d'une usine de drones près d'Athènes",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    300
-   ],
-   "resume": "La Grèce a inauguré une nouvelle usine de fabrication de drones à proximité d'Athènes. Cette installation industrielle renforce les capacités locales de production de systèmes sans pilote.",
-   "incomplet": false,
-   "src": "A",
-   "media": "Reuters",
-   "lien": "https://www.reuters.com/business/aerospace-defense/greece-inaugurates-drone-factory-near-athens-2026-12-16/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "Danemark - Contrat de 238 millions de dollars pour des missiles Joint Strike Missiles pour les F-35",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    208
-   ],
-   "resume": "Le Danemark a signé un contrat d'une valeur de 238 millions de dollars portant sur l'acquisition de missiles Joint Strike Missiles (JSM) destinés à armer ses chasseurs F-35.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/16/denmark-joint-strike-missiles/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "Motorola Solutions - Contrat de défense anti-drones",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Motorola Solutions a obtenu un contrat de défense contre les drones d'une valeur maximale de 200 millions de dollars. Ce marché porte sur la fourniture de solutions technologiques destinées à contrer la menace aérienne sans pilote.",
-   "incomplet": false,
-   "src": "C",
-   "media": "TradingView",
-   "lien": "https://es.tradingview.com/news/tradingview:057d1b6d6590b:0/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-19",
-   "statut": "rejete"
   },
   {
    "date": "2025-12-08",
