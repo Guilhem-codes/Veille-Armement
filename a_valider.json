@@ -1491,24 +1491,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-20",
-   "date_incertaine": true,
-   "titre": "Inde : Dévoilement du drone à réaction Astra FJ400 par Drogo Aerospace",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    356
-   ],
-   "resume": "L'entreprise de défense Drogo Aerospace, basée à Hyderabad, a introduit un nouveau véhicule aérien sans pilote (UAV) propulsé par un réacteur, baptisé Astra FJ400.",
-   "incomplet": false,
-   "src": "C",
-   "media": "idrw.org",
-   "lien": "https://idrw.org/drogo-aerospace-astra-fj400-jet-powered-uav/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-20",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-19",
    "date_incertaine": true,
    "titre": "Corée du Nord : Dévoilement d'un nouveau missile antichar portable",
@@ -1694,25 +1676,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-20",
-   "date_incertaine": false,
-   "titre": "Népal - Demande de drones et d'armements à l'Inde",
-   "cat": "programme",
-   "domaine": "Armement",
-   "pays": [
-    524,
-    356
-   ],
-   "resume": "Le Népal sollicite l'Inde pour l'obtention sous forme de subvention de drones, de fusils de précision et de lance-roquettes.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Moneycontrol.com",
-   "lien": "https://www.moneycontrol.com/news/india/nepal-seeks-drones-sniper-rifles-rocket-launchers-from-india-as-grant-says-report-14107737.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-20",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-19",
    "date_incertaine": false,
    "titre": "États-Unis et Israël - Avancée sur un contrat d'armement de 7 milliards de dollars",
@@ -1767,47 +1730,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-21",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-20",
-   "date_incertaine": false,
-   "titre": "États-Unis - Cible de l'US Air Force pour les F-15EX",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    840
-   ],
-   "resume": "L'US Air Force a fixé sa cible d'acquisition pour les chasseurs Boeing F-15EX Eagle II à 268 appareils. Cette quantité double les plans précédents de 129 avions, face aux retards d'achats des F-35 pour remplacer la flotte vieillissante.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/u-s-air-force-sets-f-15ex-target-at-268-jets-more-than-doubling-earlier-plans-as-f-35-buys-keep-falling-short/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-21",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-20",
-   "date_incertaine": false,
-   "titre": "Turquie - Poursuite des essais en vol du missile à propulsion hybride DeltaV F1",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    792
-   ],
-   "resume": "La Turquie poursuit les essais en vol de son nouveau missile à propulsion hybride baptisé DeltaV F1. Ce développement marque une étape importante dans les technologies de propulsion avancées pour les systèmes balistiques du pays.",
-   "incomplet": false,
-   "src": "C",
-   "media": "ssbulten.com.tr",
-   "lien": "https://ssbulten.com.tr/en/gundem/detay/flight-tests-continue-for-deltav-f1-hybrid-propulsion-missile--33583",
-   "autres_liens": [
-    {
-     "media": "ClashReport",
-     "lien": "https://clashreport.com/defense/articles/turkiye-unveils-f1-ballistic-missile-claims-hybrid-propulsion-world-first-ihdjv3hsqbn"
-    }
-   ],
-   "ajoute_le": "2026-12-21",
-   "statut": "valide"
   },
   {
    "date": "2026-12-20",
