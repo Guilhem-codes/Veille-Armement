@@ -20,62 +20,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-14",
-   "date_incertaine": false,
-   "titre": "Israël : Elbit Systems décroche un contrat de 500 millions de dollars pour un système laser aéroporté",
-   "cat": "vente",
-   "domaine": "Anti-drone",
-   "pays": [
-    376
-   ],
-   "resume": "Israël a attribué à Elbit Systems un contrat d'une valeur de 500 millions de dollars pour le développement et la fourniture d'un système laser monté sur aéronef.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Haaretz",
-   "lien": "https://www.haaretz.com/israel-news/israel-security/2026-12-14/ty-article/.premium/israel-awards-elbit-500-million-contract-for-aircraft-mounted-laser-system/000001a2-7403-dfbc-abab-fcbf887e0000",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-14",
-   "date_incertaine": false,
-   "titre": "Israël attribue un contrat de 500 millions de dollars à Elbit Systems",
-   "cat": "vente",
-   "domaine": "Armement",
-   "pays": [
-    376
-   ],
-   "resume": "Le ministère israélien de la Défense a attribué à Elbit Systems un contrat d'une valeur d'environ 500 millions de dollars. Ce contrat porte sur la fourniture de solutions de défense avancées non spécifiées.",
-   "incomplet": true,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/14/israel-elbit-contract/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-14",
-   "date_incertaine": false,
-   "titre": "Rolls-Royce signe un contrat de 600 millions de livres pour les sous-marins AUKUS",
-   "cat": "programme",
-   "domaine": "Naval",
-   "pays": [
-    826,
-    36,
-    840
-   ],
-   "resume": "Rolls-Royce Submarines a signé un contrat de 600 millions de livres sterling avec le ministère britannique de la Défense. Ce financement permettra d'étendre le site de Raynesway à Derby pour concevoir et construire des réacteurs destinés aux sous-marins nucléaires du programme AUKUS.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/rolls-royce-says-600-million-deal-will-help-it-develop-world-leading-nuclear-technology-for-aukus-submarines/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-12",
    "date_incertaine": false,
    "titre": "Pologne - Drones Vector AI de Quantum Systems",
