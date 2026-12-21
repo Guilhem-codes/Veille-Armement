@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-20",
+ "mise_a_jour": "2026-12-21",
  "propositions": [
   {
    "date": "2026-12-14",
@@ -1748,6 +1748,463 @@
    "lien": "https://timesofindia.indiatimes.com/defence/international/germany-clears-7-billion-elbit-missile-deal-largest-ever-israeli-defence-export-contract-report/articleshow/136881840.cms",
    "autres_liens": [],
    "ajoute_le": "2026-12-20",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2023-09-01",
+   "date_incertaine": false,
+   "titre": "États-Unis - Programme du char M1E3 Abrams",
+   "cat": "programme",
+   "domaine": "Terrestre",
+   "pays": [
+    840
+   ],
+   "resume": "L'armée américaine a choisi le M1E3 comme prochaine version de son char de combat principal Abrams. Ce modèle redessiné est plus léger, dispose d'une motorisation hybride et d'un équipage de trois personnes, remplaçant la mise à niveau SEPv4 prévue.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/20/m1e3-abrams-the-us-armys-next-tank-explained/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": false,
+   "titre": "États-Unis - Cible de l'US Air Force pour les F-15EX",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "L'US Air Force a fixé sa cible d'acquisition pour les chasseurs Boeing F-15EX Eagle II à 268 appareils. Cette quantité double les plans précédents de 129 avions, face aux retards d'achats des F-35 pour remplacer la flotte vieillissante.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/u-s-air-force-sets-f-15ex-target-at-268-jets-more-than-doubling-earlier-plans-as-f-35-buys-keep-falling-short/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": false,
+   "titre": "Turquie - Poursuite des essais en vol du missile à propulsion hybride DeltaV F1",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    792
+   ],
+   "resume": "La Turquie poursuit les essais en vol de son nouveau missile à propulsion hybride baptisé DeltaV F1. Ce développement marque une étape importante dans les technologies de propulsion avancées pour les systèmes balistiques du pays.",
+   "incomplet": false,
+   "src": "C",
+   "media": "ssbulten.com.tr",
+   "lien": "https://ssbulten.com.tr/en/gundem/detay/flight-tests-continue-for-deltav-f1-hybrid-propulsion-missile--33583",
+   "autres_liens": [
+    {
+     "media": "ClashReport",
+     "lien": "https://clashreport.com/defense/articles/turkiye-unveils-f1-ballistic-missile-claims-hybrid-propulsion-world-first-ihdjv3hsqbn"
+    }
+   ],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat de 500 millions de dollars attribué à Dzyne Technologies pour la lutte anti-drone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'armée de terre des États-Unis a signé un contrat d'une valeur de 500 millions de dollars avec l'entreprise Dzyne Technologies. Cet accord porte sur la fourniture de solutions et d'équipements de lutte anti-drone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Envanter Medya",
+   "lien": "https://envantermedya.com/es/es-ejercito-eeuu-dzyne-technologies-500-millones/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": false,
+   "titre": "Chine - Observation d'un nouveau prototype d'avion de chasse monomoteur mystérieux",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    156
+   ],
+   "resume": "Une courte vidéo publiée sur les réseaux sociaux chinois montre un chasseur monomoteur inconnu jusqu'alors. Les analystes spéculent sur la possibilité qu'il s'agisse d'un nouvel appareil à capacité de décollage court et d'atterrissage vertical (STOVL).",
+   "incomplet": true,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/mystery-single-engine-fighter-jet-spotted-in-southwestern-china/",
+   "autres_liens": [
+    {
+     "media": "Defence Security Asia",
+     "lien": "https://defencesecurityasia.com/pesawat-pejuang-misteri-china-pesaing-f35b/"
+    }
+   ],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": false,
+   "titre": "Arabie saoudite / Afrique du Sud / États-Unis - Acquisition du radar passif CSIR par l'entreprise saoudienne ACES Defence",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    682,
+    710,
+    840
+   ],
+   "resume": "La société saoudienne ACES Defence a signé pour l'acquisition du radar passif CSIR destiné à un usage civil. Cet accord fait suite à un précédent contrat de licence conclu en 2025 avec la société américaine Adler Aerospace.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Military Africa",
+   "lien": "https://www.military.africa/2026/12/csir-passive-radar-aces-defence-saudi-arabia-adler-aerospace/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-18",
+   "date_incertaine": false,
+   "titre": "Brésil - Commande de 16 chasseurs Gripen supplémentaires",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    76,
+    752
+   ],
+   "resume": "Le Brésil a officialisé une commande portant sur 16 avions de chasse Gripen supplémentaires. Cette acquisition permet d'étendre la future flotte brésilienne de cet appareil à un total de 52 exemplaires.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Air Data News",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMkZ4V3VrcmVGX05RaG93V2IydkJWeXpTVUhxY0VCbHIwMG5sU3J5OURKZVctc1dkbEFFNFpCXzc5MW16eHNXNTN5aDB3c0xVUTNJdE5Sblo1djBKRF90d1BqeEJ3YmJYZ3ppS0xwdEF0T05adnVTWnh4SUtFcGs2T3NqMENGRzZlTGJLdlpoTUlZY2Znd3ZnX3VpejVYUlN0bFp0T1V0TUpjUlZM?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": false,
+   "titre": "États-Unis - Attributions d'un contrat de 921 millions de dollars à Hermeus par le DIU pour des avions à grande vitesse",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "La Defense Innovation Unit (DIU) américaine a attribué un contrat d'une valeur de 921 millions de dollars à l'entreprise Hermeus. Ce financement est destiné à des travaux de recherche et développement sur des aéronefs à grande vitesse.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Israel Defense",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TTXRUMXVBNW4yS2ZwbmlHZU51bjcta0VwQkVremJ3V3JmVG5VTk81S0NEcEJGUnFSWTNfaGZMblljQU83Sm5GNjh0RVdadWZnY1hxOFNQMHU?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": false,
+   "titre": "Israël / Allemagne - Signature d'un contrat de missiles de 4,7 milliards d'euros",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    376,
+    276
+   ],
+   "resume": "Israël a signé un contrat majeur d'une valeur de 4,7 milliards d'euros portant sur la fourniture de missiles à destination de l'Allemagne.",
+   "incomplet": true,
+   "src": "C",
+   "media": "اسلام تايمز",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV2RFeUVFUW5DQTRFMXRBcXFKa1FrTlJJRnNlLUhMYW5KMWdpZUNza3FqM1o2anFYU1FVWDRlODZZSXR4ZDJNM183Q2NZQzVCMjJidkhhSThYRGlqMXhlUGpBS3ZMaXJFMXkwSFZnYU91TFZ4ODZqY1J3M2hWLW1rdTRfV2hiTGpXdGQxMFVKTXJ1cUJSVWZmVQ?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": false,
+   "titre": "Turquie : dévoilement du premier système de missile à propulsion hybride",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    792
+   ],
+   "resume": "La Turquie a dévoilé le premier système de missile à propulsion hybride au monde. Ce nouveau système représente une innovation technique majeure dans le domaine des missiles.",
+   "incomplet": false,
+   "src": "C",
+   "media": "TRT World",
+   "lien": "https://www.trtworld.com/article/e863b501f58f",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Danemark : commande globale de systèmes SAMP/T et de missiles Aster",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    208,
+    250,
+    380
+   ],
+   "resume": "Le Danemark a passé une commande globale portant sur des systèmes de défense aérienne SAMP/T et des missiles Aster. Le montant de cette acquisition est estimé à environ sept milliards d'euros.",
+   "incomplet": false,
+   "src": "C",
+   "media": "La Tribune",
+   "lien": "https://www.latribune.fr/article/defense-aerospatiale/defense/2322969271174314/samp-t-et-missiles-aster-au-danemark-une-commande-globale-estimee-a-sept-milliards-deuros-environ",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-19",
+   "date_incertaine": false,
+   "titre": "Turquie : première livraison du drone de combat Kızılelma",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "La Turquie a effectué la première livraison de son drone de combat Kızılelma. Cette étape permet au pays de devancer le développement des aéronefs sans pilote d'accompagnement en Europe.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Meta-Defense",
+   "lien": "https://meta-defense.fr/ja/2026/12/19/kizilelma-livraison-turquie/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : remplacement du TACAN importé sur les navires de la marine",
+   "cat": "nouveau",
+   "domaine": "Électronique",
+   "pays": [
+    410
+   ],
+   "resume": "La Korea Airports Corporation a remplacé les équipements TACAN importés par des systèmes nationaux à bord des navires de la marine sud-coréenne. Cette réalisation vise également à soutenir les exportations de défense sud-coréennes.",
+   "incomplet": false,
+   "src": "C",
+   "media": "파이낸셜뉴스",
+   "lien": "https://en.fnnews.com/news/202612211346099349",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-19",
+   "date_incertaine": false,
+   "titre": "Allemagne : acquisition de 50 % de KNDS",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    276,
+    250
+   ],
+   "resume": "L'Allemagne a signé l'acquisition de 50 % de l'entreprise d'armement KNDS. Cette opération capitalistique renforce la structure industrielle terrestre européenne.",
+   "incomplet": false,
+   "src": "A",
+   "media": "Bourse Direct",
+   "lien": "https://www.boursedirect.fr/en/news/category/economie/armement-l-allemagne-signe-l-acquisition-de-50-de-knds-afp-3670ddb5d6b73f76a2040a8acac9010e57af5c49",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": false,
+   "titre": "Inde : essai réussi d'un bouclier antimissile balistique",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    356
+   ],
+   "resume": "L'Inde a mené avec succès un test de son bouclier de défense contre les missiles balistiques. Cet essai valide les capacités de interception du système de défense aérienne national.",
+   "incomplet": false,
+   "src": "C",
+   "media": "NDTV Profit",
+   "lien": "https://www.ndtvprofit.com/business/india-successfully-tests-ballistic-missile-shield-313716-10717589?amp=1&akamai-rum=off",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": false,
+   "titre": "Corée du Sud et Pérou : extension de la coopération de défense",
+   "cat": "programme",
+   "domaine": "Naval",
+   "pays": [
+    410,
+    604
+   ],
+   "resume": "La Corée du Sud et le Pérou élargissent leur coopération en matière de défense. L'accord vise à promouvoir l'exportation de sous-marins, de chars de combat et d'avions de chasse sud-coréens vers le Pérou.",
+   "incomplet": false,
+   "src": "C",
+   "media": "뉴스투데이",
+   "lien": "https://www.news2day.co.kr/article/20261220500057",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": false,
+   "titre": "Russie : dévoilement du système radar Kholm pour la détection de drones",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    643
+   ],
+   "resume": "La Russie a dévoilé le nouveau système radar Kholm spécifiquement conçu pour la détection des drones. Ce dispositif vise à renforcer les capacités de surveillance face aux menaces aériennes sans pilote.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Мілітарний",
+   "lien": "https://militarnyi.com/en/news/russia-unveils-kholm-radar-system-designed-to-detect-drones/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-19",
+   "date_incertaine": false,
+   "titre": "Turquie - Vente de 30 hélicoptères ATAK au Pakistan",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    792,
+    586
+   ],
+   "resume": "La Turquie a vendu 30 hélicoptères ATAK au Pakistan dans le cadre de ce qui est présenté comme la plus grande exportation de défense de son histoire.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Yeni Safak English",
+   "lien": "https://en.yenisafak.com/economy/turkey-to-send-30-atak-helicopters-to-pakistan-in-largest-ever-defense-export-3436246",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-18",
+   "date_incertaine": false,
+   "titre": "Brésil - Commande de 16 chasseurs Gripen E/F à Saab",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    76,
+    752
+   ],
+   "resume": "Le Brésil a passé une commande complémentaire de 16 avions de combat Gripen E/F auprès de l'entreprise suédoise Saab pour un montant de 2,1 milliards de dollars, élargissant sa flotte de 44 %.",
+   "incomplet": false,
+   "src": "B",
+   "media": "FlightGlobal",
+   "lien": "https://www.flightglobal.com/defence/2026/12/brazil-to-expand-gripen-e-f-fighter-fleet-by-44-with-top-up-order/",
+   "autres_liens": [
+    {
+     "media": "Arab News",
+     "lien": "https://www.arabnews.com/world/brazil-orders-16-gripen-fighter-jets-from-saab-for-21-bn-3016978"
+    }
+   ],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": false,
+   "titre": "Chine - Dévoilement et essais en vol d'un nouveau chasseur furtif monomoteur",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a dévoilé un autre chasseur furtif de cinquième génération lors d'essais en vol, un réacteur monomoteur ayant été aperçu au-dessus de Guizhou.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Military Watch Magazine",
+   "lien": "https://militarywatchmagazine.com/article/china-new-single-engine-fifth-gen",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-19",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni - Équipement d'un quad électrique par une firme britannique avec un lance-roquettes",
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "pays": [
+    826
+   ],
+   "resume": "Une entreprise britannique a armé son quad à pédales et à assistance électrique avec un lance-roquettes.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defence Blog",
+   "lien": "https://defence-blog.com/british-firm-arms-its-pedal-electric-quad-with-rocket-launcher/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": false,
+   "titre": "États-Unis - Attribution d'un contrat d'IA pour drones à Palantir par le Pentagone",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Palantir a remporté un contrat du Pentagone portant sur l'intelligence artificielle pour les drones.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Simply Wall St",
+   "lien": "https://simplywall.st/es/stocks/us/software/nasdaq-pltr/palantir-technologies/news/las-acciones-de-palantir-pltr-podrian-estar-sobrevaloradas-e-1",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni - Premier contrat de défense britannique pour Valarian",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    826
+   ],
+   "resume": "Valarian a remporté son premier contrat de défense auprès du Royaume-Uni pour un système souverain de données basé sur l'intelligence artificielle.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Securities.io",
+   "lien": "https://www.securities.io/valarian-wins-first-uk-defence-contract-for-sovereign-ai-data-system/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-18",
+   "date_incertaine": true,
+   "titre": "Turquie - Lancement prochain de la production en série du missile de défense aérienne longue portée",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    792
+   ],
+   "resume": "La Turquie s'apprête à lancer prochainement la production en série de son système de missile de défense aérienne à plus longue portée. Aucun détail supplémentaire sur les quantités ou les délais précis n'est fourni dans l'article.",
+   "incomplet": true,
+   "src": "B",
+   "media": "Daily Sabah",
+   "lien": "https://www.dailysabah.com/business/economy/turkiyes-longer-range-air-defense-missile-to-start-mass-production-soon",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
    "statut": "à vérifier"
   }
  ]
