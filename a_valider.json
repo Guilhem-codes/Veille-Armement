@@ -1373,24 +1373,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-19",
-   "date_incertaine": true,
-   "titre": "Turquie : Livraison du drone de combat Kizilelma par Baykar",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    792
-   ],
-   "resume": "L'entreprise turque Baykar a procédé à la livraison du drone de combat Kizilelma. Aucun équivalent européen direct n'existe encore à ce jour sur le marché.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Meta-Defense",
-   "lien": "https://meta-defense.fr/en/2026/12/19/baykar-kizilelma-delivery-no-european-equivalent/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-20",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-18",
    "date_incertaine": false,
    "titre": "Allemagne - Achat de systèmes Patriot à RTX",
@@ -1427,25 +1409,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-20",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-19",
-   "date_incertaine": false,
-   "titre": "Brésil - Prolongation de l'accord Embraer et Saab pour les chasseurs Gripen",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    76,
-    752
-   ],
-   "resume": "Embraer et Saab ont prolongé leur accord de coopération afin de poursuivre la production des chasseurs Gripen destinés à l'armée de l'air brésilienne.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Defensehere",
-   "lien": "https://defensehere.com/fr/embraer-et-saab-prolongent-leur-accord-en-vue-de-poursuivre-la-production-de-chasseurs-gripen-pour-larmee-de-lair-bresilienne/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-20",
-   "statut": "valide"
   },
   {
    "date": "2026-12-17",
@@ -1670,24 +1633,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-21",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-19",
-   "date_incertaine": false,
-   "titre": "Turquie : première livraison du drone de combat Kızılelma",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    792
-   ],
-   "resume": "La Turquie a effectué la première livraison de son drone de combat Kızılelma. Cette étape permet au pays de devancer le développement des aéronefs sans pilote d'accompagnement en Europe.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Meta-Defense",
-   "lien": "https://meta-defense.fr/ja/2026/12/19/kizilelma-livraison-turquie/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-21",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-19",
