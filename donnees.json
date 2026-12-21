@@ -5583,6 +5583,60 @@
    "summary": "L'entreprise allemande Helsing va livrer 6 000 drones militaires à l'Ukraine dans le cadre d'un accord de fourniture d'équipements de défense.",
    "source": "Global Banking & Finance Review",
    "url": "https://www.globalbankingandfinance.com/germanys-helsing-supply-ukraine-6-000-drones-sueddeutsche/"
+  },
+  {
+   "id": "a-418",
+   "date": "2026-12-18",
+   "pays": [
+    840
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "États-Unis : Contrat anti-drone de 500 millions de dollars attribué à DZYNE",
+   "summary": "L'armée américaine, par l'intermédiaire de la JIATF 401, a attribué un contrat d'une valeur de 500 millions de dollars à l'entreprise DZYNE pour renforcer son arsenal de lutte anti-drone.",
+   "source": "DefenseScoop",
+   "url": "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster/"
+  },
+  {
+   "id": "a-419",
+   "date": "2026-12-19",
+   "pays": [
+    840,
+    376
+   ],
+   "cat": "vente",
+   "domaine": "Armement",
+   "title": "États-Unis et Israël - Avancée sur un contrat d'armement de 7 milliards de dollars",
+   "summary": "Les États-Unis font progresser un accord de vente d'armes évalué à 7 milliards de dollars au profit d'Israël.",
+   "source": "PressTV",
+   "url": "https://www.presstv.co.uk/Detail/2026/12/19/783566/trump-administration-advances-7bn-arms-deal-for-israel-despite-democratic-objections"
+  },
+  {
+   "id": "a-420",
+   "date": "2026-12-19",
+   "pays": [
+    276,
+    376
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Allemagne et Israël - Validation d'un contrat de missiles de 7 milliards d'euros avec Elbit",
+   "summary": "L'Allemagne a approuvé un contrat de missiles de 7 milliards d'euros avec l'entreprise Elbit Systems, constituant le plus important contrat d'exportation de défense israélien à ce jour.",
+   "source": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/defence/international/germany-clears-7-billion-elbit-missile-deal-largest-ever-israeli-defence-export-contract-report/articleshow/136881840.cms"
+  },
+  {
+   "id": "a-421",
+   "date": "2026-12-20",
+   "pays": [
+    792
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Turquie : dévoilement du premier système de missile à propulsion hybride",
+   "summary": "La Turquie a dévoilé le premier système de missile à propulsion hybride au monde. Ce nouveau système représente une innovation technique majeure dans le domaine des missiles.",
+   "source": "TRT World",
+   "url": "https://www.trtworld.com/article/e863b501f58f"
   }
  ]
 }

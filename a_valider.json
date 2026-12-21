@@ -651,29 +651,6 @@
   {
    "date": "2026-12-18",
    "date_incertaine": false,
-   "titre": "États-Unis : Contrat anti-drone de 500 millions de dollars attribué à DZYNE",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'armée américaine, par l'intermédiaire de la JIATF 401, a attribué un contrat d'une valeur de 500 millions de dollars à l'entreprise DZYNE pour renforcer son arsenal de lutte anti-drone.",
-   "incomplet": false,
-   "src": "C",
-   "media": "DefenseScoop",
-   "lien": "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster/",
-   "autres_liens": [
-    {
-     "media": "Unmanned airspace",
-     "lien": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/jiatf-401-awards-usd500m-contract-to-dzyne/"
-    }
-   ],
-   "ajoute_le": "2026-12-19",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-18",
-   "date_incertaine": false,
    "titre": "États-Unis - Contrat anti-drone pour DZYNE",
    "cat": "antidrone",
    "domaine": "Anti-drone",
@@ -764,44 +741,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-19",
-   "date_incertaine": false,
-   "titre": "États-Unis et Israël - Avancée sur un contrat d'armement de 7 milliards de dollars",
-   "cat": "vente",
-   "domaine": "Armement",
-   "pays": [
-    840,
-    376
-   ],
-   "resume": "Les États-Unis font progresser un accord de vente d'armes évalué à 7 milliards de dollars au profit d'Israël.",
-   "incomplet": false,
-   "src": "C",
-   "media": "PressTV",
-   "lien": "https://www.presstv.co.uk/Detail/2026/12/19/783566/trump-administration-advances-7bn-arms-deal-for-israel-despite-democratic-objections",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-20",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-19",
-   "date_incertaine": false,
-   "titre": "Allemagne et Israël - Validation d'un contrat de missiles de 7 milliards d'euros avec Elbit",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    276,
-    376
-   ],
-   "resume": "L'Allemagne a approuvé un contrat de missiles de 7 milliards d'euros avec l'entreprise Elbit Systems, constituant le plus important contrat d'exportation de défense israélien à ce jour.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Times of India",
-   "lien": "https://timesofindia.indiatimes.com/defence/international/germany-clears-7-billion-elbit-missile-deal-largest-ever-israeli-defence-export-contract-report/articleshow/136881840.cms",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-20",
-   "statut": "valide"
-  },
-  {
    "date": "2023-09-01",
    "date_incertaine": false,
    "titre": "États-Unis - Programme du char M1E3 Abrams",
@@ -818,24 +757,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-21",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-20",
-   "date_incertaine": false,
-   "titre": "Turquie : dévoilement du premier système de missile à propulsion hybride",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    792
-   ],
-   "resume": "La Turquie a dévoilé le premier système de missile à propulsion hybride au monde. Ce nouveau système représente une innovation technique majeure dans le domaine des missiles.",
-   "incomplet": false,
-   "src": "C",
-   "media": "TRT World",
-   "lien": "https://www.trtworld.com/article/e863b501f58f",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-21",
-   "statut": "valide"
   },
   {
    "date": "2026-12-21",
