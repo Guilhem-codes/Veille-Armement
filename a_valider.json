@@ -577,24 +577,6 @@
   {
    "date": "2026-12-17",
    "date_incertaine": false,
-   "titre": "Royaume-Uni - Rolls-Royce décroche un contrat de 600 millions de livres sterling avec le ministère de la Défense",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    826
-   ],
-   "resume": "Rolls-Royce a obtenu un contrat de 600 millions de livres sterling auprès du ministère de la Défense britannique pour étendre la production de réacteurs pour sous-marins.",
-   "incomplet": false,
-   "src": "C",
-   "media": "BigGo Finance",
-   "lien": "https://finance.biggo.com/news/2187f8b3-5e49-4791-a21a-6850e053fb23",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
    "titre": "Lockheed Martin : Essai du guidage du missile PAC-3 Edge",
    "cat": "nouveau",
    "domaine": "Missiles et défense aérienne",
@@ -1447,48 +1429,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-21",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-18",
-   "date_incertaine": false,
-   "titre": "Brésil - Commande de 16 chasseurs Gripen E/F à Saab",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    76,
-    752
-   ],
-   "resume": "Le Brésil a passé une commande complémentaire de 16 avions de combat Gripen E/F auprès de l'entreprise suédoise Saab pour un montant de 2,1 milliards de dollars, élargissant sa flotte de 44 %.",
-   "incomplet": false,
-   "src": "B",
-   "media": "FlightGlobal",
-   "lien": "https://www.flightglobal.com/defence/2026/12/brazil-to-expand-gripen-e-f-fighter-fleet-by-44-with-top-up-order/",
-   "autres_liens": [
-    {
-     "media": "Arab News",
-     "lien": "https://www.arabnews.com/world/brazil-orders-16-gripen-fighter-jets-from-saab-for-21-bn-3016978"
-    }
-   ],
-   "ajoute_le": "2026-12-21",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-18",
-   "date_incertaine": true,
-   "titre": "Turquie - Lancement prochain de la production en série du missile de défense aérienne longue portée",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    792
-   ],
-   "resume": "La Turquie s'apprête à lancer prochainement la production en série de son système de missile de défense aérienne à plus longue portée. Aucun détail supplémentaire sur les quantités ou les délais précis n'est fourni dans l'article.",
-   "incomplet": true,
-   "src": "B",
-   "media": "Daily Sabah",
-   "lien": "https://www.dailysabah.com/business/economy/turkiyes-longer-range-air-defense-missile-to-start-mass-production-soon",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-21",
-   "statut": "valide"
   }
  ]
 }
