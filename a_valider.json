@@ -1091,24 +1091,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-18",
-   "date_incertaine": false,
-   "titre": "Allemagne : La Bundeswehr signe un accord-cadre pour la production en série de munitions SMArt155",
-   "cat": "vente",
-   "domaine": "Munitions",
-   "pays": [
-    276
-   ],
-   "resume": "La Bundeswehr a signé un accord-cadre avec Rheinmetall pour lancer la production en série de la munition d'artillerie guidée de précision SMArt155.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Rheinmetall",
-   "lien": "https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-18-framework-agreement-for-the-series-production-of-the-rheinmetall-smart-155",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-19",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-17",
    "date_incertaine": false,
    "titre": "Colombie : La Procuraduría demande la suspension d'un contrat de drones pour l'armée",
@@ -1186,25 +1168,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-19",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-18",
-   "date_incertaine": false,
-   "titre": "Brésil - Commande de 16 chasseurs Gripen supplémentaires",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    76,
-    752
-   ],
-   "resume": "Le Brésil a passé une commande de 16 chasseurs Gripen supplémentaires, dont la dernière livraison est prévue pour 2036, soit 22 ans après le premier contrat.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defense Express",
-   "lien": "https://en.defence-ua.com/news/brazil_orders_16_more_gripens_and_will_get_the_last_of_them_only_in_2036_22_years_after_its_first_contract-20798.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-19",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-18",
@@ -1299,25 +1262,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-18",
-   "date_incertaine": false,
-   "titre": "Allemagne - Achat de systèmes Patriot à RTX",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    276,
-    840
-   ],
-   "resume": "L'Allemagne et la division Raytheon de RTX ont signé un contrat de 1,9 milliard de dollars portant sur l'acquisition d'unités de tir Patriot. Cet achat s'inscrit dans le cadre d'une initiative de défense allemande de 22,16 milliards de dollars.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Defense News",
-   "lien": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-20",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-15",
    "date_incertaine": false,
    "titre": "Turquie et Égypte - Signature d'une feuille de route de défense",
@@ -1355,24 +1299,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-18",
-   "date_incertaine": false,
-   "titre": "États-Unis - Livraison du sous-marin USS Arkansas (SSN 800) à l'US Navy",
-   "cat": "nouveau",
-   "domaine": "Naval",
-   "pays": [
-    840
-   ],
-   "resume": "Le chantier naval Newport News Shipbuilding de HII a livré le sous-marin nucléaire d'attaque de classe Virginia USS Arkansas (SSN 800) à l'US Navy le 18 décembre 2026, après des essais en mer concluants.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Naval News",
-   "lien": "https://www.navalnews.com/naval-news/2026/12/hii-delivers-uss-arkansas-ssn-800-us-navy/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-20",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-17",
    "date_incertaine": false,
    "titre": "Allemagne - Commande de munitions de 4,5 milliards d'euros pour l'artillerie",
@@ -1408,25 +1334,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-20",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-18",
-   "date_incertaine": false,
-   "titre": "Émirats arabes unis - Livraison du premier avion Praetor 600 par Embraer",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    784,
-    76
-   ],
-   "resume": "Embraer a livré le tout premier avion Praetor 600 à la Force aérienne et de défense aérienne des Émirats arabes unis.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Avi-Go",
-   "lien": "https://avi-go.com/news/articles/c0dcb1f6176b781c97121382d928fe85?lang=pt",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-20",
-   "statut": "valide"
   },
   {
    "date": "2026-12-19",
@@ -1483,25 +1390,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-21",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-18",
-   "date_incertaine": false,
-   "titre": "Brésil - Commande de 16 chasseurs Gripen supplémentaires",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    76,
-    752
-   ],
-   "resume": "Le Brésil a officialisé une commande portant sur 16 avions de chasse Gripen supplémentaires. Cette acquisition permet d'étendre la future flotte brésilienne de cet appareil à un total de 52 exemplaires.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Air Data News",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMkZ4V3VrcmVGX05RaG93V2IydkJWeXpTVUhxY0VCbHIwMG5sU3J5OURKZVctc1dkbEFFNFpCXzc5MW16eHNXNTN5aDB3c0xVUTNJdE5Sblo1djBKRF90d1BqeEJ3YmJYZ3ppS0xwdEF0T05adnVTWnh4SUtFcGs2T3NqMENGRzZlTGJLdlpoTUlZY2Znd3ZnX3VpejVYUlN0bFp0T1V0TUpjUlZM?oc=5",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-21",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-20",

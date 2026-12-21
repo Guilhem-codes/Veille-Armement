@@ -5341,6 +5341,60 @@
    "summary": "L'Ukraine a dévoilé un nouveau modèle de viseur pour fusil qui permet aux soldats de voir et de tirer autour des angles et des coins. Ce dispositif technologique vise à renforcer la sécurité et l'efficacité des troupes en combat urbain.",
    "source": "Defense News",
    "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners/"
+  },
+  {
+   "id": "a-400",
+   "date": "2026-12-18",
+   "pays": [
+    276
+   ],
+   "cat": "vente",
+   "domaine": "Munitions",
+   "title": "Allemagne : La Bundeswehr signe un accord-cadre pour la production en série de munitions SMArt155",
+   "summary": "La Bundeswehr a signé un accord-cadre avec Rheinmetall pour lancer la production en série de la munition d'artillerie guidée de précision SMArt155.",
+   "source": "Rheinmetall",
+   "url": "https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-18-framework-agreement-for-the-series-production-of-the-rheinmetall-smart-155"
+  },
+  {
+   "id": "a-401",
+   "date": "2026-12-18",
+   "pays": [
+    276,
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Allemagne - Achat de systèmes Patriot à RTX",
+   "summary": "L'Allemagne et la division Raytheon de RTX ont signé un contrat de 1,9 milliard de dollars portant sur l'acquisition d'unités de tir Patriot. Cet achat s'inscrit dans le cadre d'une initiative de défense allemande de 22,16 milliards de dollars.",
+   "source": "Defense News",
+   "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/"
+  },
+  {
+   "id": "a-402",
+   "date": "2026-12-18",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "title": "États-Unis - Livraison du sous-marin USS Arkansas (SSN 800) à l'US Navy",
+   "summary": "Le chantier naval Newport News Shipbuilding de HII a livré le sous-marin nucléaire d'attaque de classe Virginia USS Arkansas (SSN 800) à l'US Navy le 18 décembre 2026, après des essais en mer concluants.",
+   "source": "Naval News",
+   "url": "https://www.navalnews.com/naval-news/2026/12/hii-delivers-uss-arkansas-ssn-800-us-navy/"
+  },
+  {
+   "id": "a-403",
+   "date": "2026-12-18",
+   "pays": [
+    784,
+    76
+   ],
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "title": "Émirats arabes unis - Livraison du premier avion Praetor 600 par Embraer",
+   "summary": "Embraer a livré le tout premier avion Praetor 600 à la Force aérienne et de défense aérienne des Émirats arabes unis.",
+   "source": "Avi-Go",
+   "url": "https://avi-go.com/news/articles/c0dcb1f6176b781c97121382d928fe85?lang=pt"
   }
  ]
 }
