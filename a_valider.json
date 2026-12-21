@@ -369,61 +369,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni - Contrat de réacteurs pour sous-marins Rolls Royce",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    826
-   ],
-   "resume": "Rolls-Royce a remporté un contrat de 600 millions de livres sterling portant sur les réacteurs de sous-marins avec la Royal Navy.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Motley Fool",
-   "lien": "https://www.fool.com/investing/2026/12/16/rolls-royce-wins-600-million-pound-submarine-reactor-contract-with-the-royal-navy/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "France : La DGA lance la préparation d'un missile balistique conventionnel",
-   "cat": "programme",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    250
-   ],
-   "resume": "La Direction générale de l'armement (DGA) française a lancé la préparation d'un programme de missile balistique conventionnel destiné à la frappe dans la profondeur.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Mer et Marine",
-   "lien": "https://www.meretmarine.com/fr/defense/la-dga-lance-la-preparation-d-un-missile-balistique-conventionnel-de-frappe-dans-la-profondeur/?long_form=49217",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "États-Unis - DroneShield : Livraison d'équipements anti-drones à l'US Air Force",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    36,
-    840
-   ],
-   "resume": "L'entreprise DroneShield a livré des équipements de lutte anti-drone au commandement de l'US Air Force au Moyen-Orient.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/16/droneshield-counter-drone-equipment/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-15",
    "date_incertaine": false,
    "titre": "États-Unis - Heaviside : Livraison de munitions rôdeuses miniaturisées aux Marines",
@@ -440,48 +385,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-17",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "Le Danemark commande des missiles JSM pour 2,4 milliards de couronnes norvégiennes",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    208,
-    578
-   ],
-   "resume": "Le Danemark a passé commande de missiles Naval Strike Missile (JSM) pour un montant de 2,4 milliards de couronnes norvégiennes.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Nordic Defence Sector",
-   "lien": "https://nordicdefencesector.com/fr/article/denmark-orders-jsm-for-24-billion-nok",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "Rheinmetall : commande du système de défense antiaérienne Skyranger 35 par un client international",
-   "cat": "vente",
-   "domaine": "Anti-drone",
-   "pays": [
-    276
-   ],
-   "resume": "L'entreprise Rheinmetall a remporté une commande portant sur son système de défense antiaérienne mobile à courte portée Skyranger 35 de la part d'un client international non divulgué.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/16/rheinmetall-skyranger-order/",
-   "autres_liens": [
-    {
-     "media": "Оборонка",
-     "lien": "https://oboronka.mezha.ua/en/rheinmetall-otrimav-zamovlennya-na-skyranger-35-318313/"
-    }
-   ],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
   },
   {
    "date": "2026-12-16",
@@ -630,25 +533,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni - Contrats de 2,5 milliards de livres avec Thales",
-   "cat": "vente",
-   "domaine": "Armement",
-   "pays": [
-    826,
-    250
-   ],
-   "resume": "Le ministère de la Défense britannique et l'entreprise Thales ont conclu des contrats d'une valeur totale de 2,5 milliards de livres.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Action on Armed Violence - AOAV",
-   "lien": "https://aoav.org.uk/2026/thales-ministry-of-defence-contracts/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-20",
-   "statut": "valide"
-  },
-  {
    "date": "2023-09-01",
    "date_incertaine": false,
    "titre": "États-Unis - Programme du char M1E3 Abrams",
@@ -665,26 +549,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-21",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-21",
-   "date_incertaine": false,
-   "titre": "Danemark : commande globale de systèmes SAMP/T et de missiles Aster",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    208,
-    250,
-    380
-   ],
-   "resume": "Le Danemark a passé une commande globale portant sur des systèmes de défense aérienne SAMP/T et des missiles Aster. Le montant de cette acquisition est estimé à environ sept milliards d'euros.",
-   "incomplet": false,
-   "src": "C",
-   "media": "La Tribune",
-   "lien": "https://www.latribune.fr/article/defense-aerospatiale/defense/2322969271174314/samp-t-et-missiles-aster-au-danemark-une-commande-globale-estimee-a-sept-milliards-deuros-environ",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-21",
-   "statut": "valide"
   }
  ]
 }
