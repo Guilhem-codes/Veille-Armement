@@ -389,61 +389,6 @@
   {
    "date": "2026-12-16",
    "date_incertaine": false,
-   "titre": "Pays-Bas : Commande de radars GM200 MM/C supplémentaires à Thales",
-   "cat": "vente",
-   "domaine": "Électronique",
-   "pays": [
-    528,
-    250
-   ],
-   "resume": "Les Pays-Bas ont commandé des radars multi-missions GM200 MM/C supplémentaires auprès de l'entreprise Thales. Cette acquisition permet à l'Armée de l'air royale néerlandaise de continuer à étendre et moderniser ses défenses aériennes intégrées.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/thales-to-deliver-additional-gm200-mm-c-radars-to-royal-netherlands-air-force-for-integrated-air-defence/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "Nouvelle-Zélande : Essais du bateau-drone rapide SM300 par la Marine",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    554
-   ],
-   "resume": "La Marine royale néo-zélandaise a testé un bateau-drone de conception locale, le SM300, capable d'atteindre une vitesse de 90 km/h sur l'eau. Ces essais menés sur le lac Moawhango visent à évaluer l'utilisation de navires non armés rapides pour la surveillance maritime et l'interception.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/new-zealand-navy-tests-high-speed-drone-boat-for-interception/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
-   "titre": "États-Unis : Attribution d'un contrat anti-drone de 200 millions de dollars à une filiale de Motorola Solutions",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "Une filiale de Motorola Solutions a remporté un contrat d'une valeur maximale de 200 millions de dollars portant sur des équipements de lutte anti-drone pour les forces américaines.",
-   "incomplet": false,
-   "src": "C",
-   "media": "StreetInsider",
-   "lien": "https://www.streetinsider.com/Corporate+News/Motorola+Solutions+unit+wins+up+to+%24200M+U.S.+counter-drone+contract/27484617.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-17",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-16",
-   "date_incertaine": false,
    "titre": "Grèce : Inauguration d'une usine de drones près d'Athènes",
    "cat": "nouveau",
    "domaine": "Drones",

@@ -5774,6 +5774,32 @@
    "summary": "Le Danemark a passé une commande globale portant sur des systèmes de défense aérienne SAMP/T et des missiles Aster. Le montant de cette acquisition est estimé à environ sept milliards d'euros.",
    "source": "La Tribune",
    "url": "https://www.latribune.fr/article/defense-aerospatiale/defense/2322969271174314/samp-t-et-missiles-aster-au-danemark-une-commande-globale-estimee-a-sept-milliards-deuros-environ"
+  },
+  {
+   "id": "a-432",
+   "date": "2026-12-16",
+   "pays": [
+    554
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Nouvelle-Zélande : Essais du bateau-drone rapide SM300 par la Marine",
+   "summary": "La Marine royale néo-zélandaise a testé un bateau-drone de conception locale, le SM300, capable d'atteindre une vitesse de 90 km/h sur l'eau. Ces essais menés sur le lac Moawhango visent à évaluer l'utilisation de navires non armés rapides pour la surveillance maritime et l'interception.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/new-zealand-navy-tests-high-speed-drone-boat-for-interception/"
+  },
+  {
+   "id": "a-433",
+   "date": "2026-12-16",
+   "pays": [
+    840
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "États-Unis : Attribution d'un contrat anti-drone de 200 millions de dollars à une filiale de Motorola Solutions",
+   "summary": "Une filiale de Motorola Solutions a remporté un contrat d'une valeur maximale de 200 millions de dollars portant sur des équipements de lutte anti-drone pour les forces américaines.",
+   "source": "StreetInsider",
+   "url": "https://www.streetinsider.com/Corporate+News/Motorola+Solutions+unit+wins+up+to+%24200M+U.S.+counter-drone+contract/27484617.html"
   }
  ]
 }
