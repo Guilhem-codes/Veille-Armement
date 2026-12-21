@@ -5421,6 +5421,46 @@
    "summary": "La Turquie s'apprête à lancer prochainement la production en série de son système de missile de défense aérienne à plus longue portée. Aucun détail supplémentaire sur les quantités ou les délais précis n'est fourni dans l'article.",
    "source": "Daily Sabah",
    "url": "https://www.dailysabah.com/business/economy/turkiyes-longer-range-air-defense-missile-to-start-mass-production-soon"
+  },
+  {
+   "id": "a-406",
+   "date": "2026-12-17",
+   "pays": [
+    840,
+    364
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "General Atomics - Relance de la production du drone Reaper",
+   "summary": "L'industriel General Atomics a annoncé relancer la production du drone Reaper en dépit des pertes subies en Iran.",
+   "source": "Génération NT",
+   "url": "https://www.generation-nt.com/actualites/general-atomics-relance-production-reaper-2086274"
+  },
+  {
+   "id": "a-407",
+   "date": "2026-12-17",
+   "pays": [
+    250
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "France (DGA) et MBDA - Commande d'une nouvelle version du missile SCALP",
+   "summary": "La Direction générale de l'armement (DGA) a passé commande auprès de MBDA pour une nouvelle version du missile de croisière SCALP.",
+   "source": "Bourse Direct",
+   "url": "https://www.boursedirect.fr/en/news/category/actualites-financieres/la-dga-commande-une-nouvelle-version-du-missile-scalp-a-mbda-zone-bourse-3da7a9d75b9dc92ccf7bbedadc3742575d4fe67d"
+  },
+  {
+   "id": "a-408",
+   "date": "2026-12-17",
+   "pays": [
+    276
+   ],
+   "cat": "vente",
+   "domaine": "Munitions",
+   "title": "Allemagne : Rheinmetall engrange une commande majeure de munitions d'artillerie",
+   "summary": "Rheinmetall a annoncé une commande majeure de munitions d'artillerie passée dans le cadre d'un accord-cadre existant. Le montant précis et le client final ne sont pas détaillés dans le communiqué.",
+   "source": "Rheinmetall",
+   "url": "https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-17-major-order-for-rheinmetall-call-off-artillery-ammunition-under-a-framework-agreement"
   }
  ]
 }

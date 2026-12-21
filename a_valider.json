@@ -614,24 +614,6 @@
   {
    "date": "2026-12-17",
    "date_incertaine": false,
-   "titre": "Lockheed Martin : Prototype du système de gestion de combat pour Guam",
-   "cat": "programme",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Lockheed Martin a reçu un contrat pour le prototype de la suite de gestion de combat du système de défense de Guam.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Asia Pacific Security Magazine",
-   "lien": "https://www.asiapacificsecuritymagazine.com/lockheed-martin-awarded-contract-for-guam-defense-system-battle-management-suite-prototype/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
    "titre": "Rheinmetall : Commande de munitions d'artillerie pour l'Allemagne",
    "cat": "vente",
    "domaine": "Munitions",
@@ -697,61 +679,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-18",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "General Atomics - Relance de la production du drone Reaper",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    840,
-    364
-   ],
-   "resume": "L'industriel General Atomics a annoncé relancer la production du drone Reaper en dépit des pertes subies en Iran.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Génération NT",
-   "lien": "https://www.generation-nt.com/actualites/general-atomics-relance-production-reaper-2086274",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "France (DGA) et MBDA - Commande d'une nouvelle version du missile SCALP",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    250
-   ],
-   "resume": "La Direction générale de l'armement (DGA) a passé commande auprès de MBDA pour une nouvelle version du missile de croisière SCALP.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Bourse Direct",
-   "lien": "https://www.boursedirect.fr/en/news/category/actualites-financieres/la-dga-commande-une-nouvelle-version-du-missile-scalp-a-mbda-zone-bourse-3da7a9d75b9dc92ccf7bbedadc3742575d4fe67d",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Allemagne : Rheinmetall engrange une commande majeure de munitions d'artillerie",
-   "cat": "vente",
-   "domaine": "Munitions",
-   "pays": [
-    276
-   ],
-   "resume": "Rheinmetall a annoncé une commande majeure de munitions d'artillerie passée dans le cadre d'un accord-cadre existant. Le montant précis et le client final ne sont pas détaillés dans le communiqué.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Rheinmetall",
-   "lien": "https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-17-major-order-for-rheinmetall-call-off-artillery-ammunition-under-a-framework-agreement",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
   },
   {
    "date": "2026-12-17",
