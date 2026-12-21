@@ -614,56 +614,6 @@
   {
    "date": "2026-12-17",
    "date_incertaine": false,
-   "titre": "Rheinmetall : Commande de munitions d'artillerie pour l'Allemagne",
-   "cat": "vente",
-   "domaine": "Munitions",
-   "pays": [
-    276
-   ],
-   "resume": "Rheinmetall a décroché un contrat de munitions d'artillerie pour l'Allemagne d'un montant de 1,07 milliard de dollars.",
-   "incomplet": false,
-   "src": "C",
-   "media": "marketscreener.com",
-   "lien": "https://www.marketscreener.com/news/rheinmetall-secures-1-07-billion-german-artillery-ammunition-contract-ce7850ddd88ff12d",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Israël et Allemagne - Contrat de missiles de 4,7 milliards d'euros",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    376,
-    276
-   ],
-   "resume": "Israël a signé un contrat de 4,7 milliards d'euros pour fournir des missiles à l'Allemagne. Ce contrat historique inclut également la mise en place d'une production de missiles sur le sol allemand par l'industriel Elbit Systems.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Euronews.com",
-   "lien": "https://www.euronews.com/2026/12/17/israel-signs-47-billion-deal-to-supply-germany-with-missiles",
-   "autres_liens": [
-    {
-     "media": "L'Humanité",
-     "lien": "https://www.humanite.fr/monde/allemagne/lallemagne-conclut-avec-israel-un-contrat-darmement-hors-norme-de-pres-de-5-milliards-de-dollars"
-    },
-    {
-     "media": "Defence Industry Europe",
-     "lien": "https://defence-industry.eu/israels-elbit-systems-wins-largest-deal-in-its-history-with-4-9-billion-missile-contracts-from-germany/"
-    },
-    {
-     "media": "Al-Monitor",
-     "lien": "https://www.al-monitor.com/originals/2026/12/israel-inks-5b-missile-deal-germany-one-its-biggest-export-agreements"
-    }
-   ],
-   "ajoute_le": "2026-12-18",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
    "titre": "UE et Ukraine - Pacte de défense pour les drones et la défense antimissile",
    "cat": "programme",
    "domaine": "Drones",
@@ -679,25 +629,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-18",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-17",
-   "date_incertaine": false,
-   "titre": "Allemagne et Israël : Accord de 5 milliards de dollars pour l'acquisition de missiles",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    276,
-    376
-   ],
-   "resume": "L'Allemagne a signé un accord d'un montant de 5 milliards de dollars avec Israël pour l'acquisition de missiles, qualifié de nouvel accord historique après de précédentes transactions majeures.",
-   "incomplet": false,
-   "src": "C",
-   "media": "BFM",
-   "lien": "https://www.bfmtv.com/economie/entreprises/defense/un-accord-historique-apres-le-plus-gros-contrat-d-armement-de-l-histoire-d-israel-l-allemagne-signe-un-nouveau-cheque-de-5-milliards-de-dollars-pour-s-offrir-des-missiles_AD-202612170671.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-18",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-17",
