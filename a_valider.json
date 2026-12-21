@@ -1050,44 +1050,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-18",
-   "date_incertaine": false,
-   "titre": "Danemark - Contrat pour des systèmes de défense aérienne Eurosam",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    208,
-    250,
-    380
-   ],
-   "resume": "Le Danemark a signé un contrat pour l'acquisition de systèmes de défense aérienne et antimissile auprès d'Eurosam. Aucun détail chiffré précis ou calendrier de livraison n'a été communiqué dans l'immédiat.",
-   "incomplet": true,
-   "src": "B",
-   "media": "Aviation Week",
-   "lien": "https://aviationweek.com/defense/missile-defense-weapons/denmark-signs-contract-eurosam-air-missile-defense-systems",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-19",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-18",
-   "date_incertaine": false,
-   "titre": "Ukraine - Dévoilement d'un viseur d'arme permettant de voir dans les coins",
-   "cat": "nouveau",
-   "domaine": "Armement",
-   "pays": [
-    804
-   ],
-   "resume": "L'Ukraine a dévoilé un nouveau modèle de viseur pour fusil qui permet aux soldats de voir et de tirer autour des angles et des coins. Ce dispositif technologique vise à renforcer la sécurité et l'efficacité des troupes en combat urbain.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Defense News",
-   "lien": "https://www.defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-19",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-16",
    "date_incertaine": false,
    "titre": "Motorola Solutions - Contrat de défense anti-drones",
