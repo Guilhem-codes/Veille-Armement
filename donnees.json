@@ -5893,6 +5893,45 @@
    "summary": "La France a sélectionné huit équipes européennes pour développer de nouveaux projets de drones intercepteurs dans le cadre de ses initiatives de défense anti-drone.",
    "source": "AeroTime",
    "url": "https://www.aerotime.aero/articles/france-elisa-interceptor-drone-eight-teams"
+  },
+  {
+   "id": "a-441",
+   "date": "2026-12-14",
+   "pays": [
+    376
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Rafael - Missile de croisière SUPER ICE",
+   "summary": "L'industriel Rafael a dévoilé son nouveau missile de croisière baptisé SUPER ICE.",
+   "source": "FW-MAG Future Warfare Magazine",
+   "url": "https://www.fw-mag.com/shownews/1406/rafael-unveils-its-new-super-ice-cruise-missile"
+  },
+  {
+   "id": "a-442",
+   "date": "2026-12-14",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "title": "États-Unis : Oshkosh Defense sélectionné comme second fournisseur de JLTV pour le Corps des Marines",
+   "summary": "Oshkosh Defense a obtenu un contrat pour servir de second fournisseur de véhicules JLTV pour le Corps des Marines des États-Unis. L'entreprise a proposé une offre de transition pour livrer les véhicules en moins d'un an, en raison des retards accumulés par son concurrent AM General.",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/12/oshkosh-defense-tapped-as-second-jltv-supplier-for-marine-corps-firm-says/"
+  },
+  {
+   "id": "a-443",
+   "date": "2026-12-14",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "États-Unis : Le drone FQ-44 dirigé par un F-15EX tire un missile AIM-120 sur une cible réelle",
+   "summary": "Dans le cadre d'une étape majeure pour le programme de drones CCA (Collaborative Combat Aircraft), un F-15EX a ordonné à un drone FQ-44 de tirer un missile AIM-120 sur une cible réelle.",
+   "source": "TWZ",
+   "url": "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program"
   }
  ]
 }
