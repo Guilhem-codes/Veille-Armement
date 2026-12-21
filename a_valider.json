@@ -4,24 +4,6 @@
   {
    "date": "2026-12-14",
    "date_incertaine": false,
-   "titre": "France - Sélection de huit équipes européennes pour des drones intercepteurs",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    250
-   ],
-   "resume": "La France a sélectionné huit équipes européennes pour développer de nouveaux projets de drones intercepteurs dans le cadre de ses initiatives de défense anti-drone.",
-   "incomplet": false,
-   "src": "C",
-   "media": "AeroTime",
-   "lien": "https://www.aerotime.aero/articles/france-elisa-interceptor-drone-eight-teams",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-15",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-14",
-   "date_incertaine": false,
    "titre": "JIATF-401 et D-Fend Solutions - Contrat anti-drone",
    "cat": "antidrone",
    "domaine": "Anti-drone",
