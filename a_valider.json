@@ -1052,42 +1052,6 @@
   {
    "date": "2026-12-18",
    "date_incertaine": false,
-   "titre": "France : Réception du troisième avion léger de renseignement VADOR",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    250
-   ],
-   "resume": "L'armée de l'Air et de l'Espace a reçu son troisième Avion léger de surveillance et de renseignement (ALSR) VADOR. Cet appareil complète les capacités apportées par les drones MALE MQ-9A Reaper et les autres moyens de guerre électronique.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Zone Militaire",
-   "lien": "https://www.opex360.com/2026/12/18/larmee-de-lair-de-lespace-a-enfin-recu-son-troisieme-avion-leger-de-renseignement-vador/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-19",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-18",
-   "date_incertaine": false,
-   "titre": "États-Unis : Livraison du 27e sous-marin nucléaire de la classe Virginia",
-   "cat": "nouveau",
-   "domaine": "Naval",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Huntington Ingalls Industries a livré le sous-marin nucléaire d'attaque Arkansas à l'Armada des États-Unis. Il s'agit du 27e submersible de la classe Virginia remis à la marine américaine, qui attend encore 22 autres unités des variantes Block IV.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Zona Militar",
-   "lien": "https://www.zona-militar.com/2026/12/19/la-armada-de-ee-uu-recibe-su-27-o-submarino-nuclear-de-la-clase-virginia-mientras-aguarda-la-entrega-de-otros-22/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-19",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-18",
-   "date_incertaine": false,
    "titre": "Danemark - Contrat pour des systèmes de défense aérienne Eurosam",
    "cat": "vente",
    "domaine": "Missiles et défense aérienne",
@@ -1635,44 +1599,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-19",
-   "date_incertaine": false,
-   "titre": "Allemagne : acquisition de 50 % de KNDS",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    276,
-    250
-   ],
-   "resume": "L'Allemagne a signé l'acquisition de 50 % de l'entreprise d'armement KNDS. Cette opération capitalistique renforce la structure industrielle terrestre européenne.",
-   "incomplet": false,
-   "src": "A",
-   "media": "Bourse Direct",
-   "lien": "https://www.boursedirect.fr/en/news/category/economie/armement-l-allemagne-signe-l-acquisition-de-50-de-knds-afp-3670ddb5d6b73f76a2040a8acac9010e57af5c49",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-21",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-19",
-   "date_incertaine": false,
-   "titre": "Turquie - Vente de 30 hélicoptères ATAK au Pakistan",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    792,
-    586
-   ],
-   "resume": "La Turquie a vendu 30 hélicoptères ATAK au Pakistan dans le cadre de ce qui est présenté comme la plus grande exportation de défense de son histoire.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Yeni Safak English",
-   "lien": "https://en.yenisafak.com/economy/turkey-to-send-30-atak-helicopters-to-pakistan-in-largest-ever-defense-export-3436246",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-21",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-18",
    "date_incertaine": false,
    "titre": "Brésil - Commande de 16 chasseurs Gripen E/F à Saab",
@@ -1695,24 +1621,6 @@
    ],
    "ajoute_le": "2026-12-21",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-19",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni - Équipement d'un quad électrique par une firme britannique avec un lance-roquettes",
-   "cat": "nouveau",
-   "domaine": "Terrestre",
-   "pays": [
-    826
-   ],
-   "resume": "Une entreprise britannique a armé son quad à pédales et à assistance électrique avec un lance-roquettes.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defence Blog",
-   "lien": "https://defence-blog.com/british-firm-arms-its-pedal-electric-quad-with-rocket-launcher/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-21",
-   "statut": "valide"
   },
   {
    "date": "2026-12-18",
