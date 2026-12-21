@@ -5945,6 +5945,59 @@
    "summary": "Israël a attribué à Elbit Systems un contrat d'une valeur de 500 millions de dollars pour le développement et la fourniture d'un système laser monté sur aéronef.",
    "source": "Haaretz",
    "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-14/ty-article/.premium/israel-awards-elbit-500-million-contract-for-aircraft-mounted-laser-system/000001a2-7403-dfbc-abab-fcbf887e0000"
+  },
+  {
+   "id": "a-445",
+   "date": "2026-12-12",
+   "pays": [
+    616,
+    276
+   ],
+   "cat": "vente",
+   "domaine": "Drones",
+   "title": "Pologne - Drones Vector AI de Quantum Systems",
+   "summary": "L'agence d'armement polonaise a signé un contrat avec le fabricant allemand Quantum Systems pour l'acquisition de plusieurs dizaines de drones de reconnaissance Vector AI. Les livraisons doivent intervenir avant la fin de l'année, marquant l'entrée de l'entreprise sur le marché de la défense polonais.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/german-drone-maker-quantum-systems-enters-polish-market/"
+  },
+  {
+   "id": "a-446",
+   "date": "2025-12-08",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "États-Unis : Essai en vol à haute vitesse pour le missile HAVOC",
+   "summary": "L'entreprise Ursa Major, basée au Colorado, a réalisé un test en vol à haute vitesse de son système de missile HAVOC depuis le centre de vol de la Wallops de la NASA en Virginie. Ce vol financé sur fonds propres a démontré l'intégration du véhicule à haute vitesse et permis de collecter des données pour la phase suivante du programme.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/havoc-missile-completes-high-speed-flight-test-at-wallops/"
+  },
+  {
+   "id": "a-447",
+   "date": "2025-12-08",
+   "pays": [
+    191
+   ],
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "title": "Croatie : Présentation du véhicule sans pilote GROM",
+   "summary": "Le ministre croate de la Défense, Ivan Anušić, a visité une équipe de jeunes ingénieurs le 8 décembre. Ces derniers ont présenté leur dernier projet en robotique, le GROM, une plateforme chenillée sans pilote pesant environ 1,5 tonne métrique.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/croatian-startup-shows-grom-unmanned-vehicle/"
+  },
+  {
+   "id": "a-448",
+   "date": "2023-09-01",
+   "pays": [
+    840
+   ],
+   "cat": "programme",
+   "domaine": "Terrestre",
+   "title": "États-Unis - Programme du char M1E3 Abrams",
+   "summary": "L'armée américaine a choisi le M1E3 comme prochaine version de son char de combat principal Abrams. Ce modèle redessiné est plus léger, dispose d'une motorisation hybride et d'un équipage de trois personnes, remplaçant la mise à niveau SEPv4 prévue.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/20/m1e3-abrams-the-us-armys-next-tank-explained/"
   }
  ]
 }
