@@ -1732,67 +1732,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-20",
-   "date_incertaine": false,
-   "titre": "États-Unis - Contrat de 500 millions de dollars attribué à Dzyne Technologies pour la lutte anti-drone",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'armée de terre des États-Unis a signé un contrat d'une valeur de 500 millions de dollars avec l'entreprise Dzyne Technologies. Cet accord porte sur la fourniture de solutions et d'équipements de lutte anti-drone.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Envanter Medya",
-   "lien": "https://envantermedya.com/es/es-ejercito-eeuu-dzyne-technologies-500-millones/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-21",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-20",
-   "date_incertaine": false,
-   "titre": "Chine - Observation d'un nouveau prototype d'avion de chasse monomoteur mystérieux",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    156
-   ],
-   "resume": "Une courte vidéo publiée sur les réseaux sociaux chinois montre un chasseur monomoteur inconnu jusqu'alors. Les analystes spéculent sur la possibilité qu'il s'agisse d'un nouvel appareil à capacité de décollage court et d'atterrissage vertical (STOVL).",
-   "incomplet": true,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/mystery-single-engine-fighter-jet-spotted-in-southwestern-china/",
-   "autres_liens": [
-    {
-     "media": "Defence Security Asia",
-     "lien": "https://defencesecurityasia.com/pesawat-pejuang-misteri-china-pesaing-f35b/"
-    }
-   ],
-   "ajoute_le": "2026-12-21",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-20",
-   "date_incertaine": false,
-   "titre": "Arabie saoudite / Afrique du Sud / États-Unis - Acquisition du radar passif CSIR par l'entreprise saoudienne ACES Defence",
-   "cat": "vente",
-   "domaine": "Électronique",
-   "pays": [
-    682,
-    710,
-    840
-   ],
-   "resume": "La société saoudienne ACES Defence a signé pour l'acquisition du radar passif CSIR destiné à un usage civil. Cet accord fait suite à un précédent contrat de licence conclu en 2025 avec la société américaine Adler Aerospace.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Military Africa",
-   "lien": "https://www.military.africa/2026/12/csir-passive-radar-aces-defence-saudi-arabia-adler-aerospace/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-21",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-18",
    "date_incertaine": false,
    "titre": "Brésil - Commande de 16 chasseurs Gripen supplémentaires",
@@ -1810,24 +1749,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-21",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-20",
-   "date_incertaine": false,
-   "titre": "États-Unis - Attributions d'un contrat de 921 millions de dollars à Hermeus par le DIU pour des avions à grande vitesse",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    840
-   ],
-   "resume": "La Defense Innovation Unit (DIU) américaine a attribué un contrat d'une valeur de 921 millions de dollars à l'entreprise Hermeus. Ce financement est destiné à des travaux de recherche et développement sur des aéronefs à grande vitesse.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Israel Defense",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TTXRUMXVBNW4yS2ZwbmlHZU51bjcta0VwQkVremJ3V3JmVG5VTk81S0NEcEJGUnFSWTNfaGZMblljQU83Sm5GNjh0RVdadWZnY1hxOFNQMHU?oc=5",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-21",
-   "statut": "valide"
   },
   {
    "date": "2026-12-20",
