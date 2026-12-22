@@ -1,41 +1,4 @@
 {
  "mise_a_jour": "2026-12-22",
- "propositions": [
-  {
-   "date": "2026-12-19",
-   "date_incertaine": false,
-   "titre": "États-Unis : Annonces de réductions de commandement et d'un nouveau commandement IA",
-   "cat": "programme",
-   "domaine": "Électronique",
-   "pays": [
-    840
-   ],
-   "resume": "Pete Hegseth annonce une réduction de 20 % des officiers militaires supérieurs ainsi que la création d'un nouveau commandement dédié à l'intelligence artificielle.",
-   "incomplet": false,
-   "src": "C",
-   "media": "ABC News - Breaking News, Latest News and Videos",
-   "lien": "https://abcnews.com/Politics/hegseth-targets-militarys-top-brass-deeper-cuts-officials/story?id=136867592",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-22",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-21",
-   "date_incertaine": false,
-   "titre": "Inde : Contrat de 500 crores pour les communications de l'armée",
-   "cat": "vente",
-   "domaine": "Électronique",
-   "pays": [
-    356
-   ],
-   "resume": "Le ministère de la Défense indien a signé un contrat d'une valeur de 500 crores de roupies afin de renforcer et de moderniser le système de communication de l'armée indienne.",
-   "incomplet": false,
-   "src": "C",
-   "media": "APAC Media",
-   "lien": "https://apacnewsnetwork.com/2023/06/defence-ministry-signs-%E2%82%B9500-crore-contract-to-strengthen-indian-armys-communication-system/defence-ministry-signs-%E2%82%B9500-crore-contract-to-strengthen-indian-armys-communication-system/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-22",
-   "statut": "valide"
-  }
- ]
+ "propositions": []
 }
