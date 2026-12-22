@@ -6145,6 +6145,58 @@
    "summary": "L'entreprise HD Hyundai Heavy Industries a livré en avance le destroyer Aegis de 8 200 tonnes 'Dasan Jeong Yak-yong' à la marine sud-coréenne.",
    "source": "BigGo Finance",
    "url": "https://finance.biggo.com/news/405bf02a-324d-459d-8df2-fffe781db17a"
+  },
+  {
+   "id": "a-460",
+   "date": "2026-12-21",
+   "pays": [
+    410
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Corée du Sud : Hanwha Aerospace décroche un contrat de défense aérienne de 861,2 milliards de wons",
+   "summary": "Hanwha Aerospace a remporté un contrat majeur dans le domaine de la défense aérienne d'une valeur de 861,2 milliards de wons. Ce nouveau contrat vient conforter le carnet de commandes de l'industriel sud-coréen.",
+   "source": "www.thelec.net",
+   "url": "https://www.thelec.net/news/articleView.html?idxno=16642"
+  },
+  {
+   "id": "a-461",
+   "date": "2026-12-21",
+   "pays": [
+    276
+   ],
+   "cat": "vente",
+   "domaine": "Spatial",
+   "title": "Allemagne : Airbus obtient un contrat de la Bundeswehr pour deux satellites d'alerte avancée GEO IR",
+   "summary": "Airbus s'est vu attribuer un contrat par la Bundeswehr pour la fourniture de deux satellites d'alerte avancée géostationnaires à infrarouge (GEO IR). Ces équipements doivent renforcer les capacités de surveillance et d'alerte précoce de l'armée allemande.",
+   "source": "Janes Defence Intelligence",
+   "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/airbus-awarded-bundeswehr-contract-for-two-geo-ir-early-warning-satellites"
+  },
+  {
+   "id": "a-462",
+   "date": "2026-12-21",
+   "pays": [
+    246
+   ],
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "title": "Finlande : Patria livre son 500e véhicule 6x6 dans le cadre du programme CAVS",
+   "summary": "L'entreprise Patria a annoncé la livraison de son 500e véhicule blindé 6x6 dans le cadre du programme multinational CAVS (Common Armoured Vehicle System). Cette étape marque une production et une diffusion importantes du véhicule auprès des nations participantes.",
+   "source": "Defensehere",
+   "url": "https://defensehere.com/en/patria-delivers-500th-6x6-vehicle-under-cavs/"
+  },
+  {
+   "id": "a-463",
+   "date": "2026-12-21",
+   "pays": [
+    643
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Russie - Livraison de drones KUB par Kalachnikov",
+   "summary": "Le groupe Kalachnikov a achevé la livraison de son plan annuel de drones suicides KUB à destination des forces russes. Ces munitions télécommandées sont destinées à être utilisées dans le cadre du conflit en Ukraine.",
+   "source": "Periódico Zócalo",
+   "url": "https://www.zocalo.com.mx/kalashnikov-cumple-el-plan-anual-de-entrega-a-rusia-de-drones-kub-para-la-guerra-en-ucrania/"
   }
  ]
 }
