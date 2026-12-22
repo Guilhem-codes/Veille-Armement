@@ -6197,6 +6197,86 @@
    "summary": "Le groupe Kalachnikov a achevé la livraison de son plan annuel de drones suicides KUB à destination des forces russes. Ces munitions télécommandées sont destinées à être utilisées dans le cadre du conflit en Ukraine.",
    "source": "Periódico Zócalo",
    "url": "https://www.zocalo.com.mx/kalashnikov-cumple-el-plan-anual-de-entrega-a-rusia-de-drones-kub-para-la-guerra-en-ucrania/"
+  },
+  {
+   "id": "a-464",
+   "date": "2026-12-21",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "title": "États-Unis - Contrat du Pentagone pour une start-up d'avions hypersoniques",
+   "summary": "Une entreprise spécialisée dans les aéronefs hypersoniques basée à El Segundo a décroché un contrat de 900 millions de dollars auprès du Pentagone.",
+   "source": "Los Angeles Times",
+   "url": "https://www.latimes.com/business/story/2026-12-21/el-segundo-hypersonic-aircraft-startup-scores-900-million-pentagon-contract"
+  },
+  {
+   "id": "a-465",
+   "date": "2026-12-21",
+   "pays": [
+    276,
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Allemagne - Achat de nouveaux systèmes de missiles Patriot montés sur camion à Raytheon",
+   "summary": "L'Allemagne a passé un contrat avec l'industriel américain Raytheon pour l'acquisition de nouveaux systèmes de missiles Patriot montés sur camion afin de renforcer sa défense aérienne.",
+   "source": "Overt Defense -",
+   "url": "https://www.overtdefense.com/2026/12/21/germany-contracts-raytheon-for-new-truck-mounted-patriot-missile-systems/"
+  },
+  {
+   "id": "a-466",
+   "date": "2026-12-21",
+   "pays": [
+    792,
+    840
+   ],
+   "cat": "programme",
+   "domaine": "Naval",
+   "title": "Turquie et États-Unis - Accord entre DESAN Shipyard et East Coast Repair",
+   "summary": "Le chantier naval turc DESAN et l'entreprise américaine East Coast Repair ont signé un protocole d'accord (MoU) dans le but de collaborer sur le programme de frégates de l'US Navy.",
+   "source": "Business Insider",
+   "url": "https://markets.businessinsider.com/release/328947/desan-shipyard-and-east-coast-repair-sign-mou-to-pursue-u-s--navy-frigate-program-x6o893"
+  },
+  {
+   "id": "a-467",
+   "date": "2026-12-21",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "title": "États-Unis : OPTX remporte un contrat d'optique pour véhicules blindés de l'US Army",
+   "summary": "L'entreprise OPTX a remporté un contrat auprès de l'US Army pour la fourniture d'optiques destinées aux véhicules blindés.",
+   "source": "GuruFocus",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYmZFQXNfTk03bnN1eXc2Rmw0cElXdWJBYlBpVmxlUVNQWXoxb0ZyaWRxR056QmNjWXk5UWtSODctZDNHTU5vaFlOUXRYd25qRUhZOWZreGgxbkVZSHNzQUtLSzRMelo0bnJNaGc0di13Q1FGMm1DcTV1R21PbzNQaDVpSTVLV05vcWtMd3Y3ZWtLQQ?oc=5"
+  },
+  {
+   "id": "a-468",
+   "date": "2026-12-21",
+   "pays": [
+    804
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Ukraine : Tests de drones kamikazes dotés de charges militaires spécifiques",
+   "summary": "L'entreprise ukrainienne Fire Point a testé des drones équipés de nouvelles têtes explosives conçues spécifiquement pour détruire des structures, face à des cibles grandeur nature reproduisant le pont de Kertch.",
+   "source": "TWZ",
+   "url": "https://www.twz.com/news-features/ukraine-has-kamikaze-drones-with-warheads-designed-specifically-to-sever-the-kerch-bridge"
+  },
+  {
+   "id": "a-469",
+   "date": "2026-12-21",
+   "pays": [
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "title": "Chine : Essais potentiels d'un nouvel avion de chasse furtif à atterrissage vertical",
+   "summary": "Des interrogations et observations émergent concernant de possibles essais menés par la Chine sur un nouvel avion de chasse furtif doté de capacités d'atterrissage vertical.",
+   "source": "South China Morning Post",
+   "url": "https://amp.scmp.com/news/china/military/article/3378872/mystery-chinese-jet-fuels-speculation-over-vertical-landing-stealth-fighter"
   }
  ]
 }
