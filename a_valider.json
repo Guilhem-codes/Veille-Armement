@@ -2,25 +2,6 @@
  "mise_a_jour": "2026-12-22",
  "propositions": [
   {
-   "date": "2026-12-21",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni et États-Unis : Accord entre Truflo Marine (Fairbanks Morse Defense) et Babcock",
-   "cat": "programme",
-   "domaine": "Naval",
-   "pays": [
-    826,
-    840
-   ],
-   "resume": "Fairbanks Morse Defense, à travers sa filiale Truflo Marine, a signé un protocole d'accord (MOU) avec Babcock. Cet accord vise à renforcer la chaîne d'approvisionnement navale, à améliorer la disponibilité de la flotte britannique et à stimuler l'innovation.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Naval News",
-   "lien": "https://www.navalnews.com/naval-news/2026/12/fairbanks-morse-defenses-truflo-marine-signs-mou-with-babcock-to-enhance-support-for-fleet-availability/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-22",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-19",
    "date_incertaine": false,
    "titre": "États-Unis : Annonces de réductions de commandement et d'un nouveau commandement IA",
