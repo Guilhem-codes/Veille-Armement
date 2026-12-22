@@ -1,4 +1,784 @@
 {
- "mise_a_jour": "2026-12-21",
- "propositions": []
+ "mise_a_jour": "2026-12-22",
+ "propositions": [
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni et États-Unis : Accord entre Truflo Marine (Fairbanks Morse Defense) et Babcock",
+   "cat": "programme",
+   "domaine": "Naval",
+   "pays": [
+    826,
+    840
+   ],
+   "resume": "Fairbanks Morse Defense, à travers sa filiale Truflo Marine, a signé un protocole d'accord (MOU) avec Babcock. Cet accord vise à renforcer la chaîne d'approvisionnement navale, à améliorer la disponibilité de la flotte britannique et à stimuler l'innovation.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Naval News",
+   "lien": "https://www.navalnews.com/naval-news/2026/12/fairbanks-morse-defenses-truflo-marine-signs-mou-with-babcock-to-enhance-support-for-fleet-availability/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "France : Fin de la première période de maintenance pour la frégate FDI Amiral Ronarc'h",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    250
+   ],
+   "resume": "La frégate de défense et d'intervention (FDI) Amiral Ronarc'h de la Marine nationale française a achevé sa première période de maintenance à Brest. Naval Group a confirmé que le navire est désormais en mesure de reprendre ses activités en vue de son service actif.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Zona Militar",
+   "lien": "https://www.zona-militar.com/2026/12/22/mas-de-un-ano-despues-de-su-entrega-la-primera-fragata-fdi-de-la-marina-nacional-francesa-se-acerca-al-servicio-activo/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Égypte et France : Suspension de l'acquisition de sous-marins Blacksword Barracuda",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    818,
+    250
+   ],
+   "resume": "L'Égypte aurait suspendu l'approbation de l'achat de quatre sous-marins français Blacksword Barracuda. Cette décision fait suite à des désaccords concernant la construction locale et les droits d'exportation.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Security Asia",
+   "lien": "https://defencesecurityasia.com/mesir-tangguh-kapal-selam-blacksword-barracuda-perancis/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "États-Unis et Israël : Controverse sur un contrat d'armement de 7 milliards de dollars",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    840,
+    376
+   ],
+   "resume": "Un haut responsable démocrate américain conteste un contrat d'armement de 7 milliards de dollars destiné à Israël, reprochant à l'administration de contourner le Congrès. L'accord porte sur une vente d'équipements militaires dont les détails de contournement sont dénoncés.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Türkiye Today",
+   "lien": "https://www.turkiyetoday.com/world/top-us-democrat-challenges-trumps-7b-israel-arms-deal-over-congress-bypass-3234977",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "États-Unis : Ondas décroche un contrat anti-drone pour l'armée",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Ondas a remporté un contrat de lutte anti-drone auprès de l'armée américaine. Ce contrat renforce la position de l'entreprise sur le marché des équipements de défense contre les véhicules aériens sans pilote.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Yahoo Finance",
+   "lien": "https://finance.yahoo.com/markets/stocks/articles/ondas-stock-bull-case-changed-181121317.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : Hanwha Aerospace décroche un contrat de défense aérienne de 861,2 milliards de wons",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    410
+   ],
+   "resume": "Hanwha Aerospace a remporté un contrat majeur dans le domaine de la défense aérienne d'une valeur de 861,2 milliards de wons. Ce nouveau contrat vient conforter le carnet de commandes de l'industriel sud-coréen.",
+   "incomplet": true,
+   "src": "C",
+   "media": "www.thelec.net",
+   "lien": "https://www.thelec.net/news/articleView.html?idxno=16642",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Allemagne : Airbus obtient un contrat de la Bundeswehr pour deux satellites d'alerte avancée GEO IR",
+   "cat": "vente",
+   "domaine": "Spatial",
+   "pays": [
+    276
+   ],
+   "resume": "Airbus s'est vu attribuer un contrat par la Bundeswehr pour la fourniture de deux satellites d'alerte avancée géostationnaires à infrarouge (GEO IR). Ces équipements doivent renforcer les capacités de surveillance et d'alerte précoce de l'armée allemande.",
+   "incomplet": false,
+   "src": "A",
+   "media": "Janes Defence Intelligence",
+   "lien": "https://www.janes.com/defence-intelligence-insights/defence-news/air/airbus-awarded-bundeswehr-contract-for-two-geo-ir-early-warning-satellites",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Finlande : Patria livre son 500e véhicule 6x6 dans le cadre du programme CAVS",
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "pays": [
+    246
+   ],
+   "resume": "L'entreprise Patria a annoncé la livraison de son 500e véhicule blindé 6x6 dans le cadre du programme multinational CAVS (Common Armoured Vehicle System). Cette étape marque une production et une diffusion importantes du véhicule auprès des nations participantes.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defensehere",
+   "lien": "https://defensehere.com/en/patria-delivers-500th-6x6-vehicle-under-cavs/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "France : Commande unilatérale du nouveau missile de croisière SCALP Mk II",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    250
+   ],
+   "resume": "La France a officiellement commandé seule son nouveau missile de croisière SCALP Mk II, poursuivant le programme sans la participation de Londres. Ce nouveau modèle doit succéder aux versions précédentes au sein des forces armées françaises.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Génération NT",
+   "lien": "https://www.generation-nt.com/actualites/scalp-mk2-france-missile-croisiere-londres-2086449",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Brésil - Commande de 16 avions de combat Gripen E/F",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    76,
+    752
+   ],
+   "resume": "Le Brésil a commandé seize avions de combat Gripen E/F supplémentaires auprès du constructeur suédois. Cette commande vient renforcer la flotte de chasse de l'armée de l'air brésilienne.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Zone Militaire",
+   "lien": "https://www.opex360.com/2026/12/21/le-bresil-commande-seize-avions-de-combat-gripen-e-f-de-plus/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Russie - Livraison de drones KUB par Kalachnikov",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    643
+   ],
+   "resume": "Le groupe Kalachnikov a achevé la livraison de son plan annuel de drones suicides KUB à destination des forces russes. Ces munitions télécommandées sont destinées à être utilisées dans le cadre du conflit en Ukraine.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Periódico Zócalo",
+   "lien": "https://www.zocalo.com.mx/kalashnikov-cumple-el-plan-anual-de-entrega-a-rusia-de-drones-kub-para-la-guerra-en-ucrania/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Pérou - Avancée dans l'acquisition de 24 avions F-16",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    604,
+    840
+   ],
+   "resume": "Le Pérou progresse dans son projet d'acquisition de 24 avions de combat F-16. Cette démarche s'inscrit dans le cadre de la modernisation de ses capacités aériennes.",
+   "incomplet": false,
+   "src": "C",
+   "media": "El Eco",
+   "lien": "https://www.eleco.com.ar/interes-general/peru-avanza-en-la-adquisicion-de-24-aviones-de-combate-f-16-block-70",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Corée du Sud - Contrat de production en série pour Hanwha Aerospace",
+   "cat": "vente",
+   "domaine": "Anti-drone",
+   "pays": [
+    410
+   ],
+   "resume": "L'entreprise sud-coréenne Hanwha Aerospace a décroché un contrat de 3e production en série d'une valeur de 861,2 milliards de wons (environ 645 millions de dollars) portant sur des canons anti-aériens et des systèmes de défense anti-drone, baptisés \"Cheonho\" (ou Heavenly Tiger), afin d'élargir les capacités de défense face aux menaces de drones.",
+   "incomplet": false,
+   "src": "C",
+   "media": "BigGo ファイナンス",
+   "lien": "https://finance.biggo.jp/news/84349b44-fe6d-48f7-b9aa-d05cbc416126",
+   "autres_liens": [
+    {
+     "media": "KED Global",
+     "lien": "https://www.kedglobal.com/aerospace-defense/newsView/ked202612210006"
+    }
+   ],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat du Pentagone pour une start-up d'avions hypersoniques",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "Une entreprise spécialisée dans les aéronefs hypersoniques basée à El Segundo a décroché un contrat de 900 millions de dollars auprès du Pentagone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Los Angeles Times",
+   "lien": "https://www.latimes.com/business/story/2026-12-21/el-segundo-hypersonic-aircraft-startup-scores-900-million-pentagon-contract",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Pays-Bas - Extension de contrat pour le système laser anti-drone EOS",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    528,
+    36
+   ],
+   "resume": "Les Pays-Bas ont étendu leur contrat concernant des systèmes laser de lutte anti-drone auprès de l'entreprise EOS pour un montant supplémentaire de 47 millions de dollars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/21/netherlands-counter-drone-laser/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Allemagne - Achat de nouveaux systèmes de missiles Patriot montés sur camion à Raytheon",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    276,
+    840
+   ],
+   "resume": "L'Allemagne a passé un contrat avec l'industriel américain Raytheon pour l'acquisition de nouveaux systèmes de missiles Patriot montés sur camion afin de renforcer sa défense aérienne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Overt Defense -",
+   "lien": "https://www.overtdefense.com/2026/12/21/germany-contracts-raytheon-for-new-truck-mounted-patriot-missile-systems/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Turquie et États-Unis - Accord entre DESAN Shipyard et East Coast Repair",
+   "cat": "programme",
+   "domaine": "Naval",
+   "pays": [
+    792,
+    840
+   ],
+   "resume": "Le chantier naval turc DESAN et l'entreprise américaine East Coast Repair ont signé un protocole d'accord (MoU) dans le but de collaborer sur le programme de frégates de l'US Navy.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Business Insider",
+   "lien": "https://markets.businessinsider.com/release/328947/desan-shipyard-and-east-coast-repair-sign-mou-to-pursue-u-s--navy-frigate-program-x6o893",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "États-Unis : OPTX remporte un contrat d'optique pour véhicules blindés de l'US Army",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise OPTX a remporté un contrat auprès de l'US Army pour la fourniture d'optiques destinées aux véhicules blindés.",
+   "incomplet": true,
+   "src": "C",
+   "media": "GuruFocus",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYmZFQXNfTk03bnN1eXc2Rmw0cElXdWJBYlBpVmxlUVNQWXoxb0ZyaWRxR056QmNjWXk5UWtSODctZDNHTU5vaFlOUXRYd25qRUhZOWZreGgxbkVZSHNzQUtLSzRMelo0bnJNaGc0di13Q1FGMm1DcTV1R21PbzNQaDVpSTVLV05vcWtMd3Y3ZWtLQQ?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "États-Unis : Premier vol remarquable pour le ravitailleur sans pilote MQ-25A Stingray de l'US Navy",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "Le drone ravitailleur MQ-25A Stingray de l'US Navy a réalisé un vol de 875 miles à une altitude de 19 000 pieds lors de son premier vol.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Interesting Engineering",
+   "lien": "https://interestingengineering.com/military/mq-25a-stingray-unmanned-aircraft-first-flight",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Inde - Lockheed Martin prévoit un pôle C-130J en cas de contrat de 60 appareils",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    356,
+    840
+   ],
+   "resume": "Lockheed Martin prévoit d'implanter un hub pour le C-130J si l'armée de l'air indienne (IAF) attribue un contrat portant sur 60 aéronefs.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Construction World",
+   "lien": "https://www.constructionworld.in/transport-infrastructure/aviation-and-airport-infra/lockheed-martin-plans-c-130j-hub-if-iaf-awards-60-aircraft-contract/102300",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Ukraine : Tests de drones kamikazes dotés de charges militaires spécifiques",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    804
+   ],
+   "resume": "L'entreprise ukrainienne Fire Point a testé des drones équipés de nouvelles têtes explosives conçues spécifiquement pour détruire des structures, face à des cibles grandeur nature reproduisant le pont de Kertch.",
+   "incomplet": false,
+   "src": "B",
+   "media": "TWZ",
+   "lien": "https://www.twz.com/news-features/ukraine-has-kamikaze-drones-with-warheads-designed-specifically-to-sever-the-kerch-bridge",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Brésil : Commande de 16 chasseurs Gripen E supplémentaires",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    76,
+    752
+   ],
+   "resume": "Le Brésil a passé commande de 16 chasseurs Gripen E supplémentaires, portant sa flotte totale commandée à 52 appareils.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Howl.link",
+   "lien": "https://t.co/mhQFay6odl",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-19",
+   "date_incertaine": false,
+   "titre": "États-Unis : Annonces de réductions de commandement et d'un nouveau commandement IA",
+   "cat": "programme",
+   "domaine": "Électronique",
+   "pays": [
+    840
+   ],
+   "resume": "Pete Hegseth annonce une réduction de 20 % des officiers militaires supérieurs ainsi que la création d'un nouveau commandement dédié à l'intelligence artificielle.",
+   "incomplet": false,
+   "src": "C",
+   "media": "ABC News - Breaking News, Latest News and Videos",
+   "lien": "https://abcnews.com/Politics/hegseth-targets-militarys-top-brass-deeper-cuts-officials/story?id=136867592",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni : Babcock prévoit le retour de la production de véhicules blindés à Plymouth",
+   "cat": "programme",
+   "domaine": "Terrestre",
+   "pays": [
+    826
+   ],
+   "resume": "L'entreprise Babcock prévoit de relocaliser la production de véhicules blindés à Plymouth dans le cadre d'un nouveau plan industriel.",
+   "incomplet": false,
+   "src": "C",
+   "media": "TheBusinessDesk.com",
+   "lien": "https://www.thebusinessdesk.com/south-west/news/51184-armoured-vehicle-production-set-to-return-to-plymouth-under-babcock-plan",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Chine : Essais potentiels d'un nouvel avion de chasse furtif à atterrissage vertical",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    156
+   ],
+   "resume": "Des interrogations et observations émergent concernant de possibles essais menés par la Chine sur un nouvel avion de chasse furtif doté de capacités d'atterrissage vertical.",
+   "incomplet": true,
+   "src": "C",
+   "media": "South China Morning Post",
+   "lien": "https://amp.scmp.com/news/china/military/article/3378872/mystery-chinese-jet-fuels-speculation-over-vertical-landing-stealth-fighter",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Allemagne : Achat de missiles israéliens pour le système EuroPULS et projet de production locale",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    276,
+    376
+   ],
+   "resume": "L'Allemagne a décidé d'acheter des missiles israéliens destinés au système d'artillerie EuroPULS et prévoit la mise en place d'une ligne de production nationale.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defense Mirror",
+   "lien": "https://defensemirror.com/news/42567",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Suède : Lancement d'une nouvelle capacité d'essai de drones",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    752
+   ],
+   "resume": "La Suède inaugure une nouvelle capacité d'essai dédiée aux drones afin de renforcer les défenses européennes.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Asia Pacific Defence Reporter",
+   "lien": "https://asiapacificdefencereporter.com/posts/sweden-launches-new-drone-testing-capability-to-strengthen-european-defences",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "États-Unis : ParaZero décroche une deuxième commande anti-drone d'une agence fédérale",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840,
+    376
+   ],
+   "resume": "L'entreprise ParaZero a reçu une deuxième commande d'équipements anti-drone de la part d'une agence fédérale américaine.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Investing.com France",
+   "lien": "https://fr.investing.com/news/company-news/parazero-recoit-une-deuxieme-commande-antidrone-dune-agence-federale-americaine-93CH-3743182",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Inde : BEML remporte un contrat de défense pour des véhicules lourds 8x8",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    356
+   ],
+   "resume": "BEML Limited a obtenu un contrat de défense d'une valeur d'environ 284,17 crores de roupies auprès du ministère indien de la Défense pour la fourniture de véhicules lourds 8x8.",
+   "incomplet": false,
+   "src": "C",
+   "media": "idrw.org",
+   "lien": "https://idrw.org/beml-284-crore-defence-order-8x8-heavy-vehicles/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "États-Unis / Taïwan : Maintien du gel d'un accord d'armement de 14 milliards de dollars",
+   "cat": "programme",
+   "domaine": "Armement",
+   "pays": [
+    840,
+    158
+   ],
+   "resume": "Le Congrès américain accorde un examen des armes sur 15 jours à Taïwan, mais un contrat d'armement de 14 milliards de dollars reste pour l'instant gelé.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Yahoo",
+   "lien": "https://www.yahoo.com/news/politics/articles/us-congress-gives-taiwan-15-005127777.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Roumanie : Livraison de systèmes anti-drone par des alliés de l'OTAN",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    642
+   ],
+   "resume": "Face à la hausse des attaques en mer Noire, des alliés de l'OTAN ont envoyé des systèmes de lutte anti-drone en Roumanie.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Latest news from Azerbaijan",
+   "lien": "https://news.az/news/nato-allies-send-anti-drone-systems-to-romania-amid-rising-black-sea-attacks",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Ukraine / Russie : Révélation d'informations sur le missile de croisière russe Dan-T",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    804,
+    643
+   ],
+   "resume": "Le renseignement ukrainien a dévoilé des détails concernant le missile de croisière russe Dan-T.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Odessa Journal",
+   "lien": "https://odessa-journal.com/defence-intelligence-unveils-russias-new-dan-t-cruise-missile",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : HD Hyundai Heavy Industries livre le destroyer Aegis 'Dasan Jeong Yak-yong'",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    410
+   ],
+   "resume": "L'entreprise HD Hyundai Heavy Industries a livré en avance le destroyer Aegis de 8 200 tonnes 'Dasan Jeong Yak-yong' à la marine sud-coréenne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "BigGo Finance",
+   "lien": "https://finance.biggo.com/news/405bf02a-324d-459d-8df2-fffe781db17a",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Danemark : Achat de radars Saab Arthur D pour 700 millions",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    208,
+    752
+   ],
+   "resume": "Le Danemark a acheté des systèmes de radar Arthur D auprès de l'entreprise suédoise Saab pour un montant de 700 millions.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Nordic Defence Sector",
+   "lien": "https://nordicdefencesector.com/es/article/denmark-buys-arthur-d-from-saab-for-700-million",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Brésil : Commande de 16 chasseurs Gripen supplémentaires",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    76,
+    752
+   ],
+   "resume": "Le Brésil a commandé 16 avions de chasse Gripen supplémentaires dans le cadre d'un accord de 2 milliards d'euros, portant sa flotte prévue à 52 appareils.",
+   "incomplet": false,
+   "src": "C",
+   "media": "AeroMorning.com",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdVdnVEdkYWM0ZkRRb1BhOGVwZk8wU2FmWnY0VndIdWxBSVAyTFl1THEzMlhSeml0cHFhODJjVUN4dExFakdDanpaT0dQRkFhMXVjZFhlMVdUVUp1REhKU0lOV1Eza0FibktIUTdrX2JFYlAwZ0JfUkQ0WXYzZFM4VVF6MkhXWE5oXzZMYmVPZ0VaNWZ4SzlIbHF0YWpuN2hFWm83NmE0dTRJNXRqOTlZWWNRZXJRT3ZjZlRYTFJkUnBBSm8tNzZqS1l2V0tmZw?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "États-Unis : L'armée dévoile un nouveau casque haute coupe de protection",
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "pays": [
+    840
+   ],
+   "resume": "L'armée américaine a dévoilé un nouveau casque haute coupe destiné à protéger les soldats contre les explosions et la surpression.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Military.com",
+   "lien": "https://www.military.com/army-unveils-new-high-cut-helmet-to-protect-soldiers-from-blasts-and-overpressure",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "États-Unis : La filiale DZYNE d'Ondas remporte un contrat anti-drone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "La division DZYNE d'Ondas a remporté un contrat de lutte anti-drone auprès de l'armée américaine d'une valeur pouvant atteindre 500 millions de dollars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Globe and Mail",
+   "lien": "https://www.theglobeandmail.com/investing/markets/stocks/RCAT/pressreleases/9381338/ondas-jumps-10-extending-its-rally-after-its-dzyne-unit-won-an-army-counter-drone-contract-worth-up-to-500-million-the-stock-is-still-down-47-this-year/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni : Rolls-Royce décroche un contrat de sous-marin",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    826
+   ],
+   "resume": "L'entreprise Rolls-Royce a remporté un contrat d'une valeur de 600 millions de livres pour des sous-marins.",
+   "incomplet": false,
+   "src": "C",
+   "media": "TradingView",
+   "lien": "https://www.tradingview.com/news/tradingview:fbb1a6dbe0a5d:0-weekly-recap-rolls-royce-forecasts-4-7-4-9-billion-profit-and-wins-600m-submarine-deal/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Suède : Commande pour le développement des avions Gripen C/D",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    752
+   ],
+   "resume": "L'entreprise Saab a reçu une commande d'environ 1,1 milliard de SEK pour poursuivre le développement de l'avion de combat Gripen C/D.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Zonebourse Suisse",
+   "lien": "https://ch.zonebourse.com/actualite-bourse/saab-recoit-une-commande-da-environ-1-1-milliard-de-sek-pour-poursuivre-le-developpement-de-la-avi-ce7850d2d08df02d",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Russie : Kalachnikov achève ses livraisons annuelles de drones",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    643,
+    804
+   ],
+   "resume": "Le groupe Kalachnikov a complété sa livraison annuelle de drones dans le cadre du conflit en Ukraine.",
+   "incomplet": false,
+   "src": "C",
+   "media": "El Nuevo Diario",
+   "lien": "https://elnuevodiario.com.do/kalashnikov-completa-la-entrega-anual-de-drones-para-la-guerra-en-ucrania/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Allemagne : Contrat de roquettes avec Elbit Systems",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    276,
+    376
+   ],
+   "resume": "L'entreprise Elbit Systems a conclu un contrat de roquettes de 7 milliards d'euros avec l'Allemagne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Jerusalem Post",
+   "lien": "https://www.jpost.com/defense-and-tech/article-918897",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Inde : Contrat de 500 crores pour les communications de l'armée",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    356
+   ],
+   "resume": "Le ministère de la Défense indien a signé un contrat d'une valeur de 500 crores de roupies afin de renforcer et de moderniser le système de communication de l'armée indienne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "APAC Media",
+   "lien": "https://apacnewsnetwork.com/2023/06/defence-ministry-signs-%E2%82%B9500-crore-contract-to-strengthen-indian-armys-communication-system/defence-ministry-signs-%E2%82%B9500-crore-contract-to-strengthen-indian-armys-communication-system/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  }
+ ]
 }
