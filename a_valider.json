@@ -23,43 +23,6 @@
   {
    "date": "2026-12-21",
    "date_incertaine": false,
-   "titre": "États-Unis et Israël : Controverse sur un contrat d'armement de 7 milliards de dollars",
-   "cat": "vente",
-   "domaine": "Armement",
-   "pays": [
-    840,
-    376
-   ],
-   "resume": "Un haut responsable démocrate américain conteste un contrat d'armement de 7 milliards de dollars destiné à Israël, reprochant à l'administration de contourner le Congrès. L'accord porte sur une vente d'équipements militaires dont les détails de contournement sont dénoncés.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Türkiye Today",
-   "lien": "https://www.turkiyetoday.com/world/top-us-democrat-challenges-trumps-7b-israel-arms-deal-over-congress-bypass-3234977",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-22",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-21",
-   "date_incertaine": false,
-   "titre": "États-Unis : Ondas décroche un contrat anti-drone pour l'armée",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Ondas a remporté un contrat de lutte anti-drone auprès de l'armée américaine. Ce contrat renforce la position de l'entreprise sur le marché des équipements de défense contre les véhicules aériens sans pilote.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Yahoo Finance",
-   "lien": "https://finance.yahoo.com/markets/stocks/articles/ondas-stock-bull-case-changed-181121317.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-22",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-21",
-   "date_incertaine": false,
    "titre": "Corée du Sud : Hanwha Aerospace décroche un contrat de défense aérienne de 861,2 milliards de wons",
    "cat": "vente",
    "domaine": "Missiles et défense aérienne",
@@ -447,24 +410,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-22",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-22",
-   "date_incertaine": false,
-   "titre": "Corée du Sud : HD Hyundai Heavy Industries livre le destroyer Aegis 'Dasan Jeong Yak-yong'",
-   "cat": "nouveau",
-   "domaine": "Naval",
-   "pays": [
-    410
-   ],
-   "resume": "L'entreprise HD Hyundai Heavy Industries a livré en avance le destroyer Aegis de 8 200 tonnes 'Dasan Jeong Yak-yong' à la marine sud-coréenne.",
-   "incomplet": false,
-   "src": "C",
-   "media": "BigGo Finance",
-   "lien": "https://finance.biggo.com/news/405bf02a-324d-459d-8df2-fffe781db17a",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-22",
-   "statut": "valide"
   },
   {
    "date": "2026-12-21",
