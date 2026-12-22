@@ -6024,6 +6024,101 @@
    "summary": "La frégate de défense et d'intervention (FDI) Amiral Ronarc'h de la Marine nationale française a achevé sa première période de maintenance à Brest. Naval Group a confirmé que le navire est désormais en mesure de reprendre ses activités en vue de son service actif.",
    "source": "Zona Militar",
    "url": "https://www.zona-militar.com/2026/12/22/mas-de-un-ano-despues-de-su-entrega-la-primera-fragata-fdi-de-la-marina-nacional-francesa-se-acerca-al-servicio-activo/"
+  },
+  {
+   "id": "a-451",
+   "date": "2026-12-22",
+   "pays": [
+    818,
+    250
+   ],
+   "cat": "vente",
+   "domaine": "Naval",
+   "title": "Égypte et France : Suspension de l'acquisition de sous-marins Blacksword Barracuda",
+   "summary": "L'Égypte aurait suspendu l'approbation de l'achat de quatre sous-marins français Blacksword Barracuda. Cette décision fait suite à des désaccords concernant la construction locale et les droits d'exportation.",
+   "source": "Defence Security Asia",
+   "url": "https://defencesecurityasia.com/mesir-tangguh-kapal-selam-blacksword-barracuda-perancis/"
+  },
+  {
+   "id": "a-452",
+   "date": "2026-12-22",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "États-Unis : Premier vol remarquable pour le ravitailleur sans pilote MQ-25A Stingray de l'US Navy",
+   "summary": "Le drone ravitailleur MQ-25A Stingray de l'US Navy a réalisé un vol de 875 miles à une altitude de 19 000 pieds lors de son premier vol.",
+   "source": "Interesting Engineering",
+   "url": "https://interestingengineering.com/military/mq-25a-stingray-unmanned-aircraft-first-flight"
+  },
+  {
+   "id": "a-453",
+   "date": "2026-12-22",
+   "pays": [
+    356,
+    840
+   ],
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "title": "Inde - Lockheed Martin prévoit un pôle C-130J en cas de contrat de 60 appareils",
+   "summary": "Lockheed Martin prévoit d'implanter un hub pour le C-130J si l'armée de l'air indienne (IAF) attribue un contrat portant sur 60 aéronefs.",
+   "source": "Construction World",
+   "url": "https://www.constructionworld.in/transport-infrastructure/aviation-and-airport-infra/lockheed-martin-plans-c-130j-hub-if-iaf-awards-60-aircraft-contract/102300"
+  },
+  {
+   "id": "a-454",
+   "date": "2026-12-22",
+   "pays": [
+    826
+   ],
+   "cat": "programme",
+   "domaine": "Terrestre",
+   "title": "Royaume-Uni : Babcock prévoit le retour de la production de véhicules blindés à Plymouth",
+   "summary": "L'entreprise Babcock prévoit de relocaliser la production de véhicules blindés à Plymouth dans le cadre d'un nouveau plan industriel.",
+   "source": "TheBusinessDesk.com",
+   "url": "https://www.thebusinessdesk.com/south-west/news/51184-armoured-vehicle-production-set-to-return-to-plymouth-under-babcock-plan"
+  },
+  {
+   "id": "a-455",
+   "date": "2026-12-22",
+   "pays": [
+    276,
+    376
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Allemagne : Achat de missiles israéliens pour le système EuroPULS et projet de production locale",
+   "summary": "L'Allemagne a décidé d'acheter des missiles israéliens destinés au système d'artillerie EuroPULS et prévoit la mise en place d'une ligne de production nationale.",
+   "source": "Defense Mirror",
+   "url": "https://defensemirror.com/news/42567"
+  },
+  {
+   "id": "a-456",
+   "date": "2026-12-22",
+   "pays": [
+    356
+   ],
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "title": "Inde : BEML remporte un contrat de défense pour des véhicules lourds 8x8",
+   "summary": "BEML Limited a obtenu un contrat de défense d'une valeur d'environ 284,17 crores de roupies auprès du ministère indien de la Défense pour la fourniture de véhicules lourds 8x8.",
+   "source": "idrw.org",
+   "url": "https://idrw.org/beml-284-crore-defence-order-8x8-heavy-vehicles/"
+  },
+  {
+   "id": "a-457",
+   "date": "2026-12-22",
+   "pays": [
+    840,
+    158
+   ],
+   "cat": "programme",
+   "domaine": "Armement",
+   "title": "États-Unis / Taïwan : Maintien du gel d'un accord d'armement de 14 milliards de dollars",
+   "summary": "Le Congrès américain accorde un examen des armes sur 15 jours à Taïwan, mais un contrat d'armement de 14 milliards de dollars reste pour l'instant gelé.",
+   "source": "Yahoo",
+   "url": "https://www.yahoo.com/news/politics/articles/us-congress-gives-taiwan-15-005127777.html"
   }
  ]
 }

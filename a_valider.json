@@ -21,25 +21,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-22",
-   "date_incertaine": false,
-   "titre": "Égypte et France : Suspension de l'acquisition de sous-marins Blacksword Barracuda",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    818,
-    250
-   ],
-   "resume": "L'Égypte aurait suspendu l'approbation de l'achat de quatre sous-marins français Blacksword Barracuda. Cette décision fait suite à des désaccords concernant la construction locale et les droits d'exportation.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Security Asia",
-   "lien": "https://defencesecurityasia.com/mesir-tangguh-kapal-selam-blacksword-barracuda-perancis/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-22",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-21",
    "date_incertaine": false,
    "titre": "États-Unis et Israël : Controverse sur un contrat d'armement de 7 milliards de dollars",
@@ -321,43 +302,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-22",
-   "date_incertaine": false,
-   "titre": "États-Unis : Premier vol remarquable pour le ravitailleur sans pilote MQ-25A Stingray de l'US Navy",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "Le drone ravitailleur MQ-25A Stingray de l'US Navy a réalisé un vol de 875 miles à une altitude de 19 000 pieds lors de son premier vol.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Interesting Engineering",
-   "lien": "https://interestingengineering.com/military/mq-25a-stingray-unmanned-aircraft-first-flight",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-22",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-22",
-   "date_incertaine": false,
-   "titre": "Inde - Lockheed Martin prévoit un pôle C-130J en cas de contrat de 60 appareils",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    356,
-    840
-   ],
-   "resume": "Lockheed Martin prévoit d'implanter un hub pour le C-130J si l'armée de l'air indienne (IAF) attribue un contrat portant sur 60 aéronefs.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Construction World",
-   "lien": "https://www.constructionworld.in/transport-infrastructure/aviation-and-airport-infra/lockheed-martin-plans-c-130j-hub-if-iaf-awards-60-aircraft-contract/102300",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-22",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-21",
    "date_incertaine": false,
    "titre": "Ukraine : Tests de drones kamikazes dotés de charges militaires spécifiques",
@@ -413,24 +357,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-22",
-   "date_incertaine": false,
-   "titre": "Royaume-Uni : Babcock prévoit le retour de la production de véhicules blindés à Plymouth",
-   "cat": "programme",
-   "domaine": "Terrestre",
-   "pays": [
-    826
-   ],
-   "resume": "L'entreprise Babcock prévoit de relocaliser la production de véhicules blindés à Plymouth dans le cadre d'un nouveau plan industriel.",
-   "incomplet": false,
-   "src": "C",
-   "media": "TheBusinessDesk.com",
-   "lien": "https://www.thebusinessdesk.com/south-west/news/51184-armoured-vehicle-production-set-to-return-to-plymouth-under-babcock-plan",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-22",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-21",
    "date_incertaine": false,
    "titre": "Chine : Essais potentiels d'un nouvel avion de chasse furtif à atterrissage vertical",
@@ -447,25 +373,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-22",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-22",
-   "date_incertaine": false,
-   "titre": "Allemagne : Achat de missiles israéliens pour le système EuroPULS et projet de production locale",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    276,
-    376
-   ],
-   "resume": "L'Allemagne a décidé d'acheter des missiles israéliens destinés au système d'artillerie EuroPULS et prévoit la mise en place d'une ligne de production nationale.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defense Mirror",
-   "lien": "https://defensemirror.com/news/42567",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-22",
-   "statut": "valide"
   },
   {
    "date": "2026-12-21",
@@ -503,43 +410,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-22",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-22",
-   "date_incertaine": false,
-   "titre": "Inde : BEML remporte un contrat de défense pour des véhicules lourds 8x8",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    356
-   ],
-   "resume": "BEML Limited a obtenu un contrat de défense d'une valeur d'environ 284,17 crores de roupies auprès du ministère indien de la Défense pour la fourniture de véhicules lourds 8x8.",
-   "incomplet": false,
-   "src": "C",
-   "media": "idrw.org",
-   "lien": "https://idrw.org/beml-284-crore-defence-order-8x8-heavy-vehicles/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-22",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-22",
-   "date_incertaine": false,
-   "titre": "États-Unis / Taïwan : Maintien du gel d'un accord d'armement de 14 milliards de dollars",
-   "cat": "programme",
-   "domaine": "Armement",
-   "pays": [
-    840,
-    158
-   ],
-   "resume": "Le Congrès américain accorde un examen des armes sur 15 jours à Taïwan, mais un contrat d'armement de 14 milliards de dollars reste pour l'instant gelé.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Yahoo",
-   "lien": "https://www.yahoo.com/news/politics/articles/us-congress-gives-taiwan-15-005127777.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-22",
-   "statut": "valide"
   },
   {
    "date": "2026-12-21",
