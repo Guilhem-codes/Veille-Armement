@@ -1,4 +1,498 @@
 {
- "mise_a_jour": "2026-12-22",
- "propositions": []
+ "mise_a_jour": "2026-12-23",
+ "propositions": [
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Égypte - Contrat NASAMS par Raytheon",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840,
+    818
+   ],
+   "resume": "L'armée américaine a attribué à Raytheon un contrat de 692,4 millions de dollars portant sur quatre unités de tir de défense aérienne NASAMS destinées à l'Égypte. Les travaux doivent s'achever d'ici janvier 2031.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Military Africa",
+   "lien": "https://www.military.africa/2026/12/egypt-nasams-692-million-raytheon-contract/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Israël - Rafael dévoile le missile de croisière Super Ice",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    376
+   ],
+   "resume": "L'entreprise israélienne Rafael a dévoilé un nouveau missile de croisière baptisé Super Ice.",
+   "incomplet": true,
+   "src": "C",
+   "media": "ArmyInform",
+   "lien": "https://armyinform.com.ua/en/2026/12/22/an-ice-storm-from-israel-rafael-unveils-the-new-super-ice-cruise-missile/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Inde - Contrat pour deux systèmes de guerre électronique Shakti",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    356
+   ],
+   "resume": "Le ministère indien de la Défense a signé un contrat avec Bharat Electronics pour l'acquisition de deux systèmes de guerre électronique Shakti pour un coût d'environ 4,40 milliards de roupies.",
+   "incomplet": false,
+   "src": "A",
+   "media": "TradingView",
+   "lien": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X048:0-india-government-says-defence-ministry-signs-contract-with-bharat-electronics-for-two-shakti-electronic-warfare-systems-at-cost-of-about-4-40-billion-rupees/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "DroneShield lance le kit anti-drone RfUpdate",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    36
+   ],
+   "resume": "L'entreprise DroneShield a lancé un nouveau kit de mise à jour anti-drone dénommé RfUpdate Kit, destiné à renforcer les capacités de détection et de neutralisation des systèmes sans pilote.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Asia Pacific Defence Reporter",
+   "lien": "https://asiapacificdefencereporter.com/droneshield-launches-counter-drone-rfupdate-kit",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "La Suisse achète des canons anti-aériens Skyranger et des unités IRIS-T SLM",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    756,
+    276
+   ],
+   "resume": "La Suisse a conclu un accord pour l'achat de huit unités de tir du système de défense aérienne à courte portée Skyranger de Rheinmetall, comprenant chacune quatre canons de 35 mm montés sur camion et un poste de commande, ainsi que des unités IRIS-T SLM supplémentaires.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Defense News",
+   "lien": "https://www.defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Essai moteur du drone furtif VTOL X-BAT",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "Un essai moteur du drone furtif à décollage et atterrissage verticaux (VTOL) X-BAT a mis en évidence une caractéristique de conception cruciale, à savoir une grande ouverture située sur le dessus du fuselage essentielle pour ses capacités de vol.",
+   "incomplet": false,
+   "src": "B",
+   "media": "TWZ",
+   "lien": "https://www.twz.com/news-features/x-bat-vtol-fighter-drone-engine-test-shows-crucial-design-feature",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Cinq pays européens s'associent pour l'achat de missiles Piorun",
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    616,
+    233,
+    578
+   ],
+   "resume": "La Pologne, l'Estonie, la Norvège, la Lituanie et la Lettonie ont progressé dans l'acquisition conjointe de milliers de missiles portables Piorun pour renforcer leurs défenses antiaériennes. Cette initiative fait partie des projets sélectionnés par la Commission Europea pour recevoir un financement.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Zona Militar",
+   "lien": "https://www.zona-militar.com/2026/12/23/miles-de-misiles-piorun-y-una-compra-millonaria-el-plan-conjunto-de-cinco-paises-europeos-para-reforzar-sus-defensas-antiaereas/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Coratia Technologies commence la livraison de ROV à la marine indienne",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    356
+   ],
+   "resume": "L'entreprise indienne Coratia Technologies a commencé à livrer ses véhicules télécommandés (ROV) de qualité militaire 'JalaSimha' à la marine indienne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "idrw.org",
+   "lien": "https://idrw.org/coratia-technologies-delivery-military-grade-rovs-indian-navy/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : Korean Air signe un contrat pour la modernisation des systèmes de communication navals",
+   "cat": "programme",
+   "domaine": "Électronique",
+   "pays": [
+    410
+   ],
+   "resume": "L'agence sud-coréenne de l'armement a signé un contrat avec Korean Air pour moderniser les systèmes de communication navals des forces armées. Aucun montant ni détail calendaire n'est précisé dans l'article.",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Korea Herald",
+   "lien": "https://www.koreaherald.com/article/10978196",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Ukraine : Warmax dévoile le nouveau drone d'attaque RONNI-15-S",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    804
+   ],
+   "resume": "La société Warmax a dévoilé un nouveau drone d'attaque baptisé 'RONNI-15-S', capable de parcourir jusqu'à 50 kilomètres via une liaison Starlink. Des photographies du nouveau modèle ont été publiées à l'occasion de cette présentation.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Цензор.НЕТ",
+   "lien": "https://censor.net/en/news/4040058/up-to-50-kilometers-via-starlink-warmax-unveils-new-ronni-15-s-attack-drone",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "États-Unis : Le Corps des Marines attribue des contrats pour des munitions rôdeuses",
+   "cat": "vente",
+   "domaine": "Munitions",
+   "pays": [
+    840
+   ],
+   "resume": "Le Corps des Marines des États-Unis a attribué de nouveaux contrats portant sur l'acquisition de munitions rôdeuses. Les détails financiers et les quantités commandées ne sont pas mentionnés dans la source.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Israel Defense",
+   "lien": "https://www.israeldefense.co.il/en/node/74437",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Turquie : Baykar livre deux nouveaux chasseurs sans pilote Kizilelma aux forces de sécurité",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "L'entreprise turque Baykar a livré deux chasseurs sans pilote Kizilelma supplémentaires aux forces de sécurité turques. Cette livraison s'inscrit dans le cadre du renforcement des capacités aériennes autonomes du pays.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Anadolu Ajansı",
+   "lien": "https://www.aa.com.tr/en/turkiye/baykar-delivers-2-more-kizilelma-unmanned-fighter-jets-to-turkish-security-forces/4167817",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Inde : Le ministère de la Défense signe un contrat avec BEL pour deux systèmes de guerre électronique Shakti",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    356
+   ],
+   "resume": "Le ministère indien de la Défense a signé un contrat d'une valeur de 440 crores de roupies avec l'entreprise Bharat Electronics Limited (BEL). Ce contrat porte sur l'acquisition de deux systèmes de guerre électronique Shakti destinés à la Marine indienne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Times of India",
+   "lien": "https://timesofindia.indiatimes.com/defence/news/defence-ministry-signs-rs-440-crore-deal-with-bel-for-two-shakti-electronic-warfare-systems-for-navy/articleshow/136951612.cms",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Russie : Kalachnikov achève son plan annuel de livraison de drones KUB",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    643
+   ],
+   "resume": "Le groupe Kalachnikov a annoncé avoir rempli l'intégralité de son plan de livraison annuel concernant les drones kamikazes KUB. Ces munitions télécommandées sont destinées à être employées dans le cadre du conflit en Ukraine.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Infobae",
+   "lien": "https://www.infobae.com/america/agencias/2026/12/21/kalashnikov-cumple-plan-anual-de-entrega-de-drones-kub-para-la-guerra-en-ucrania/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Suède : Saab livre un nouveau chasseur Gripen E à l'Administration du matériel de défense",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    752
+   ],
+   "resume": "L'industriel suédois Saab a livré un nouvel avion de chasse Gripen E à l'Administration suédoise du matériel de défense (FMV). Cette livraison s'inscrit dans le calendrier de renouvellement et de modernisation de la flotte aérienne militaire du pays.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Poder Aéreo",
+   "lien": "https://www.aereo.jor.br/2026/12/22/saab-entrega-mais-um-caca-gripen-e-a-administracao-de-material-de-defesa-da-suecia/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Russie - Contrat d'exportation de chasseurs furtifs Su-57",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    643
+   ],
+   "resume": "La Russie a commencé à honorer un nouveau contrat d'exportation pour son chasseur furtif Su-57 destiné à un acheteur dont l'identité n'a pas été divulguée.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Aviation News.eu",
+   "lien": "https://aviationnews.eu/news/2026/12/russia-begins-fulfilling-new-su-57-stealth-fighter-export-contract-with-undisclosed-buyer/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Inde - Contrat BEL de 440 crores de roupies pour la marine",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    356
+   ],
+   "resume": "Le ministère indien de la Défense a signé un contrat d'une valeur de 440 crores de roupies avec l'entreprise BEL au profit de la marine indienne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Magzter",
+   "lien": "https://www.magzter.com/stories/newspaper/The-Daily-Guardian/DEFENCE-MINISTRY-SIGNS-RS-440CR-BEL-CONTRACT-FOR-INDIAN-NAVY",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Corée du Sud - Contrat de mise à niveau des communications navales avec Korean Air",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    410
+   ],
+   "resume": "L'agence sud-coréenne d'acquisition de défense a signé un contrat avec Korean Air visant à moderniser les systèmes de communications navales.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Korea JoongAng Daily",
+   "lien": "https://www.koreajoongangdaily.com/korea/arms-agency-signs-deal-with-korean-air-to-upgrade-naval-communications-systems/13036923",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Turquie - Entrée en service de deux chasseurs sans pilote Kızılelma",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "Deux chasseurs sans pilote Kızılelma ont officiellement intégré l'inventaire des forces turques.",
+   "incomplet": false,
+   "src": "C",
+   "media": "TURDEF",
+   "lien": "https://turdef.com/article/two-kizilelma-unmanned-fighters-enter-turkish-inventory",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Suisse / Allemagne - Commande de systèmes de défense aérienne Rheinmetall",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    756,
+    276
+   ],
+   "resume": "L'entreprise Rheinmetall a décroché auprès de la Suisse une commande de systèmes de défense aérienne représentant plusieurs centaines de millions d'euros.",
+   "incomplet": false,
+   "src": "C",
+   "media": "EUROMETAL",
+   "lien": "https://eurometal.net/rheinmetall-secures-air-defence-system-order-worth-hundreds-of-millions-of-euros-from-switzerland/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Inde : Commande de deux systèmes de guerre électronique Shakti auprès de BEL",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    356
+   ],
+   "resume": "Le ministère indien de la Défense a signé un contrat de 440 milliards de roupies avec Bharat Electronics Limited (BEL). Ce contrat porte sur l'acquisition de deux systèmes de guerre électronique indigènes Shakti destinés à la marine indienne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Swarajya",
+   "lien": "https://swarajyamag.com/defence/indian-navy-to-get-two-indigenous-shakti-electronic-warfare-systems-as-defence-ministry-signs-rs-440-crore-deal-with-bel",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Augmentation des contrats de drones intercepteurs par le ministère de la Défense",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    804
+   ],
+   "resume": "Le ministère de la Défense a multiplié par cinq la contractualisation de drones intercepteurs au cours de l'année 2026. Cette mesure vise à renforcer les capacités de lutte anti-drone face aux menaces aériennes actuelles.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Оборонка • Межа",
+   "lien": "https://oboronka.mezha.ua/en/aoz-vp-yatero-zbilshila-zakupivli-perehoplyuvachiv-318491/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Suède : Commande pour Saab concernant le développement du Gripen C/D",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    752
+   ],
+   "resume": "L'entreprise Saab a reçu une commande d'environ 1,1 milliard de couronnes suédoises (SEK). Ce contrat vise à poursuivre le développement et la modernisation de l'avion de combat Gripen C/D.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWHRLMkdpbXpBWGpEYnhTbFVRZE8yUEotQzh6dFNOVEtZaHpkM0RKaWtIRUhnT0FXM2xKcjJpeDVNY2c5cFRsRkk3MHlURFJVeWMzRld4U3NaTWtRUTlwdmpDT3d2aTJWd2VUUjVNUndCd1NtWi1jNWJEZEJsRWFsZnNEQ0VjUktTOExXczMwV2x0V2Jrd2tRWHh6MTY2VEg2Q05xUU1WVlZxNkc4bnEwQUo2UVItTUFCdFpXMjAtNHZEeHNZQ1hVVWloa3ZVQVc1UHF1dzFlTzZXYXBDTHVoMllzZU8ydHRiNDg1eGdxMA?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Pérou : Thales fournira un radar de surveillance à long terme à l'armée de l'air",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    250,
+    604
+   ],
+   "resume": "La société Thales a signé un contrat pour la fourniture d'un radar de surveillance à long portée destiné à l'armée de l'air péruvienne. Aucun détail financier ou volumétrique précis n'est mentionné dans l'article.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Unmanned airspace",
+   "lien": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/thales-signs-agreement-with-peruvian-air-force-for-gm400-alpha-radar/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Irak : Essai d'un nouveau système anti-drone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    368
+   ],
+   "resume": "L'Irak a mené des essais sur un nouveau système anti-drone dans le cadre de ses efforts pour renforcer sa coordination sécuritaire face aux menaces maritimes et aériennes.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Rudaw",
+   "lien": "https://www.rudaw.net/english/categories/iraq/1080732/iraq-boosts-security-coordination-amid-maritime-threats-tests-anti-drone-system",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "États-Unis - Canada : Accord militaire de 1,3 milliard de dollars prévoyant l'envoi de personnel",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    840,
+    124
+   ],
+   "resume": "Les États-Unis prévoient d'envoyer 30 personnes au Canada dans le cadre d'un contrat militaire d'une valeur de 1,3 milliard de dollars. Aucun détail supplémentaire sur les équipements précis n'est fourni.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Newsweek",
+   "lien": "https://www.newsweek.com/us-plans-personnel-canada-military-deal-12850076",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Turquie - Baykar : Livraison de deux chasseurs sans pilote",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "L'entreprise turque Baykar a livré deux avions de chasse sans pilote à la Turquie. Cette livraison marque une étape importante dans le renforcement des capacités de drones de combat du pays.",
+   "incomplet": false,
+   "src": "B",
+   "media": "UA.NEWS",
+   "lien": "https://ua.news/en/dovkolo-svitu/kompaniia-baykar-peredala-turechchini-dva-bezpilotni-vinishchuvachi-anadolu",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  }
+ ]
 }
