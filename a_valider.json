@@ -1,4 +1,627 @@
 {
- "mise_a_jour": "2026-12-23",
- "propositions": []
+ "mise_a_jour": "2026-12-24",
+ "propositions": [
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Danemark - Achat de deux patrouilleurs Combatant Craft Medium aux États-Unis",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    208,
+    840
+   ],
+   "resume": "Le Danemark achète deux bateaux Combatant Craft Medium construits par l'entreprise américaine ReconCraft. Cette acquisition est réalisée via le programme américain Foreign Military Sales, dans le cadre d'un contrat de 38,9 millions de dollars attribué par l'US Navy.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/24/denmark-reconcraft-combatant-craft/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Estonie - Réception des derniers obusiers K9 sud-coréens",
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "pays": [
+    233,
+    410
+   ],
+   "resume": "L'Estonie a réceptionné les derniers obusiers automoteurs K9 commandés à la Corée du Sud. Le pays dispose désormais de l'ensemble de ses 60 pièces d'artillerie achetées auprès de la Corée du Sud et de la France.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/estonia-receives-last-of-36-south-korean-k9-howitzers/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "États-Unis - Évaluation de composants de SR-71 par la NASA",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "Le National Museum of the US Air Force a confirmé qu'il aide la NASA à identifier et évaluer des composants sélectionnés d'appareils SR-71 et des équipements de soutien au sol. Cette démarche intervient alors que des spéculations sur une potentielle relance de l'appareil se manifestent.",
+   "incomplet": false,
+   "src": "B",
+   "media": "TWZ",
+   "lien": "https://www.twz.com/air/sr-71-revival-evidence-mounts-with-nasas-museum-parts-request",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Bangladesh et Chine - Contrat d'acquisition de 20 chasseurs J-10CE",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    50,
+    156
+   ],
+   "resume": "Le Bangladesh a signé un accord avec la Chine portant sur l'acquisition de 20 avions de combat J-10CE. Ce contrat d'armement s'élève à 2,3 milliards de dollars et introduit de nouveaux défis pour la planification de la défense aérienne de l'Inde voisine.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Security Asia",
+   "lien": "https://defencesecurityasia.com/bangladesh-j-10ce-china-pertahanan-udara-india/",
+   "autres_liens": [
+    {
+     "media": "MiGFlug",
+     "lien": "https://migflug.com/afterburner/bangladesh-j-10ce-contract-signed-catic-20-fighters-dhaka-2026/"
+    },
+    {
+     "media": "BigGo Finance",
+     "lien": "https://finance.biggo.com/news/e0c82642-bb6a-45ad-9b17-2c2e59de6335"
+    }
+   ],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Suisse - Commande de huit systèmes anti-drone Skyranger 35 à Rheinmetall",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    756,
+    276
+   ],
+   "resume": "L'entreprise Rheinmetall a obtenu un contrat auprès de la Suisse pour la fourniture de huit systèmes de défense anti-drone Skyranger 35.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Unmanned airspace",
+   "lien": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/rheinmetall-secures-swiss-contract-for-eight-skyranger-35-counter-drone-systems/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Turquie et États-Unis - Protocole d'accord entre DESAN et ECR pour un contrat de frégate",
+   "cat": "programme",
+   "domaine": "Naval",
+   "pays": [
+    792,
+    840
+   ],
+   "resume": "Le chantier naval turc DESAN et l'entreprise américaine ECR ont signé un protocole d'accord (MoU) dans le but de soumissionner conjointement pour un contrat de frégate de l'US Navy.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Naval News",
+   "lien": "https://www.navalnews.com/naval-news/2026/12/desan-ecr-us-navy-frigate-contract/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Ukraine - Présentation du missile balistique local FP-7",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    804
+   ],
+   "resume": "L'Ukraine a présenté le FP-7, qui est présenté comme son premier missile balistique produit localement. Des détails sur ses caractéristiques et son développement ont été rapportés par les médias.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Al Jazeera",
+   "lien": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Suisse - Commande d'armement",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    756
+   ],
+   "resume": "La Suisse a passé une commande de matériel d'armement d'un montant de 500 millions de francs suisses, alors qu'un budget de 800 millions avait initialement été prévu.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Économie Matin",
+   "lien": "https://www.economiematin.fr/armement-suisse-rheinmetall-500-millions-skyranger",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Pérou et Thales - Radar Ground Master 400 Alpha",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    604,
+    250
+   ],
+   "resume": "L'entreprise Thales a signé un contrat avec la Force aérienne du Pérou pour fournir le radar de surveillance et de défense aérienne Ground Master 400 Alpha.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defesa Aérea & Naval",
+   "lien": "https://www.defesaaereanaval.com.br/aviacao/thales-assina-contrato-com-a-forca-aerea-do-peru-para-fortalecer-a-vigilancia-e-a-defesa-aerea-do-pais-com-o-radar-ground-master-400-alpha",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Suisse - Canhões antiaéreos Skyranger 35",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    756
+   ],
+   "resume": "La Suisse a acheté 32 canons antiaériens Skyranger 35 montés sur camion pour assurer la défense contre les drones.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Forças Terrestres",
+   "lien": "https://www.forte.jor.br/2026/12/23/suica-compra-skyranger-35-rheinmetall-defesa-contra-drones/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Ukraine - Nouveaux protocoles de test de drones",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    804
+   ],
+   "resume": "De nouvelles procédures de test pour les drones ont été mises en service en Ukraine.",
+   "incomplet": true,
+   "src": "C",
+   "media": "ssbulten.com.tr",
+   "lien": "https://ssbulten.com.tr/gundem/detay/ukraynada-yeni-iha-test-prosedurleri-devreye-girdi--33984",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Allemagne et KNDS - Chars Leopard 2",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    276
+   ],
+   "resume": "L'entreprise KNDS a reçu une nouvelle commande de plusieurs milliards d'euros de la part de la Bundeswehr portant sur des chars Leopard 2.",
+   "incomplet": false,
+   "src": "A",
+   "media": "hessenschau.de",
+   "lien": "https://www.hessenschau.de/wirtschaft/leopard-2-panzer-knds-erhaelt-weiteren-milliardenauftrag-der-bundeswehr-v1,bundeswehr-leopard-knds-100.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Inde - Contrat de formation aux drones pour Garuda Aerospace",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    356
+   ],
+   "resume": "L'entreprise Garuda Aerospace a décroché un contrat auprès du ministère de la Défense indien pour des opérations de formation aux drones.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Bisinfotech",
+   "lien": "https://www.bisinfotech.com/garuda-aerospace-secures-ministry-of-defence-contract-for-drone-training-operations/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Inde - Essai du missile Agni-Prime",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    356
+   ],
+   "resume": "L'Inde a mené avec succès un essai de tir du missile nucléaire Agni-Prime depuis un lanceur mobile ferroviaire.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Times of India",
+   "lien": "https://timesofindia.indiatimes.com/defence/news/india-successfully-test-fires-nuclear-capable-agni-prime-missile-from-rail-based-mobile-launcher/articleshow/137010760.cms",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Égypte et Inde : Coopération industrielle de défense",
+   "cat": "programme",
+   "domaine": "Armement",
+   "pays": [
+    818,
+    356
+   ],
+   "resume": "Le ministre de la Défense égyptien a rencontré son homologue Rajnath Singh ainsi que des entreprises d'armement indiennes à New Delhi le 21 décembre afin de rechercher des accords de coproduction et de partage de chaînes d'approvisionnement.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Military Africa",
+   "lien": "https://www.military.africa/2026/12/egypt-india-defence-co-production-zaher-new-delhi/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": true,
+   "titre": "Inde : Programme de bombardier furtif Ghatak",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    356
+   ],
+   "resume": "Un appel d'offres de l'ADE (Aeronautical Development Establishment) indique l'objectif d'un premier vol en 2031 pour le programme indien mené par la DRDO visant à développer un aéronef sans pilote de frappe furtif.",
+   "incomplet": true,
+   "src": "C",
+   "media": "idrw.org",
+   "lien": "https://idrw.org/rpsa-ghatak-first-flight-september-2031-timeline/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": true,
+   "titre": "Bangladesh : Achat de chasseurs J-10CE à la Chine",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    50,
+    156
+   ],
+   "resume": "Le Bangladesh a passé commande de chasseurs J-10CE, constituant un nouveau succès pour les exportations d'appareils militaires chinois.",
+   "incomplet": true,
+   "src": "C",
+   "media": "South China Morning Post",
+   "lien": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": true,
+   "titre": "Espagne : Indra et Amper développent un système anti-drone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    724
+   ],
+   "resume": "Le groupe Indra s'associe à Amper pour développer un système anti-drone destiné au ministère de la Défense espagnol.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Atalayar",
+   "lien": "https://www.atalayar.com/en/economy-and-business/indra-group-joins-forces-with-amper-to-develop-an-anti-drone-system-for-the-ministry-of-defence/20261224093747231515.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": true,
+   "titre": "Turquie : Dévoilement du missile balistique F1 à propulsion hybride",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    792
+   ],
+   "resume": "La Turquie a dévoilé le F1, présenté comme le premier missile balistique au monde doté d'une propulsion hybride.",
+   "incomplet": false,
+   "src": "C",
+   "media": "International Business Times",
+   "lien": "https://mx.ibtimes.com/turkey-f1-hybrid-propulsion-missile-8706",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": true,
+   "titre": "Ukraine : Développement d'un nouveau drone de remplacement",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    804
+   ],
+   "resume": "L'Ukraine développe un nouveau drone destiné à remplacer les modèles civils chinois DJI Mavic et Matrice actuellement utilisés.",
+   "incomplet": true,
+   "src": "B",
+   "media": "The Kyiv Independent",
+   "lien": "https://kyivindependent.com/ukraine-develops-new-drone-to-replace-chinas-dji-mavic-matrice/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": true,
+   "titre": "Allemagne : Commandes de défense de 11 milliards d'euros",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    276
+   ],
+   "resume": "Berlin a passé des commandes de matériel militaire pour un montant total de 11 milliards d'euros.",
+   "incomplet": true,
+   "src": "C",
+   "media": "AktienCheck.de",
+   "lien": "https://aktiencheck.de/artikel/ruestungsauftraege-der-woche-24-12-2026",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": true,
+   "titre": "Inde : Premier essai en vol du missile longue portée Kusha",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    356
+   ],
+   "resume": "L'organisation indienne de recherche et développement pour la défense (DRDO) a mené avec succès le tout premier essai en vol du missile de défense aérienne à longue portée « Kusha ».",
+   "incomplet": false,
+   "src": "A",
+   "media": "DD News",
+   "lien": "https://ddnews.gov.in/en/drdo-successfully-conducts-maiden-flight-test-of-kusha-long-range-air-defence-missile/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Annulation du programme d'avion de combat FCAS entre Airbus et Dassault",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    250,
+    276,
+    724
+   ],
+   "resume": "Un différend industriel entre Airbus et Dassault concernant le leadership et le partage des tâches sur le chasseur de nouvelle génération, pièce maîtresse du programme FCAS, a conduit à l'annulation de cet avion de combat multamilliardaire.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Breaking Defense",
+   "lien": "https://breakingdefense.com/2026/12/a-nato-victory-blueprint-and-the-death-of-fcas-2026-in-review/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Le Bangladesh signe un contrat d'achat de chasseurs J-10CE avec la Chine",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    50,
+    156
+   ],
+   "resume": "Le Bangladesh a signé un contrat marquant avec la Chine pour l'acquisition de 20 avions de chasse J-10CE. Cet accord historique renforce la coopération militaire entre les deux pays.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Anadolu Ajansı",
+   "lien": "https://aa.com.tr/en/asia-pacific/bangladesh-signs-landmark-fighter-jet-deal-with-china/4169380",
+   "autres_liens": [
+    {
+     "media": "The Defence Blog",
+     "lien": "https://defence-blog.com/bangladesh-signs-deal-to-buy-20-chinese-j-10ce-fighter-jets/"
+    }
+   ],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Le développeur ukrainien SkyFall dévoile un drone doté de navigation optique et d'intelligence artificielle",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    804
+   ],
+   "resume": "Le développeur ukrainien SkyFall a dévoilé un nouveau modèle de drone équipé d'un système de navigation optique et d'intelligence artificielle. Cette innovation vise à améliorer les capacités opérationnelles de l'appareil dans des environnements disputés.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The New Voice of Ukraine",
+   "lien": "https://english.nv.ua/nation/skyfall-s-shrike-selena-drone-offers-alternative-to-chinese-front-line-drones-50670499.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "L'armée suisse commande le système de défense aérienne Skyranger 35 de Rheinmetall",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    756,
+    276
+   ],
+   "resume": "L'armée suisse a officiellement commandé le système de défense aérienne Skyranger 35 développé par l'industriel allemand Rheinmetall. Ce système renforcera les capacités de protection terrestre et anti-drone des forces suisses.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defense Mirror",
+   "lien": "https://defensemirror.com/news/42597/Swiss_Army_Orders_Rheinmetall___s_Skyranger_35_Air_Defense_System",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "États-Unis : Aquiline Drones dévoile le véhicule eVTOL AD Mamba",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Aquiline Drones étend ses activités vers la fabrication de véhicules électriques à décollage et atterrissage verticaux (eVTOL). Elle a dévoilé son nouveau modèle très attendu de voiture volante baptisé AD Mamba.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Tallahassee Democrat",
+   "lien": "https://www.tallahassee.com/press-release/story/159854/aquiline-drones-expands-into-evtol-manufacturing-unveiling-its-highly-anticipated-ad-mamba-flying-car/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "États-Unis : Ondas décroche un contrat majeur anti-drone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Ondas a remporté un contrat d'importance majeure dans le secteur de la lutte anti-drone. Aucun détail financier ou quantitatif précis n'est fourni dans l'article.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Benzinga",
+   "lien": "https://www.benzinga.com/trading-ideas/movers/26/12/64408237/drone-stock-tracker-ondas-lands-counter-drone-mega-contract-and-more-sector-news",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "États-Unis : Kratos Defense remporte un contrat de défense de 70 millions de dollars",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Kratos Defense a décroché un contrat de défense d'une valeur de 70 millions de dollars. Ce contrat modifie significativement la situation financière et les perspectives d'investissement de la société.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Simply Wall St",
+   "lien": "https://simplywall.st/stocks/us/capital-goods/nasdaq-ktos/kratos-defense-security-solutions/news/how-a-70-million-defense-contract-at-kratos-defense-has-chan",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Danemark : Extension d'un contrat d'armement d'un milliard de couronnes avec Colt Canada",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    208,
+    124
+   ],
+   "resume": "Le Danemark a élargi un contrat portant sur un montant d'un milliard de couronnes conclu avec l'entreprise Colt Canada. Cet accord renforce l'approvisionnement en équipements pour les forces danoises.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Nordic Defence Sector",
+   "lien": "https://nordicdefencesector.com/en/article/denmark-expands-billion-kroner-deal-with-colt-canada",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "États-Unis : Raytheon (RTX) sélectionné pour développer un nouveau missile pour sous-marin",
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "La division Raytheon de l'entreprise RTX a été sélectionnée pour faire progresser le développement d'un nouveau missile destiné à être lancé depuis un sous-marin pour l'US Navy.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defense and Munitions",
+   "lien": "https://www.defenseandmunitions.com/news/rtx-raytheon-selected-to-advance-development-of-new-submarine-launched-missile-for-us-navy/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "États-Unis / Israël : L'administration fait avancer des ventes d'armes de 7 milliards de dollars",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    840,
+    376
+   ],
+   "resume": "L'administration américaine fait progresser un ensemble de ventes d'armes à destination d'Israël pour un montant total de 7 milliards de dollars, en dépit des objections formulées au Congrès.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Arab Center Washington DC",
+   "lien": "https://arabcenterdc.org/resource/washington-policy-weekly-trump-administration-advances-7-billion-in-arms-sales-to-israel-despite-congressional-objections/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Ukraine : Commandes multipliées par cinq pour les drones intercepteurs",
+   "cat": "vente",
+   "domaine": "Anti-drone",
+   "pays": [
+    804
+   ],
+   "resume": "L'Ukraine annonce avoir contracté l'achat d'un volume de drones intercepteurs multiplié par cinq par rapport aux périodes précédentes. Cette augmentation vise à renforcer les capacités de défense face aux menaces aériennes.",
+   "incomplet": false,
+   "src": "C",
+   "media": "DroneXL",
+   "lien": "https://dronexl.co/2026/12/23/ukraine-interceptor-drone-contracts-fivefold-2026/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  }
+ ]
 }
