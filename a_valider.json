@@ -114,26 +114,6 @@
   {
    "date": "2026-12-23",
    "date_incertaine": false,
-   "titre": "Cinq pays européens s'associent pour l'achat de missiles Piorun",
-   "cat": "programme",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    616,
-    233,
-    578
-   ],
-   "resume": "La Pologne, l'Estonie, la Norvège, la Lituanie et la Lettonie ont progressé dans l'acquisition conjointe de milliers de missiles portables Piorun pour renforcer leurs défenses antiaériennes. Cette initiative fait partie des projets sélectionnés par la Commission Europea pour recevoir un financement.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Zona Militar",
-   "lien": "https://www.zona-militar.com/2026/12/23/miles-de-misiles-piorun-y-una-compra-millonaria-el-plan-conjunto-de-cinco-paises-europeos-para-reforzar-sus-defensas-antiaereas/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-23",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-23",
-   "date_incertaine": false,
    "titre": "Coratia Technologies commence la livraison de ROV à la marine indienne",
    "cat": "nouveau",
    "domaine": "Naval",

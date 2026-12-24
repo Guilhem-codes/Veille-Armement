@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "news": [
   {
    "id": "a-001",
@@ -6411,6 +6411,21 @@
    "summary": "Le ministère de la Défense indien a signé un contrat d'une valeur de 500 crores de roupies afin de renforcer et de moderniser le système de communication de l'armée indienne.",
    "source": "APAC Media",
    "url": "https://apacnewsnetwork.com/2023/06/defence-ministry-signs-%E2%82%B9500-crore-contract-to-strengthen-indian-armys-communication-system/defence-ministry-signs-%E2%82%B9500-crore-contract-to-strengthen-indian-armys-communication-system/"
+  },
+  {
+   "id": "a-480",
+   "date": "2026-12-23",
+   "pays": [
+    616,
+    233,
+    578
+   ],
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Cinq pays européens s'associent pour l'achat de missiles Piorun",
+   "summary": "La Pologne, l'Estonie, la Norvège, la Lituanie et la Lettonie ont progressé dans l'acquisition conjointe de milliers de missiles portables Piorun pour renforcer leurs défenses antiaériennes. Cette initiative fait partie des projets sélectionnés par la Commission Europea pour recevoir un financement.",
+   "source": "Zona Militar",
+   "url": "https://www.zona-militar.com/2026/12/23/miles-de-misiles-piorun-y-una-compra-millonaria-el-plan-conjunto-de-cinco-paises-europeos-para-reforzar-sus-defensas-antiaereas/"
   }
  ]
 }
