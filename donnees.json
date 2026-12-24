@@ -6505,6 +6505,85 @@
    "summary": "Le ministère indien de la Défense a signé un contrat de 440 milliards de roupies avec Bharat Electronics Limited (BEL). Ce contrat porte sur l'acquisition de deux systèmes de guerre électronique indigènes Shakti destinés à la marine indienne.",
    "source": "Swarajya",
    "url": "https://swarajyamag.com/defence/indian-navy-to-get-two-indigenous-shakti-electronic-warfare-systems-as-defence-ministry-signs-rs-440-crore-deal-with-bel"
+  },
+  {
+   "id": "a-487",
+   "date": "2026-12-22",
+   "pays": [
+    356
+   ],
+   "cat": "vente",
+   "domaine": "Électronique",
+   "title": "Inde - Contrat pour deux systèmes de guerre électronique Shakti",
+   "summary": "Le ministère indien de la Défense a signé un contrat avec Bharat Electronics pour l'acquisition de deux systèmes de guerre électronique Shakti pour un coût d'environ 4,40 milliards de roupies.",
+   "source": "TradingView",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X048:0-india-government-says-defence-ministry-signs-contract-with-bharat-electronics-for-two-shakti-electronic-warfare-systems-at-cost-of-about-4-40-billion-rupees/"
+  },
+  {
+   "id": "a-488",
+   "date": "2026-12-22",
+   "pays": [
+    36
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "DroneShield lance le kit anti-drone RfUpdate",
+   "summary": "L'entreprise DroneShield a lancé un nouveau kit de mise à jour anti-drone dénommé RfUpdate Kit, destiné à renforcer les capacités de détection et de neutralisation des systèmes sans pilote.",
+   "source": "Asia Pacific Defence Reporter",
+   "url": "https://asiapacificdefencereporter.com/droneshield-launches-counter-drone-rfupdate-kit"
+  },
+  {
+   "id": "a-489",
+   "date": "2026-12-22",
+   "pays": [
+    756,
+    276
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "La Suisse achète des canons anti-aériens Skyranger et des unités IRIS-T SLM",
+   "summary": "La Suisse a conclu un accord pour l'achat de huit unités de tir du système de défense aérienne à courte portée Skyranger de Rheinmetall, comprenant chacune quatre canons de 35 mm montés sur camion et un poste de commande, ainsi que des unités IRIS-T SLM supplémentaires.",
+   "source": "Defense News",
+   "url": "https://www.defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units/"
+  },
+  {
+   "id": "a-490",
+   "date": "2026-12-22",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Essai moteur du drone furtif VTOL X-BAT",
+   "summary": "Un essai moteur du drone furtif à décollage et atterrissage verticaux (VTOL) X-BAT a mis en évidence une caractéristique de conception cruciale, à savoir une grande ouverture située sur le dessus du fuselage essentielle pour ses capacités de vol.",
+   "source": "TWZ",
+   "url": "https://www.twz.com/news-features/x-bat-vtol-fighter-drone-engine-test-shows-crucial-design-feature"
+  },
+  {
+   "id": "a-491",
+   "date": "2026-12-22",
+   "pays": [
+    804
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Ukraine : Warmax dévoile le nouveau drone d'attaque RONNI-15-S",
+   "summary": "La société Warmax a dévoilé un nouveau drone d'attaque baptisé 'RONNI-15-S', capable de parcourir jusqu'à 50 kilomètres via une liaison Starlink. Des photographies du nouveau modèle ont été publiées à l'occasion de cette présentation.",
+   "source": "Цензор.НЕТ",
+   "url": "https://censor.net/en/news/4040058/up-to-50-kilometers-via-starlink-warmax-unveils-new-ronni-15-s-attack-drone"
+  },
+  {
+   "id": "a-492",
+   "date": "2026-12-22",
+   "pays": [
+    792
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Turquie : Baykar livre deux nouveaux chasseurs sans pilote Kizilelma aux forces de sécurité",
+   "summary": "L'entreprise turque Baykar a livré deux chasseurs sans pilote Kizilelma supplémentaires aux forces de sécurité turques. Cette livraison s'inscrit dans le cadre du renforcement des capacités aériennes autonomes du pays.",
+   "source": "Anadolu Ajansı",
+   "url": "https://www.aa.com.tr/en/turkiye/baykar-delivers-2-more-kizilelma-unmanned-fighter-jets-to-turkish-security-forces/4167817"
   }
  ]
 }
