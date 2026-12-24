@@ -114,24 +114,6 @@
   {
    "date": "2026-12-23",
    "date_incertaine": false,
-   "titre": "Coratia Technologies commence la livraison de ROV à la marine indienne",
-   "cat": "nouveau",
-   "domaine": "Naval",
-   "pays": [
-    356
-   ],
-   "resume": "L'entreprise indienne Coratia Technologies a commencé à livrer ses véhicules télécommandés (ROV) de qualité militaire 'JalaSimha' à la marine indienne.",
-   "incomplet": false,
-   "src": "C",
-   "media": "idrw.org",
-   "lien": "https://idrw.org/coratia-technologies-delivery-military-grade-rovs-indian-navy/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-23",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-23",
-   "date_incertaine": false,
    "titre": "Corée du Sud : Korean Air signe un contrat pour la modernisation des systèmes de communication navals",
    "cat": "programme",
    "domaine": "Électronique",
