@@ -4,43 +4,6 @@
   {
    "date": "2026-12-22",
    "date_incertaine": false,
-   "titre": "Égypte - Contrat NASAMS par Raytheon",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840,
-    818
-   ],
-   "resume": "L'armée américaine a attribué à Raytheon un contrat de 692,4 millions de dollars portant sur quatre unités de tir de défense aérienne NASAMS destinées à l'Égypte. Les travaux doivent s'achever d'ici janvier 2031.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Military Africa",
-   "lien": "https://www.military.africa/2026/12/egypt-nasams-692-million-raytheon-contract/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-23",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-22",
-   "date_incertaine": false,
-   "titre": "Israël - Rafael dévoile le missile de croisière Super Ice",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    376
-   ],
-   "resume": "L'entreprise israélienne Rafael a dévoilé un nouveau missile de croisière baptisé Super Ice.",
-   "incomplet": true,
-   "src": "C",
-   "media": "ArmyInform",
-   "lien": "https://armyinform.com.ua/en/2026/12/22/an-ice-storm-from-israel-rafael-unveils-the-new-super-ice-cruise-missile/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-23",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-22",
-   "date_incertaine": false,
    "titre": "Inde - Contrat pour deux systèmes de guerre électronique Shakti",
    "cat": "vente",
    "domaine": "Électronique",
@@ -110,24 +73,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-23",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-23",
-   "date_incertaine": false,
-   "titre": "Corée du Sud : Korean Air signe un contrat pour la modernisation des systèmes de communication navals",
-   "cat": "programme",
-   "domaine": "Électronique",
-   "pays": [
-    410
-   ],
-   "resume": "L'agence sud-coréenne de l'armement a signé un contrat avec Korean Air pour moderniser les systèmes de communication navals des forces armées. Aucun montant ni détail calendaire n'est précisé dans l'article.",
-   "incomplet": true,
-   "src": "C",
-   "media": "The Korea Herald",
-   "lien": "https://www.koreaherald.com/article/10978196",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-23",
-   "statut": "valide"
   },
   {
    "date": "2026-12-22",
@@ -220,24 +165,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-23",
-   "date_incertaine": false,
-   "titre": "Suède : Saab livre un nouveau chasseur Gripen E à l'Administration du matériel de défense",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    752
-   ],
-   "resume": "L'industriel suédois Saab a livré un nouvel avion de chasse Gripen E à l'Administration suédoise du matériel de défense (FMV). Cette livraison s'inscrit dans le calendrier de renouvellement et de modernisation de la flotte aérienne militaire du pays.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Poder Aéreo",
-   "lien": "https://www.aereo.jor.br/2026/12/22/saab-entrega-mais-um-caca-gripen-e-a-administracao-de-material-de-defesa-da-suecia/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-23",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-22",
    "date_incertaine": false,
    "titre": "Russie - Contrat d'exportation de chasseurs furtifs Su-57",
@@ -272,24 +199,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-23",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-23",
-   "date_incertaine": false,
-   "titre": "Corée du Sud - Contrat de mise à niveau des communications navales avec Korean Air",
-   "cat": "vente",
-   "domaine": "Électronique",
-   "pays": [
-    410
-   ],
-   "resume": "L'agence sud-coréenne d'acquisition de défense a signé un contrat avec Korean Air visant à moderniser les systèmes de communications navales.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Korea JoongAng Daily",
-   "lien": "https://www.koreajoongangdaily.com/korea/arms-agency-signs-deal-with-korean-air-to-upgrade-naval-communications-systems/13036923",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-23",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-22",
@@ -327,24 +236,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-23",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-23",
-   "date_incertaine": false,
-   "titre": "Inde : Commande de deux systèmes de guerre électronique Shakti auprès de BEL",
-   "cat": "vente",
-   "domaine": "Électronique",
-   "pays": [
-    356
-   ],
-   "resume": "Le ministère indien de la Défense a signé un contrat de 440 milliards de roupies avec Bharat Electronics Limited (BEL). Ce contrat porte sur l'acquisition de deux systèmes de guerre électronique indigènes Shakti destinés à la marine indienne.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Swarajya",
-   "lien": "https://swarajyamag.com/defence/indian-navy-to-get-two-indigenous-shakti-electronic-warfare-systems-as-defence-ministry-signs-rs-440-crore-deal-with-bel",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-23",
-   "statut": "valide"
   },
   {
    "date": "2026-12-22",
