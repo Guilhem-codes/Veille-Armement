@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-24",
+ "mise_a_jour": "2026-12-25",
  "propositions": [
   {
    "date": "2026-12-24",
@@ -602,6 +602,427 @@
    "lien": "https://dronexl.co/2026/12/23/ukraine-interceptor-drone-contracts-fivefold-2026/",
    "autres_liens": [],
    "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-25",
+   "date_incertaine": false,
+   "titre": "Union européenne - Achats conjoints d'armement de 11 milliards d'euros",
+   "cat": "programme",
+   "domaine": "Armement",
+   "pays": [
+    56
+   ],
+   "resume": "Le premier programme d'achats conjoints d'armes de l'Union européenne a généré environ 11 milliards d'euros de commandes groupées provenant de 18 pays, selon une évaluation de la Commission européenne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/eus-first-joint-arms-buying-scheme-generated-e11-billion-of-procurement-from-18-countries-brussels-review-says/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2025-12-20",
+   "date_incertaine": false,
+   "titre": "Allemagne et Ukraine - Livraison d'un système de défense antiaérienne IRIS-T",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    276,
+    804
+   ],
+   "resume": "Les forces armées ukrainiennes ont reçu une nouvelle unité de défense antiaérienne IRIS-T en provenance de Allemagne, portant le total à 12 unités livrées sur les 18 prévues.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Zona Militar",
+   "lien": "https://www.zona-militar.com/2026/12/25/de-los-18-sistemas-iris-t-previstos-para-ucrania-alemania-ya-habria-concretado-la-entrega-de-12-unidades/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-25",
+   "date_incertaine": false,
+   "titre": "Bangladesh et Chine - Contrat d'acquisition de chasseurs J-10C",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    50,
+    156
+   ],
+   "resume": "Le Bangladesh a signé un contrat d'une valeur de 2,3 milliards de dollars pour l'acquisition d'avions de chasse chinois J-10C.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Military Watch Magazine",
+   "lien": "https://militarywatchmagazine.com/article/bangladesh-signs-contract-chinese-j10c-fighters",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-25",
+   "date_incertaine": false,
+   "titre": "Iran - Production de drones FPV pour les unités terrestres et navales",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    364
+   ],
+   "resume": "L'Iran a dévoilé la production en série de drones FPV et a annoncé que toutes ses unités terrestres et navales en sont désormais équipées.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Kurdistan24",
+   "lien": "https://www.kurdistan24.net/en/story/962693/iran-unveils-fpv-drone-production-says-all-ground-and-naval-units-now-equipped",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-25",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat anti-drone pour DZYNE (Ondas)",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "La filiale DZYNE d'Ondas a décroché un contrat de l'armée américaine pour des systèmes anti-drones d'une valeur pouvant atteindre 500 millions de dollars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The SOFX Report",
+   "lien": "https://www.sofx.com/ondas-unit-dzyne-lands-army-counter-drone-contract-worth-up-to-500-million/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-25",
+   "date_incertaine": false,
+   "titre": "Turquie - Premier vol du prototype de série du chasseur KAAN",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    792
+   ],
+   "resume": "L'avion de combat turc KAAN a effectué avec succès le premier vol de son prototype de configuration standard de production.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Politics Today",
+   "lien": "https://politicstoday.org/turkiyes-kaan-fighter-jet-completes-first-flight-of-production-standard-prototype",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Ukraine - Mise en service d'une usine mobile de production de drones FPV",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    804
+   ],
+   "resume": "Construite en seulement deux mois, une usine mobile ukrainienne est entrée en service et dispose d'une capacité de production de 5 000 drones FPV par mois.",
+   "incomplet": false,
+   "src": "C",
+   "media": "UNITED24 Media",
+   "lien": "https://united24media.com/war-in-ukraine/built-in-just-two-months-ukraines-mobile-factory-can-produce-5000-fpv-drones-monthly-25538",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Finlande et Nokia - Contrat 5G pour la défense anti-drones",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    246
+   ],
+   "resume": "L'entreprise Nokia a décroché un contrat portant sur l'utilisation de la technologie 5G pour renforcer les capacités de défense anti-drones de la Finlande.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Nordic Defence Sector",
+   "lien": "https://nordicdefencesector.com/fr/article/nokia-awarded-5g-contract-for-finlands-drone-defence",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2025-12-25",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : Contrats de défense de 892 milliards de wons pour LIG D&A",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    410
+   ],
+   "resume": "L'entreprise sud-coréenne LIG D&A a remporté des contrats de défense nationaux d'une valeur totale de 892,8 milliards de wons en fin d'année, couvrant le développement, la production en série et l'expansion vers l'exportation.",
+   "incomplet": false,
+   "src": "C",
+   "media": "폴리뉴스 Polinews",
+   "lien": "https://www.polinews.co.kr/news/articleView.html?idxno=751692",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2025-12-24",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni : Contrat de maintenance de sous-marins de 8 milliards de livres pour Babcock",
+   "cat": "programme",
+   "domaine": "Naval",
+   "pays": [
+    826
+   ],
+   "resume": "Babcock a conclu un accord de maintenance de sous-marins d'une valeur de 8 milliards de livres sterling, intégrant notamment des technologies de fabrication additive.",
+   "incomplet": false,
+   "src": "C",
+   "media": "3D Printing Industry",
+   "lien": "https://3dprintingindustry.com/news/babcocks-8-billion-submarine-maintenance-deal-where-additive-manufacturing-fits-290173/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2025-12-24",
+   "date_incertaine": false,
+   "titre": "États-Unis / OTAN : Contrat de 60 millions de dollars pour le fabricant de drones Ondas",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "Le fabricant de drones américain Ondas a décroché un contrat de 60 millions de dollars auprès d'un client au sein de l'OTAN en Europe.",
+   "incomplet": true,
+   "src": "C",
+   "media": "DroneXL",
+   "lien": "https://dronexl.co/2026/12/24/ondas-bird-aerosystems-60-million-european-nato-contract/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Bangladesh - Contrat historique d'avions de combat avec la Chine",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    50,
+    156
+   ],
+   "resume": "Le Bangladesh a signé un contrat marquant portant sur l'acquisition d'avions de combat auprès de la Chine. Aucun détail supplémentaire sur les montants ou les quantités n'est précisé dans l'article.",
+   "incomplet": true,
+   "src": "B",
+   "media": "Anadolu Ajansı",
+   "lien": "https://m.aa.com.tr/en/asia-pacific/bangladesh-signs-landmark-fighter-jet-deal-with-china/4169380",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-25",
+   "date_incertaine": false,
+   "titre": "Turquie - Premier vol du premier prototype de série du chasseur Kaan",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    792
+   ],
+   "resume": "Le premier prototype de série de l'avion de combat turc Kaan a réalisé avec succès son vol inaugural. Cet événement marque une étape importante dans le développement du programme national de chasseur de nouvelle génération.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Daily Sabah",
+   "lien": "https://www.dailysabah.com/business/economy/turkish-kaan-fighters-1st-production-prototype-completes-maiden-flight",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "États-Unis - Entrée en phase de livraison de l'intercepteur anti-drone Bandit",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'intercepteur anti-drone Bandit, capable d'atteindre une vitesse de la classe des 186 mph, entre officiellement dans sa phase de livraison. Cet équipement est destiné à renforcer les capacités de défense contre les menaces aériennes sans pilote.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Interesting Engineering",
+   "lien": "https://interestingengineering.com/photo-story/bandit-counter-drone-interceptor",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Danemark - Commande de systèmes SAMP/T NG et de missiles Aster à Eurosam",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    208,
+    250,
+    380
+   ],
+   "resume": "Le Danemark a passé commande auprès du consortium Eurosam pour l'acquisition de nouvelles unités de tir du système de défense aérienne SAMP/T NG ainsi que d'un lot de missiles Aster.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Revue économique de France",
+   "lien": "https://refrance.fr/samp-t-ng-le-danemark-commande-de-nouvelles-unites-de-tir-et-un-lot-de-missiles-aster-a-eurosam/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-25",
+   "date_incertaine": false,
+   "titre": "Allemagne - Commande de 75 chars Leopard 2A8 supplémentaires auprès de KNDS",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    276
+   ],
+   "resume": "L'Allemagne a commandé auprès de KNDS 75 chars de combat principaux Leopard 2A8 supplémentaires. Cette nouvelle commande renforce les capacités blindées des forces armées allemandes.",
+   "incomplet": false,
+   "src": "C",
+   "media": "FOCUS online",
+   "lien": "https://www.focus.de/politik/deutschland/deutschland-hat-bei-knds-weitere-75-kampfpanzer-vom-typ-leopard-2a8-bestellt_acc1b0d0-59d4-488d-8a04-754ce333686f.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Chine - Commande d'avions ravitailleurs Il-78 à la Russie",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    156,
+    643
+   ],
+   "resume": "La Chine a commandé des avions ravitailleurs Il-78 à la Russie afin d'accroître ses capacités de ravitaillement en vol. Cet achat vise à étendre la portée opérationnelle de ses forces aériennes dans le Pacifique Ouest, bien que le nombre exact d'appareils ne soit pas encore confirmé.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Defence Security Asia",
+   "lien": "https://defencesecurityasia.com/china-tempah-tanker-il-78-russia-jangkauan-pasifik/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "États-Unis : Onds décroche un contrat de lutte anti-drone avec l'US Army",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Onds a obtenu un contrat auprès de l'US Army pour des systèmes de lutte anti-drone d'une valeur maximale de 500 millions de dollars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbjlpdXFtNkdnUmhBdTRoR04zeTZURXBlTlp1Y1JnZF9fc2FPbXMwaVo1X0lwWmRReXJRaVliXzBVRzlXSDZCamhINDdQV2Vzcmw4c05EbkF1T21iUExxbE1FZTRLQjZTTm5DbUVGNXZiTXhQV0d0UUNzRWdQaTZUQjhVUHZFd3JpYWZQNWxJWE5ieGY1bVZwV29icmFQVW50NW1ZWHFfUFQzb2l4Wjd1TGpVWFBPLUVZcVBHZzNFcHFXZWZFekhSY05VQjNVVWN6c0lpM1VwTnZkLUlRZHZqTEZnMTBybkU0YlE?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Irak : Test d'un nouveau système d'arme anti-drone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    368
+   ],
+   "resume": "L'Irak a effectué des tests sur un nouveau système d'arme destiné à la lutte anti-drone.",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Defence Blog",
+   "lien": "https://defence-blog.com/iraq-tests-new-anti-drone-weapon-system/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Europe : Ondas remporte un contrat de défense européen",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "Ondas a sécurisé un contrat de défense en Europe d'une valeur de 60 millions de dollars visant à accélérer sa croissance.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Nasdaq",
+   "lien": "https://www.nasdaq.com/articles/ondas-secures-60m-european-defense-contract-can-it-accelerate-growth",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Belgique : Report de l'acquisition de chasseurs F-35A",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    56,
+    840
+   ],
+   "resume": "La Belgique a décidé de reporter l'achat de 11 avions de combat F-35A, lui permettant de gagner du temps face à Washington.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Meta-Defense",
+   "lien": "https://meta-defense.fr/pt/2026/12/23/belgica-adia-compra-11-f-35a-washington/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-25",
+   "date_incertaine": false,
+   "titre": "Inde : Présentation du système anti-drone CROSSHAIR-N",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    356
+   ],
+   "resume": "L'Inde fait état du développement du système CROSSHAIR-N, un lanceur capable de tirer huit missiles pour contrer les drones ennemis.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Indian Masterminds",
+   "lien": "https://indianmasterminds.com/news/crosshair-n-naval-air-defence-system-261383/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "États-Unis : L3Harris reçoit un contrat pour moderniser les systèmes Avenger",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "L'US Army a attribué à L3Harris un contrat d'une valeur de 25 millions de dollars pour mettre à niveau les systèmes de défense aérienne Avenger.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Israel Defense",
+   "lien": "https://www.israeldefense.co.il/en/node/74584",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
    "statut": "à vérifier"
   }
  ]
