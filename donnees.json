@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "news": [
   {
    "id": "a-001",
@@ -6651,6 +6651,20 @@
    "summary": "Les États-Unis prévoient d'envoyer 30 personnes au Canada dans le cadre d'un contrat militaire d'une valeur de 1,3 milliard de dollars. Aucun détail supplémentaire sur les équipements précis n'est fourni.",
    "source": "Newsweek",
    "url": "https://www.newsweek.com/us-plans-personnel-canada-military-deal-12850076"
+  },
+  {
+   "id": "a-498",
+   "date": "2026-12-24",
+   "pays": [
+    208,
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Naval",
+   "title": "Danemark - Achat de deux patrouilleurs Combatant Craft Medium aux États-Unis",
+   "summary": "Le Danemark achète deux bateaux Combatant Craft Medium construits par l'entreprise américaine ReconCraft. Cette acquisition est réalisée via le programme américain Foreign Military Sales, dans le cadre d'un contrat de 38,9 millions de dollars attribué par l'US Navy.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/24/denmark-reconcraft-combatant-craft/"
   }
  ]
 }
