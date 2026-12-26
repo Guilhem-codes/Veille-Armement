@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-25",
+ "mise_a_jour": "2026-12-26",
  "propositions": [
   {
    "date": "2026-12-24",
@@ -1023,6 +1023,414 @@
    "lien": "https://www.israeldefense.co.il/en/node/74584",
    "autres_liens": [],
    "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-25",
+   "date_incertaine": false,
+   "titre": "Japon - Achat de chars Type 10",
+   "cat": "programme",
+   "domaine": "Terrestre",
+   "pays": [
+    392
+   ],
+   "resume": "Le Japon prévoit d'acheter huit chars Type 10 supplémentaires pour l'année prochaine. Cet achat est inclus dans le projet de budget du ministère de la Défense pour l'exercice 2027, publié vendredi, après une suspension liée à une enquête sur une explosion.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/japan-revives-type-10-tank-purchases-after-fatal-shell-blast/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "Pakistan - Réception de canons anti-aériens LD-76 chinois",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    586,
+    156
+   ],
+   "resume": "L'armée de l'air pakistanaise a confirmé la réception de canons de défense aérienne LD-76 de fabrication chinoise. Cette acquisition vise à renforcer la protection des bases aériennes et des installations militaires contre les drones et les menaces à basse altitude.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Security Asia",
+   "lien": "https://defencesecurityasia.com/pakistan-meriam-ld-76-china-pertahanan-udara/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "Iran - Inauguration de lignes de production de drones suicides FPV",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    364
+   ],
+   "resume": "L'armée iranienne a dévoilé de nouvelles lignes de production dédiées aux drones suicides de type FPV. Aucun détail chiffré sur les cadences de production n'a été communiqué.",
+   "incomplet": true,
+   "src": "C",
+   "media": "ASHARQ AL-AWSAT English",
+   "lien": "https://english.aawsat.com/world/5356763-iranian-army-unveils-production-lines-fpv-suicide-drones",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "Turquie - Premier essai de tir du drone AKINCI avec le missile ŞAHİN-SOM-B1",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "Le drone AKINCI a atteint sa cible lors de son tout premier test de tir mené avec le missile de croisière ŞAHİN-SOM-B1. L'essai démontre l'intégration réussie de cette nouvelle munition sur le système aérien sans pilote.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Turkey",
+   "lien": "https://defenceturkey.com/news/akinci-hits-target-in-first-firing-test-with-sahin-som-b1-cruise-missile",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "États-Unis - Attribution d'un contrat anti-drone à L3Harris",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'armée américaine a attribué à L3Harris un contrat IDIQ d'une valeur de 500 millions de dollars portant sur des équipements de lutte anti-drone (counter-UAS).",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defense and Munitions",
+   "lien": "https://www.defenseandmunitions.com/news/us-army-awards-l3harris-500-million-dollar-idiq-counter-uas-contract/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "Turquie - Lancement de drones kamikazes Skydagger depuis la frégate TCG Kemalreis",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "La Turquie a lancé deux drones kamikazes Skydagger TOYCA-05 depuis la frégate TCG Kemalreis en vue d'une frappe synchronisée sur une cible unique. Cet essai met en valeur la capacité de déploiement de munitions téléopérées depuis une plateforme navale.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defense Express",
+   "lien": "https://en.defence-ua.com/news/turkiye_launches_two_skydagger_toyca_05_kamikaze_drones_from_frigate_tcg_kemalreis_for_synchronized_strike_on_a_single_target-20875.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Égypte - Contrat de systèmes de défense aérienne NASAMS attribué à Raytheon",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840,
+    818
+   ],
+   "resume": "L'armée américaine a attribué à Raytheon un contrat de 692,4 millions de dollars portant sur des systèmes de défense aérienne NASAMS destinés à l'Égypte.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defense Mirror",
+   "lien": "https://defensemirror.com/news/42609/U_S__Army_Awards_Raytheon__692_4M_Contract_for_Egypt___s_NASAMS_Air_Defense_Systems",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "Turquie et États-Unis - Partenariat entre DESAN et East Coast Repair",
+   "cat": "programme",
+   "domaine": "Naval",
+   "pays": [
+    792,
+    840
+   ],
+   "resume": "Le chantier naval turc DESAN et l'entrepreneur américain de MRO East Coast Repair ont conclu une alliance pour soumissionner conjointement au prochain programme de frégates de la marine américaine.",
+   "incomplet": false,
+   "src": "C",
+   "media": "www.imarinenews.com",
+   "lien": "https://www.imarinenews.com/42252.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "Turquie : le drone AKINCI réussit un test de tir avec le missile SAHIN-SOM-B1",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "Le drone AKINCI développé par Baykar a réussi un tir direct lors du premier test du missile SAHIN-SOM-B1.",
+   "incomplet": false,
+   "src": "C",
+   "media": "ClashReport",
+   "lien": "https://clashreport.com/defense/articles/akinci-ordered-by-16-countries-scores-direct-hit-in-sahin-som-b1-test-d5z0r6zawj",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "Bangladesh : achat de chasseurs J-10CE",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    50,
+    156
+   ],
+   "resume": "Le Bangladesh a acheté des chasseurs J-10CE, selon un rapport hebdomadaire sur la défense.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Firstpost",
+   "lien": "https://www.firstpost.com/defence/weekly-defence-dispatch-pakistan-threatens-india-over-reko-diq-bangladesh-buys-j-10ce-fighters-iaf-inducts-htt-40-and-more-14069161.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "Allemagne : commande de 75 chars Leopard 2A8 à KNDS",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    276
+   ],
+   "resume": "L'Allemagne a commandé 75 chars de combat Leopard 2A8 supplémentaires auprès de l'industriel KNDS.",
+   "incomplet": false,
+   "src": "C",
+   "media": "FOCUS online",
+   "lien": "https://www.focus.de/politik/deutschland/deutschland-ordert-bei-knds-nun-weitere-75-kampfpanzer-vom-typ-leopard-2a8_acc1b0d0-59d4-488d-8a04-754ce333686f.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-25",
+   "date_incertaine": false,
+   "titre": "Inde : essai en vol d'un missile de croisière d'attaque terrestre longue portée par la DRDO",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    356
+   ],
+   "resume": "L'organisation indienne de recherche et développement pour la défense (DRDO) a mené avec succès un essai en vol d'un missile de croisière d'attaque terrestre à longue portée.",
+   "incomplet": false,
+   "src": "A",
+   "media": "DD News",
+   "lien": "https://ddnews.gov.in/en/drdo-conducts-flight-test-of-long-range-land-attack-cruise-missile/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-25",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : contrat de production en série pour le canon anti-aérien Chunho",
+   "cat": "vente",
+   "domaine": "Anti-drone",
+   "pays": [
+    410
+   ],
+   "resume": "Hanwha Aerospace a signé un troisième contrat de production en série pour le canon antiaérien de défense anti-drones Chunho, d'une valeur de 861,2 milliards de wons.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Yahoo!ニュース",
+   "lien": "https://news.yahoo.co.jp/articles/c1a96ec46288bfb81d3c93471cc0f08ef92be92a",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-25",
+   "date_incertaine": false,
+   "titre": "Allemagne : STARK dévoile un système anti-drone basé sur l'IA",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    276
+   ],
+   "resume": "L'entreprise de défense allemande STARK a dévoilé un système anti-drone utilisant l'intelligence artificielle pour déterminer la méthode la moins coûteuse afin de neutraliser chaque menace.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/germanys-stark-unveils-ai-counter-drone-system-that-matches-each-threat-with-the-cheapest-way-to-stop-it/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "Turquie : SDT Uzay ve Savunma signe un contrat de 10,1 millions de dollars",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    792
+   ],
+   "resume": "L'entreprise turque SDT Uzay ve Savunma a signé un contrat d'une valeur de 10,1 millions de dollars. Aucun détail supplémentaire sur l'acheteur ou la nature exacte de l'équipement n'est fourni.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Envanter Medya",
+   "lien": "https://envantermedya.com/sdt-uzay-ve-savunma-10-1-milyon-dolarlik-sozlesme/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Powerus livre 1 600 drones à un acheteur de la région Asie-Pacifique",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Powerus a livré 1 600 drones à un client de la défense dans la région Asie-Pacifique dont l'identité n'a pas été divulguée.",
+   "incomplet": false,
+   "src": "C",
+   "media": "DroneXL",
+   "lien": "https://dronexl.co/2026/12/24/powerus-1600-drones-asia-pacific-customer-2-75-million/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Italie : Fincantieri pose la quille de la deuxième frégate FREMM EVO",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    380
+   ],
+   "resume": "Fincantieri a posé la quille de la deuxième frégate FREMM EVO de la marine italienne sur le site de Riva Trigoso. La livraison de navire est prévue pour le mois de juin 2030.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Naval News",
+   "lien": "https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-25",
+   "date_incertaine": false,
+   "titre": "Iran : Dévoilement de la production de drones FPV et équipement des unités",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    364
+   ],
+   "resume": "L'Iran a dévoilé sa production de drones FPV et a annoncé que l'ensemble de ses unités terrestres et navales étaient désormais équipées de ces appareils.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Kurdistan24",
+   "lien": "https://www.kurdistan24.net/en/story/962693",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": true,
+   "titre": "Irlande - Acquisition de canons CAESAR et de véhicules blindés français",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    372,
+    250
+   ],
+   "resume": "L'Irlande prévoit d'acquérir ses premiers obusiers automoteurs CAESAR ainsi que 144 véhicules blindés auprès de la France.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Мілітарний",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU0xUd0hJYTBvdnlCNFVzVzQ2eG0zZmZPTnNOR2U1eFI2ZHlxdnlHUnF2SFl5dnpsd25mODNJVTVVcDg0TkNHYTBqTE9fMVVDeXNiNDhXcS03WjBzbndkUThGQXQ3YlN2dnE3Zk5DUDBjU0pWd3RiYUJUb2xnRlg2ZUxobXlHRHQ2aWpkNG5qbjVlX1RjNUdqTlBVYlI2QzJna1drclE4VWdGZ1FqTWd0Y2hnY0R2Vk1wOFdKQVlScFNabGx1Z1NXWUxRdXliV2th?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": true,
+   "titre": "Bangladesh - Accord pour l'acquisition de chasseurs J-10CE chinois",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    50,
+    156,
+    356
+   ],
+   "resume": "Le Bangladesh a conclu un accord pour l'achat d'avions de chasse J-10CE auprès de la Chine, constituant un nouveau défi stratégique sur le flanc oriental de l'Inde.",
+   "incomplet": true,
+   "src": "C",
+   "media": "ET Government",
+   "lien": "https://government.economictimes.indiatimes.com/news/defence/bangladeshs-j-10ce-fighter-deal-with-china-a-new-strategic-challenge-on-indias-eastern-flank/137052124",
+   "autres_liens": [
+    {
+     "media": "Daily Sun",
+     "lien": "https://www.daily-sun.com/opinion/916683"
+    }
+   ],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Inde - Entrée du drone de combat furtif Ghatak en phase de développement à pleine échelle",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    356
+   ],
+   "resume": "Le véhicule aérien de combat sans pilote furtif indien 'Ghatak' entre dans sa phase de développement à pleine échelle.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Times of India",
+   "lien": "https://timesofindia.indiatimes.com/defence/news/indias-stealth-unmanned-combat-aerial-vehicle-ghatak-enters-full-scale-development-phase/articleshow/136990610.cms",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "Pologne - Commande de milliers de radios tactiques Radmor",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    616
+   ],
+   "resume": "La Pologne a passé commande de plusieurs milliers de radios tactiques Radmor.",
+   "incomplet": true,
+   "src": "C",
+   "media": "EDR Magazine - European Defence Review",
+   "lien": "https://www.edrmagazine.eu/poland-orders-thousands-of-radmor-tactical-radios",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
    "statut": "à vérifier"
   }
  ]
