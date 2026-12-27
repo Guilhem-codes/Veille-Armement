@@ -7253,6 +7253,32 @@
    "summary": "L'Armée argentine a suspendu pour une durée de 15 jours ouvrables l'acquisition de quatre drones pour un montant dépassant 30 milliards de pesos. Cette décision interrompt temporairement le processus d'achat en cours.",
    "source": "Infobae",
    "url": "https://www.infobae.com/colombia/2026/12/24/el-ejercito-suspendio-durante-15-dias-habiles-la-compra-de-cuatro-drones-por-mas-de-30000-millones/"
+  },
+  {
+   "id": "a-543",
+   "date": "2026-12-23",
+   "pays": [
+    804
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Ukraine : Développement d'un nouveau drone de remplacement",
+   "summary": "L'Ukraine développe un nouveau drone destiné à remplacer les modèles civils chinois DJI Mavic et Matrice actuellement utilisés.",
+   "source": "The Kyiv Independent",
+   "url": "https://kyivindependent.com/ukraine-develops-new-drone-to-replace-chinas-dji-mavic-matrice/"
+  },
+  {
+   "id": "a-544",
+   "date": "2026-12-23",
+   "pays": [
+    356
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Inde : Premier essai en vol du missile longue portée Kusha",
+   "summary": "L'organisation indienne de recherche et développement pour la défense (DRDO) a mené avec succès le tout premier essai en vol du missile de défense aérienne à longue portée « Kusha ».",
+   "source": "DD News",
+   "url": "https://ddnews.gov.in/en/drdo-successfully-conducts-maiden-flight-test-of-kusha-long-range-air-defence-missile/"
   }
  ]
 }

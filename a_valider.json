@@ -21,42 +21,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-23",
-   "date_incertaine": false,
-   "titre": "Ukraine - Nouveaux protocoles de test de drones",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    804
-   ],
-   "resume": "De nouvelles procédures de test pour les drones ont été mises en service en Ukraine.",
-   "incomplet": true,
-   "src": "C",
-   "media": "ssbulten.com.tr",
-   "lien": "https://ssbulten.com.tr/gundem/detay/ukraynada-yeni-iha-test-prosedurleri-devreye-girdi--33984",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-23",
-   "date_incertaine": false,
-   "titre": "Allemagne et KNDS - Chars Leopard 2",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    276
-   ],
-   "resume": "L'entreprise KNDS a reçu une nouvelle commande de plusieurs milliards d'euros de la part de la Bundeswehr portant sur des chars Leopard 2.",
-   "incomplet": false,
-   "src": "A",
-   "media": "hessenschau.de",
-   "lien": "https://www.hessenschau.de/wirtschaft/leopard-2-panzer-knds-erhaelt-weiteren-milliardenauftrag-der-bundeswehr-v1,bundeswehr-leopard-knds-100.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-21",
    "date_incertaine": false,
    "titre": "Égypte et Inde : Coopération industrielle de défense",
@@ -74,62 +38,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-24",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-23",
-   "date_incertaine": true,
-   "titre": "Ukraine : Développement d'un nouveau drone de remplacement",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    804
-   ],
-   "resume": "L'Ukraine développe un nouveau drone destiné à remplacer les modèles civils chinois DJI Mavic et Matrice actuellement utilisés.",
-   "incomplet": true,
-   "src": "B",
-   "media": "The Kyiv Independent",
-   "lien": "https://kyivindependent.com/ukraine-develops-new-drone-to-replace-chinas-dji-mavic-matrice/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-23",
-   "date_incertaine": true,
-   "titre": "Inde : Premier essai en vol du missile longue portée Kusha",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    356
-   ],
-   "resume": "L'organisation indienne de recherche et développement pour la défense (DRDO) a mené avec succès le tout premier essai en vol du missile de défense aérienne à longue portée « Kusha ».",
-   "incomplet": false,
-   "src": "A",
-   "media": "DD News",
-   "lien": "https://ddnews.gov.in/en/drdo-successfully-conducts-maiden-flight-test-of-kusha-long-range-air-defence-missile/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-23",
-   "date_incertaine": false,
-   "titre": "Annulation du programme d'avion de combat FCAS entre Airbus et Dassault",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    250,
-    276,
-    724
-   ],
-   "resume": "Un différend industriel entre Airbus et Dassault concernant le leadership et le partage des tâches sur le chasseur de nouvelle génération, pièce maîtresse du programme FCAS, a conduit à l'annulation de cet avion de combat multamilliardaire.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Breaking Defense",
-   "lien": "https://breakingdefense.com/2026/12/a-nato-victory-blueprint-and-the-death-of-fcas-2026-in-review/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-23",
