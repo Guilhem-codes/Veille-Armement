@@ -6746,6 +6746,103 @@
    "summary": "Le chantier naval turc DESAN et l'entrepreneur américain de MRO East Coast Repair ont conclu une alliance pour soumissionner conjointement au prochain programme de frégates de la marine américaine.",
    "source": "www.imarinenews.com",
    "url": "https://www.imarinenews.com/42252.html"
+  },
+  {
+   "id": "a-505",
+   "date": "2026-12-26",
+   "pays": [
+    50,
+    156
+   ],
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "title": "Bangladesh : achat de chasseurs J-10CE",
+   "summary": "Le Bangladesh a acheté des chasseurs J-10CE, selon un rapport hebdomadaire sur la défense.",
+   "source": "Firstpost",
+   "url": "https://www.firstpost.com/defence/weekly-defence-dispatch-pakistan-threatens-india-over-reko-diq-bangladesh-buys-j-10ce-fighters-iaf-inducts-htt-40-and-more-14069161.html"
+  },
+  {
+   "id": "a-506",
+   "date": "2026-12-26",
+   "pays": [
+    276
+   ],
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "title": "Allemagne : commande de 75 chars Leopard 2A8 à KNDS",
+   "summary": "L'Allemagne a commandé 75 chars de combat Leopard 2A8 supplémentaires auprès de l'industriel KNDS.",
+   "source": "FOCUS online",
+   "url": "https://www.focus.de/politik/deutschland/deutschland-ordert-bei-knds-nun-weitere-75-kampfpanzer-vom-typ-leopard-2a8_acc1b0d0-59d4-488d-8a04-754ce333686f.html"
+  },
+  {
+   "id": "a-507",
+   "date": "2026-12-26",
+   "pays": [
+    792
+   ],
+   "cat": "vente",
+   "domaine": "Électronique",
+   "title": "Turquie : SDT Uzay ve Savunma signe un contrat de 10,1 millions de dollars",
+   "summary": "L'entreprise turque SDT Uzay ve Savunma a signé un contrat d'une valeur de 10,1 millions de dollars. Aucun détail supplémentaire sur l'acheteur ou la nature exacte de l'équipement n'est fourni.",
+   "source": "Envanter Medya",
+   "url": "https://envantermedya.com/sdt-uzay-ve-savunma-10-1-milyon-dolarlik-sozlesme/"
+  },
+  {
+   "id": "a-508",
+   "date": "2026-12-26",
+   "pays": [
+    616
+   ],
+   "cat": "vente",
+   "domaine": "Électronique",
+   "title": "Pologne - Commande de milliers de radios tactiques Radmor",
+   "summary": "La Pologne a passé commande de plusieurs milliers de radios tactiques Radmor.",
+   "source": "EDR Magazine - European Defence Review",
+   "url": "https://www.edrmagazine.eu/poland-orders-thousands-of-radmor-tactical-radios"
+  },
+  {
+   "id": "a-509",
+   "date": "2026-12-26",
+   "pays": [
+    840,
+    192,
+    364
+   ],
+   "cat": "programme",
+   "domaine": "Drones",
+   "title": "États-Unis - Soupçons d'achat de drones par Cuba auprès de l'Iran et de la Russie",
+   "summary": "Les services de renseignement américains soupçonnent Cuba d'envisager ou de procéder à l'achat de drones auprès de l'Iran et de la Russie. L'article mentionne cette évaluation des renseignements des États-Unis sans fournir de détails sur des contrats signés ou des livraisons confirmées.",
+   "source": "Portal VV8",
+   "url": "https://portalvv8.com.br/noticia/93999/inteligencia-dos-estados-unidos-suspeita-de-compra-de-drones-por-cuba-do-ira-e-da-russia"
+  },
+  {
+   "id": "a-510",
+   "date": "2026-12-26",
+   "pays": [
+    410,
+    840
+   ],
+   "cat": "programme",
+   "domaine": "Naval",
+   "title": "Corée du Sud - Avancée du programme de sous-marin nucléaire",
+   "summary": "Le président sud-coréen a déclaré que le programme de sous-marin nucléaire du pays progresse. Cependant, un accord concernant l'approvisionnement en combustible nucléaire avec les États-Unis reste pour l'instant non résolu.",
+   "source": "WTHR",
+   "url": "https://www.wthr.com/article/news/nation-world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-us-fuel-deal-unresolved/616-78fd141d-55ce-4ffd-9f33-374e7156e217"
+  },
+  {
+   "id": "a-511",
+   "date": "2026-12-26",
+   "pays": [
+    804,
+    504,
+    840
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Ukraine et Maroc - Évaluation du système anti-drone de General Cherry dans le cadre d'un concours de l'US Army",
+   "summary": "L'entreprise ukrainienne General Cherry participe avec son système anti-drone à un concours organisé par l'armée américaine, après avoir été testé au combat en Ukraine et évalué au Maroc. Il s'agit de la seule société ukrainienne engagée dans cette compétition visant à contrer les petits drones.",
+   "source": "Euromaidan Press",
+   "url": "https://euromaidanpress.com/2026/12/26/battle-tested-in-ukraine-now-on-trial-in-morocco-general-cherry-is-only-ukrainian-company-in-us-army-to-stop-small-drones/"
   }
  ]
 }
