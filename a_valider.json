@@ -40,24 +40,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-23",
-   "date_incertaine": false,
-   "titre": "États-Unis : Raytheon (RTX) sélectionné pour développer un nouveau missile pour sous-marin",
-   "cat": "programme",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "La division Raytheon de l'entreprise RTX a été sélectionnée pour faire progresser le développement d'un nouveau missile destiné à être lancé depuis un sous-marin pour l'US Navy.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defense and Munitions",
-   "lien": "https://www.defenseandmunitions.com/news/rtx-raytheon-selected-to-advance-development-of-new-submarine-launched-missile-for-us-navy/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-21",
    "date_incertaine": false,
    "titre": "États-Unis / Israël : L'administration fait avancer des ventes d'armes de 7 milliards de dollars",
@@ -75,24 +57,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-24",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-23",
-   "date_incertaine": false,
-   "titre": "Ukraine : Commandes multipliées par cinq pour les drones intercepteurs",
-   "cat": "vente",
-   "domaine": "Anti-drone",
-   "pays": [
-    804
-   ],
-   "resume": "L'Ukraine annonce avoir contracté l'achat d'un volume de drones intercepteurs multiplié par cinq par rapport aux périodes précédentes. Cette augmentation vise à renforcer les capacités de défense face aux menaces aériennes.",
-   "incomplet": false,
-   "src": "C",
-   "media": "DroneXL",
-   "lien": "https://dronexl.co/2026/12/23/ukraine-interceptor-drone-contracts-fivefold-2026/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "valide"
   },
   {
    "date": "2025-12-20",
@@ -166,26 +130,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-25",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-23",
-   "date_incertaine": false,
-   "titre": "Danemark - Commande de systèmes SAMP/T NG et de missiles Aster à Eurosam",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    208,
-    250,
-    380
-   ],
-   "resume": "Le Danemark a passé commande auprès du consortium Eurosam pour l'acquisition de nouvelles unités de tir du système de défense aérienne SAMP/T NG ainsi que d'un lot de missiles Aster.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Revue économique de France",
-   "lien": "https://refrance.fr/samp-t-ng-le-danemark-commande-de-nouvelles-unites-de-tir-et-un-lot-de-missiles-aster-a-eurosam/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-25",
-   "statut": "valide"
   },
   {
    "date": "2026-12-23",

@@ -7319,6 +7319,47 @@
    "summary": "Le Danemark a élargi un contrat portant sur un montant d'un milliard de couronnes conclu avec l'entreprise Colt Canada. Cet accord renforce l'approvisionnement en équipements pour les forces danoises.",
    "source": "Nordic Defence Sector",
    "url": "https://nordicdefencesector.com/en/article/denmark-expands-billion-kroner-deal-with-colt-canada"
+  },
+  {
+   "id": "a-548",
+   "date": "2026-12-23",
+   "pays": [
+    840
+   ],
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "title": "États-Unis : Raytheon (RTX) sélectionné pour développer un nouveau missile pour sous-marin",
+   "summary": "La division Raytheon de l'entreprise RTX a été sélectionnée pour faire progresser le développement d'un nouveau missile destiné à être lancé depuis un sous-marin pour l'US Navy.",
+   "source": "Defense and Munitions",
+   "url": "https://www.defenseandmunitions.com/news/rtx-raytheon-selected-to-advance-development-of-new-submarine-launched-missile-for-us-navy/"
+  },
+  {
+   "id": "a-549",
+   "date": "2026-12-23",
+   "pays": [
+    804
+   ],
+   "cat": "vente",
+   "domaine": "Anti-drone",
+   "title": "Ukraine : Commandes multipliées par cinq pour les drones intercepteurs",
+   "summary": "L'Ukraine annonce avoir contracté l'achat d'un volume de drones intercepteurs multiplié par cinq par rapport aux périodes précédentes. Cette augmentation vise à renforcer les capacités de défense face aux menaces aériennes.",
+   "source": "DroneXL",
+   "url": "https://dronexl.co/2026/12/23/ukraine-interceptor-drone-contracts-fivefold-2026/"
+  },
+  {
+   "id": "a-550",
+   "date": "2026-12-23",
+   "pays": [
+    208,
+    250,
+    380
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Danemark - Commande de systèmes SAMP/T NG et de missiles Aster à Eurosam",
+   "summary": "Le Danemark a passé commande auprès du consortium Eurosam pour l'acquisition de nouvelles unités de tir du système de défense aérienne SAMP/T NG ainsi que d'un lot de missiles Aster.",
+   "source": "Revue économique de France",
+   "url": "https://refrance.fr/samp-t-ng-le-danemark-commande-de-nouvelles-unites-de-tir-et-un-lot-de-missiles-aster-a-eurosam/"
   }
  ]
 }
