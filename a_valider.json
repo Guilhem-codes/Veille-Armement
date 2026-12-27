@@ -206,30 +206,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "Le Bangladesh signe un contrat d'achat de chasseurs J-10CE avec la Chine",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    50,
-    156
-   ],
-   "resume": "Le Bangladesh a signé un contrat marquant avec la Chine pour l'acquisition de 20 avions de chasse J-10CE. Cet accord historique renforce la coopération militaire entre les deux pays.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Anadolu Ajansı",
-   "lien": "https://aa.com.tr/en/asia-pacific/bangladesh-signs-landmark-fighter-jet-deal-with-china/4169380",
-   "autres_liens": [
-    {
-     "media": "The Defence Blog",
-     "lien": "https://defence-blog.com/bangladesh-signs-deal-to-buy-20-chinese-j-10ce-fighter-jets/"
-    }
-   ],
-   "ajoute_le": "2026-12-24",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-23",
    "date_incertaine": false,
    "titre": "Le développeur ukrainien SkyFall dévoile un drone doté de navigation optique et d'intelligence artificielle",
@@ -301,24 +277,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-24",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "États-Unis : Kratos Defense remporte un contrat de défense de 70 millions de dollars",
-   "cat": "vente",
-   "domaine": "Armement",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Kratos Defense a décroché un contrat de défense d'une valeur de 70 millions de dollars. Ce contrat modifie significativement la situation financière et les perspectives d'investissement de la société.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Simply Wall St",
-   "lien": "https://simplywall.st/stocks/us/capital-goods/nasdaq-ktos/kratos-defense-security-solutions/news/how-a-70-million-defense-contract-at-kratos-defense-has-chan",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-23",
@@ -414,42 +372,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "Ukraine - Mise en service d'une usine mobile de production de drones FPV",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    804
-   ],
-   "resume": "Construite en seulement deux mois, une usine mobile ukrainienne est entrée en service et dispose d'une capacité de production de 5 000 drones FPV par mois.",
-   "incomplet": false,
-   "src": "C",
-   "media": "UNITED24 Media",
-   "lien": "https://united24media.com/war-in-ukraine/built-in-just-two-months-ukraines-mobile-factory-can-produce-5000-fpv-drones-monthly-25538",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-25",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "Finlande et Nokia - Contrat 5G pour la défense anti-drones",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    246
-   ],
-   "resume": "L'entreprise Nokia a décroché un contrat portant sur l'utilisation de la technologie 5G pour renforcer les capacités de défense anti-drones de la Finlande.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Nordic Defence Sector",
-   "lien": "https://nordicdefencesector.com/fr/article/nokia-awarded-5g-contract-for-finlands-drone-defence",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-25",
-   "statut": "valide"
-  },
-  {
    "date": "2025-12-25",
    "date_incertaine": false,
    "titre": "Corée du Sud : Contrats de défense de 892 milliards de wons pour LIG D&A",
@@ -502,25 +424,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-25",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "Bangladesh - Contrat historique d'avions de combat avec la Chine",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    50,
-    156
-   ],
-   "resume": "Le Bangladesh a signé un contrat marquant portant sur l'acquisition d'avions de combat auprès de la Chine. Aucun détail supplémentaire sur les montants ou les quantités n'est précisé dans l'article.",
-   "incomplet": true,
-   "src": "B",
-   "media": "Anadolu Ajansı",
-   "lien": "https://m.aa.com.tr/en/asia-pacific/bangladesh-signs-landmark-fighter-jet-deal-with-china/4169380",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-25",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-24",
