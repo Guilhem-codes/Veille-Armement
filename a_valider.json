@@ -2,25 +2,6 @@
  "mise_a_jour": "2026-12-27",
  "propositions": [
   {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "Estonie - Réception des derniers obusiers K9 sud-coréens",
-   "cat": "nouveau",
-   "domaine": "Terrestre",
-   "pays": [
-    233,
-    410
-   ],
-   "resume": "L'Estonie a réceptionné les derniers obusiers automoteurs K9 commandés à la Corée du Sud. Le pays dispose désormais de l'ensemble de ses 60 pièces d'artillerie achetées auprès de la Corée du Sud et de la France.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/estonia-receives-last-of-36-south-korean-k9-howitzers/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-23",
    "date_incertaine": false,
    "titre": "États-Unis - Évaluation de composants de SR-71 par la NASA",
@@ -37,34 +18,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-24",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "Bangladesh et Chine - Contrat d'acquisition de 20 chasseurs J-10CE",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    50,
-    156
-   ],
-   "resume": "Le Bangladesh a signé un accord avec la Chine portant sur l'acquisition de 20 avions de combat J-10CE. Ce contrat d'armement s'élève à 2,3 milliards de dollars et introduit de nouveaux défis pour la planification de la défense aérienne de l'Inde voisine.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Security Asia",
-   "lien": "https://defencesecurityasia.com/bangladesh-j-10ce-china-pertahanan-udara-india/",
-   "autres_liens": [
-    {
-     "media": "MiGFlug",
-     "lien": "https://migflug.com/afterburner/bangladesh-j-10ce-contract-signed-catic-20-fighters-dhaka-2026/"
-    },
-    {
-     "media": "BigGo Finance",
-     "lien": "https://finance.biggo.com/news/e0c82642-bb6a-45ad-9b17-2c2e59de6335"
-    }
-   ],
-   "ajoute_le": "2026-12-24",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-23",
@@ -103,24 +56,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-24",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "Ukraine - Présentation du missile balistique local FP-7",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    804
-   ],
-   "resume": "L'Ukraine a présenté le FP-7, qui est présenté comme son premier missile balistique produit localement. Des détails sur ses caractéristiques et son développement ont été rapportés par les médias.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Al Jazeera",
-   "lien": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "valide"
   },
   {
    "date": "2026-12-24",
@@ -900,24 +835,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-25",
-   "date_incertaine": false,
-   "titre": "Allemagne : STARK dévoile un système anti-drone basé sur l'IA",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    276
-   ],
-   "resume": "L'entreprise de défense allemande STARK a dévoilé un système anti-drone utilisant l'intelligence artificielle pour déterminer la méthode la moins coûteuse afin de neutraliser chaque menace.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/germanys-stark-unveils-ai-counter-drone-system-that-matches-each-threat-with-the-cheapest-way-to-stop-it/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-26",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-24",
    "date_incertaine": false,
    "titre": "Powerus livre 1 600 drones à un acheteur de la région Asie-Pacifique",
@@ -952,24 +869,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-26",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-25",
-   "date_incertaine": false,
-   "titre": "Iran : Dévoilement de la production de drones FPV et équipement des unités",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    364
-   ],
-   "resume": "L'Iran a dévoilé sa production de drones FPV et a annoncé que l'ensemble de ses unités terrestres et navales étaient désormais équipées de ces appareils.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Kurdistan24",
-   "lien": "https://www.kurdistan24.net/en/story/962693",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-26",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-23",
@@ -1043,24 +942,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-27",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-25",
-   "date_incertaine": false,
-   "titre": "Turquie - Premier vol du chasseur furtif KAAN-1 près d'Ankara",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    792
-   ],
-   "resume": "Le chasseur furtif turc KAAN-1 a réalisé son tout premier vol près d'Ankara, marquant une étape majeure pour le programme aéronautique national.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defence Blog",
-   "lien": "https://defence-blog.com/kaan-1-stealth-fighter-makes-first-flight-near-ankara/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-27",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-24",

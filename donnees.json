@@ -6962,6 +6962,46 @@
    "summary": "Hanwha Aerospace a signé un troisième contrat de production en série pour le canon antiaérien de défense anti-drones Chunho, d'une valeur de 861,2 milliards de wons.",
    "source": "Yahoo!ニュース",
    "url": "https://news.yahoo.co.jp/articles/c1a96ec46288bfb81d3c93471cc0f08ef92be92a"
+  },
+  {
+   "id": "a-521",
+   "date": "2026-12-24",
+   "pays": [
+    233,
+    410
+   ],
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "title": "Estonie - Réception des derniers obusiers K9 sud-coréens",
+   "summary": "L'Estonie a réceptionné les derniers obusiers automoteurs K9 commandés à la Corée du Sud. Le pays dispose désormais de l'ensemble de ses 60 pièces d'artillerie achetées auprès de la Corée du Sud et de la France.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/estonia-receives-last-of-36-south-korean-k9-howitzers/"
+  },
+  {
+   "id": "a-522",
+   "date": "2026-12-24",
+   "pays": [
+    804
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Ukraine - Présentation du missile balistique local FP-7",
+   "summary": "L'Ukraine a présenté le FP-7, qui est présenté comme son premier missile balistique produit localement. Des détails sur ses caractéristiques et son développement ont été rapportés par les médias.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile"
+  },
+  {
+   "id": "a-523",
+   "date": "2026-12-25",
+   "pays": [
+    276
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Allemagne : STARK dévoile un système anti-drone basé sur l'IA",
+   "summary": "L'entreprise de défense allemande STARK a dévoilé un système anti-drone utilisant l'intelligence artificielle pour déterminer la méthode la moins coûteuse afin de neutraliser chaque menace.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/germanys-stark-unveils-ai-counter-drone-system-that-matches-each-threat-with-the-cheapest-way-to-stop-it/"
   }
  ]
 }
