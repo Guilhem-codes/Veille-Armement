@@ -7279,6 +7279,46 @@
    "summary": "L'organisation indienne de recherche et développement pour la défense (DRDO) a mené avec succès le tout premier essai en vol du missile de défense aérienne à longue portée « Kusha ».",
    "source": "DD News",
    "url": "https://ddnews.gov.in/en/drdo-successfully-conducts-maiden-flight-test-of-kusha-long-range-air-defence-missile/"
+  },
+  {
+   "id": "a-545",
+   "date": "2026-12-23",
+   "pays": [
+    804
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Le développeur ukrainien SkyFall dévoile un drone doté de navigation optique et d'intelligence artificielle",
+   "summary": "Le développeur ukrainien SkyFall a dévoilé un nouveau modèle de drone équipé d'un système de navigation optique et d'intelligence artificielle. Cette innovation vise à améliorer les capacités opérationnelles de l'appareil dans des environnements disputés.",
+   "source": "The New Voice of Ukraine",
+   "url": "https://english.nv.ua/nation/skyfall-s-shrike-selena-drone-offers-alternative-to-chinese-front-line-drones-50670499.html"
+  },
+  {
+   "id": "a-546",
+   "date": "2026-12-23",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "États-Unis : Aquiline Drones dévoile le véhicule eVTOL AD Mamba",
+   "summary": "L'entreprise Aquiline Drones étend ses activités vers la fabrication de véhicules électriques à décollage et atterrissage verticaux (eVTOL). Elle a dévoilé son nouveau modèle très attendu de voiture volante baptisé AD Mamba.",
+   "source": "Tallahassee Democrat",
+   "url": "https://www.tallahassee.com/press-release/story/159854/aquiline-drones-expands-into-evtol-manufacturing-unveiling-its-highly-anticipated-ad-mamba-flying-car/"
+  },
+  {
+   "id": "a-547",
+   "date": "2026-12-23",
+   "pays": [
+    208,
+    124
+   ],
+   "cat": "vente",
+   "domaine": "Armement",
+   "title": "Danemark : Extension d'un contrat d'armement d'un milliard de couronnes avec Colt Canada",
+   "summary": "Le Danemark a élargi un contrat portant sur un montant d'un milliard de couronnes conclu avec l'entreprise Colt Canada. Cet accord renforce l'approvisionnement en équipements pour les forces danoises.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/en/article/denmark-expands-billion-kroner-deal-with-colt-canada"
   }
  ]
 }
