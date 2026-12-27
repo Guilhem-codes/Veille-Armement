@@ -2,62 +2,6 @@
  "mise_a_jour": "2026-12-27",
  "propositions": [
   {
-   "date": "2026-12-23",
-   "date_incertaine": false,
-   "titre": "États-Unis - Évaluation de composants de SR-71 par la NASA",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    840
-   ],
-   "resume": "Le National Museum of the US Air Force a confirmé qu'il aide la NASA à identifier et évaluer des composants sélectionnés d'appareils SR-71 et des équipements de soutien au sol. Cette démarche intervient alors que des spéculations sur une potentielle relance de l'appareil se manifestent.",
-   "incomplet": false,
-   "src": "B",
-   "media": "TWZ",
-   "lien": "https://www.twz.com/air/sr-71-revival-evidence-mounts-with-nasas-museum-parts-request",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-23",
-   "date_incertaine": false,
-   "titre": "Suisse - Commande de huit systèmes anti-drone Skyranger 35 à Rheinmetall",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    756,
-    276
-   ],
-   "resume": "L'entreprise Rheinmetall a obtenu un contrat auprès de la Suisse pour la fourniture de huit systèmes de défense anti-drone Skyranger 35.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Unmanned airspace",
-   "lien": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/rheinmetall-secures-swiss-contract-for-eight-skyranger-35-counter-drone-systems/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-23",
-   "date_incertaine": false,
-   "titre": "Turquie et États-Unis - Protocole d'accord entre DESAN et ECR pour un contrat de frégate",
-   "cat": "programme",
-   "domaine": "Naval",
-   "pays": [
-    792,
-    840
-   ],
-   "resume": "Le chantier naval turc DESAN et l'entreprise américaine ECR ont signé un protocole d'accord (MoU) dans le but de soumissionner conjointement pour un contrat de frégate de l'US Navy.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Naval News",
-   "lien": "https://www.navalnews.com/naval-news/2026/12/desan-ecr-us-navy-frigate-contract/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-22",
    "date_incertaine": false,
    "titre": "Pérou et Thales - Radar Ground Master 400 Alpha",
@@ -75,24 +19,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-24",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-23",
-   "date_incertaine": false,
-   "titre": "Suisse - Canhões antiaéreos Skyranger 35",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    756
-   ],
-   "resume": "La Suisse a acheté 32 canons antiaériens Skyranger 35 montés sur camion pour assurer la défense contre les drones.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Forças Terrestres",
-   "lien": "https://www.forte.jor.br/2026/12/23/suica-compra-skyranger-35-rheinmetall-defesa-contra-drones/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-23",
@@ -536,43 +462,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-26",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "Argentine : Suspension temporaire de l'achat de quatre drones par l'Armée",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    32
-   ],
-   "resume": "L'Armée argentine a suspendu pour une durée de 15 jours ouvrables l'acquisition de quatre drones pour un montant dépassant 30 milliards de pesos. Cette décision interrompt temporairement le processus d'achat en cours.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Infobae",
-   "lien": "https://www.infobae.com/colombia/2026/12/24/el-ejercito-suspendio-durante-15-dias-habiles-la-compra-de-cuatro-drones-por-mas-de-30000-millones/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-27",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "Bangladesh : Signature d'un contrat pour l'acquisition d'avions de chasse chinois J-10CE",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    50,
-    156
-   ],
-   "resume": "Le Bangladesh a signé un contrat d'acquisition avec la Chine portant sur l'achat d'avions de combat J-10CE. Cet accord renforce la coopération militaire entre les deux pays, bien que le nombre exact d'appareils et la valeur financière ne soient pas mentionnés.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Dawn",
-   "lien": "https://www.dawn.com/news/2053520",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-27",
-   "statut": "rejete"
   }
  ]
 }

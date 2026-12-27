@@ -7213,6 +7213,46 @@
    "summary": "Le Brésil a conclu l'achat d'équipements militaires auprès d'Israël, après une suspension de deux ans liée aux inquiétudes concernant le conflit à Gaza. Les types exacts d'armements et les montants ne sont pas spécifiés.",
    "source": "Brazil Reports",
    "url": "https://brazilreports.com/brazil-buys-israel-weapons-after-2-year-delay-over-gaza-concerns/7484/"
+  },
+  {
+   "id": "a-540",
+   "date": "2026-12-23",
+   "pays": [
+    840
+   ],
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "title": "États-Unis - Évaluation de composants de SR-71 par la NASA",
+   "summary": "Le National Museum of the US Air Force a confirmé qu'il aide la NASA à identifier et évaluer des composants sélectionnés d'appareils SR-71 et des équipements de soutien au sol. Cette démarche intervient alors que des spéculations sur une potentielle relance de l'appareil se manifestent.",
+   "source": "TWZ",
+   "url": "https://www.twz.com/air/sr-71-revival-evidence-mounts-with-nasas-museum-parts-request"
+  },
+  {
+   "id": "a-541",
+   "date": "2026-12-23",
+   "pays": [
+    756,
+    276
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Suisse - Commande de huit systèmes anti-drone Skyranger 35 à Rheinmetall",
+   "summary": "L'entreprise Rheinmetall a obtenu un contrat auprès de la Suisse pour la fourniture de huit systèmes de défense anti-drone Skyranger 35.",
+   "source": "Unmanned airspace",
+   "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/rheinmetall-secures-swiss-contract-for-eight-skyranger-35-counter-drone-systems/"
+  },
+  {
+   "id": "a-542",
+   "date": "2026-12-24",
+   "pays": [
+    32
+   ],
+   "cat": "programme",
+   "domaine": "Drones",
+   "title": "Argentine : Suspension temporaire de l'achat de quatre drones par l'Armée",
+   "summary": "L'Armée argentine a suspendu pour une durée de 15 jours ouvrables l'acquisition de quatre drones pour un montant dépassant 30 milliards de pesos. Cette décision interrompt temporairement le processus d'achat en cours.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/colombia/2026/12/24/el-ejercito-suspendio-durante-15-dias-habiles-la-compra-de-cuatro-drones-por-mas-de-30000-millones/"
   }
  ]
 }
