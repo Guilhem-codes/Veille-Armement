@@ -6665,6 +6665,60 @@
    "summary": "Le Danemark achète deux bateaux Combatant Craft Medium construits par l'entreprise américaine ReconCraft. Cette acquisition est réalisée via le programme américain Foreign Military Sales, dans le cadre d'un contrat de 38,9 millions de dollars attribué par l'US Navy.",
    "source": "The Defense Post",
    "url": "https://thedefensepost.com/2026/12/24/denmark-reconcraft-combatant-craft/"
+  },
+  {
+   "id": "a-499",
+   "date": "2026-12-26",
+   "pays": [
+    586,
+    156
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Pakistan - Réception de canons anti-aériens LD-76 chinois",
+   "summary": "L'armée de l'air pakistanaise a confirmé la réception de canons de défense aérienne LD-76 de fabrication chinoise. Cette acquisition vise à renforcer la protection des bases aériennes et des installations militaires contre les drones et les menaces à basse altitude.",
+   "source": "Defence Security Asia",
+   "url": "https://defencesecurityasia.com/pakistan-meriam-ld-76-china-pertahanan-udara/"
+  },
+  {
+   "id": "a-500",
+   "date": "2026-12-26",
+   "pays": [
+    364
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Iran - Inauguration de lignes de production de drones suicides FPV",
+   "summary": "L'armée iranienne a dévoilé de nouvelles lignes de production dédiées aux drones suicides de type FPV. Aucun détail chiffré sur les cadences de production n'a été communiqué.",
+   "source": "ASHARQ AL-AWSAT English",
+   "url": "https://english.aawsat.com/world/5356763-iranian-army-unveils-production-lines-fpv-suicide-drones"
+  },
+  {
+   "id": "a-501",
+   "date": "2026-12-27",
+   "pays": [
+    792
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Turquie - Premier tir d'essai réel du missile SOM-B1 par le drone AKINCI",
+   "summary": "Le drone de combat turc AKINCI a tiré pour la première fois en conditions réelles un missile de croisière SOM-B1 d'une portée de 155 miles, marquant une étape importante dans ses essais.",
+   "source": "Interesting Engineering",
+   "url": "https://interestingengineering.com/military/turkey-akinci-combat-drone-fires-cruise-missile"
+  },
+  {
+   "id": "a-502",
+   "date": "2026-12-27",
+   "pays": [
+    804,
+    840
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Ukraine et États-Unis - Développement d'un système d'entraînement anti-drone par Skiftech et Green Ammo",
+   "summary": "L'entreprise ukrainienne Skiftech et la société américaine Green Ammo se sont associées pour développer un nouveau système d'entraînement destiné à la lutte anti-drone. Ce projet conjoint vise à améliorer la préparation opérationnelle face aux menaces aériennes sans pilote.",
+   "source": "Мілітарний",
+   "url": "https://militarnyi.com/en/news/ukrainian-skiftech-and-us-company-green-ammo-develop-counter-drone-training-system/"
   }
  ]
 }

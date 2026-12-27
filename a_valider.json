@@ -1046,61 +1046,6 @@
   {
    "date": "2026-12-26",
    "date_incertaine": false,
-   "titre": "Pakistan - Réception de canons anti-aériens LD-76 chinois",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    586,
-    156
-   ],
-   "resume": "L'armée de l'air pakistanaise a confirmé la réception de canons de défense aérienne LD-76 de fabrication chinoise. Cette acquisition vise à renforcer la protection des bases aériennes et des installations militaires contre les drones et les menaces à basse altitude.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Security Asia",
-   "lien": "https://defencesecurityasia.com/pakistan-meriam-ld-76-china-pertahanan-udara/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-26",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-26",
-   "date_incertaine": false,
-   "titre": "Iran - Inauguration de lignes de production de drones suicides FPV",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    364
-   ],
-   "resume": "L'armée iranienne a dévoilé de nouvelles lignes de production dédiées aux drones suicides de type FPV. Aucun détail chiffré sur les cadences de production n'a été communiqué.",
-   "incomplet": true,
-   "src": "C",
-   "media": "ASHARQ AL-AWSAT English",
-   "lien": "https://english.aawsat.com/world/5356763-iranian-army-unveils-production-lines-fpv-suicide-drones",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-26",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-26",
-   "date_incertaine": false,
-   "titre": "Turquie - Premier essai de tir du drone AKINCI avec le missile ŞAHİN-SOM-B1",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    792
-   ],
-   "resume": "Le drone AKINCI a atteint sa cible lors de son tout premier test de tir mené avec le missile de croisière ŞAHİN-SOM-B1. L'essai démontre l'intégration réussie de cette nouvelle munition sur le système aérien sans pilote.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Turkey",
-   "lien": "https://defenceturkey.com/news/akinci-hits-target-in-first-firing-test-with-sahin-som-b1-cruise-missile",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-26",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-26",
-   "date_incertaine": false,
    "titre": "États-Unis - Attribution d'un contrat anti-drone à L3Harris",
    "cat": "antidrone",
    "domaine": "Anti-drone",
@@ -1452,24 +1397,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-27",
-   "date_incertaine": false,
-   "titre": "Turquie - Premier tir d'essai réel du missile SOM-B1 par le drone AKINCI",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    792
-   ],
-   "resume": "Le drone de combat turc AKINCI a tiré pour la première fois en conditions réelles un missile de croisière SOM-B1 d'une portée de 155 miles, marquant une étape importante dans ses essais.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Interesting Engineering",
-   "lien": "https://interestingengineering.com/military/turkey-akinci-combat-drone-fires-cruise-missile",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-27",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-26",
    "date_incertaine": true,
    "titre": "États-Unis - Soupçons d'achat de drones par Cuba auprès de l'Iran et de la Russie",
@@ -1488,25 +1415,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-27",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-27",
-   "date_incertaine": false,
-   "titre": "Ukraine et États-Unis - Développement d'un système d'entraînement anti-drone par Skiftech et Green Ammo",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    804,
-    840
-   ],
-   "resume": "L'entreprise ukrainienne Skiftech et la société américaine Green Ammo se sont associées pour développer un nouveau système d'entraînement destiné à la lutte anti-drone. Ce projet conjoint vise à améliorer la préparation opérationnelle face aux menaces aériennes sans pilote.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Мілітарний",
-   "lien": "https://militarnyi.com/en/news/ukrainian-skiftech-and-us-company-green-ammo-develop-counter-drone-training-system/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-27",
-   "statut": "valide"
   },
   {
    "date": "2026-12-26",
