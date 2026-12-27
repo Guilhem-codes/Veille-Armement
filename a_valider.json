@@ -426,24 +426,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "États-Unis - Entrée en phase de livraison de l'intercepteur anti-drone Bandit",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'intercepteur anti-drone Bandit, capable d'atteindre une vitesse de la classe des 186 mph, entre officiellement dans sa phase de livraison. Cet équipement est destiné à renforcer les capacités de défense contre les menaces aériennes sans pilote.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Interesting Engineering",
-   "lien": "https://interestingengineering.com/photo-story/bandit-counter-drone-interceptor",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-25",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-23",
    "date_incertaine": false,
    "titre": "Danemark - Commande de systèmes SAMP/T NG et de missiles Aster à Eurosam",
@@ -464,43 +446,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "Chine - Commande d'avions ravitailleurs Il-78 à la Russie",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    156,
-    643
-   ],
-   "resume": "La Chine a commandé des avions ravitailleurs Il-78 à la Russie afin d'accroître ses capacités de ravitaillement en vol. Cet achat vise à étendre la portée opérationnelle de ses forces aériennes dans le Pacifique Ouest, bien que le nombre exact d'appareils ne soit pas encore confirmé.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Defence Security Asia",
-   "lien": "https://defencesecurityasia.com/china-tempah-tanker-il-78-russia-jangkauan-pasifik/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-25",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "États-Unis : Onds décroche un contrat de lutte anti-drone avec l'US Army",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Onds a obtenu un contrat auprès de l'US Army pour des systèmes de lutte anti-drone d'une valeur maximale de 500 millions de dollars.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbjlpdXFtNkdnUmhBdTRoR04zeTZURXBlTlp1Y1JnZF9fc2FPbXMwaVo1X0lwWmRReXJRaVliXzBVRzlXSDZCamhINDdQV2Vzcmw4c05EbkF1T21iUExxbE1FZTRLQjZTTm5DbUVGNXZiTXhQV0d0UUNzRWdQaTZUQjhVUHZFd3JpYWZQNWxJWE5ieGY1bVZwV29icmFQVW50NW1ZWHFfUFQzb2l4Wjd1TGpVWFBPLUVZcVBHZzNFcHFXZWZFekhSY05VQjNVVWN6c0lpM1VwTnZkLUlRZHZqTEZnMTBybkU0YlE?oc=5",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-25",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-23",
    "date_incertaine": false,
    "titre": "Irak : Test d'un nouveau système d'arme anti-drone",
@@ -517,24 +462,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-25",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "Europe : Ondas remporte un contrat de défense européen",
-   "cat": "vente",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "Ondas a sécurisé un contrat de défense en Europe d'une valeur de 60 millions de dollars visant à accélérer sa croissance.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Nasdaq",
-   "lien": "https://www.nasdaq.com/articles/ondas-secures-60m-european-defense-contract-can-it-accelerate-growth",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-25",
-   "statut": "valide"
   },
   {
    "date": "2026-12-23",
@@ -554,61 +481,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-25",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "États-Unis : L3Harris reçoit un contrat pour moderniser les systèmes Avenger",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "L'US Army a attribué à L3Harris un contrat d'une valeur de 25 millions de dollars pour mettre à niveau les systèmes de défense aérienne Avenger.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Israel Defense",
-   "lien": "https://www.israeldefense.co.il/en/node/74584",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-25",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "Égypte - Contrat de systèmes de défense aérienne NASAMS attribué à Raytheon",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840,
-    818
-   ],
-   "resume": "L'armée américaine a attribué à Raytheon un contrat de 692,4 millions de dollars portant sur des systèmes de défense aérienne NASAMS destinés à l'Égypte.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defense Mirror",
-   "lien": "https://defensemirror.com/news/42609/U_S__Army_Awards_Raytheon__692_4M_Contract_for_Egypt___s_NASAMS_Air_Defense_Systems",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-26",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "Powerus livre 1 600 drones à un acheteur de la région Asie-Pacifique",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Powerus a livré 1 600 drones à un client de la défense dans la région Asie-Pacifique dont l'identité n'a pas été divulguée.",
-   "incomplet": false,
-   "src": "C",
-   "media": "DroneXL",
-   "lien": "https://dronexl.co/2026/12/24/powerus-1600-drones-asia-pacific-customer-2-75-million/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-26",
-   "statut": "valide"
   },
   {
    "date": "2026-12-23",
@@ -664,24 +536,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-26",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "Taïwan - Premier essai en grande profondeur pour le sous-marin Hai Kun",
-   "cat": "nouveau",
-   "domaine": "Naval",
-   "pays": [
-    158
-   ],
-   "resume": "Le sous-marin taïwanais Hai Kun (SS-711) a réalisé son premier essai de plongée en grande profondeur le 24 décembre 2026, après avoir achevé ses tests en eaux peu profondes, selon le constructeur CSBC.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Naval News",
-   "lien": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-27",
-   "statut": "valide"
   },
   {
    "date": "2026-12-24",
