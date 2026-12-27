@@ -6843,6 +6843,60 @@
    "summary": "L'entreprise ukrainienne General Cherry participe avec son système anti-drone à un concours organisé par l'armée américaine, après avoir été testé au combat en Ukraine et évalué au Maroc. Il s'agit de la seule société ukrainienne engagée dans cette compétition visant à contrer les petits drones.",
    "source": "Euromaidan Press",
    "url": "https://euromaidanpress.com/2026/12/26/battle-tested-in-ukraine-now-on-trial-in-morocco-general-cherry-is-only-ukrainian-company-in-us-army-to-stop-small-drones/"
+  },
+  {
+   "id": "a-512",
+   "date": "2026-12-25",
+   "pays": [
+    56
+   ],
+   "cat": "programme",
+   "domaine": "Armement",
+   "title": "Union européenne - Achats conjoints d'armement de 11 milliards d'euros",
+   "summary": "Le premier programme d'achats conjoints d'armes de l'Union européenne a généré environ 11 milliards d'euros de commandes groupées provenant de 18 pays, selon une évaluation de la Commission européenne.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/eus-first-joint-arms-buying-scheme-generated-e11-billion-of-procurement-from-18-countries-brussels-review-says/"
+  },
+  {
+   "id": "a-513",
+   "date": "2026-12-26",
+   "pays": [
+    840
+   ],
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "title": "États-Unis - Karman Space & Defense annonce 950 millions de dollars de contrats à long terme",
+   "summary": "L'entreprise Karman Space & Defense a annoncé sécuriser 950 millions de dollars de contrats à long terme, portés par la fermeté des commandes de missiles.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/karman-space-defense-says-950-million-in-long-term-deals-set-to-grow-as-missile-srders-firm-up/"
+  },
+  {
+   "id": "a-514",
+   "date": "2026-12-26",
+   "pays": [
+    276,
+    376
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Allemagne : Commande de systèmes anti-drone DefendAir à ParaZero",
+   "summary": "L'entreprise ParaZero a reçu sa première commande en provenance d'Allemagne pour la fourniture de ses systèmes de lutte anti-drone DefendAir. Aucun montant ni volume précis n'est détaillé dans le résumé de l'article.",
+   "source": "Unmanned airspace",
+   "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/parazero-receives-first-german-order-for-defendair-counter-drone-systems/"
+  },
+  {
+   "id": "a-515",
+   "date": "2026-12-26",
+   "pays": [
+    364,
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Iran : Dévoilement d'un nouveau drone Shahed 191 redessiné",
+   "summary": "L'Iran a dévoilé une version redessinée de son drone Shahed 191, qui a été modélisée à partir d'un appareil américain capturé par le passé. Aucune spécification technique détaillée n'est fournie concernant les performances de ce nouveau modèle.",
+   "source": "Israel National News",
+   "url": "https://www.israelnationalnews.com/news/439618"
   }
  ]
 }

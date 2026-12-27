@@ -605,24 +605,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-25",
-   "date_incertaine": false,
-   "titre": "Union européenne - Achats conjoints d'armement de 11 milliards d'euros",
-   "cat": "programme",
-   "domaine": "Armement",
-   "pays": [
-    56
-   ],
-   "resume": "Le premier programme d'achats conjoints d'armes de l'Union européenne a généré environ 11 milliards d'euros de commandes groupées provenant de 18 pays, selon une évaluation de la Commission européenne.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/eus-first-joint-arms-buying-scheme-generated-e11-billion-of-procurement-from-18-countries-brussels-review-says/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-25",
-   "statut": "valide"
-  },
-  {
    "date": "2025-12-20",
    "date_incertaine": false,
    "titre": "Allemagne et Ukraine - Livraison d'un système de défense antiaérienne IRIS-T",
@@ -640,61 +622,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-25",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-25",
-   "date_incertaine": false,
-   "titre": "Bangladesh et Chine - Contrat d'acquisition de chasseurs J-10C",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    50,
-    156
-   ],
-   "resume": "Le Bangladesh a signé un contrat d'une valeur de 2,3 milliards de dollars pour l'acquisition d'avions de chasse chinois J-10C.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Military Watch Magazine",
-   "lien": "https://militarywatchmagazine.com/article/bangladesh-signs-contract-chinese-j10c-fighters",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-25",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-25",
-   "date_incertaine": false,
-   "titre": "Iran - Production de drones FPV pour les unités terrestres et navales",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    364
-   ],
-   "resume": "L'Iran a dévoilé la production en série de drones FPV et a annoncé que toutes ses unités terrestres et navales en sont désormais équipées.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Kurdistan24",
-   "lien": "https://www.kurdistan24.net/en/story/962693/iran-unveils-fpv-drone-production-says-all-ground-and-naval-units-now-equipped",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-25",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-25",
-   "date_incertaine": false,
-   "titre": "États-Unis - Contrat anti-drone pour DZYNE (Ondas)",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "La filiale DZYNE d'Ondas a décroché un contrat de l'armée américaine pour des systèmes anti-drones d'une valeur pouvant atteindre 500 millions de dollars.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The SOFX Report",
-   "lien": "https://www.sofx.com/ondas-unit-dzyne-lands-army-counter-drone-contract-worth-up-to-500-million/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-25",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-25",
@@ -1226,43 +1153,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-26",
-   "date_incertaine": false,
-   "titre": "Corée du Sud - Lancement du projet de sous-marin",
-   "cat": "programme",
-   "domaine": "Naval",
-   "pays": [
-    410,
-    840
-   ],
-   "resume": "Le projet de sous-marin sud-coréen a officiellement débuté, bien que l'accord avec les États-Unis concernant le combustible reste pour l'instant non résolu.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Yahoo",
-   "lien": "https://www.yahoo.com/news/politics/articles/lee-says-south-koreas-submarine-123620791.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-27",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-26",
-   "date_incertaine": false,
-   "titre": "Turquie - Tir réussi du drone AKINCI avec la munition SOM-B1 et record d'exportation",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    792
-   ],
-   "resume": "Le drone de combat AKINCI a atteint sa cible avec succès en utilisant la munition ŞAHİN-SOM-B1. Par ailleurs, l'industrie de défense turque annonce un record d'exportation atteignant 2,2 milliards de dollars.",
-   "incomplet": false,
-   "src": "C",
-   "media": "SuperHaber",
-   "lien": "https://www.superhaber.com/amp/akinci-tihadan-sahin-som-b1-ile-tam-isabet-savunma-sanayiinde-yeni-esik-ihracatta-2-2-592260",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-27",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-24",
    "date_incertaine": false,
    "titre": "États-Unis - Contrat anti-drone de l'US Army pour ONDS",
@@ -1281,24 +1171,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-26",
-   "date_incertaine": false,
-   "titre": "États-Unis - Karman Space & Defense annonce 950 millions de dollars de contrats à long terme",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise Karman Space & Defense a annoncé sécuriser 950 millions de dollars de contrats à long terme, portés par la fermeté des commandes de missiles.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/karman-space-defense-says-950-million-in-long-term-deals-set-to-grow-as-missile-srders-firm-up/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-27",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-25",
    "date_incertaine": false,
    "titre": "Turquie - Premier vol du chasseur furtif KAAN-1 près d'Ankara",
@@ -1315,25 +1187,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-27",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-26",
-   "date_incertaine": false,
-   "titre": "Allemagne : Commande de systèmes anti-drone DefendAir à ParaZero",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    276,
-    376
-   ],
-   "resume": "L'entreprise ParaZero a reçu sa première commande en provenance d'Allemagne pour la fourniture de ses systèmes de lutte anti-drone DefendAir. Aucun montant ni volume précis n'est détaillé dans le résumé de l'article.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Unmanned airspace",
-   "lien": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/parazero-receives-first-german-order-for-defendair-counter-drone-systems/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-27",
-   "statut": "valide"
   },
   {
    "date": "2026-12-24",
@@ -1390,25 +1243,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-27",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-26",
-   "date_incertaine": false,
-   "titre": "Iran : Dévoilement d'un nouveau drone Shahed 191 redessiné",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    364,
-    840
-   ],
-   "resume": "L'Iran a dévoilé une version redessinée de son drone Shahed 191, qui a été modélisée à partir d'un appareil américain capturé par le passé. Aucune spécification technique détaillée n'est fournie concernant les performances de ce nouveau modèle.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Israel National News",
-   "lien": "https://www.israelnationalnews.com/news/439618",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-27",
-   "statut": "valide"
   }
  ]
 }
