@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-26",
+ "mise_a_jour": "2026-12-27",
  "propositions": [
   {
    "date": "2026-12-24",
@@ -1431,6 +1431,323 @@
    "lien": "https://www.edrmagazine.eu/poland-orders-thousands-of-radmor-tactical-radios",
    "autres_liens": [],
    "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Taïwan - Premier essai en grande profondeur pour le sous-marin Hai Kun",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    158
+   ],
+   "resume": "Le sous-marin taïwanais Hai Kun (SS-711) a réalisé son premier essai de plongée en grande profondeur le 24 décembre 2026, après avoir achevé ses tests en eaux peu profondes, selon le constructeur CSBC.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Naval News",
+   "lien": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-27",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-27",
+   "date_incertaine": false,
+   "titre": "Turquie - Premier tir d'essai réel du missile SOM-B1 par le drone AKINCI",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "Le drone de combat turc AKINCI a tiré pour la première fois en conditions réelles un missile de croisière SOM-B1 d'une portée de 155 miles, marquant une étape importante dans ses essais.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Interesting Engineering",
+   "lien": "https://interestingengineering.com/military/turkey-akinci-combat-drone-fires-cruise-missile",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-27",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": true,
+   "titre": "États-Unis - Soupçons d'achat de drones par Cuba auprès de l'Iran et de la Russie",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    840,
+    192,
+    364
+   ],
+   "resume": "Les services de renseignement américains soupçonnent Cuba d'envisager ou de procéder à l'achat de drones auprès de l'Iran et de la Russie. L'article mentionne cette évaluation des renseignements des États-Unis sans fournir de détails sur des contrats signés ou des livraisons confirmées.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Portal VV8",
+   "lien": "https://portalvv8.com.br/noticia/93999/inteligencia-dos-estados-unidos-suspeita-de-compra-de-drones-por-cuba-do-ira-e-da-russia",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-27",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-27",
+   "date_incertaine": false,
+   "titre": "Ukraine et États-Unis - Développement d'un système d'entraînement anti-drone par Skiftech et Green Ammo",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    804,
+    840
+   ],
+   "resume": "L'entreprise ukrainienne Skiftech et la société américaine Green Ammo se sont associées pour développer un nouveau système d'entraînement destiné à la lutte anti-drone. Ce projet conjoint vise à améliorer la préparation opérationnelle face aux menaces aériennes sans pilote.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Мілітарний",
+   "lien": "https://militarnyi.com/en/news/ukrainian-skiftech-and-us-company-green-ammo-develop-counter-drone-training-system/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-27",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "Corée du Sud - Avancée du programme de sous-marin nucléaire",
+   "cat": "programme",
+   "domaine": "Naval",
+   "pays": [
+    410,
+    840
+   ],
+   "resume": "Le président sud-coréen a déclaré que le programme de sous-marin nucléaire du pays progresse. Cependant, un accord concernant l'approvisionnement en combustible nucléaire avec les États-Unis reste pour l'instant non résolu.",
+   "incomplet": false,
+   "src": "C",
+   "media": "WTHR",
+   "lien": "https://www.wthr.com/article/news/nation-world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-us-fuel-deal-unresolved/616-78fd141d-55ce-4ffd-9f33-374e7156e217",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-27",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "Ukraine et Maroc - Évaluation du système anti-drone de General Cherry dans le cadre d'un concours de l'US Army",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    804,
+    504,
+    840
+   ],
+   "resume": "L'entreprise ukrainienne General Cherry participe avec son système anti-drone à un concours organisé par l'armée américaine, après avoir été testé au combat en Ukraine et évalué au Maroc. Il s'agit de la seule société ukrainienne engagée dans cette compétition visant à contrer les petits drones.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Euromaidan Press",
+   "lien": "https://euromaidanpress.com/2026/12/26/battle-tested-in-ukraine-now-on-trial-in-morocco-general-cherry-is-only-ukrainian-company-in-us-army-to-stop-small-drones/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-27",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "Turquie - Premier tir d'essai réussi du drone Akıncı avec le missile Şahin-SOM-B1",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "Le drone Akıncı de l'entreprise turque Baykar a effectué avec succès son premier test de tir en utilisant le missile Şahin-SOM-B1. La cible située à Karapınar a été atteinte avec précision lors de cet essai.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Patronlar Dünyası",
+   "lien": "https://www.patronlardunyasi.com/yazdir/baykarin-akinci-tihasi-roketsan-ve-tubitak-sagenin-gelistirdigi-sahin-som-b1-fuzesiyle-ilk-atis-testinde-karapinardaki-hedefi-tam-isabetle-vurdu",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-27",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "Corée du Sud - Lancement du projet de sous-marin",
+   "cat": "programme",
+   "domaine": "Naval",
+   "pays": [
+    410,
+    840
+   ],
+   "resume": "Le projet de sous-marin sud-coréen a officiellement débuté, bien que l'accord avec les États-Unis concernant le combustible reste pour l'instant non résolu.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Yahoo",
+   "lien": "https://www.yahoo.com/news/politics/articles/lee-says-south-koreas-submarine-123620791.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-27",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "Turquie - Tir réussi du drone AKINCI avec la munition SOM-B1 et record d'exportation",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "Le drone de combat AKINCI a atteint sa cible avec succès en utilisant la munition ŞAHİN-SOM-B1. Par ailleurs, l'industrie de défense turque annonce un record d'exportation atteignant 2,2 milliards de dollars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "SuperHaber",
+   "lien": "https://www.superhaber.com/amp/akinci-tihadan-sahin-som-b1-ile-tam-isabet-savunma-sanayiinde-yeni-esik-ihracatta-2-2-592260",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-27",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat anti-drone de l'US Army pour ONDS",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise ONDS a décroché un contrat auprès de l'US Army pour la lutte anti-drone, d'une valeur pouvant atteindre 500 millions de dollars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Yahoo Finance",
+   "lien": "https://finance.yahoo.com/markets/stocks/articles/onds-secures-us-army-counter-154815558.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-27",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "États-Unis - Karman Space & Defense annonce 950 millions de dollars de contrats à long terme",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Karman Space & Defense a annoncé sécuriser 950 millions de dollars de contrats à long terme, portés par la fermeté des commandes de missiles.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/karman-space-defense-says-950-million-in-long-term-deals-set-to-grow-as-missile-srders-firm-up/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-27",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-25",
+   "date_incertaine": false,
+   "titre": "Turquie - Premier vol du chasseur furtif KAAN-1 près d'Ankara",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    792
+   ],
+   "resume": "Le chasseur furtif turc KAAN-1 a réalisé son tout premier vol près d'Ankara, marquant une étape majeure pour le programme aéronautique national.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defence Blog",
+   "lien": "https://defence-blog.com/kaan-1-stealth-fighter-makes-first-flight-near-ankara/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-27",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "Allemagne : Commande de systèmes anti-drone DefendAir à ParaZero",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    276,
+    376
+   ],
+   "resume": "L'entreprise ParaZero a reçu sa première commande en provenance d'Allemagne pour la fourniture de ses systèmes de lutte anti-drone DefendAir. Aucun montant ni volume précis n'est détaillé dans le résumé de l'article.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Unmanned airspace",
+   "lien": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/parazero-receives-first-german-order-for-defendair-counter-drone-systems/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-27",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Brésil : Achat d'armes à Israël après un délai de deux ans",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    76,
+    376
+   ],
+   "resume": "Le Brésil a conclu l'achat d'équipements militaires auprès d'Israël, après une suspension de deux ans liée aux inquiétudes concernant le conflit à Gaza. Les types exacts d'armements et les montants ne sont pas spécifiés.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Brazil Reports",
+   "lien": "https://brazilreports.com/brazil-buys-israel-weapons-after-2-year-delay-over-gaza-concerns/7484/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-27",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Argentine : Suspension temporaire de l'achat de quatre drones par l'Armée",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    32
+   ],
+   "resume": "L'Armée argentine a suspendu pour une durée de 15 jours ouvrables l'acquisition de quatre drones pour un montant dépassant 30 milliards de pesos. Cette décision interrompt temporairement le processus d'achat en cours.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Infobae",
+   "lien": "https://www.infobae.com/colombia/2026/12/24/el-ejercito-suspendio-durante-15-dias-habiles-la-compra-de-cuatro-drones-por-mas-de-30000-millones/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-27",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Bangladesh : Signature d'un contrat pour l'acquisition d'avions de chasse chinois J-10CE",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    50,
+    156
+   ],
+   "resume": "Le Bangladesh a signé un contrat d'acquisition avec la Chine portant sur l'achat d'avions de combat J-10CE. Cet accord renforce la coopération militaire entre les deux pays, bien que le nombre exact d'appareils et la valeur financière ne soient pas mentionnés.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Dawn",
+   "lien": "https://www.dawn.com/news/2053520",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-27",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "Iran : Dévoilement d'un nouveau drone Shahed 191 redessiné",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    364,
+    840
+   ],
+   "resume": "L'Iran a dévoilé une version redessinée de son drone Shahed 191, qui a été modélisée à partir d'un appareil américain capturé par le passé. Aucune spécification technique détaillée n'est fournie concernant les performances de ce nouveau modèle.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Israel National News",
+   "lien": "https://www.israelnationalnews.com/news/439618",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-27",
    "statut": "à vérifier"
   }
  ]
