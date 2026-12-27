@@ -58,24 +58,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "Suisse - Commande d'armement",
-   "cat": "vente",
-   "domaine": "Armement",
-   "pays": [
-    756
-   ],
-   "resume": "La Suisse a passé une commande de matériel d'armement d'un montant de 500 millions de francs suisses, alors qu'un budget de 800 millions avait initialement été prévu.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Économie Matin",
-   "lien": "https://www.economiematin.fr/armement-suisse-rheinmetall-500-millions-skyranger",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-22",
    "date_incertaine": false,
    "titre": "Pérou et Thales - Radar Ground Master 400 Alpha",
@@ -149,42 +131,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "Inde - Contrat de formation aux drones pour Garuda Aerospace",
-   "cat": "vente",
-   "domaine": "Drones",
-   "pays": [
-    356
-   ],
-   "resume": "L'entreprise Garuda Aerospace a décroché un contrat auprès du ministère de la Défense indien pour des opérations de formation aux drones.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Bisinfotech",
-   "lien": "https://www.bisinfotech.com/garuda-aerospace-secures-ministry-of-defence-contract-for-drone-training-operations/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "Inde - Essai du missile Agni-Prime",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    356
-   ],
-   "resume": "L'Inde a mené avec succès un essai de tir du missile nucléaire Agni-Prime depuis un lanceur mobile ferroviaire.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Times of India",
-   "lien": "https://timesofindia.indiatimes.com/defence/news/india-successfully-test-fires-nuclear-capable-agni-prime-missile-from-rail-based-mobile-launcher/articleshow/137010760.cms",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-21",
    "date_incertaine": false,
    "titre": "Égypte et Inde : Coopération industrielle de défense",
@@ -204,79 +150,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-24",
-   "date_incertaine": true,
-   "titre": "Inde : Programme de bombardier furtif Ghatak",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    356
-   ],
-   "resume": "Un appel d'offres de l'ADE (Aeronautical Development Establishment) indique l'objectif d'un premier vol en 2031 pour le programme indien mené par la DRDO visant à développer un aéronef sans pilote de frappe furtif.",
-   "incomplet": true,
-   "src": "C",
-   "media": "idrw.org",
-   "lien": "https://idrw.org/rpsa-ghatak-first-flight-september-2031-timeline/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-24",
-   "date_incertaine": true,
-   "titre": "Bangladesh : Achat de chasseurs J-10CE à la Chine",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    50,
-    156
-   ],
-   "resume": "Le Bangladesh a passé commande de chasseurs J-10CE, constituant un nouveau succès pour les exportations d'appareils militaires chinois.",
-   "incomplet": true,
-   "src": "C",
-   "media": "South China Morning Post",
-   "lien": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-24",
-   "date_incertaine": true,
-   "titre": "Espagne : Indra et Amper développent un système anti-drone",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    724
-   ],
-   "resume": "Le groupe Indra s'associe à Amper pour développer un système anti-drone destiné au ministère de la Défense espagnol.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Atalayar",
-   "lien": "https://www.atalayar.com/en/economy-and-business/indra-group-joins-forces-with-amper-to-develop-an-anti-drone-system-for-the-ministry-of-defence/20261224093747231515.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-24",
-   "date_incertaine": true,
-   "titre": "Turquie : Dévoilement du missile balistique F1 à propulsion hybride",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    792
-   ],
-   "resume": "La Turquie a dévoilé le F1, présenté comme le premier missile balistique au monde doté d'une propulsion hybride.",
-   "incomplet": false,
-   "src": "C",
-   "media": "International Business Times",
-   "lien": "https://mx.ibtimes.com/turkey-f1-hybrid-propulsion-missile-8706",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-23",
    "date_incertaine": true,
    "titre": "Ukraine : Développement d'un nouveau drone de remplacement",
@@ -293,24 +166,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-24",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-24",
-   "date_incertaine": true,
-   "titre": "Allemagne : Commandes de défense de 11 milliards d'euros",
-   "cat": "vente",
-   "domaine": "Armement",
-   "pays": [
-    276
-   ],
-   "resume": "Berlin a passé des commandes de matériel militaire pour un montant total de 11 milliards d'euros.",
-   "incomplet": true,
-   "src": "C",
-   "media": "AktienCheck.de",
-   "lien": "https://aktiencheck.de/artikel/ruestungsauftraege-der-woche-24-12-2026",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-24",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-23",

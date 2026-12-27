@@ -7002,6 +7002,84 @@
    "summary": "L'entreprise de défense allemande STARK a dévoilé un système anti-drone utilisant l'intelligence artificielle pour déterminer la méthode la moins coûteuse afin de neutraliser chaque menace.",
    "source": "Defence Industry Europe",
    "url": "https://defence-industry.eu/germanys-stark-unveils-ai-counter-drone-system-that-matches-each-threat-with-the-cheapest-way-to-stop-it/"
+  },
+  {
+   "id": "a-524",
+   "date": "2026-12-24",
+   "pays": [
+    756
+   ],
+   "cat": "vente",
+   "domaine": "Armement",
+   "title": "Suisse - Commande d'armement",
+   "summary": "La Suisse a passé une commande de matériel d'armement d'un montant de 500 millions de francs suisses, alors qu'un budget de 800 millions avait initialement été prévu.",
+   "source": "Économie Matin",
+   "url": "https://www.economiematin.fr/armement-suisse-rheinmetall-500-millions-skyranger"
+  },
+  {
+   "id": "a-525",
+   "date": "2026-12-24",
+   "pays": [
+    356
+   ],
+   "cat": "vente",
+   "domaine": "Drones",
+   "title": "Inde - Contrat de formation aux drones pour Garuda Aerospace",
+   "summary": "L'entreprise Garuda Aerospace a décroché un contrat auprès du ministère de la Défense indien pour des opérations de formation aux drones.",
+   "source": "Bisinfotech",
+   "url": "https://www.bisinfotech.com/garuda-aerospace-secures-ministry-of-defence-contract-for-drone-training-operations/"
+  },
+  {
+   "id": "a-526",
+   "date": "2026-12-24",
+   "pays": [
+    356
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Inde - Essai du missile Agni-Prime",
+   "summary": "L'Inde a mené avec succès un essai de tir du missile nucléaire Agni-Prime depuis un lanceur mobile ferroviaire.",
+   "source": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/defence/news/india-successfully-test-fires-nuclear-capable-agni-prime-missile-from-rail-based-mobile-launcher/articleshow/137010760.cms"
+  },
+  {
+   "id": "a-527",
+   "date": "2026-12-24",
+   "pays": [
+    356
+   ],
+   "cat": "programme",
+   "domaine": "Drones",
+   "title": "Inde : Programme de bombardier furtif Ghatak",
+   "summary": "Un appel d'offres de l'ADE (Aeronautical Development Establishment) indique l'objectif d'un premier vol en 2031 pour le programme indien mené par la DRDO visant à développer un aéronef sans pilote de frappe furtif.",
+   "source": "idrw.org",
+   "url": "https://idrw.org/rpsa-ghatak-first-flight-september-2031-timeline/"
+  },
+  {
+   "id": "a-528",
+   "date": "2026-12-24",
+   "pays": [
+    724
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Espagne : Indra et Amper développent un système anti-drone",
+   "summary": "Le groupe Indra s'associe à Amper pour développer un système anti-drone destiné au ministère de la Défense espagnol.",
+   "source": "Atalayar",
+   "url": "https://www.atalayar.com/en/economy-and-business/indra-group-joins-forces-with-amper-to-develop-an-anti-drone-system-for-the-ministry-of-defence/20261224093747231515.html"
+  },
+  {
+   "id": "a-529",
+   "date": "2026-12-24",
+   "pays": [
+    792
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Turquie : Dévoilement du missile balistique F1 à propulsion hybride",
+   "summary": "La Turquie a dévoilé le F1, présenté comme le premier missile balistique au monde doté d'une propulsion hybride.",
+   "source": "International Business Times",
+   "url": "https://mx.ibtimes.com/turkey-f1-hybrid-propulsion-missile-8706"
   }
  ]
 }
