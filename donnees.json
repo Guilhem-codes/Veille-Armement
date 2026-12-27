@@ -6897,6 +6897,71 @@
    "summary": "L'Iran a dévoilé une version redessinée de son drone Shahed 191, qui a été modélisée à partir d'un appareil américain capturé par le passé. Aucune spécification technique détaillée n'est fournie concernant les performances de ce nouveau modèle.",
    "source": "Israel National News",
    "url": "https://www.israelnationalnews.com/news/439618"
+  },
+  {
+   "id": "a-516",
+   "date": "2026-12-25",
+   "pays": [
+    792
+   ],
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "title": "Turquie - Premier vol du prototype de série du chasseur KAAN",
+   "summary": "L'avion de combat turc KAAN a effectué avec succès le premier vol de son prototype de configuration standard de production.",
+   "source": "Politics Today",
+   "url": "https://politicstoday.org/turkiyes-kaan-fighter-jet-completes-first-flight-of-production-standard-prototype"
+  },
+  {
+   "id": "a-517",
+   "date": "2026-12-25",
+   "pays": [
+    356
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Inde : Présentation du système anti-drone CROSSHAIR-N",
+   "summary": "L'Inde fait état du développement du système CROSSHAIR-N, un lanceur capable de tirer huit missiles pour contrer les drones ennemis.",
+   "source": "Indian Masterminds",
+   "url": "https://indianmasterminds.com/news/crosshair-n-naval-air-defence-system-261383/"
+  },
+  {
+   "id": "a-518",
+   "date": "2026-12-25",
+   "pays": [
+    392
+   ],
+   "cat": "programme",
+   "domaine": "Terrestre",
+   "title": "Japon - Achat de chars Type 10",
+   "summary": "Le Japon prévoit d'acheter huit chars Type 10 supplémentaires pour l'année prochaine. Cet achat est inclus dans le projet de budget du ministère de la Défense pour l'exercice 2027, publié vendredi, après une suspension liée à une enquête sur une explosion.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/japan-revives-type-10-tank-purchases-after-fatal-shell-blast/"
+  },
+  {
+   "id": "a-519",
+   "date": "2026-12-25",
+   "pays": [
+    356
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Inde : essai en vol d'un missile de croisière d'attaque terrestre longue portée par la DRDO",
+   "summary": "L'organisation indienne de recherche et développement pour la défense (DRDO) a mené avec succès un essai en vol d'un missile de croisière d'attaque terrestre à longue portée.",
+   "source": "DD News",
+   "url": "https://ddnews.gov.in/en/drdo-conducts-flight-test-of-long-range-land-attack-cruise-missile/"
+  },
+  {
+   "id": "a-520",
+   "date": "2026-12-25",
+   "pays": [
+    410
+   ],
+   "cat": "vente",
+   "domaine": "Anti-drone",
+   "title": "Corée du Sud : contrat de production en série pour le canon anti-aérien Chunho",
+   "summary": "Hanwha Aerospace a signé un troisième contrat de production en série pour le canon antiaérien de défense anti-drones Chunho, d'une valeur de 861,2 milliards de wons.",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/c1a96ec46288bfb81d3c93471cc0f08ef92be92a"
   }
  ]
 }

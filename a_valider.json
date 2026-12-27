@@ -624,24 +624,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-25",
-   "date_incertaine": false,
-   "titre": "Turquie - Premier vol du prototype de série du chasseur KAAN",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    792
-   ],
-   "resume": "L'avion de combat turc KAAN a effectué avec succès le premier vol de son prototype de configuration standard de production.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Politics Today",
-   "lien": "https://politicstoday.org/turkiyes-kaan-fighter-jet-completes-first-flight-of-production-standard-prototype",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-25",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-24",
    "date_incertaine": false,
    "titre": "Ukraine - Mise en service d'une usine mobile de production de drones FPV",
@@ -751,24 +733,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-25",
-   "date_incertaine": false,
-   "titre": "Turquie - Premier vol du premier prototype de série du chasseur Kaan",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    792
-   ],
-   "resume": "Le premier prototype de série de l'avion de combat turc Kaan a réalisé avec succès son vol inaugural. Cet événement marque une étape importante dans le développement du programme national de chasseur de nouvelle génération.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Daily Sabah",
-   "lien": "https://www.dailysabah.com/business/economy/turkish-kaan-fighters-1st-production-prototype-completes-maiden-flight",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-25",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-24",
    "date_incertaine": false,
    "titre": "États-Unis - Entrée en phase de livraison de l'intercepteur anti-drone Bandit",
@@ -805,24 +769,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-25",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-25",
-   "date_incertaine": false,
-   "titre": "Allemagne - Commande de 75 chars Leopard 2A8 supplémentaires auprès de KNDS",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    276
-   ],
-   "resume": "L'Allemagne a commandé auprès de KNDS 75 chars de combat principaux Leopard 2A8 supplémentaires. Cette nouvelle commande renforce les capacités blindées des forces armées allemandes.",
-   "incomplet": false,
-   "src": "C",
-   "media": "FOCUS online",
-   "lien": "https://www.focus.de/politik/deutschland/deutschland-hat-bei-knds-weitere-75-kampfpanzer-vom-typ-leopard-2a8-bestellt_acc1b0d0-59d4-488d-8a04-754ce333686f.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-25",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-24",
@@ -917,24 +863,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-25",
-   "date_incertaine": false,
-   "titre": "Inde : Présentation du système anti-drone CROSSHAIR-N",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    356
-   ],
-   "resume": "L'Inde fait état du développement du système CROSSHAIR-N, un lanceur capable de tirer huit missiles pour contrer les drones ennemis.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Indian Masterminds",
-   "lien": "https://indianmasterminds.com/news/crosshair-n-naval-air-defence-system-261383/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-25",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-24",
    "date_incertaine": false,
    "titre": "États-Unis : L3Harris reçoit un contrat pour moderniser les systèmes Avenger",
@@ -951,24 +879,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-25",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-25",
-   "date_incertaine": false,
-   "titre": "Japon - Achat de chars Type 10",
-   "cat": "programme",
-   "domaine": "Terrestre",
-   "pays": [
-    392
-   ],
-   "resume": "Le Japon prévoit d'acheter huit chars Type 10 supplémentaires pour l'année prochaine. Cet achat est inclus dans le projet de budget du ministère de la Défense pour l'exercice 2027, publié vendredi, après une suspension liée à une enquête sur une explosion.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/japan-revives-type-10-tank-purchases-after-fatal-shell-blast/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-26",
-   "statut": "valide"
   },
   {
    "date": "2026-12-24",
@@ -988,42 +898,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-26",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-25",
-   "date_incertaine": false,
-   "titre": "Inde : essai en vol d'un missile de croisière d'attaque terrestre longue portée par la DRDO",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    356
-   ],
-   "resume": "L'organisation indienne de recherche et développement pour la défense (DRDO) a mené avec succès un essai en vol d'un missile de croisière d'attaque terrestre à longue portée.",
-   "incomplet": false,
-   "src": "A",
-   "media": "DD News",
-   "lien": "https://ddnews.gov.in/en/drdo-conducts-flight-test-of-long-range-land-attack-cruise-missile/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-26",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-25",
-   "date_incertaine": false,
-   "titre": "Corée du Sud : contrat de production en série pour le canon anti-aérien Chunho",
-   "cat": "vente",
-   "domaine": "Anti-drone",
-   "pays": [
-    410
-   ],
-   "resume": "Hanwha Aerospace a signé un troisième contrat de production en série pour le canon antiaérien de défense anti-drones Chunho, d'une valeur de 861,2 milliards de wons.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Yahoo!ニュース",
-   "lien": "https://news.yahoo.co.jp/articles/c1a96ec46288bfb81d3c93471cc0f08ef92be92a",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-26",
-   "statut": "valide"
   },
   {
    "date": "2026-12-25",
