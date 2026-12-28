@@ -21,30 +21,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-28",
-   "date_incertaine": false,
-   "titre": "Allemagne : Approbation d'un montant record d'exportations d'armes pour l'année 2026 avec l'Ukraine comme principal bénéficiaire",
-   "cat": "vente",
-   "domaine": "Armement",
-   "pays": [
-    276,
-    804
-   ],
-   "resume": "Le gouvernement allemand a approuvé un volume record d'exportations d'armes s'élevant à 20,71 milliards d'euros pour l'année 2026. L'Ukraine recevra la plus grande part de ces équipements.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Ukranews",
-   "lien": "https://ukranews.com/en/news/1196565-germany-has-approved-a-record-breaking-arms-export-deal-ukraine-will-receive-the-largest-share",
-   "autres_liens": [
-    {
-     "media": "ssbulten.com.tr",
-     "lien": "https://ssbulten.com.tr/gundem/detay/germany-approves-record-2071-billion-euros-in-arms-exports-for-2026--34363"
-    }
-   ],
-   "ajoute_le": "2026-12-28",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-27",
    "date_incertaine": false,
    "titre": "Ukraine / Allemagne : Livraison des cinq premiers véhicules de combat d'infanterie KF41 Lynx par Rheinmetall",
