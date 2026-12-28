@@ -7574,6 +7574,45 @@
    "summary": "L'entreprise Indra obtient un contrat de 2,3 milliards d'euros pour le programme Galileo et conclut une alliance pour le développement d'un système antidrones.",
    "source": "TradingView",
    "url": "https://es.tradingview.com/news/tradingview:c13e1c7a9876d:0/"
+  },
+  {
+   "id": "a-567",
+   "date": "2026-12-28",
+   "pays": [
+    410
+   ],
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "title": "Corée du Sud : Commande de chars K2 pour les Marines",
+   "summary": "L'agence sud-coréenne des acquisitions de défense a signé un contrat de 279 millions de dollars avec Hyundai Rotem pour développer et fournir des chars K2 destinés au Corps des Marines.",
+   "source": "KED Global",
+   "url": "https://www.kedglobal.com/aerospace-defense/newsView/ked202612280016"
+  },
+  {
+   "id": "a-568",
+   "date": "2026-12-28",
+   "pays": [
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "title": "Chine : Dévoilement d'un nouveau prototype d'hélicoptère d'attaque lourd",
+   "summary": "La Chine a dévoilé un nouveau prototype de son premier hélicoptère d'attaque lourd présentant un design évolué.",
+   "source": "Military Watch Magazine",
+   "url": "https://militarywatchmagazine.com/article/china-unveils-next-prototype-heavyweight-attack-helicopter"
+  },
+  {
+   "id": "a-569",
+   "date": "2026-12-28",
+   "pays": [
+    840
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "États-Unis : Un drone de combat piloté par l'IA tire un missile sur une cible réelle",
+   "summary": "Le chef d'état-major de l'US Air Force a ordonné pour la première fois à un drone de combat doté d'une intelligence artificielle de tirer un missile sur une cible réelle. Cet essai marque une étape importante dans l'intégration des systèmes autonomes armés.",
+   "source": "autoevolution",
+   "url": "https://www.autoevolution.com/news/usaf-chief-of-staff-orders-an-ai-combat-drone-to-fire-missile-at-live-target-for-the-first-time-280497.html"
   }
  ]
 }
