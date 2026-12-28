@@ -2,24 +2,6 @@
  "mise_a_jour": "2026-12-28",
  "propositions": [
   {
-   "date": "2026-12-28",
-   "date_incertaine": false,
-   "titre": "Philippines : essais de minage par la Marine philippine au large de Subic Bay",
-   "cat": "nouveau",
-   "domaine": "Naval",
-   "pays": [
-    608
-   ],
-   "resume": "La Marine philippine a réalisé un exercice de minage au large de Subic Bay en déployant des mines d'exercice depuis le BRP Waray lors de l'exercice Pagbubuklod. Cet essai s'inscrit dans le cadre du soutien à la défense archipélagique.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Naval News",
-   "lien": "https://www.navalnews.com/naval-news/2026/12/philippine-navy-minelaying-subic-bay/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-28",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-24",
    "date_incertaine": false,
    "titre": "Bangladesh : accord avec la Chine pour l'acquisition de chasseurs J-10CE",
@@ -37,60 +19,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-28",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-28",
-   "date_incertaine": false,
-   "titre": "États-Unis : CX2 remporte un contrat potentiel de 100 millions de dollars pour la lutte anti-drone",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise CX2 a décroché un contrat potentiel d'une valeur de 100 millions de dollars auprès de l'armée américaine. Ce contrat vise à fournir des capacités de lutte anti-drone.",
-   "incomplet": false,
-   "src": "A",
-   "media": "GovCon Wire",
-   "lien": "https://www.govconwire.com/articles/cx2-secures-army-contract-counter-drone-capabilities",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-28",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-28",
-   "date_incertaine": false,
-   "titre": "Turquie : Essais de réception réussis pour les missiles TAYFUN Block-2 et Block-3",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    792
-   ],
-   "resume": "La Turquie a achevé avec succès les tests de réception pour ses missiles balistiques TAYFUN Block-2 et Block-3.",
-   "incomplet": false,
-   "src": "C",
-   "media": "ClashReport",
-   "lien": "https://clashreport.com/defense/articles/turkiye-completes-tayfun-block-2-and-block-3-missile-acceptance-tests-q9w2cchmfhm",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-28",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-28",
-   "date_incertaine": false,
-   "titre": "Canada : Contrats de munitions de 202,7 millions de dollars et essais des Global 6500",
-   "cat": "vente",
-   "domaine": "Munitions",
-   "pays": [
-    124
-   ],
-   "resume": "Le Canada fait état de contrats de munitions d'une valeur de 202,7 millions de dollars ainsi que de la poursuite des essais des aéronefs Global 6500 pour l'Aviation royale canadienne.",
-   "incomplet": false,
-   "src": "C",
-   "media": "www.vanguarddefence.ca",
-   "lien": "https://www.vanguarddefence.ca/p/national-defence-awards-202-7-million-in-ammunition-contracts-to-general-dynamics",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-28",
-   "statut": "valide"
   },
   {
    "date": "2026-12-28",
