@@ -1,24 +1,4 @@
 {
  "mise_a_jour": "2026-12-28",
- "propositions": [
-  {
-   "date": "2026-12-24",
-   "date_incertaine": false,
-   "titre": "Bangladesh : accord avec la Chine pour l'acquisition de chasseurs J-10CE",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    50,
-    156
-   ],
-   "resume": "Après deux ans d'évaluations face à d'autres candidats comme l'Eurofighter Typhoon, le Bangladesh a signé un accord le 24 décembre avec la Chine pour acquérir de nouveaux chasseurs multirôles J-10CE afin de moderniser sa force aérienne.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Zona Militar",
-   "lien": "https://www.zona-militar.com/2026/12/28/bangladesh-firma-un-acuerdo-con-china-para-incorporar-nuevos-cazas-j-10ce-y-modernizar-su-fuerza-aerea/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-28",
-   "statut": "rejete"
-  }
- ]
+ "propositions": []
 }
