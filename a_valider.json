@@ -80,24 +80,6 @@
   {
    "date": "2026-12-28",
    "date_incertaine": false,
-   "titre": "Libye : Démenti d'un accord d'armement de 6 milliards de dollars",
-   "cat": "vente",
-   "domaine": "Armement",
-   "pays": [
-    434
-   ],
-   "resume": "Boulos a démenti les informations concernant la négociation d'un contrat d'armement d'une valeur de 6 milliards de dollars destiné à la Libye. Aucun accord de cette envergure n'est en cours de discussion selon le responsable.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Libyan Express",
-   "lien": "https://www.libyanexpress.com/boulos-denies-negotiating-proposed-6bn-us-military-aircraft-sale-to-libya/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-28",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-28",
-   "date_incertaine": false,
    "titre": "Türkiye : Premier tir de missile de croisière par un drone Bayraktar",
    "cat": "nouveau",
    "domaine": "Drones",
