@@ -1,4 +1,363 @@
 {
- "mise_a_jour": "2026-12-27",
- "propositions": []
+ "mise_a_jour": "2026-12-28",
+ "propositions": [
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "Turquie : livraison de deux chasseurs sans pilote Kizilelma à Baykar",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "Le fabricant turc Baykar a livré deux nouveaux chasseurs sans pilote Kizilelma aux forces de sécurité du pays. Cette livraison porte le nombre total de ces appareils en service à cinq.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/baykar-delivers-two-more-kizilelma-unmanned-fighter-jets-bringing-turkiyes-total-to-five/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-28",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "Philippines : essais de minage par la Marine philippine au large de Subic Bay",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    608
+   ],
+   "resume": "La Marine philippine a réalisé un exercice de minage au large de Subic Bay en déployant des mines d'exercice depuis le BRP Waray lors de l'exercice Pagbubuklod. Cet essai s'inscrit dans le cadre du soutien à la défense archipélagique.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Naval News",
+   "lien": "https://www.navalnews.com/naval-news/2026/12/philippine-navy-minelaying-subic-bay/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-28",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Bangladesh : accord avec la Chine pour l'acquisition de chasseurs J-10CE",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    50,
+    156
+   ],
+   "resume": "Après deux ans d'évaluations face à d'autres candidats comme l'Eurofighter Typhoon, le Bangladesh a signé un accord le 24 décembre avec la Chine pour acquérir de nouveaux chasseurs multirôles J-10CE afin de moderniser sa force aérienne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Zona Militar",
+   "lien": "https://www.zona-militar.com/2026/12/28/bangladesh-firma-un-acuerdo-con-china-para-incorporar-nuevos-cazas-j-10ce-y-modernizar-su-fuerza-aerea/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-28",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "États-Unis : CX2 remporte un contrat potentiel de 100 millions de dollars pour la lutte anti-drone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise CX2 a décroché un contrat potentiel d'une valeur de 100 millions de dollars auprès de l'armée américaine. Ce contrat vise à fournir des capacités de lutte anti-drone.",
+   "incomplet": false,
+   "src": "A",
+   "media": "GovCon Wire",
+   "lien": "https://www.govconwire.com/articles/cx2-secures-army-contract-counter-drone-capabilities",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-28",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "Turquie : Essais de réception réussis pour les missiles TAYFUN Block-2 et Block-3",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    792
+   ],
+   "resume": "La Turquie a achevé avec succès les tests de réception pour ses missiles balistiques TAYFUN Block-2 et Block-3.",
+   "incomplet": false,
+   "src": "C",
+   "media": "ClashReport",
+   "lien": "https://clashreport.com/defense/articles/turkiye-completes-tayfun-block-2-and-block-3-missile-acceptance-tests-q9w2cchmfhm",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-28",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "Canada : Contrats de munitions de 202,7 millions de dollars et essais des Global 6500",
+   "cat": "vente",
+   "domaine": "Munitions",
+   "pays": [
+    124
+   ],
+   "resume": "Le Canada fait état de contrats de munitions d'une valeur de 202,7 millions de dollars ainsi que de la poursuite des essais des aéronefs Global 6500 pour l'Aviation royale canadienne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "www.vanguarddefence.ca",
+   "lien": "https://www.vanguarddefence.ca/p/national-defence-awards-202-7-million-in-ammunition-contracts-to-general-dynamics",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-28",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "Allemagne : Approbation d'un montant record d'exportations d'armes pour l'année 2026 avec l'Ukraine comme principal bénéficiaire",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    276,
+    804
+   ],
+   "resume": "Le gouvernement allemand a approuvé un volume record d'exportations d'armes s'élevant à 20,71 milliards d'euros pour l'année 2026. L'Ukraine recevra la plus grande part de ces équipements.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Ukranews",
+   "lien": "https://ukranews.com/en/news/1196565-germany-has-approved-a-record-breaking-arms-export-deal-ukraine-will-receive-the-largest-share",
+   "autres_liens": [
+    {
+     "media": "ssbulten.com.tr",
+     "lien": "https://ssbulten.com.tr/gundem/detay/germany-approves-record-2071-billion-euros-in-arms-exports-for-2026--34363"
+    }
+   ],
+   "ajoute_le": "2026-12-28",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-27",
+   "date_incertaine": false,
+   "titre": "Ukraine / Allemagne : Livraison des cinq premiers véhicules de combat d'infanterie KF41 Lynx par Rheinmetall",
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "pays": [
+    276,
+    804
+   ],
+   "resume": "Rheinmetall a assigné les cinq premiers véhicules blindés KF41 Lynx à une brigade ukrainienne, marquant une étape importante pour ces matériels.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Meta-Defense",
+   "lien": "https://meta-defense.fr/en/2026/12/27/kf41-lynx-ukraine-rheinmetall-gamble/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-28",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "Espagne : Contrat de 2,3 milliards d'euros pour Indra et alliance antidrone",
+   "cat": "antidrone",
+   "domaine": "Électronique",
+   "pays": [
+    724
+   ],
+   "resume": "L'entreprise Indra obtient un contrat de 2,3 milliards d'euros pour le programme Galileo et conclut une alliance pour le développement d'un système antidrones.",
+   "incomplet": false,
+   "src": "C",
+   "media": "TradingView",
+   "lien": "https://es.tradingview.com/news/tradingview:c13e1c7a9876d:0/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-28",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-27",
+   "date_incertaine": false,
+   "titre": "Afrique du Sud : Airbus propose une solution combinant drones et hélicoptères",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    710,
+    250
+   ],
+   "resume": "Airbus propose un système associant drones et hélicoptères pour la surveillance des frontières sud-africaines.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Military Africa",
+   "lien": "https://www.military.africa/2026/12/airbus-hteaming-flexrotor-h145-south-africa-border/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-28",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-27",
+   "date_incertaine": false,
+   "titre": "Bangladesh : Commande de chasseurs chinois J-10CE",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    50,
+    156
+   ],
+   "resume": "Le Bangladesh a signé un accord pour l'acquisition d'avions de chasse chinois J-10CE.",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Aviationist",
+   "lien": "https://theaviationist.com/2026/12/27/bangladesh-signs-deal-for-chinese-j-10ce-fighters/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-28",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : Commande de chars K2 pour les Marines",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    410
+   ],
+   "resume": "L'agence sud-coréenne des acquisitions de défense a signé un contrat de 279 millions de dollars avec Hyundai Rotem pour développer et fournir des chars K2 destinés au Corps des Marines.",
+   "incomplet": false,
+   "src": "C",
+   "media": "KED Global",
+   "lien": "https://www.kedglobal.com/aerospace-defense/newsView/ked202612280016",
+   "autres_liens": [
+    {
+     "media": "Yonhap News Agency",
+     "lien": "https://en.yna.co.kr/view/AEN20261228002200315"
+    }
+   ],
+   "ajoute_le": "2026-12-28",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "Iran : Dévoilement du drone redessiné Shahed 191",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    364
+   ],
+   "resume": "L'Iran a dévoilé une version redessinée de son drone Shahed 191, modélisée à partir d'un appareil américain capturé.",
+   "incomplet": false,
+   "src": "C",
+   "media": "NewsCord",
+   "lien": "https://newscord.org/watchdog/article/29800b60-7a24-4d0b-ba0f-a93a60aaa235",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-28",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "Chine : Dévoilement d'un nouveau prototype d'hélicoptère d'attaque lourd",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a dévoilé un nouveau prototype de son premier hélicoptère d'attaque lourd présentant un design évolué.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Military Watch Magazine",
+   "lien": "https://militarywatchmagazine.com/article/china-unveils-next-prototype-heavyweight-attack-helicopter",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-28",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "États-Unis : Un drone de combat piloté par l'IA tire un missile sur une cible réelle",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "Le chef d'état-major de l'US Air Force a ordonné pour la première fois à un drone de combat doté d'une intelligence artificielle de tirer un missile sur une cible réelle. Cet essai marque une étape importante dans l'intégration des systèmes autonomes armés.",
+   "incomplet": false,
+   "src": "C",
+   "media": "autoevolution",
+   "lien": "https://www.autoevolution.com/news/usaf-chief-of-staff-orders-an-ai-combat-drone-to-fire-missile-at-live-target-for-the-first-time-280497.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-28",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "Bangladesh et Chine : Commande de chasseurs J-10CE",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    50,
+    156
+   ],
+   "resume": "Le Bangladesh devient le troisième client à l'exportation pour l'avion de chasse chinois J-10CE. Cet accord renforce la coopération militaire entre les deux pays.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Air Data News",
+   "lien": "https://www.airdatanews.com/bangladesh-becomes-third-export-customer-for-chinas-j-10-ce-fighter/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-28",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "Libye : Démenti d'un accord d'armement de 6 milliards de dollars",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    434
+   ],
+   "resume": "Boulos a démenti les informations concernant la négociation d'un contrat d'armement d'une valeur de 6 milliards de dollars destiné à la Libye. Aucun accord de cette envergure n'est en cours de discussion selon le responsable.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Libyan Express",
+   "lien": "https://www.libyanexpress.com/boulos-denies-negotiating-proposed-6bn-us-military-aircraft-sale-to-libya/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-28",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "Türkiye : Premier tir de missile de croisière par un drone Bayraktar",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "Un drone de fabrication turque Bayraktar a effectué avec succès son tout premier lancement de missile de croisière. Cet essai marque une étape importante dans les capacités d'armement de ces drones.",
+   "incomplet": false,
+   "src": "C",
+   "media": "RBC-Ukraine",
+   "lien": "https://newsukraine.rbc.ua/news/t-rkiye-s-bayraktar-drone-makes-first-ever-1798458839.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-28",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "Türkiye : Nouveaux essais réussis pour les missiles balistiques TAYFUN",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    792
+   ],
+   "resume": "La Türkiye a réalisé de nouveaux essais concluants de ses missiles balistiques TAYFUN. Ces tests confirment la poursuite du développement et de la validation de ce programme de missiles.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defensehere",
+   "lien": "https://defensehere.com/fr/la-turkiye-reussit-de-nouveaux-essais-de-ses-missiles-balistiques-tayfun/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-28",
+   "statut": "à vérifier"
+  }
+ ]
 }
