@@ -7626,6 +7626,60 @@
    "summary": "Boulos a démenti les informations concernant la négociation d'un contrat d'armement d'une valeur de 6 milliards de dollars destiné à la Libye. Aucun accord de cette envergure n'est en cours de discussion selon le responsable.",
    "source": "Libyan Express",
    "url": "https://www.libyanexpress.com/boulos-denies-negotiating-proposed-6bn-us-military-aircraft-sale-to-libya/"
+  },
+  {
+   "id": "a-571",
+   "date": "2026-12-27",
+   "pays": [
+    276,
+    804
+   ],
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "title": "Ukraine / Allemagne : Livraison des cinq premiers véhicules de combat d'infanterie KF41 Lynx par Rheinmetall",
+   "summary": "Rheinmetall a assigné les cinq premiers véhicules blindés KF41 Lynx à une brigade ukrainienne, marquant une étape importante pour ces matériels.",
+   "source": "Meta-Defense",
+   "url": "https://meta-defense.fr/en/2026/12/27/kf41-lynx-ukraine-rheinmetall-gamble/"
+  },
+  {
+   "id": "a-572",
+   "date": "2026-12-27",
+   "pays": [
+    710,
+    250
+   ],
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "title": "Afrique du Sud : Airbus propose une solution combinant drones et hélicoptères",
+   "summary": "Airbus propose un système associant drones et hélicoptères pour la surveillance des frontières sud-africaines.",
+   "source": "Military Africa",
+   "url": "https://www.military.africa/2026/12/airbus-hteaming-flexrotor-h145-south-africa-border/"
+  },
+  {
+   "id": "a-573",
+   "date": "2026-12-28",
+   "pays": [
+    792
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Türkiye : Premier tir de missile de croisière par un drone Bayraktar",
+   "summary": "Un drone de fabrication turque Bayraktar a effectué avec succès son tout premier lancement de missile de croisière. Cet essai marque une étape importante dans les capacités d'armement de ces drones.",
+   "source": "RBC-Ukraine",
+   "url": "https://newsukraine.rbc.ua/news/t-rkiye-s-bayraktar-drone-makes-first-ever-1798458839.html"
+  },
+  {
+   "id": "a-574",
+   "date": "2026-12-28",
+   "pays": [
+    792
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Türkiye : Nouveaux essais réussis pour les missiles balistiques TAYFUN",
+   "summary": "La Türkiye a réalisé de nouveaux essais concluants de ses missiles balistiques TAYFUN. Ces tests confirment la poursuite du développement et de la validation de ce programme de missiles.",
+   "source": "Defensehere",
+   "url": "https://defensehere.com/fr/la-turkiye-reussit-de-nouveaux-essais-de-ses-missiles-balistiques-tayfun/"
   }
  ]
 }
