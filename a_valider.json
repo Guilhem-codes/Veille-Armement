@@ -41,24 +41,6 @@
   {
    "date": "2026-12-29",
    "date_incertaine": false,
-   "titre": "Maroc - Acquisition de l'entreprise de défense AL NASR par Forafric",
-   "cat": "vente",
-   "domaine": "Armement",
-   "pays": [
-    504
-   ],
-   "resume": "La société Forafric a finalisé l'achat en actions de la firme de défense marocaine AL NASR pour un montant de 8,9 millions de dollars. Cette acquisition permet à l'acheteur d'obtenir des participations dans des usines de tourelles et de munitions, ainsi que des liens avec Elbit.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Military Africa",
-   "lien": "https://www.military.africa/2026/12/forafric-completes-al-nasr-purchase-moroccan-defence-firm/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-29",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-29",
-   "date_incertaine": false,
    "titre": "France : Airbus Helicopters entame les essais en vol du Tigre Mk III à Marignane",
    "cat": "nouveau",
    "domaine": "Aéronautique",
