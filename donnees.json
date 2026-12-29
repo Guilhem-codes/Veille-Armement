@@ -7693,6 +7693,46 @@
    "summary": "La société Forafric a finalisé l'achat en actions de la firme de défense marocaine AL NASR pour un montant de 8,9 millions de dollars. Cette acquisition permet à l'acheteur d'obtenir des participations dans des usines de tourelles et de munitions, ainsi que des liens avec Elbit.",
    "source": "Military Africa",
    "url": "https://www.military.africa/2026/12/forafric-completes-al-nasr-purchase-moroccan-defence-firm/"
+  },
+  {
+   "id": "a-576",
+   "date": "2026-12-29",
+   "pays": [
+    250
+   ],
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "title": "France : Airbus Helicopters entame les essais en vol du Tigre Mk III à Marignane",
+   "summary": "L'exemplaire du Tigre Mk III d'Airbus Helicopters a entamé ses essais en vol sur le site de Marignane. Ce programme vise à moderniser les hélicoptères d'attaque.",
+   "source": "Gomet",
+   "url": "https://gomet.net/tigre-airbus-helicopters-essais/"
+  },
+  {
+   "id": "a-577",
+   "date": "2026-12-29",
+   "pays": [
+    246
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Finlande : Achat annoncé d'un système de radar antidrones",
+   "summary": "La Finlande a annoncé qu'elle allait acquérir un nouveau système de radar anti-drones afin de renforcer ses capacités de défense.",
+   "source": "Yahoo",
+   "url": "https://es-us.noticias.yahoo.com/finlandia-anuncia-comprar%C3%A1-sistema-radar-113301683.html"
+  },
+  {
+   "id": "a-578",
+   "date": "2026-12-29",
+   "pays": [
+    792,
+    50
+   ],
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "title": "Turquie - Vente de 6 hélicoptères Atak au Bangladesh",
+   "summary": "La Turquie a conclu un accord pour exporter 6 hélicoptères Atak à destination du Bangladesh.",
+   "source": "Daily Sabah",
+   "url": "https://www.dailysabah.com/business/defense/turkiye-agrees-deal-to-export-6-atak-helicopters-to-bangladesh"
   }
  ]
 }
