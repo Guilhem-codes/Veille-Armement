@@ -62,42 +62,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-29",
-   "date_incertaine": false,
-   "titre": "France - Airbus Helicopters lance les essais en vol du Tigre Mk III",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    250
-   ],
-   "resume": "Airbus Helicopters a lancé les essais en vol pour le programme de modernisation Tigre Mk III.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Le Journal des Entreprises",
-   "lien": "https://www.lejournaldesentreprises.com/industrie/aeronautique/airbus-helicopters-prepare-le-tigre-mk-iii-aux-combats-collaboratifs/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-29",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-29",
-   "date_incertaine": false,
-   "titre": "Inde - Sagar Defence retenu pour fournir des drones aux garde-côtes",
-   "cat": "vente",
-   "domaine": "Drones",
-   "pays": [
-    356
-   ],
-   "resume": "L'entreprise Sagar Defence a été sélectionnée pour fournir des drones destinés à 21 navires des garde-côtes indiens.",
-   "incomplet": false,
-   "src": "C",
-   "media": "BW Businessworld",
-   "lien": "https://www.businessworld.in/article/sagar-defence-selected-to-supply-drones-for-21-coast-guard-vessels-640515",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-29",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-28",
    "date_incertaine": false,
    "titre": "Corée du Sud : Commande d'armes laser anti-drones",
@@ -116,67 +80,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-29",
-   "date_incertaine": false,
-   "titre": "Finlande : Achat d'un système radar anti-drones",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    246,
-    643
-   ],
-   "resume": "La Finlande va acquérir un système radar anti-drones pour un montant de 66,7 millions de livres sterling (environ 80 millions d'euros) à la suite d'une violation de son espace aérien par un missile russe.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Independent",
-   "lien": "https://www.independent.co.uk/news/world/europe/finland-anti-drone-radar-russia-airspace-b3109469.html",
-   "autres_liens": [
-    {
-     "media": "Euronews.com",
-     "lien": "https://pt.euronews.com/2026/12/29/finlandia-compra-radar-anti-drones-de-80-milhoes-apos-missil-russo-entrar-no-espaco-aereo-"
-    }
-   ],
-   "ajoute_le": "2026-12-29",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-29",
-   "date_incertaine": false,
-   "titre": "Allemagne : Projet d'accord de munitions de roquettes avec Elbit Systems",
-   "cat": "programme",
-   "domaine": "Munitions",
-   "pays": [
-    276,
-    376
-   ],
-   "resume": "L'Allemagne prévoit de conclure un accord de 7 milliards d'euros avec l'entreprise Elbit Systems pour l'acquisition de munitions de roquettes destinées aux lanceurs MARS 3.",
-   "incomplet": false,
-   "src": "C",
-   "media": "ssbulten.com.tr",
-   "lien": "https://ssbulten.com.tr/en/gundem/detay/germany-plans-7-billion-euro-elbit-systems-rocket-ammunition-deal-for-mars-3-launchers--32938",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-29",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-29",
-   "date_incertaine": false,
-   "titre": "Corée du Sud : Contrat de production pour l'arme laser Cheongwang",
-   "cat": "vente",
-   "domaine": "Anti-drone",
-   "pays": [
-    410
-   ],
-   "resume": "Hanwha Systems a remporté un nouveau contrat de production de suivi pour le système d'arme laser Cheongwang.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Janes Defence Intelligence",
-   "lien": "https://www.janes.com/defence-intelligence-insights/defence-news/industry/hanwha-systems-wins-follow-on-production-contract-for-cheongwang-laser-weapon",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-29",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-26",
    "date_incertaine": false,
    "titre": "Turquie - Test de tir du drone AKINCI TİHA avec le missile ŞAHİN-SOM-B1",
@@ -193,24 +96,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-29",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-29",
-   "date_incertaine": false,
-   "titre": "Inde - Appel d'offres de l'armée pour un drone à voilure fixe lancé par catapulte",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    356
-   ],
-   "resume": "L'armée indienne a publié un nouvel appel d'offres (Request for Proposal) visant l'acquisition d'un véhicule aérien sans pilote à voilure fixe et lancé par catapulte.",
-   "incomplet": false,
-   "src": "C",
-   "media": "idrw.org",
-   "lien": "https://idrw.org/indian-army-catapult-launched-fixed-wing-drone-15km/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-29",
-   "statut": "valide"
   },
   {
    "date": "2026-12-28",

@@ -7733,6 +7733,32 @@
    "summary": "La Turquie a conclu un accord pour exporter 6 hélicoptères Atak à destination du Bangladesh.",
    "source": "Daily Sabah",
    "url": "https://www.dailysabah.com/business/defense/turkiye-agrees-deal-to-export-6-atak-helicopters-to-bangladesh"
+  },
+  {
+   "id": "a-579",
+   "date": "2026-12-29",
+   "pays": [
+    410
+   ],
+   "cat": "vente",
+   "domaine": "Anti-drone",
+   "title": "Corée du Sud : Contrat de production pour l'arme laser Cheongwang",
+   "summary": "Hanwha Systems a remporté un nouveau contrat de production de suivi pour le système d'arme laser Cheongwang.",
+   "source": "Janes Defence Intelligence",
+   "url": "https://www.janes.com/defence-intelligence-insights/defence-news/industry/hanwha-systems-wins-follow-on-production-contract-for-cheongwang-laser-weapon"
+  },
+  {
+   "id": "a-580",
+   "date": "2026-12-29",
+   "pays": [
+    356
+   ],
+   "cat": "programme",
+   "domaine": "Drones",
+   "title": "Inde - Appel d'offres de l'armée pour un drone à voilure fixe lancé par catapulte",
+   "summary": "L'armée indienne a publié un nouvel appel d'offres (Request for Proposal) visant l'acquisition d'un véhicule aérien sans pilote à voilure fixe et lancé par catapulte.",
+   "source": "idrw.org",
+   "url": "https://idrw.org/indian-army-catapult-launched-fixed-wing-drone-15km/"
   }
  ]
 }
