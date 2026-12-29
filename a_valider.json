@@ -2,24 +2,6 @@
  "mise_a_jour": "2026-12-29",
  "propositions": [
   {
-   "date": "2026-12-28",
-   "date_incertaine": false,
-   "titre": "Corée du Sud - Achat de chars K2 par les Marines",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    410
-   ],
-   "resume": "Le Corps des Marines de la République de Corée va recevoir pour la première fois des chars K2 Black Panther dans le cadre d'un contrat d'environ 280 millions de dollars (372,9 milliards de wons). Signé lundi avec l'Administration du programme d'acquisition de défense (DAPA) par le fabricant Hyundai Rotem, l'accord prévoit des modifications pour permettre l'arrimage des véhicules à bord de navires.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/south-korea-buys-k2-tanks-for-its-marines-in-279m-deal/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-29",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-23",
    "date_incertaine": false,
    "titre": "Danemark - Commande de deux navires Combatant Craft Medium à ReconCraft",
@@ -39,83 +21,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-28",
-   "date_incertaine": false,
-   "titre": "États-Unis - Défi technologique du DIU pour des intercepteurs de drones",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    840
-   ],
-   "resume": "L'unité d'innovation de la défense américaine (DIU) et le Pentagone lancent un concours doté d'un prix de 300 000 dollars pour développer des intercepteurs de drones à haute vitesse abordables, destinés notamment à contrer les menaces de type propulsées par réacteur.",
-   "incomplet": false,
-   "src": "C",
-   "media": "ExecutiveGov",
-   "lien": "https://www.executivegov.com/articles/diu-high-speed-intercept-prize-challenge-drone-interceptors",
-   "autres_liens": [
-    {
-     "media": "Defense News",
-     "lien": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/"
-    }
-   ],
-   "ajoute_le": "2026-12-29",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-28",
-   "date_incertaine": false,
-   "titre": "Corée du Sud : Commande d'armes laser anti-drones",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    410
-   ],
-   "resume": "La Corée du Sud a passé une commande d'armes laser anti-drones pour un montant de 124 millions de dollars.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Military Embedded Systems",
-   "lien": "https://militaryembedded.com/unmanned/counter-uas/counter-drone-laser-weapons-ordered-by-south-korea-in-124-million-contract",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-29",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-26",
-   "date_incertaine": false,
-   "titre": "Turquie - Test de tir du drone AKINCI TİHA avec le missile ŞAHİN-SOM-B1",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    792
-   ],
-   "resume": "Le drone AKINCI TİHA a mené avec succès son premier test de tir en utilisant le missile ŞAHİN-SOM-B1.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defensehere",
-   "lien": "https://defensehere.com/tr/akinci-tiha-sahin-som-b1-fuzesiyle-ilk-atis-testini-basariyla-tamamladi/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-29",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-28",
-   "date_incertaine": false,
-   "titre": "Espagne - Indra remporte un contrat Galileo et noue un partenariat anti-drone",
-   "cat": "vente",
-   "domaine": "Électronique",
-   "pays": [
-    724
-   ],
-   "resume": "L'entreprise Indra a décroché un contrat de 2,3 milliards d'euros portant sur le système Galileo et a conclu des partenariats dans le domaine des systèmes de lutte anti-drone.",
-   "incomplet": false,
-   "src": "C",
-   "media": "TradingView",
-   "lien": "https://www.tradingview.com/news/tradingview:36a04362070c1:0-weekly-recap-indra-wins-2-3-billion-galileo-contract-and-partners-on-counter-drone-system/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-29",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-26",
    "date_incertaine": false,
    "titre": "Canada - General Dynamics remporte des contrats de munitions pour le MDN",
@@ -132,61 +37,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-29",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-29",
-   "date_incertaine": false,
-   "titre": "Le Bangladesh commande six hélicoptères d'attaque turcs T129",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    50,
-    792
-   ],
-   "resume": "Le Bangladesh renforce ses acquisitions d'équipements militaires en passant commande de six hélicoptères d'attaque turcs T129. Cette vente illustre la progression des exportations de l'industrie de défense turque vers ce pays.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Times of India",
-   "lien": "https://timesofindia.indiatimes.com/defence/international/bangladesh-steps-up-arms-purchases-with-six-turkish-t129-attack-helicopters/articleshow/137135862.cms",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-29",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-28",
-   "date_incertaine": false,
-   "titre": "Israël crée une direction de la guerre autonome et vise un million de drones kamikazes",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    376
-   ],
-   "resume": "Les Forces de défense israéliennes (IDF) annoncent le lancement d'une direction dédiée à la guerre autonome. Dans le cadre de ce nouveau programme, l'armée envisage de se doter d'un million de drones d'attaque.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Jerusalem Post",
-   "lien": "https://www.jpost.com/defense-and-tech/article-919602",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-29",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-28",
-   "date_incertaine": false,
-   "titre": "Ondas décroche un contrat de 500 millions de dollars avec l'US Army pour ses solutions anti-drone",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "La société Ondas a remporté un contrat d'une valeur de 500 millions de dollars auprès de l'armée américaine. Cet accord vise à étendre et développer ses activités et technologies dans le domaine de la lutte anti-drone.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Nasdaq",
-   "lien": "https://www.nasdaq.com/articles/ondas-wins-500m-us-army-deal-expand-counter-drone-business",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-29",
-   "statut": "rejete"
   }
  ]
 }
