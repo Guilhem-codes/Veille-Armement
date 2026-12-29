@@ -1,4 +1,533 @@
 {
- "mise_a_jour": "2026-12-28",
- "propositions": []
+ "mise_a_jour": "2026-12-29",
+ "propositions": [
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "Corée du Sud - Achat de chars K2 par les Marines",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    410
+   ],
+   "resume": "Le Corps des Marines de la République de Corée va recevoir pour la première fois des chars K2 Black Panther dans le cadre d'un contrat d'environ 280 millions de dollars (372,9 milliards de wons). Signé lundi avec l'Administration du programme d'acquisition de défense (DAPA) par le fabricant Hyundai Rotem, l'accord prévoit des modifications pour permettre l'arrimage des véhicules à bord de navires.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/south-korea-buys-k2-tanks-for-its-marines-in-279m-deal/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Danemark - Commande de deux navires Combatant Craft Medium à ReconCraft",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    208,
+    840
+   ],
+   "resume": "Le chantier naval américain ReconCraft s'est vu attribuer une modification de contrat de 38,87 millions de dollars pour livrer deux embarcations Combatant Craft Medium (CCM) au Danemark via le programme Foreign Military Sales (FMS). L'annonce a été officialisée par le Département de la Défense des États-Unis.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Naval News",
+   "lien": "https://www.navalnews.com/naval-news/2026/12/denmark-reconcraft-combatant-craft-medium/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Maroc - Acquisition de l'entreprise de défense AL NASR par Forafric",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    504
+   ],
+   "resume": "La société Forafric a finalisé l'achat en actions de la firme de défense marocaine AL NASR pour un montant de 8,9 millions de dollars. Cette acquisition permet à l'acheteur d'obtenir des participations dans des usines de tourelles et de munitions, ainsi que des liens avec Elbit.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Military Africa",
+   "lien": "https://www.military.africa/2026/12/forafric-completes-al-nasr-purchase-moroccan-defence-firm/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "France : Airbus Helicopters entame les essais en vol du Tigre Mk III à Marignane",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    250
+   ],
+   "resume": "L'exemplaire du Tigre Mk III d'Airbus Helicopters a entamé ses essais en vol sur le site de Marignane. Ce programme vise à moderniser les hélicoptères d'attaque.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Gomet",
+   "lien": "https://gomet.net/tigre-airbus-helicopters-essais/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Finlande : Achat annoncé d'un système de radar antidrones",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    246
+   ],
+   "resume": "La Finlande a annoncé qu'elle allait acquérir un nouveau système de radar anti-drones afin de renforcer ses capacités de défense.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Yahoo",
+   "lien": "https://es-us.noticias.yahoo.com/finlandia-anuncia-comprar%C3%A1-sistema-radar-113301683.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Royaume-Uni : Anduril sélectionné pour développer des drones ailiers pour les hélicoptères Apache",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    826,
+    840
+   ],
+   "resume": "L'entreprise américaine Anduril a remporté l'appel d'offres face à BAE Systems et Thales pour développer des drones ailiers destinés à accompagner les hélicoptères d'attaque Apache de l'armée britannique.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/u-s-company-anduril-wins-race-to-develop-drone-wingmen-for-british-army-apaches-beating-bae-and-thales/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Bangladesh et Turquie : Contrat d'acquisition de six hélicoptères T129 ATAK",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    50,
+    792
+   ],
+   "resume": "Le Bangladesh a signé un accord intergouvernemental avec la Turquie pour l'achat de six hélicoptères d'attaque T129 ATAK. Il s'agit de la première acquisition d'appareils de combat de ce type pour son armée de l'air, avec des livraisons prévues à partir de 2027.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Security Asia",
+   "lien": "https://defencesecurityasia.com/bangladesh-turkiye-t129-atak-helikopter-penyerang/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Turquie : Premier essai réussi et coup au but pour le missile de croisière ŞAHİN-SOM-B1 tiré par un drone AKINCI",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    792
+   ],
+   "resume": "Le drone de combat turc AKINCI a marqué un coup au but direct lors du premier essai en vol du missile de croisière ŞAHİN-SOM-B1.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defensemirror.com",
+   "lien": "https://defensemirror.com/news/42627/Turkish_AKINCI_Combat_Drone_Scores_Direct_Hit_in_First___AH__N_SOM_B1_Cruise_Missile_Test",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "États-Unis : Modification de contrat de 84,6 millions de dollars pour Kratos Defense concernant les cibles aériennes BQM-167A",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise Kratos Defense a remporté une modification de contrat d'une valeur de 84,6 millions de dollars attribuée par l'US Air Force pour la fourniture de cibles aériennes BQM-167A.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Seeking Alpha",
+   "lien": "https://seekingalpha.com/news/4687078-kratos-defense-wins-846m-air-force-contract-modification-for-bqm-167a-aerial-targets",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Turquie - Vente de 6 hélicoptères Atak au Bangladesh",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    792,
+    50
+   ],
+   "resume": "La Turquie a conclu un accord pour exporter 6 hélicoptères Atak à destination du Bangladesh.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Daily Sabah",
+   "lien": "https://www.dailysabah.com/business/defense/turkiye-agrees-deal-to-export-6-atak-helicopters-to-bangladesh",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Finlande - Achat de radars anti-drones néerlandais Robin Radar",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    246,
+    528
+   ],
+   "resume": "La Finlande a décidé d'acheter un système de radar anti-drone pour un montant de 80 millions d'euros auprès de l'entreprise néerlandaise Robin Radar.",
+   "incomplet": false,
+   "src": "C",
+   "media": "ClashReport",
+   "lien": "https://clashreport.com/defense/articles/finland-to-buy-80-million-counter-drone-radar-system-from-dutch-robin-radar-1yypx079f67",
+   "autres_liens": [
+    {
+     "media": "EU Today",
+     "lien": "https://eutoday.net/finland-robin-radar-drone-detection-80-million/"
+    }
+   ],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "États-Unis - Défi technologique du DIU pour des intercepteurs de drones",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "L'unité d'innovation de la défense américaine (DIU) et le Pentagone lancent un concours doté d'un prix de 300 000 dollars pour développer des intercepteurs de drones à haute vitesse abordables, destinés notamment à contrer les menaces de type propulsées par réacteur.",
+   "incomplet": false,
+   "src": "C",
+   "media": "ExecutiveGov",
+   "lien": "https://www.executivegov.com/articles/diu-high-speed-intercept-prize-challenge-drone-interceptors",
+   "autres_liens": [
+    {
+     "media": "Defense News",
+     "lien": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/"
+    }
+   ],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "France - Airbus Helicopters lance les essais en vol du Tigre Mk III",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    250
+   ],
+   "resume": "Airbus Helicopters a lancé les essais en vol pour le programme de modernisation Tigre Mk III.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Le Journal des Entreprises",
+   "lien": "https://www.lejournaldesentreprises.com/industrie/aeronautique/airbus-helicopters-prepare-le-tigre-mk-iii-aux-combats-collaboratifs/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Inde - Sagar Defence retenu pour fournir des drones aux garde-côtes",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    356
+   ],
+   "resume": "L'entreprise Sagar Defence a été sélectionnée pour fournir des drones destinés à 21 navires des garde-côtes indiens.",
+   "incomplet": false,
+   "src": "C",
+   "media": "BW Businessworld",
+   "lien": "https://www.businessworld.in/article/sagar-defence-selected-to-supply-drones-for-21-coast-guard-vessels-640515",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : Commande d'armes laser anti-drones",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    410
+   ],
+   "resume": "La Corée du Sud a passé une commande d'armes laser anti-drones pour un montant de 124 millions de dollars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Military Embedded Systems",
+   "lien": "https://militaryembedded.com/unmanned/counter-uas/counter-drone-laser-weapons-ordered-by-south-korea-in-124-million-contract",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Finlande : Achat d'un système radar anti-drones",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    246,
+    643
+   ],
+   "resume": "La Finlande va acquérir un système radar anti-drones pour un montant de 66,7 millions de livres sterling (environ 80 millions d'euros) à la suite d'une violation de son espace aérien par un missile russe.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Independent",
+   "lien": "https://www.independent.co.uk/news/world/europe/finland-anti-drone-radar-russia-airspace-b3109469.html",
+   "autres_liens": [
+    {
+     "media": "Euronews.com",
+     "lien": "https://pt.euronews.com/2026/12/29/finlandia-compra-radar-anti-drones-de-80-milhoes-apos-missil-russo-entrar-no-espaco-aereo-"
+    }
+   ],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Allemagne : Projet d'accord de munitions de roquettes avec Elbit Systems",
+   "cat": "programme",
+   "domaine": "Munitions",
+   "pays": [
+    276,
+    376
+   ],
+   "resume": "L'Allemagne prévoit de conclure un accord de 7 milliards d'euros avec l'entreprise Elbit Systems pour l'acquisition de munitions de roquettes destinées aux lanceurs MARS 3.",
+   "incomplet": false,
+   "src": "C",
+   "media": "ssbulten.com.tr",
+   "lien": "https://ssbulten.com.tr/en/gundem/detay/germany-plans-7-billion-euro-elbit-systems-rocket-ammunition-deal-for-mars-3-launchers--32938",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : Contrat de production pour l'arme laser Cheongwang",
+   "cat": "vente",
+   "domaine": "Anti-drone",
+   "pays": [
+    410
+   ],
+   "resume": "Hanwha Systems a remporté un nouveau contrat de production de suivi pour le système d'arme laser Cheongwang.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Janes Defence Intelligence",
+   "lien": "https://www.janes.com/defence-intelligence-insights/defence-news/industry/hanwha-systems-wins-follow-on-production-contract-for-cheongwang-laser-weapon",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "Turquie - Test de tir du drone AKINCI TİHA avec le missile ŞAHİN-SOM-B1",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "Le drone AKINCI TİHA a mené avec succès son premier test de tir en utilisant le missile ŞAHİN-SOM-B1.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defensehere",
+   "lien": "https://defensehere.com/tr/akinci-tiha-sahin-som-b1-fuzesiyle-ilk-atis-testini-basariyla-tamamladi/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Inde - Appel d'offres de l'armée pour un drone à voilure fixe lancé par catapulte",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    356
+   ],
+   "resume": "L'armée indienne a publié un nouvel appel d'offres (Request for Proposal) visant l'acquisition d'un véhicule aérien sans pilote à voilure fixe et lancé par catapulte.",
+   "incomplet": false,
+   "src": "C",
+   "media": "idrw.org",
+   "lien": "https://idrw.org/indian-army-catapult-launched-fixed-wing-drone-15km/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "Espagne - Indra remporte un contrat Galileo et noue un partenariat anti-drone",
+   "cat": "vente",
+   "domaine": "Électronique",
+   "pays": [
+    724
+   ],
+   "resume": "L'entreprise Indra a décroché un contrat de 2,3 milliards d'euros portant sur le système Galileo et a conclu des partenariats dans le domaine des systèmes de lutte anti-drone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "TradingView",
+   "lien": "https://www.tradingview.com/news/tradingview:36a04362070c1:0-weekly-recap-indra-wins-2-3-billion-galileo-contract-and-partners-on-counter-drone-system/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Inde - Solar Industries remporte des contrats d'exportation de défense",
+   "cat": "vente",
+   "domaine": "Munitions",
+   "pays": [
+    356
+   ],
+   "resume": "Solar Industries a décroché des commandes d'exportation de défense d'une valeur de 3 400 crores de roupies, destinées à des clients internationaux et devant être livrées sur une période de cinq ans.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Kotak Neo",
+   "lien": "https://www.kotakneo.com/news/stocks/solar-industries-secures-rs-3400-crore-defence-export-orders-for-delivery-to-international-clients-over-five-years/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "Canada - General Dynamics remporte des contrats de munitions pour le MDN",
+   "cat": "vente",
+   "domaine": "Munitions",
+   "pays": [
+    124
+   ],
+   "resume": "General Dynamics a obtenu pour 202,7 millions de dollars de contrats de munitions auprès du ministère de la Défense nationale (MDN).",
+   "incomplet": false,
+   "src": "C",
+   "media": "www.vanguarddefence.ca",
+   "lien": "https://www.vanguarddefence.ca/p/national-defence-awards-202-7-million-in-sole-source-ammunition-contracts-to-general-dynamics-in-que",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Turquie et Bangladesh - Accord pour la vente d'hélicoptères ATAK",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    792,
+    50
+   ],
+   "resume": "La Turquie élargit ses exportations de défense grâce à la conclusion d'un accord portant sur la fourniture d'hélicoptères ATAK au Bangladesh.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Latest news from Azerbaijan",
+   "lien": "https://news.az/news/turkiye-expands-defense-exports-with-atak-helicopter-deal-with-bangladesh",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Finlande - Achat d'un système de radar anti-drone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    246
+   ],
+   "resume": "La Finlande a acheté un système de radar anti-drone évalué à 85 millions de dollars, suite à des incursions dans son espace aérien.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Terra",
+   "lien": "https://www.terra.com.br/noticias/mundo/finlandia-compra-sistema-de-radar-antidrone-no-valor-de-us85-mi-apos-incursoes-no-espaco-aereo,a64f7c7e4e0df40c0f926a71c4d092ef3blpez2f.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Le Bangladesh commande six hélicoptères d'attaque turcs T129",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    50,
+    792
+   ],
+   "resume": "Le Bangladesh renforce ses acquisitions d'équipements militaires en passant commande de six hélicoptères d'attaque turcs T129. Cette vente illustre la progression des exportations de l'industrie de défense turque vers ce pays.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Times of India",
+   "lien": "https://timesofindia.indiatimes.com/defence/international/bangladesh-steps-up-arms-purchases-with-six-turkish-t129-attack-helicopters/articleshow/137135862.cms",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "Israël crée une direction de la guerre autonome et vise un million de drones kamikazes",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    376
+   ],
+   "resume": "Les Forces de défense israéliennes (IDF) annoncent le lancement d'une direction dédiée à la guerre autonome. Dans le cadre de ce nouveau programme, l'armée envisage de se doter d'un million de drones d'attaque.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Jerusalem Post",
+   "lien": "https://www.jpost.com/defense-and-tech/article-919602",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "Ondas décroche un contrat de 500 millions de dollars avec l'US Army pour ses solutions anti-drone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "La société Ondas a remporté un contrat d'une valeur de 500 millions de dollars auprès de l'armée américaine. Cet accord vise à étendre et développer ses activités et technologies dans le domaine de la lutte anti-drone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Nasdaq",
+   "lien": "https://www.nasdaq.com/articles/ondas-wins-500m-us-army-deal-expand-counter-drone-business",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-29",
+   "statut": "à vérifier"
+  }
+ ]
 }
