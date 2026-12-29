@@ -1,42 +1,4 @@
 {
  "mise_a_jour": "2026-12-29",
- "propositions": [
-  {
-   "date": "2026-12-23",
-   "date_incertaine": false,
-   "titre": "Danemark - Commande de deux navires Combatant Craft Medium à ReconCraft",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    208,
-    840
-   ],
-   "resume": "Le chantier naval américain ReconCraft s'est vu attribuer une modification de contrat de 38,87 millions de dollars pour livrer deux embarcations Combatant Craft Medium (CCM) au Danemark via le programme Foreign Military Sales (FMS). L'annonce a été officialisée par le Département de la Défense des États-Unis.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Naval News",
-   "lien": "https://www.navalnews.com/naval-news/2026/12/denmark-reconcraft-combatant-craft-medium/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-29",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-26",
-   "date_incertaine": false,
-   "titre": "Canada - General Dynamics remporte des contrats de munitions pour le MDN",
-   "cat": "vente",
-   "domaine": "Munitions",
-   "pays": [
-    124
-   ],
-   "resume": "General Dynamics a obtenu pour 202,7 millions de dollars de contrats de munitions auprès du ministère de la Défense nationale (MDN).",
-   "incomplet": false,
-   "src": "C",
-   "media": "www.vanguarddefence.ca",
-   "lien": "https://www.vanguarddefence.ca/p/national-defence-awards-202-7-million-in-sole-source-ammunition-contracts-to-general-dynamics-in-que",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-29",
-   "statut": "valide"
-  }
- ]
+ "propositions": []
 }
