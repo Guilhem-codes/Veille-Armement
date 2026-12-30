@@ -1,4 +1,579 @@
 {
- "mise_a_jour": "2026-12-29",
- "propositions": []
+ "mise_a_jour": "2026-12-30",
+ "propositions": [
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "États-Unis - Kits de sièges pour C-130J",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "L'US Air Force prévoit d'acheter 86 kits de sièges résistants aux accidents pour ses avions de transport C-130J Super Hercules. Un appel d'offres doit être lancé le 1er janvier selon des documents publiés par le bureau de programme du système C-130 à la base aérienne de Robins.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/new-c-130j-super-hercules-planes-to-get-crashworthy-crew-seats/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Turquie - Départ du système de défense aérienne S-400",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    792,
+    643
+   ],
+   "resume": "Le ministère turc de la Défense nationale a annoncé mercredi que le système de défense aérienne à longue portée S-400, acquis auprès de la Russie et au cœur d'un différend concernant les F-35, avait quitté la Turquie.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Defense News",
+   "lien": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "États-Unis - Prototype du char M1E3 Abrams",
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "pays": [
+    840
+   ],
+   "resume": "Un premier prototype de char M1E3 de nouvelle génération, conçu par General Dynamics Land Systems, a été livré à l'Armée de terre américaine. La conception de ce blindé présente une évolution substantielle par rapport aux versions précédentes.",
+   "incomplet": false,
+   "src": "B",
+   "media": "TWZ",
+   "lien": "https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Turquie - Essais portuaires pour les frégates de classe I",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    792
+   ],
+   "resume": "L'entreprise HAVELSAN a achevé en 2026 les essais de réception portuaire pour les systèmes qu'elle fournit à trois frégates de classe I dans le cadre du programme MİLGEM de la Turquie.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Military Africa",
+   "lien": "https://www.military.africa/2026/12/havelsan-systems-three-i-class-frigates-milgem/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Russie - Livraison de nouveaux chasseurs Su-35S",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    643
+   ],
+   "resume": "La United Aircraft Corporation a confirmé la livraison d'un nouveau lot de chasseurs multirôles Su-35S aux Forces aérospatiales russes, marquant la quatrième livraison publique de ce modèle en 2026 et la clôture du programme de production annuelle.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Zona Militar",
+   "lien": "https://www.zona-militar.com/2026/12/30/con-la-ultima-entrega-del-ano-las-fuerzas-aeroespaciales-rusas-recibieron-como-minimo-8-nuevos-cazas-su-35s-en-2026/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Biélorussie - Développement d'un système anti-drone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    112
+   ],
+   "resume": "Un nouveau système anti-drone est actuellement en cours de développement dans une installation biélorusse, selon des informations rapportées par Belsat.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Belsat",
+   "lien": "https://en.belsat.eu/97291937/anti-drone-system-under-development-at-belarusian-facility",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Afrique - Contrat pour le système NASAMS",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "Un contrat d'une valeur de près de 700 millions de dollars a été conclu pour la livraison du système de défense aérienne NASAMS à destination d'un pays ou de clients en Afrique.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Defence24.com",
+   "lien": "https://defence24.com/armed-forces/nasams-system-to-be-delivered-to-africa-contract-worth-nearly-700-million",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Bangladesh - Commande d'hélicoptères d'attaque T129",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    50,
+    792
+   ],
+   "resume": "Le Bangladesh a passé une commande portant sur l'acquisition de six hélicoptères d'attaque T129, selon les informations de FlightGlobal.",
+   "incomplet": false,
+   "src": "B",
+   "media": "FlightGlobal",
+   "lien": "https://www.flightglobal.com/defence/2026/12/bangladesh-orders-six-t129-attack-helicopters/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Bangladesh - Commande de six hélicoptères T129 ATAK à la Turquie",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    50,
+    792
+   ],
+   "resume": "Le Bangladesh a commandé six hélicoptères d'attaque T129 ATAK auprès de la Turquie. Cet accord renforce la coopération militaire entre les deux pays avec l'acquisition de ce matériel aéronautique.",
+   "incomplet": false,
+   "src": "C",
+   "media": "MiGFlug",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcFBoNGM0c2N3aGtMUmRscERHMnZQWEdWRlBxTFVtQTM5ZTlCVlE5dm40MjYxX0NKcUxEZDJrQVFHZnozcGVOalRMS1hPUnhYZVl5QVFKSXc3aUVUWWpFbDJMQndtakZUTlBYY19mSzVRcDRmUmNGMXF6dVVtTERUTDNWUjJzQm1zWkE?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Finlande - Achat d'un radar anti-drone pour 85 millions de dollars",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    246
+   ],
+   "resume": "La Finlande a procédé à l'achat d'un radar anti-drone pour un montant de 85 millions de dollars. Cette acquisition intervient à la suite d'un incident impliquant l'abattage d'un missile.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Poder360",
+   "lien": "https://www.poder360.com.br/poder-internacional/finlandia-compra-radar-antidrone-de-us-85-mi-apos-abate-de-missil/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Inde - Essai d'une roquette guidée Pinaka à longue portée",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    356
+   ],
+   "resume": "L'Inde a réalisé avec succès l'essai d'une version à longue portée de la roquette guidée Pinaka à partir de lanceurs existants. Ce test offre de nouvelles perspectives d'offensive en profondeur pour l'armée de terre indienne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Security Asia",
+   "lien": "https://defencesecurityasia.com/india-uji-roket-pinaka-jarak-jauh/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Inde - Intégration des missiles R-37M sur la flotte Su-30MKI",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    356,
+    643
+   ],
+   "resume": "L'armée de l'air indienne a intégré des missiles air-air R-37M d'une portée de 400 kilomètres à sa flotte de chasseurs Su-30MKI. De nouvelles commandes plus importantes sont envisagées pour la suite.",
+   "incomplet": false,
+   "src": "C",
+   "media": "idrw.org",
+   "lien": "https://idrw.org/iaf-procures-limited-numbers-of-400km-r-37m-for-it-su-30mki-fleet-major-orders-planned-next/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat de capacités anti-drone pour l'Armée de terre",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise CX2 a décroché un contrat potentiel de 100 millions de dollars auprès de l'Armée de terre américaine. Ce contrat vise à fournir des capacités de lutte anti-drone.",
+   "incomplet": false,
+   "src": "C",
+   "media": "GovCon Wire",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0lZS2tuaDJ1TzBCdEpvSEJZdUVmNWI1WlRzbVBaMVMtQ2dpeDNJbzVrcEtiVEJMU094MHE3RDh5NUFXSTNzcHYzeHZLZnJ6eTBmREc5VFMyRllMeXdjaE1pYkU5SURJWXpfM3RVTEhINk8zV1Zmb3NrSE92b0Y4MXpZYndFSWxYVjNoVHJFT19HUQ?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Turquie : La munition rôdeuse MIZRAK de Baykar réussit son test de lancement sur rampe assisté par fusée",
+   "cat": "nouveau",
+   "domaine": "Munitions",
+   "pays": [
+    792
+   ],
+   "resume": "La munition rôdeuse MIZRAK développée par l'entreprise turque Baykar a complété avec succès un test de lancement sur rampe assisté par fusée. Aucun autre détail chiffré n'a été communiqué concernant ce nouvel essai.",
+   "incomplet": false,
+   "src": "C",
+   "media": "ssbulten.com.tr",
+   "lien": "https://ssbulten.com.tr/en/gundem/detay/baykars-mizrak-loitering-munition-completes-rocket-assisted-ramp-launch-test--34558",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Finlande : Achat d'un radar anti-drone pour 80 millions d'euros",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    246
+   ],
+   "resume": "La Finlande a conclu l'achat d'un radar anti-drone pour un montant de 80 millions d'euros. L'identité du fournisseur n'est pas précisée dans l'article.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Nordic Defence Sector",
+   "lien": "https://nordicdefencesector.com/en/article/finland-to-buy-drone-radars-for-80-million-euros",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "États-Unis : Le Pentagone lance un concours d'intercepteurs de drones à réaction ouvert aux fabricants ukrainiens",
+   "cat": "programme",
+   "domaine": "Anti-drone",
+   "pays": [
+    840,
+    804
+   ],
+   "resume": "Le Pentagone a ouvert un concours d'intercepteurs de drones à réaction destiné aux fabricants ukrainiens, offrant des prix pouvant aller jusqu'à 300 000 dollars par solution présentée.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Euromaidan Press",
+   "lien": "https://euromaidanpress.com/2026/12/29/pentagon-opens-jet-drone-interceptor-contest-to-ukrainian-makers-with-prizes-of-up-to-300000-per-solution/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Colombie : Contrat de système anti-drones pour la présidence",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    170
+   ],
+   "resume": "La présidence colombienne a contracté l'acquisition d'un système anti-drones d'une valeur de 33,471 milliards de pesos destiné à assurer la protection de De la Espriella.",
+   "incomplet": false,
+   "src": "C",
+   "media": "CAMBIO Colombia",
+   "lien": "https://cambiocolombia.com/poder/articulo/2026/12/presidencia-compra-sistema-antidrones-proteccion-abelardo-espriella-familia",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : Signature du contrat principal pour le développement du missile air-air longue portée du KF-21 par LIG D&A",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    410
+   ],
+   "resume": "L'entreprise sud-coréenne LIG D&A a signé le contrat principal visant à développer un missile air-air national à longue portée destiné à équiper l'avion de combat KF-21.",
+   "incomplet": false,
+   "src": "C",
+   "media": "BigGo Finance",
+   "lien": "https://finance.biggo.com/news/53b8f3b1-881d-4ce2-a7ad-9f48c2d9c6d6",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Biélorussie : Déploiement d'un système anti-drones par le Comité militaire-industriel d'État",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    112
+   ],
+   "resume": "Le Comité militaire-industriel d'État biélorusse a procédé au déploiement d'un système anti-drones au sein d'une entreprise locale.",
+   "incomplet": false,
+   "src": "C",
+   "media": "REFORM.news",
+   "lien": "https://reform.news/en/state-military-industrial-committee-deploys-anti-drone-system-at-an-enterprise/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "États-Unis / Égypte : Raytheon décroche un contrat de 692,4 millions de dollars pour des unités NASAMS",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840,
+    818
+   ],
+   "resume": "L'entreprise américaine Raytheon a remporté un contrat de 692,4 millions de dollars auprès de l'U.S. Army portant sur la fourniture d'unités de défense aérienne NASAMS destinées à l'Égypte.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Overt Defense -",
+   "lien": "https://www.overtdefense.com/2026/12/28/raytheon-wins-692-4-million-u-s-army-contract-for-egypt-nasams-air-defense-units/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Russie : Livraison de nouveaux chasseurs Su-35 aux forces aérospatiales",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    643
+   ],
+   "resume": "De nouveaux chasseurs de supériorité aérienne Su-35 ont été livrés aux forces aérospatiales russes dans le cadre de la poursuite des essais en conditions de combat.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Military Watch Magazine",
+   "lien": "https://militarywatchmagazine.com/article/su35-air-superiority-fighters-russia-combat-testing-ukraine",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : Hanwha Aerospace livre le premier lot de missiles anti-char Cheongeom",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    410
+   ],
+   "resume": "Hanwha Aerospace a expédié le premier lot de missiles anti-char domestiques Cheongeom. Une commande de production d'une valeur de 387,7 milliards de wons doit être livrée d'ici 2028.",
+   "incomplet": false,
+   "src": "C",
+   "media": "finance.biggo.com",
+   "lien": "https://finance.biggo.com/news/ddad7238-ade0-4cdd-ae08-4fe6b04a85fb",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Bangladesh : Commande de six hélicoptères d'attaque turcs T129 ATAK",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    50,
+    792
+   ],
+   "resume": "Le Bangladesh a signé un contrat avec Turkish Aerospace pour l'achat de six hélicoptères d'attaque T129 ATAK.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Air Data News",
+   "lien": "https://www.airdatanews.com/bangladesh-orders-six-turkish-t129-atak-attack-helicopters/",
+   "autres_liens": [
+    {
+     "media": "Aviacionline",
+     "lien": "https://www.aviacionline.com/english/defence/bangladesh-signs-contract-with-turkish-aerospace-for-six-t129-atak-attack-helicopters_a6b3400b25854ea63b194daf2"
+    },
+    {
+     "media": "Janes Defence Intelligence",
+     "lien": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/bangladesh-orders-t129-helicopters"
+    }
+   ],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Finlande : Achat d'un système radar anti-drone pour 85 millions de dollars",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    246
+   ],
+   "resume": "La Finlande a décidé d'acheter un système radar anti-drone d'une valeur de 85 millions de dollars à la suite d'incursions dans son espace aérien.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The New Voice of Ukraine",
+   "lien": "https://english.nv.ua/nation/finland-to-buy-85-million-anti-drone-radar-system-after-violations-of-its-airspace-50671989.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Inde : Essai réussi de la roquette guidée à longue portée Advanced Pinaka par la DRDO",
+   "cat": "nouveau",
+   "domaine": "Munitions",
+   "pays": [
+    356
+   ],
+   "resume": "L'organisation de recherche et développement pour la défense indienne (DRDO) a testé avec succès la roquette guidée à longue portée Advanced Pinaka.",
+   "incomplet": false,
+   "src": "C",
+   "media": "DefenceXP",
+   "lien": "https://www.defencexp.com/drdo-advanced-pinaka-long-range-guided-rocket-test/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : Signature d'un contrat principal pour le développement du missile du KF-21",
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    410
+   ],
+   "resume": "Le développement de la version coréenne du missile Meteor pour le chasseur KF-21 s'accélère avec la signature d'un contrat principal de 116,3 milliards de wons par LIG Defense & Aerospace.",
+   "incomplet": false,
+   "src": "C",
+   "media": "매일경제",
+   "lien": "https://www.mk.co.kr/en/business/12246099",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Finlande : Annonce d'un investissement de 66 millions de livres après l'interception d'un missile russe",
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    246
+   ],
+   "resume": "La Finlande dévoile une mesure de 66 millions de livres sterling après l'abattage d'un missile russe.",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Independent",
+   "lien": "https://www.independent.co.uk/bulletin/news/finland-anti-drone-radar-system-russia-b3109478.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Turquie : Premier essai réussi du missile de croisière ŞAHİN-SOM-B1 tiré par un drone AKINCI",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "Le drone de combat turc AKINCI a réussi un coup au but lors du tout premier test du missile de croisière ŞAHİN-SOM-B1.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defensemirror.com",
+   "lien": "https://defensemirror.com/news/42627",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": true,
+   "titre": "Colombie : Contrat de système anti-drones pour le président et sa famille",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    170
+   ],
+   "resume": "Le Dapre a signé un contrat afin de se doter d'un système anti-drones destiné à assurer la sécurité du président et de sa famille. Aucun détail financier ou technique précis n'est mentionné dans le texte.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Noticias Caracol",
+   "lien": "https://www.noticiascaracol.com/politica/dapre-firmo-contrato-para-tener-un-sistema-antidrones-para-la-seguridad-del-presidente-de-la-espriella-y-su-nucleo-familiar-rg10",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": true,
+   "titre": "Inde : Protocole d'accord entre le gouvernement du Gujarat et InsideFPV pour la fabrication de drones de défense",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    356
+   ],
+   "resume": "Le gouvernement de l'État du Gujarat et l'entreprise InsideFPV ont signé un protocole d'accord (MoU) en vue de la fabrication de drones de défense. Cet accord vise à renforcer les capacités de production locales dans le secteur des drones militaires.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Bisinfotech",
+   "lien": "https://www.bisinfotech.com/government-of-gujarat-and-insidefpv-enter-mou-for-defence-drone-manufacturing/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": true,
+   "titre": "Inde : Essai réussi d'une roquette avancée Pinaka par le DRDO",
+   "cat": "nouveau",
+   "domaine": "Munitions",
+   "pays": [
+    356
+   ],
+   "resume": "L'Organisation de recherche et développement pour la défense (DRDO) a mené avec succès un essai d'une version avancée de sa roquette Pinaka. Ce test marque une étape importante pour le renforcement de la puissance de défense indienne en matière d'artillerie.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Indian Masterminds",
+   "lien": "https://indianmasterminds.com/news/defence/drdo-pinaka-long-range-guided-rocket-test-2026-262578/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  }
+ ]
 }
