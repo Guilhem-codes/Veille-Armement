@@ -578,24 +578,6 @@
   {
    "date": "2026-12-31",
    "date_incertaine": false,
-   "titre": "Israël : nouvel essai réussi pour le système Iron Dome amélioré",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    376
-   ],
-   "resume": "Le système de défense aérienne et antimissile Iron Dome d'Israël a passé avec succès un nouvel essai au cours duquel il a intercepté des roquettes, des missiles de croisière et des drones.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Industry Europe",
-   "lien": "https://defence-industry.eu/israel-says-upgraded-iron-dome-system-proved-itself-against-rockets-cruise-missiles-and-drones-in-new-test/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-31",
-   "date_incertaine": false,
    "titre": "Inde et Afrique du Sud : projet de production du drone Milkor 380 dans l'Assam",
    "cat": "programme",
    "domaine": "Drones",
