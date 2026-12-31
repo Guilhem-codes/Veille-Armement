@@ -8207,6 +8207,59 @@
    "summary": "La Finlande a procédé à l'acquisition de 55 camions lourds tout-terrain pour répondre aux besoins logistiques de ses forces armées.",
    "source": "Nordic Defence Sector",
    "url": "https://nordicdefencesector.com/en/article/finland-procures-55-heavy-off-road-trucks"
+  },
+  {
+   "id": "a-615",
+   "date": "2026-12-29",
+   "pays": [
+    840
+   ],
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "title": "États-Unis - Kits de sièges pour C-130J",
+   "summary": "L'US Air Force prévoit d'acheter 86 kits de sièges résistants aux accidents pour ses avions de transport C-130J Super Hercules. Un appel d'offres doit être lancé le 1er janvier selon des documents publiés par le bureau de programme du système C-130 à la base aérienne de Robins.",
+   "source": "The Defence Blog – Military and Defense News",
+   "url": "https://defence-blog.com/new-c-130j-super-hercules-planes-to-get-crashworthy-crew-seats/"
+  },
+  {
+   "id": "a-616",
+   "date": "2026-12-30",
+   "pays": [
+    170
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Colombie - Achat d'un système anti-drones",
+   "summary": "La présidence colombienne a contracté l'achat d'un système anti-drones pour un montant de 33,471 millions de pesos afin d'assurer la protection de la famille De la Espriella.",
+   "source": "El Colombiano",
+   "url": "https://www.elcolombiano.com/colombia/presidencia-contrata-sistema-antidrones-para-proteger-de-la-espriella-familia-PE45366768"
+  },
+  {
+   "id": "a-617",
+   "date": "2026-12-30",
+   "pays": [
+    724,
+    192
+   ],
+   "cat": "vente",
+   "domaine": "Drones",
+   "title": "Espagne - Exportation de drones vers Cuba",
+   "summary": "L'Espagne a exporté 388 drones vers Cuba au cours de l'année 2026 sous la gestion du gouvernement de Pedro Sánchez.",
+   "source": "Portal VV8",
+   "url": "https://portalvv8.com.br/noticia/94623/espanha-exportou-388-drones-para-cuba-em-2026-sob-gestao-de-pedro-sanchez"
+  },
+  {
+   "id": "a-618",
+   "date": "2026-12-30",
+   "pays": [
+    804
+   ],
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "title": "Ukraine - Premier test en combat d'un système de protection active anti-drone",
+   "summary": "Un système ukrainien de protection active contre les drones a validé avec succès son tout premier test en conditions de combat.",
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4200338-ukrainian-antidrone-active-protection-system-passes-first-combat-test.html"
   }
  ]
 }

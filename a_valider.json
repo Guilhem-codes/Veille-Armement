@@ -4,24 +4,6 @@
   {
    "date": "2026-12-29",
    "date_incertaine": false,
-   "titre": "États-Unis - Kits de sièges pour C-130J",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    840
-   ],
-   "resume": "L'US Air Force prévoit d'acheter 86 kits de sièges résistants aux accidents pour ses avions de transport C-130J Super Hercules. Un appel d'offres doit être lancé le 1er janvier selon des documents publiés par le bureau de programme du système C-130 à la base aérienne de Robins.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/new-c-130j-super-hercules-planes-to-get-crashworthy-crew-seats/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-29",
-   "date_incertaine": false,
    "titre": "Russie - Livraison de nouveaux chasseurs Su-35S",
    "cat": "nouveau",
    "domaine": "Aéronautique",
@@ -267,43 +249,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Colombie - Achat d'un système anti-drones",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    170
-   ],
-   "resume": "La présidence colombienne a contracté l'achat d'un système anti-drones pour un montant de 33,471 millions de pesos afin d'assurer la protection de la famille De la Espriella.",
-   "incomplet": false,
-   "src": "C",
-   "media": "El Colombiano",
-   "lien": "https://www.elcolombiano.com/colombia/presidencia-contrata-sistema-antidrones-para-proteger-de-la-espriella-familia-PE45366768",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Espagne - Exportation de drones vers Cuba",
-   "cat": "vente",
-   "domaine": "Drones",
-   "pays": [
-    724,
-    192
-   ],
-   "resume": "L'Espagne a exporté 388 drones vers Cuba au cours de l'année 2026 sous la gestion du gouvernement de Pedro Sánchez.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Portal VV8",
-   "lien": "https://portalvv8.com.br/noticia/94623/espanha-exportou-388-drones-para-cuba-em-2026-sob-gestao-de-pedro-sanchez",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-29",
    "date_incertaine": false,
    "titre": "Finlande - Commande de systèmes anti-drones Robin Radar",
@@ -320,24 +265,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-31",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Ukraine - Premier test en combat d'un système de protection active anti-drone",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    804
-   ],
-   "resume": "Un système ukrainien de protection active contre les drones a validé avec succès son tout premier test en conditions de combat.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Ukrinform",
-   "lien": "https://www.ukrinform.net/rubric-ato/4200338-ukrainian-antidrone-active-protection-system-passes-first-combat-test.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "valide"
   }
  ]
 }
