@@ -2,43 +2,6 @@
  "mise_a_jour": "2026-12-31",
  "propositions": [
   {
-   "date": "2026-12-28",
-   "date_incertaine": false,
-   "titre": "États-Unis - Contrat de capacités anti-drone pour l'Armée de terre",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise CX2 a décroché un contrat potentiel de 100 millions de dollars auprès de l'Armée de terre américaine. Ce contrat vise à fournir des capacités de lutte anti-drone.",
-   "incomplet": false,
-   "src": "C",
-   "media": "GovCon Wire",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0lZS2tuaDJ1TzBCdEpvSEJZdUVmNWI1WlRzbVBaMVMtQ2dpeDNJbzVrcEtiVEJMU094MHE3RDh5NUFXSTNzcHYzeHZLZnJ6eTBmREc5VFMyRllMeXdjaE1pYkU5SURJWXpfM3RVTEhINk8zV1Zmb3NrSE92b0Y4MXpZYndFSWxYVjNoVHJFT19HUQ?oc=5",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-28",
-   "date_incertaine": false,
-   "titre": "États-Unis / Égypte : Raytheon décroche un contrat de 692,4 millions de dollars pour des unités NASAMS",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840,
-    818
-   ],
-   "resume": "L'entreprise américaine Raytheon a remporté un contrat de 692,4 millions de dollars auprès de l'U.S. Army portant sur la fourniture d'unités de défense aérienne NASAMS destinées à l'Égypte.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Overt Defense -",
-   "lien": "https://www.overtdefense.com/2026/12/28/raytheon-wins-692-4-million-u-s-army-contract-for-egypt-nasams-air-defense-units/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-29",
    "date_incertaine": true,
    "titre": "Colombie : Contrat de système anti-drones pour le président et sa famille",
@@ -55,42 +18,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-30",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-29",
-   "date_incertaine": false,
-   "titre": "Colombie : Achat d'un système anti-drones pour la présidence",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    170
-   ],
-   "resume": "La présidence colombienne a contracté l'achat d'un système anti-drones pour un montant de 33,471 millions de pesos afin de renforcer sa protection.",
-   "incomplet": false,
-   "src": "C",
-   "media": "CAMBIO Colombia",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVDAtQjU5SmJwUGgxZlhteDdfakFSQ1JlMDFEVDJNclV2RU9NQTVENElXQmhOTXFZLV8xbEZPd2J0SGZhRHR6Vk51bjJhLUdsdEhvTFpETFp0dmJVV2UzdEtIVVJKcGVwb3Q3dEN3QzhrTGVsUE1NMnRoM3pGOTRlLUx5a243Z3JuT3V3N1ZCQklsN0x0SFl3SVlncm10QTk2TEtZZ25pWnFqVmMyYS15cFpYWF9rWE93a2p0T2lwd20xZ28?oc=5",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-29",
-   "date_incertaine": false,
-   "titre": "Finlande - Commande de systèmes anti-drones Robin Radar",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    246
-   ],
-   "resume": "La Finlande a passé commande de systèmes de détection anti-drones auprès de Robin Radar pour un montant de 80 millions d'euros.",
-   "incomplet": false,
-   "src": "C",
-   "media": "shattered.io",
-   "lien": "https://shattered.io/finland-80-million-euro-anti-drone-radar-robin-radar-dec-29/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "rejete"
   }
  ]
 }
