@@ -40,42 +40,6 @@
   },
   {
    "date": "2026-12-29",
-   "date_incertaine": false,
-   "titre": "Finlande : Annonce d'un investissement de 66 millions de livres après l'interception d'un missile russe",
-   "cat": "programme",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    246
-   ],
-   "resume": "La Finlande dévoile une mesure de 66 millions de livres sterling après l'abattage d'un missile russe.",
-   "incomplet": true,
-   "src": "C",
-   "media": "The Independent",
-   "lien": "https://www.independent.co.uk/bulletin/news/finland-anti-drone-radar-system-russia-b3109478.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-29",
-   "date_incertaine": false,
-   "titre": "Turquie : Premier essai réussi du missile de croisière ŞAHİN-SOM-B1 tiré par un drone AKINCI",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    792
-   ],
-   "resume": "Le drone de combat turc AKINCI a réussi un coup au but lors du tout premier test du missile de croisière ŞAHİN-SOM-B1.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defensemirror.com",
-   "lien": "https://defensemirror.com/news/42627",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-29",
    "date_incertaine": true,
    "titre": "Colombie : Contrat de système anti-drones pour le président et sa famille",
    "cat": "antidrone",
