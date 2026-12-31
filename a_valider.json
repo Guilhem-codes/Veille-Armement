@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-30",
+ "mise_a_jour": "2026-12-31",
  "propositions": [
   {
    "date": "2026-12-29",
@@ -573,6 +573,516 @@
    "lien": "https://indianmasterminds.com/news/defence/drdo-pinaka-long-range-guided-rocket-test-2026-262578/",
    "autres_liens": [],
    "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "Israël : nouvel essai réussi pour le système Iron Dome amélioré",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    376
+   ],
+   "resume": "Le système de défense aérienne et antimissile Iron Dome d'Israël a passé avec succès un nouvel essai au cours duquel il a intercepté des roquettes, des missiles de croisière et des drones.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Industry Europe",
+   "lien": "https://defence-industry.eu/israel-says-upgraded-iron-dome-system-proved-itself-against-rockets-cruise-missiles-and-drones-in-new-test/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "Inde et Afrique du Sud : projet de production du drone Milkor 380 dans l'Assam",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    356,
+    710
+   ],
+   "resume": "L'entreprise de défense sud-africaine Milkor pourrait prochainement fabriquer son drone MALE Milkor 380 dans l'État d'Assam en Inde, un appareil doté d'une autonomie de 30 heures et d'une portée de 4 000 km.",
+   "incomplet": false,
+   "src": "C",
+   "media": "idrw.org",
+   "lien": "https://idrw.org/milkor-380-uav-manufacturing-assam-defence-park/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "Ukraine : SkyFall dévoile le module de navigation QUATTRO v6 pour protéger les drones contre la guerre électronique",
+   "cat": "nouveau",
+   "domaine": "Électronique",
+   "pays": [
+    804
+   ],
+   "resume": "L'entreprise ukrainienne SkyFall a présenté son nouveau module de navigation QUATTRO v6 destiné à protéger les drones contre le brouillage et la guerre électronique.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Мілітарний",
+   "lien": "https://militarnyi.com/en/news/ukraines-skyfall-unveils-new-quattro-v6-navigation-module-to-protect-drones-from-ew/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Inde et États-Unis : signature d'un accord de soutien au sauvetage de sous-marins",
+   "cat": "vente",
+   "domaine": "Naval",
+   "pays": [
+    356,
+    840
+   ],
+   "resume": "L'Inde et les États-Unis ont signé un accord de coopération d'une durée de dix ans portant sur le soutien au sauvetage de sous-marins.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Asian Military Review",
+   "lien": "https://www.asianmilitaryreview.com/2026/12/india-usa-sign-ten-year-submarine-rescue-support-arrangement/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "Otokar : Contrat d'exportation de véhicules ARMA 6x6 pour 110,6 millions d'euros",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    792
+   ],
+   "resume": "L'entreprise turque Otokar a conclu l'année 2026 avec la signature d'un contrat d'exportation de véhicules blindés ARMA 6x6 d'une valeur de 110,6 millions d'euros.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Turkey",
+   "lien": "https://defenceturkey.com/news/otokar-closes-2026-with-eur-1106-million-arma-6x6-export-contract",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Colombie : Achat d'un système anti-drones pour la présidence",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    170
+   ],
+   "resume": "La présidence colombienne a contracté l'achat d'un système anti-drones pour un montant de 33,471 millions de pesos afin de renforcer sa protection.",
+   "incomplet": false,
+   "src": "C",
+   "media": "CAMBIO Colombia",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVDAtQjU5SmJwUGgxZlhteDdfakFSQ1JlMDFEVDJNclV2RU9NQTVENElXQmhOTXFZLV8xbEZPd2J0SGZhRHR6Vk51bjJhLUdsdEhvTFpETFp0dmJVV2UzdEtIVVJKcGVwb3Q3dEN3QzhrTGVsUE1NMnRoM3pGOTRlLUx5a243Z3JuT3V3N1ZCQklsN0x0SFl3SVlncm10QTk2TEtZZ25pWnFqVmMyYS15cFpYWF9rWE93a2p0T2lwd20xZ28?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "États-Unis : L'US Navy s'intéresse à l'arme anti-sous-marine Silent Anvil",
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    840
+   ],
+   "resume": "L'US Navy a sollicité des propositions de l'industrie concernant le Silent Anvil (SAA-LT), une arme planante de précision anti-sous-marine de classe 250 livres lancée par air pour des aéronefs habités et non habités.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Naval News",
+   "lien": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Bangladesh : Commande de six hélicoptères d'attaque T129 Atak à la Turquie",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    50,
+    792
+   ],
+   "resume": "Le Bangladesh a signé un accord intergouvernemental avec la Turquie pour l'acquisition de six hélicoptères de reconnaissance et de combat T129 Atak fabriqués par Turkish Aerospace, destinés à équiper sa force aérienne.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Zone Militaire",
+   "lien": "https://www.opex360.com/2026/12/30/le-bangladesh-commande-six-helicopteres-dattaque-t129-atak-aupres-de-la-turquie/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : Livraison de 8 chasseurs KF-21 pour leur première année de production",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    410
+   ],
+   "resume": "L'industrie sud-coréenne a livré 8 chasseurs KF-21 au cours de leur première année de production, ce qui a permis de réduire les coûts de développement d'environ 937 millions de dollars.",
+   "incomplet": false,
+   "src": "C",
+   "media": "BigGo Finance",
+   "lien": "https://finance.biggo.com/news/cfdde2e5-915c-4a84-8645-8d757f86276e",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Turquie : Le drone Super Şimşek teste une capacité de simulation radar",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "Le drone turc Super Şimşek a démontré sa capacité à imiter sur les radars des chasseurs tels que le F-16, le F-35 et le KAAN en augmentant sa signature radar.",
+   "incomplet": false,
+   "src": "C",
+   "media": "ssbulten.com.tr",
+   "lien": "https://ssbulten.com.tr/en/gundem/detay/turkish-super-simsek-drone-can-mimic-f-16-f-35-and-kaan-on-radar-by-enlarging-its-signature--34321",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "Turquie : Essai de lancement assisté par fusée pour le drone MIZRAK",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "Le drone d'attaque turc MIZRAK a réalisé avec succès un test de lancement assisté par fusée.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Interesting Engineering",
+   "lien": "https://interestingengineering.com/military/turkey-attack-drone-rocket-launch-test",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "États-Unis : DIU propose des contrats pour des intercepteurs de drones à réaction",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'unité d'innovation de la défense américaine (DIU) propose des contrats portant sur 2 500 munitions pour des intercepteurs économiques destinés à abattre des drones à réaction rapides.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The SOFX Report",
+   "lien": "https://www.sofx.com/diu-offers-2500-round-deals-for-cheap-interceptors-to-hunt-jet-drones-up-to-373-mph/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "États-Unis : Test de lasers anti-drones sur des sites d'armes nucléaires",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "Face à la menace croissante des drones, les sites américains abritant des armes nucléaires procèdent à des essais de systèmes de défense laser.",
+   "incomplet": false,
+   "src": "C",
+   "media": "l'Opinion",
+   "lien": "https://www.lopinion.fr/international/face-a-la-menace-des-drones-les-sites-americains-darmes-nucleaires-testent-des-lasers",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Brésil : Achat de 16 véhicules blindés au Canada pour l'État de Rio",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    76,
+    124
+   ],
+   "resume": "L'État de Rio de Janeiro avance dans l'acquisition de 16 véhicules blindés en provenance du Canada pour un montant de 60,6 millions de réaux.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Nova Iguassu Online",
+   "lien": "https://novaiguassuonline.com.br/do-canada-para-as-ruas-fluminenses-estado-do-rio-avanca-na-compra-de-16-blindados-por-r-606-milhoes/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : Entrée en service de la variante d'attaque des drones KUS-FS",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    410
+   ],
+   "resume": "La force aérienne de la République de Corée a commencé à incorporer et déployer la variante d'attaque de ses nouveaux drones nationaux KUS-FS, un peu plus de huit mois après la présentation du premier exemplaire de production.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Zona Militar",
+   "lien": "https://www.zona-militar.com/2026/12/31/la-fuerza-aerea-de-corea-del-sur-habria-comenzado-a-incorporar-la-version-de-ataque-de-sus-nuevos-drones-kus-fs/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "Ukraine : SkyFall dévoile le module de navigation anti-brouillage QUATTRO v6",
+   "cat": "nouveau",
+   "domaine": "Électronique",
+   "pays": [
+    804
+   ],
+   "resume": "L'entreprise SkyFall a dévoilé le QUATTRO v6, un module de navigation pour drone de nouvelle génération doté d'une protection renforcée contre la guerre électronique.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Цензор.НЕТ",
+   "lien": "https://censor.net/en/news/4041560/skyfall-unveils-quattro-v6-next-generation-drone-navigation-module-with-enhanced-protection-against",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "États-Unis : Lockheed Martin décroche un contrat d'hélicoptères de l'US Air Force",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "L'US Air Force a attribué à Lockheed Martin un contrat d'une valeur de 293,2 millions de dollars concernant des hélicoptères.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Benzinga",
+   "lien": "https://www.benzinga.com/markets/large-cap/26/12/64525264/u-s-air-force-awards-lockheed-martin-293-2m-helicopter-contract",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "Ouzbékistan / Brésil : Embraer dévoile le premier C-390 Millennium ouzbek",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    76,
+    860
+   ],
+   "resume": "L'industriel brésilien Embraer a dévoilé le premier avion de transport C-390 Millennium destiné à la force aérienne ouzbek.",
+   "incomplet": false,
+   "src": "C",
+   "media": "IntelliNews",
+   "lien": "https://www.intellinews.com/brazils-embraer-unveils-first-c-390-millennium-aircraft-for-uzbek-air-force-467418/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "États-Unis : BAE Systems décroche un contrat de modernisation des véhicules M88A2 HERCULES",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    840
+   ],
+   "resume": "L'armée américaine a attribué à BAE Systems un contrat d'une valeur de 136,8 millions de dollars. Ce contrat concerne la mise à niveau des véhicules de dépannage blindés M88A2 HERCULES.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defense and Munitions",
+   "lien": "https://www.defenseandmunitions.com/news/bae-systems-awarded-137-million-dollar-us-army-contract-for-m88a2-hercules-armored-recovery-vehicle-upgrades/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : livraison de la frégate ROKS Jeonnam à la marine",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    410
+   ],
+   "resume": "La marine sud-coréenne a officiellement pris livraison de sa nouvelle frégate, le ROKS Jeonnam.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Envanter Medya",
+   "lien": "https://envantermedya.com/en/south-korea-navy-frigate-roks-jeonnam-delivered-en/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "Turquie : Otokar remporte une commande d'exportation de véhicules ARMA 6x6",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    792
+   ],
+   "resume": "L'entreprise turque Otokar a annoncé avoir reçu une commande à l'exportation d'une valeur de 110,6 millions d'euros pour la fourniture de véhicules blindés ARMA 6x6.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defensehere",
+   "lien": "https://defensehere.com/tr/otokar-1106-milyon-euroluk-arma-6x6-ihracat-siparisi-aldi/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Lituanie : essais de technologies de drones lancés depuis des véhicules",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    440
+   ],
+   "resume": "La Lituanie a dévoilé la réalisation de tests concernant des technologies de drones pouvant être lancés depuis des véhicules.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Latest news from Azerbaijan",
+   "lien": "https://news.az/news/lithuania-unveils-tests-of-vehicle-launched-drone-technology",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Finlande : acquisition de 55 camions tout-terrain lourds",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    246
+   ],
+   "resume": "La Finlande a procédé à l'acquisition de 55 camions lourds tout-terrain pour répondre aux besoins logistiques de ses forces armées.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Nordic Defence Sector",
+   "lien": "https://nordicdefencesector.com/en/article/finland-procures-55-heavy-off-road-trucks",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Colombie - Achat d'un système anti-drones",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    170
+   ],
+   "resume": "La présidence colombienne a contracté l'achat d'un système anti-drones pour un montant de 33,471 millions de pesos afin d'assurer la protection de la famille De la Espriella.",
+   "incomplet": false,
+   "src": "C",
+   "media": "El Colombiano",
+   "lien": "https://www.elcolombiano.com/colombia/presidencia-contrata-sistema-antidrones-para-proteger-de-la-espriella-familia-PE45366768",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Espagne - Exportation de drones vers Cuba",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    724,
+    192
+   ],
+   "resume": "L'Espagne a exporté 388 drones vers Cuba au cours de l'année 2026 sous la gestion du gouvernement de Pedro Sánchez.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Portal VV8",
+   "lien": "https://portalvv8.com.br/noticia/94623/espanha-exportou-388-drones-para-cuba-em-2026-sob-gestao-de-pedro-sanchez",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "Corée du Sud - Certification de combat pour le obusier K9 amélioré",
+   "cat": "nouveau",
+   "domaine": "Terrestre",
+   "pays": [
+    410
+   ],
+   "resume": "L'agence étatique des acquisitions de défense sud-coréenne a attribué la certification d'aptitude au combat à la version améliorée de l'obusier automoteur K9.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Korea JoongAng Daily",
+   "lien": "https://www.koreajoongangdaily.com/korea/upgraded-k9-howitzer-gets-combatfit-certification-from-state-arms-procurement-agency/13048640",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Finlande - Commande de systèmes anti-drones Robin Radar",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    246
+   ],
+   "resume": "La Finlande a passé commande de systèmes de détection anti-drones auprès de Robin Radar pour un montant de 80 millions d'euros.",
+   "incomplet": false,
+   "src": "C",
+   "media": "shattered.io",
+   "lien": "https://shattered.io/finland-80-million-euro-anti-drone-radar-robin-radar-dec-29/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Ukraine - Premier test en combat d'un système de protection active anti-drone",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    804
+   ],
+   "resume": "Un système ukrainien de protection active contre les drones a validé avec succès son tout premier test en conditions de combat.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Ukrinform",
+   "lien": "https://www.ukrinform.net/rubric-ato/4200338-ukrainian-antidrone-active-protection-system-passes-first-combat-test.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-31",
    "statut": "à vérifier"
   }
  ]
