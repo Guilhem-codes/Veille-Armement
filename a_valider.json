@@ -2,61 +2,6 @@
  "mise_a_jour": "2026-12-31",
  "propositions": [
   {
-   "date": "2026-12-29",
-   "date_incertaine": false,
-   "titre": "Russie - Livraison de nouveaux chasseurs Su-35S",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    643
-   ],
-   "resume": "La United Aircraft Corporation a confirmé la livraison d'un nouveau lot de chasseurs multirôles Su-35S aux Forces aérospatiales russes, marquant la quatrième livraison publique de ce modèle en 2026 et la clôture du programme de production annuelle.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Zona Militar",
-   "lien": "https://www.zona-militar.com/2026/12/30/con-la-ultima-entrega-del-ano-las-fuerzas-aeroespaciales-rusas-recibieron-como-minimo-8-nuevos-cazas-su-35s-en-2026/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-29",
-   "date_incertaine": false,
-   "titre": "Bangladesh - Commande de six hélicoptères T129 ATAK à la Turquie",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    50,
-    792
-   ],
-   "resume": "Le Bangladesh a commandé six hélicoptères d'attaque T129 ATAK auprès de la Turquie. Cet accord renforce la coopération militaire entre les deux pays avec l'acquisition de ce matériel aéronautique.",
-   "incomplet": false,
-   "src": "C",
-   "media": "MiGFlug",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcFBoNGM0c2N3aGtMUmRscERHMnZQWEdWRlBxTFVtQTM5ZTlCVlE5dm40MjYxX0NKcUxEZDJrQVFHZnozcGVOalRMS1hPUnhYZVl5QVFKSXc3aUVUWWpFbDJMQndtakZUTlBYY19mSzVRcDRmUmNGMXF6dVVtTERUTDNWUjJzQm1zWkE?oc=5",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-29",
-   "date_incertaine": false,
-   "titre": "Finlande - Achat d'un radar anti-drone pour 85 millions de dollars",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    246
-   ],
-   "resume": "La Finlande a procédé à l'achat d'un radar anti-drone pour un montant de 85 millions de dollars. Cette acquisition intervient à la suite d'un incident impliquant l'abattage d'un missile.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Poder360",
-   "lien": "https://www.poder360.com.br/poder-internacional/finlandia-compra-radar-antidrone-de-us-85-mi-apos-abate-de-missil/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-28",
    "date_incertaine": false,
    "titre": "États-Unis - Contrat de capacités anti-drone pour l'Armée de terre",
@@ -73,43 +18,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-30",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-29",
-   "date_incertaine": false,
-   "titre": "États-Unis : Le Pentagone lance un concours d'intercepteurs de drones à réaction ouvert aux fabricants ukrainiens",
-   "cat": "programme",
-   "domaine": "Anti-drone",
-   "pays": [
-    840,
-    804
-   ],
-   "resume": "Le Pentagone a ouvert un concours d'intercepteurs de drones à réaction destiné aux fabricants ukrainiens, offrant des prix pouvant aller jusqu'à 300 000 dollars par solution présentée.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Euromaidan Press",
-   "lien": "https://euromaidanpress.com/2026/12/29/pentagon-opens-jet-drone-interceptor-contest-to-ukrainian-makers-with-prizes-of-up-to-300000-per-solution/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-29",
-   "date_incertaine": false,
-   "titre": "Colombie : Contrat de système anti-drones pour la présidence",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    170
-   ],
-   "resume": "La présidence colombienne a contracté l'acquisition d'un système anti-drones d'une valeur de 33,471 milliards de pesos destiné à assurer la protection de De la Espriella.",
-   "incomplet": false,
-   "src": "C",
-   "media": "CAMBIO Colombia",
-   "lien": "https://cambiocolombia.com/poder/articulo/2026/12/presidencia-compra-sistema-antidrones-proteccion-abelardo-espriella-familia",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-28",
@@ -129,52 +37,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-30",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-29",
-   "date_incertaine": false,
-   "titre": "Russie : Livraison de nouveaux chasseurs Su-35 aux forces aérospatiales",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    643
-   ],
-   "resume": "De nouveaux chasseurs de supériorité aérienne Su-35 ont été livrés aux forces aérospatiales russes dans le cadre de la poursuite des essais en conditions de combat.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Military Watch Magazine",
-   "lien": "https://militarywatchmagazine.com/article/su35-air-superiority-fighters-russia-combat-testing-ukraine",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-29",
-   "date_incertaine": false,
-   "titre": "Bangladesh : Commande de six hélicoptères d'attaque turcs T129 ATAK",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    50,
-    792
-   ],
-   "resume": "Le Bangladesh a signé un contrat avec Turkish Aerospace pour l'achat de six hélicoptères d'attaque T129 ATAK.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Air Data News",
-   "lien": "https://www.airdatanews.com/bangladesh-orders-six-turkish-t129-atak-attack-helicopters/",
-   "autres_liens": [
-    {
-     "media": "Aviacionline",
-     "lien": "https://www.aviacionline.com/english/defence/bangladesh-signs-contract-with-turkish-aerospace-for-six-t129-atak-attack-helicopters_a6b3400b25854ea63b194daf2"
-    },
-    {
-     "media": "Janes Defence Intelligence",
-     "lien": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/bangladesh-orders-t129-helicopters"
-    }
-   ],
-   "ajoute_le": "2026-12-30",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-29",

@@ -8260,6 +8260,33 @@
    "summary": "Un système ukrainien de protection active contre les drones a validé avec succès son tout premier test en conditions de combat.",
    "source": "Ukrinform",
    "url": "https://www.ukrinform.net/rubric-ato/4200338-ukrainian-antidrone-active-protection-system-passes-first-combat-test.html"
+  },
+  {
+   "id": "a-619",
+   "date": "2026-12-29",
+   "pays": [
+    643
+   ],
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "title": "Russie - Livraison de nouveaux chasseurs Su-35S",
+   "summary": "La United Aircraft Corporation a confirmé la livraison d'un nouveau lot de chasseurs multirôles Su-35S aux Forces aérospatiales russes, marquant la quatrième livraison publique de ce modèle en 2026 et la clôture du programme de production annuelle.",
+   "source": "Zona Militar",
+   "url": "https://www.zona-militar.com/2026/12/30/con-la-ultima-entrega-del-ano-las-fuerzas-aeroespaciales-rusas-recibieron-como-minimo-8-nuevos-cazas-su-35s-en-2026/"
+  },
+  {
+   "id": "a-620",
+   "date": "2026-12-29",
+   "pays": [
+    840,
+    804
+   ],
+   "cat": "programme",
+   "domaine": "Anti-drone",
+   "title": "États-Unis : Le Pentagone lance un concours d'intercepteurs de drones à réaction ouvert aux fabricants ukrainiens",
+   "summary": "Le Pentagone a ouvert un concours d'intercepteurs de drones à réaction destiné aux fabricants ukrainiens, offrant des prix pouvant aller jusqu'à 300 000 dollars par solution présentée.",
+   "source": "Euromaidan Press",
+   "url": "https://euromaidanpress.com/2026/12/29/pentagon-opens-jet-drone-interceptor-contest-to-ukrainian-makers-with-prizes-of-up-to-300000-per-solution/"
   }
  ]
 }
