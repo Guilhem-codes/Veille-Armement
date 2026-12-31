@@ -249,25 +249,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Inde et États-Unis : signature d'un accord de soutien au sauvetage de sous-marins",
-   "cat": "vente",
-   "domaine": "Naval",
-   "pays": [
-    356,
-    840
-   ],
-   "resume": "L'Inde et les États-Unis ont signé un accord de coopération d'une durée de dix ans portant sur le soutien au sauvetage de sous-marins.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Asian Military Review",
-   "lien": "https://www.asianmilitaryreview.com/2026/12/india-usa-sign-ten-year-submarine-rescue-support-arrangement/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-29",
    "date_incertaine": false,
    "titre": "Colombie : Achat d'un système anti-drones pour la présidence",
@@ -284,24 +265,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-31",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "États-Unis : L'US Navy s'intéresse à l'arme anti-sous-marine Silent Anvil",
-   "cat": "programme",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "L'US Navy a sollicité des propositions de l'industrie concernant le Silent Anvil (SAA-LT), une arme planante de précision anti-sous-marine de classe 250 livres lancée par air pour des aéronefs habités et non habités.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Naval News",
-   "lien": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "valide"
   },
   {
    "date": "2026-12-30",
