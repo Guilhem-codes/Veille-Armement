@@ -130,24 +130,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Biélorussie : Déploiement d'un système anti-drones par le Comité militaire-industriel d'État",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    112
-   ],
-   "resume": "Le Comité militaire-industriel d'État biélorusse a procédé au déploiement d'un système anti-drones au sein d'une entreprise locale.",
-   "incomplet": false,
-   "src": "C",
-   "media": "REFORM.news",
-   "lien": "https://reform.news/en/state-military-industrial-committee-deploys-anti-drone-system-at-an-enterprise/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-28",
    "date_incertaine": false,
    "titre": "États-Unis / Égypte : Raytheon décroche un contrat de 692,4 millions de dollars pour des unités NASAMS",
@@ -185,24 +167,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Corée du Sud : Hanwha Aerospace livre le premier lot de missiles anti-char Cheongeom",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    410
-   ],
-   "resume": "Hanwha Aerospace a expédié le premier lot de missiles anti-char domestiques Cheongeom. Une commande de production d'une valeur de 387,7 milliards de wons doit être livrée d'ici 2028.",
-   "incomplet": false,
-   "src": "C",
-   "media": "finance.biggo.com",
-   "lien": "https://finance.biggo.com/news/ddad7238-ade0-4cdd-ae08-4fe6b04a85fb",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-29",
    "date_incertaine": false,
    "titre": "Bangladesh : Commande de six hélicoptères d'attaque turcs T129 ATAK",
@@ -229,60 +193,6 @@
    ],
    "ajoute_le": "2026-12-30",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Finlande : Achat d'un système radar anti-drone pour 85 millions de dollars",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    246
-   ],
-   "resume": "La Finlande a décidé d'acheter un système radar anti-drone d'une valeur de 85 millions de dollars à la suite d'incursions dans son espace aérien.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The New Voice of Ukraine",
-   "lien": "https://english.nv.ua/nation/finland-to-buy-85-million-anti-drone-radar-system-after-violations-of-its-airspace-50671989.html",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Inde : Essai réussi de la roquette guidée à longue portée Advanced Pinaka par la DRDO",
-   "cat": "nouveau",
-   "domaine": "Munitions",
-   "pays": [
-    356
-   ],
-   "resume": "L'organisation de recherche et développement pour la défense indienne (DRDO) a testé avec succès la roquette guidée à longue portée Advanced Pinaka.",
-   "incomplet": false,
-   "src": "C",
-   "media": "DefenceXP",
-   "lien": "https://www.defencexp.com/drdo-advanced-pinaka-long-range-guided-rocket-test/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Corée du Sud : Signature d'un contrat principal pour le développement du missile du KF-21",
-   "cat": "programme",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    410
-   ],
-   "resume": "Le développement de la version coréenne du missile Meteor pour le chasseur KF-21 s'accélère avec la signature d'un contrat principal de 116,3 milliards de wons par LIG Defense & Aerospace.",
-   "incomplet": false,
-   "src": "C",
-   "media": "매일경제",
-   "lien": "https://www.mk.co.kr/en/business/12246099",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-29",
@@ -337,42 +247,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-30",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-30",
-   "date_incertaine": true,
-   "titre": "Inde : Protocole d'accord entre le gouvernement du Gujarat et InsideFPV pour la fabrication de drones de défense",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    356
-   ],
-   "resume": "Le gouvernement de l'État du Gujarat et l'entreprise InsideFPV ont signé un protocole d'accord (MoU) en vue de la fabrication de drones de défense. Cet accord vise à renforcer les capacités de production locales dans le secteur des drones militaires.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Bisinfotech",
-   "lien": "https://www.bisinfotech.com/government-of-gujarat-and-insidefpv-enter-mou-for-defence-drone-manufacturing/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-30",
-   "date_incertaine": true,
-   "titre": "Inde : Essai réussi d'une roquette avancée Pinaka par le DRDO",
-   "cat": "nouveau",
-   "domaine": "Munitions",
-   "pays": [
-    356
-   ],
-   "resume": "L'Organisation de recherche et développement pour la défense (DRDO) a mené avec succès un essai d'une version avancée de sa roquette Pinaka. Ce test marque une étape importante pour le renforcement de la puissance de défense indienne en matière d'artillerie.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Indian Masterminds",
-   "lien": "https://indianmasterminds.com/news/defence/drdo-pinaka-long-range-guided-rocket-test-2026-262578/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-30",
