@@ -576,43 +576,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-31",
-   "date_incertaine": false,
-   "titre": "Inde et Afrique du Sud : projet de production du drone Milkor 380 dans l'Assam",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    356,
-    710
-   ],
-   "resume": "L'entreprise de défense sud-africaine Milkor pourrait prochainement fabriquer son drone MALE Milkor 380 dans l'État d'Assam en Inde, un appareil doté d'une autonomie de 30 heures et d'une portée de 4 000 km.",
-   "incomplet": false,
-   "src": "C",
-   "media": "idrw.org",
-   "lien": "https://idrw.org/milkor-380-uav-manufacturing-assam-defence-park/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-31",
-   "date_incertaine": false,
-   "titre": "Ukraine : SkyFall dévoile le module de navigation QUATTRO v6 pour protéger les drones contre la guerre électronique",
-   "cat": "nouveau",
-   "domaine": "Électronique",
-   "pays": [
-    804
-   ],
-   "resume": "L'entreprise ukrainienne SkyFall a présenté son nouveau module de navigation QUATTRO v6 destiné à protéger les drones contre le brouillage et la guerre électronique.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Мілітарний",
-   "lien": "https://militarnyi.com/en/news/ukraines-skyfall-unveils-new-quattro-v6-navigation-module-to-protect-drones-from-ew/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-30",
    "date_incertaine": false,
    "titre": "Inde et États-Unis : signature d'un accord de soutien au sauvetage de sous-marins",
@@ -630,24 +593,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-31",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-31",
-   "date_incertaine": false,
-   "titre": "Otokar : Contrat d'exportation de véhicules ARMA 6x6 pour 110,6 millions d'euros",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    792
-   ],
-   "resume": "L'entreprise turque Otokar a conclu l'année 2026 avec la signature d'un contrat d'exportation de véhicules blindés ARMA 6x6 d'une valeur de 110,6 millions d'euros.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Turkey",
-   "lien": "https://defenceturkey.com/news/otokar-closes-2026-with-eur-1106-million-arma-6x6-export-contract",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "valide"
   },
   {
    "date": "2026-12-29",
@@ -705,24 +650,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-31",
-   "date_incertaine": false,
-   "titre": "Corée du Sud : Livraison de 8 chasseurs KF-21 pour leur première année de production",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    410
-   ],
-   "resume": "L'industrie sud-coréenne a livré 8 chasseurs KF-21 au cours de leur première année de production, ce qui a permis de réduire les coûts de développement d'environ 937 millions de dollars.",
-   "incomplet": false,
-   "src": "C",
-   "media": "BigGo Finance",
-   "lien": "https://finance.biggo.com/news/cfdde2e5-915c-4a84-8645-8d757f86276e",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-30",
    "date_incertaine": false,
    "titre": "Turquie : Le drone Super Şimşek teste une capacité de simulation radar",
@@ -739,60 +666,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-31",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-31",
-   "date_incertaine": false,
-   "titre": "Turquie : Essai de lancement assisté par fusée pour le drone MIZRAK",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    792
-   ],
-   "resume": "Le drone d'attaque turc MIZRAK a réalisé avec succès un test de lancement assisté par fusée.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Interesting Engineering",
-   "lien": "https://interestingengineering.com/military/turkey-attack-drone-rocket-launch-test",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-31",
-   "date_incertaine": false,
-   "titre": "États-Unis : DIU propose des contrats pour des intercepteurs de drones à réaction",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'unité d'innovation de la défense américaine (DIU) propose des contrats portant sur 2 500 munitions pour des intercepteurs économiques destinés à abattre des drones à réaction rapides.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The SOFX Report",
-   "lien": "https://www.sofx.com/diu-offers-2500-round-deals-for-cheap-interceptors-to-hunt-jet-drones-up-to-373-mph/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-31",
-   "date_incertaine": false,
-   "titre": "États-Unis : Test de lasers anti-drones sur des sites d'armes nucléaires",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "Face à la menace croissante des drones, les sites américains abritant des armes nucléaires procèdent à des essais de systèmes de défense laser.",
-   "incomplet": false,
-   "src": "C",
-   "media": "l'Opinion",
-   "lien": "https://www.lopinion.fr/international/face-a-la-menace-des-drones-les-sites-americains-darmes-nucleaires-testent-des-lasers",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "valide"
   },
   {
    "date": "2026-12-30",
@@ -812,24 +685,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-31",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-31",
-   "date_incertaine": false,
-   "titre": "Corée du Sud : Entrée en service de la variante d'attaque des drones KUS-FS",
-   "cat": "nouveau",
-   "domaine": "Drones",
-   "pays": [
-    410
-   ],
-   "resume": "La force aérienne de la République de Corée a commencé à incorporer et déployer la variante d'attaque de ses nouveaux drones nationaux KUS-FS, un peu plus de huit mois après la présentation du premier exemplaire de production.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Zona Militar",
-   "lien": "https://www.zona-militar.com/2026/12/31/la-fuerza-aerea-de-corea-del-sur-habria-comenzado-a-incorporar-la-version-de-ataque-de-sus-nuevos-drones-kus-fs/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "valide"
   },
   {
    "date": "2026-12-31",
