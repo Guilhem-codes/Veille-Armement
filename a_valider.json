@@ -20,61 +20,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Turquie - Départ du système de défense aérienne S-400",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    792,
-    643
-   ],
-   "resume": "Le ministère turc de la Défense nationale a annoncé mercredi que le système de défense aérienne à longue portée S-400, acquis auprès de la Russie et au cœur d'un différend concernant les F-35, avait quitté la Turquie.",
-   "incomplet": false,
-   "src": "B",
-   "media": "Defense News",
-   "lien": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "États-Unis - Prototype du char M1E3 Abrams",
-   "cat": "nouveau",
-   "domaine": "Terrestre",
-   "pays": [
-    840
-   ],
-   "resume": "Un premier prototype de char M1E3 de nouvelle génération, conçu par General Dynamics Land Systems, a été livré à l'Armée de terre américaine. La conception de ce blindé présente une évolution substantielle par rapport aux versions précédentes.",
-   "incomplet": false,
-   "src": "B",
-   "media": "TWZ",
-   "lien": "https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Turquie - Essais portuaires pour les frégates de classe I",
-   "cat": "nouveau",
-   "domaine": "Naval",
-   "pays": [
-    792
-   ],
-   "resume": "L'entreprise HAVELSAN a achevé en 2026 les essais de réception portuaire pour les systèmes qu'elle fournit à trois frégates de classe I dans le cadre du programme MİLGEM de la Turquie.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Military Africa",
-   "lien": "https://www.military.africa/2026/12/havelsan-systems-three-i-class-frigates-milgem/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-29",
    "date_incertaine": false,
    "titre": "Russie - Livraison de nouveaux chasseurs Su-35S",
@@ -91,61 +36,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-30",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Biélorussie - Développement d'un système anti-drone",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    112
-   ],
-   "resume": "Un nouveau système anti-drone est actuellement en cours de développement dans une installation biélorusse, selon des informations rapportées par Belsat.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Belsat",
-   "lien": "https://en.belsat.eu/97291937/anti-drone-system-under-development-at-belarusian-facility",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Afrique - Contrat pour le système NASAMS",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    840
-   ],
-   "resume": "Un contrat d'une valeur de près de 700 millions de dollars a été conclu pour la livraison du système de défense aérienne NASAMS à destination d'un pays ou de clients en Afrique.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Defence24.com",
-   "lien": "https://defence24.com/armed-forces/nasams-system-to-be-delivered-to-africa-contract-worth-nearly-700-million",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Bangladesh - Commande d'hélicoptères d'attaque T129",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    50,
-    792
-   ],
-   "resume": "Le Bangladesh a passé une commande portant sur l'acquisition de six hélicoptères d'attaque T129, selon les informations de FlightGlobal.",
-   "incomplet": false,
-   "src": "B",
-   "media": "FlightGlobal",
-   "lien": "https://www.flightglobal.com/defence/2026/12/bangladesh-orders-six-t129-attack-helicopters/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-29",
@@ -185,43 +75,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Inde - Essai d'une roquette guidée Pinaka à longue portée",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    356
-   ],
-   "resume": "L'Inde a réalisé avec succès l'essai d'une version à longue portée de la roquette guidée Pinaka à partir de lanceurs existants. Ce test offre de nouvelles perspectives d'offensive en profondeur pour l'armée de terre indienne.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Security Asia",
-   "lien": "https://defencesecurityasia.com/india-uji-roket-pinaka-jarak-jauh/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Inde - Intégration des missiles R-37M sur la flotte Su-30MKI",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    356,
-    643
-   ],
-   "resume": "L'armée de l'air indienne a intégré des missiles air-air R-37M d'une portée de 400 kilomètres à sa flotte de chasseurs Su-30MKI. De nouvelles commandes plus importantes sont envisagées pour la suite.",
-   "incomplet": false,
-   "src": "C",
-   "media": "idrw.org",
-   "lien": "https://idrw.org/iaf-procures-limited-numbers-of-400km-r-37m-for-it-su-30mki-fleet-major-orders-planned-next/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-28",
    "date_incertaine": false,
    "titre": "États-Unis - Contrat de capacités anti-drone pour l'Armée de terre",
@@ -238,42 +91,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-30",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Turquie : La munition rôdeuse MIZRAK de Baykar réussit son test de lancement sur rampe assisté par fusée",
-   "cat": "nouveau",
-   "domaine": "Munitions",
-   "pays": [
-    792
-   ],
-   "resume": "La munition rôdeuse MIZRAK développée par l'entreprise turque Baykar a complété avec succès un test de lancement sur rampe assisté par fusée. Aucun autre détail chiffré n'a été communiqué concernant ce nouvel essai.",
-   "incomplet": false,
-   "src": "C",
-   "media": "ssbulten.com.tr",
-   "lien": "https://ssbulten.com.tr/en/gundem/detay/baykars-mizrak-loitering-munition-completes-rocket-assisted-ramp-launch-test--34558",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Finlande : Achat d'un radar anti-drone pour 80 millions d'euros",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    246
-   ],
-   "resume": "La Finlande a conclu l'achat d'un radar anti-drone pour un montant de 80 millions d'euros. L'identité du fournisseur n'est pas précisée dans l'article.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Nordic Defence Sector",
-   "lien": "https://nordicdefencesector.com/en/article/finland-to-buy-drone-radars-for-80-million-euros",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "valide"
   },
   {
    "date": "2026-12-29",
@@ -311,24 +128,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-30",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Corée du Sud : Signature du contrat principal pour le développement du missile air-air longue portée du KF-21 par LIG D&A",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    410
-   ],
-   "resume": "L'entreprise sud-coréenne LIG D&A a signé le contrat principal visant à développer un missile air-air national à longue portée destiné à équiper l'avion de combat KF-21.",
-   "incomplet": false,
-   "src": "C",
-   "media": "BigGo Finance",
-   "lien": "https://finance.biggo.com/news/53b8f3b1-881d-4ce2-a7ad-9f48c2d9c6d6",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "valide"
   },
   {
    "date": "2026-12-30",
