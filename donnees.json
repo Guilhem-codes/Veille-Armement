@@ -8154,6 +8154,59 @@
    "summary": "L'US Navy a sollicité des propositions de l'industrie concernant le Silent Anvil (SAA-LT), une arme planante de précision anti-sous-marine de classe 250 livres lancée par air pour des aéronefs habités et non habités.",
    "source": "Naval News",
    "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/"
+  },
+  {
+   "id": "a-611",
+   "date": "2026-12-30",
+   "pays": [
+    792
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Turquie : Le drone Super Şimşek teste une capacité de simulation radar",
+   "summary": "Le drone turc Super Şimşek a démontré sa capacité à imiter sur les radars des chasseurs tels que le F-16, le F-35 et le KAAN en augmentant sa signature radar.",
+   "source": "ssbulten.com.tr",
+   "url": "https://ssbulten.com.tr/en/gundem/detay/turkish-super-simsek-drone-can-mimic-f-16-f-35-and-kaan-on-radar-by-enlarging-its-signature--34321"
+  },
+  {
+   "id": "a-612",
+   "date": "2026-12-30",
+   "pays": [
+    76,
+    124
+   ],
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "title": "Brésil : Achat de 16 véhicules blindés au Canada pour l'État de Rio",
+   "summary": "L'État de Rio de Janeiro avance dans l'acquisition de 16 véhicules blindés en provenance du Canada pour un montant de 60,6 millions de réaux.",
+   "source": "Nova Iguassu Online",
+   "url": "https://novaiguassuonline.com.br/do-canada-para-as-ruas-fluminenses-estado-do-rio-avanca-na-compra-de-16-blindados-por-r-606-milhoes/"
+  },
+  {
+   "id": "a-613",
+   "date": "2026-12-30",
+   "pays": [
+    440
+   ],
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "title": "Lituanie : essais de technologies de drones lancés depuis des véhicules",
+   "summary": "La Lituanie a dévoilé la réalisation de tests concernant des technologies de drones pouvant être lancés depuis des véhicules.",
+   "source": "Latest news from Azerbaijan",
+   "url": "https://news.az/news/lithuania-unveils-tests-of-vehicle-launched-drone-technology"
+  },
+  {
+   "id": "a-614",
+   "date": "2026-12-30",
+   "pays": [
+    246
+   ],
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "title": "Finlande : acquisition de 55 camions tout-terrain lourds",
+   "summary": "La Finlande a procédé à l'acquisition de 55 camions lourds tout-terrain pour répondre aux besoins logistiques de ses forces armées.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/en/article/finland-procures-55-heavy-off-road-trucks"
   }
  ]
 }
