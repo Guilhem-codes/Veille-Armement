@@ -687,61 +687,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-31",
-   "date_incertaine": false,
-   "titre": "Ukraine : SkyFall dévoile le module de navigation anti-brouillage QUATTRO v6",
-   "cat": "nouveau",
-   "domaine": "Électronique",
-   "pays": [
-    804
-   ],
-   "resume": "L'entreprise SkyFall a dévoilé le QUATTRO v6, un module de navigation pour drone de nouvelle génération doté d'une protection renforcée contre la guerre électronique.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Цензор.НЕТ",
-   "lien": "https://censor.net/en/news/4041560/skyfall-unveils-quattro-v6-next-generation-drone-navigation-module-with-enhanced-protection-against",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-31",
-   "date_incertaine": false,
-   "titre": "États-Unis : Lockheed Martin décroche un contrat d'hélicoptères de l'US Air Force",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    840
-   ],
-   "resume": "L'US Air Force a attribué à Lockheed Martin un contrat d'une valeur de 293,2 millions de dollars concernant des hélicoptères.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Benzinga",
-   "lien": "https://www.benzinga.com/markets/large-cap/26/12/64525264/u-s-air-force-awards-lockheed-martin-293-2m-helicopter-contract",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-31",
-   "date_incertaine": false,
-   "titre": "Ouzbékistan / Brésil : Embraer dévoile le premier C-390 Millennium ouzbek",
-   "cat": "nouveau",
-   "domaine": "Aéronautique",
-   "pays": [
-    76,
-    860
-   ],
-   "resume": "L'industriel brésilien Embraer a dévoilé le premier avion de transport C-390 Millennium destiné à la force aérienne ouzbek.",
-   "incomplet": false,
-   "src": "C",
-   "media": "IntelliNews",
-   "lien": "https://www.intellinews.com/brazils-embraer-unveils-first-c-390-millennium-aircraft-for-uzbek-air-force-467418/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-30",
    "date_incertaine": false,
    "titre": "États-Unis : BAE Systems décroche un contrat de modernisation des véhicules M88A2 HERCULES",
@@ -758,42 +703,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-31",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-31",
-   "date_incertaine": false,
-   "titre": "Corée du Sud : livraison de la frégate ROKS Jeonnam à la marine",
-   "cat": "nouveau",
-   "domaine": "Naval",
-   "pays": [
-    410
-   ],
-   "resume": "La marine sud-coréenne a officiellement pris livraison de sa nouvelle frégate, le ROKS Jeonnam.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Envanter Medya",
-   "lien": "https://envantermedya.com/en/south-korea-navy-frigate-roks-jeonnam-delivered-en/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-31",
-   "date_incertaine": false,
-   "titre": "Turquie : Otokar remporte une commande d'exportation de véhicules ARMA 6x6",
-   "cat": "vente",
-   "domaine": "Terrestre",
-   "pays": [
-    792
-   ],
-   "resume": "L'entreprise turque Otokar a annoncé avoir reçu une commande à l'exportation d'une valeur de 110,6 millions d'euros pour la fourniture de véhicules blindés ARMA 6x6.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defensehere",
-   "lien": "https://defensehere.com/tr/otokar-1106-milyon-euroluk-arma-6x6-ihracat-siparisi-aldi/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-31",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-30",
