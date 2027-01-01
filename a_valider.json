@@ -1,4 +1,378 @@
 {
- "mise_a_jour": "2026-12-31",
- "propositions": []
+ "mise_a_jour": "2027-01-01",
+ "propositions": [
+  {
+   "date": "2027-01-01",
+   "date_incertaine": false,
+   "titre": "Chili : Naval Group et Hanwha Ocean en lice pour deux sous-marins",
+   "cat": "programme",
+   "domaine": "Naval",
+   "pays": [
+    152,
+    250,
+    410
+   ],
+   "resume": "L'industriel français Naval Group et le sud-coréen Hanwha Ocean sont en lice pour la vente de deux sous-marins au Chili.",
+   "incomplet": true,
+   "src": "B",
+   "media": "Zone Militaire",
+   "lien": "https://www.opex360.com/2027/01/01/le-francais-naval-group-et-le-sud-coreen-hanwha-ocean-sont-en-lice-pour-vendre-deux-sous-marins-au-chili/",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "États-Unis et Taïwan : Loi PORCUPINE pour accélérer les ventes d'armes",
+   "cat": "programme",
+   "domaine": "Armement",
+   "pays": [
+    840,
+    158
+   ],
+   "resume": "Le président américain Donald Trump a signé la loi PORCUPINE Act visant à placer Taïwan sur une voie accélérée pour les ventes d'armes américaines.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/31/us-taiwan-arms-sales-law/",
+   "autres_liens": [
+    {
+     "media": "VOA - Voice of America English News",
+     "lien": "https://www.voanews.com/a/trump-signs-porcupine-act-to-streamline-us-arms-sales-to-taiwan-20261231/8242344.html"
+    }
+   ],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-01",
+   "date_incertaine": false,
+   "titre": "Chine : La marine dévoile un nouveau destroyer Type 052D armé de missiles hypersoniques",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    156
+   ],
+   "resume": "La marine de l'Armée populaire de libération chinoise a dévoilé un nouveau destroyer Type 052D capable de transporter des missiles hypersoniques et a mené des exercices dans la mer Jaune.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Global Times",
+   "lien": "https://www.globaltimes.cn/page/202701/1377270.shtml",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-01",
+   "date_incertaine": false,
+   "titre": "États-Unis et Inde : Signature d'un accord de sauvetage de sous-marins",
+   "cat": "programme",
+   "domaine": "Naval",
+   "pays": [
+    840,
+    356
+   ],
+   "resume": "Les États-Unis et l'Inde ont signé un accord de coopération de 10 ans portant sur le sauvetage de sous-marins.",
+   "incomplet": false,
+   "src": "C",
+   "media": "NavalToday",
+   "lien": "https://www.navaltoday.com/2027/01/01/us-and-india-sign-10-year-submarine-rescue-agreement",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-01",
+   "date_incertaine": false,
+   "titre": "Brésil : Négociations avancées pour l'acquisition de plus de 50 hélicoptères Airbus H145M",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    76,
+    250
+   ],
+   "resume": "Le Brésil se rapproche de la signature d'un contrat pour l'acquisition de plus de 50 hélicoptères militaires Airbus H145M.",
+   "incomplet": false,
+   "src": "C",
+   "media": "DefesaNet",
+   "lien": "https://www.defesanet.com.br/nfab/brasil-se-aproxima-de-contrato-para-aquisicao-de-mais-de-50-helicopteros-militares-airbus-h145m/",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-01",
+   "date_incertaine": false,
+   "titre": "Inde : Test réussi du missile antichar portable du DRDO à Ladakh",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    356
+   ],
+   "resume": "L'organisation indienne de recherche et développement pour la défense (DRDO) a testé avec succès son missile antichar portable de fabrication indigène à une altitude de 13 700 pieds dans la région du Ladakh. Cet essai réussi ouvre la voie à son introduction prochaine au sein de l'armée indienne.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Hindusthan Samachar English",
+   "lien": "https://english.hindusthansamachar.in/Encyc/2027/1/1/DRDO-Successfully-Test-fired-M.php",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-01",
+   "date_incertaine": false,
+   "titre": "Philippines : Projet d'investissement dans les drones militaires pour 170 millions de dollars",
+   "cat": "programme",
+   "domaine": "Drones",
+   "pays": [
+    608
+   ],
+   "resume": "Les Philippines prévoient un investissement compris entre 170 et 180 millions de dollars pour développer leurs capacités en matière de drones militaires. Ce programme vise à renforcer la surveillance en mer de Chine méridionale tout en encourageant la production locale.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Security Asia",
+   "lien": "https://defencesecurityasia.com/filipina-dron-tentera-170-juta-pengawasan-laut-china-selatan/",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "États-Unis - Moyen-Orient : Contrat anti-drone de 22,3 millions de dollars pour Powerus",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise américaine Powerus a remporté un contrat d'une valeur de 22,3 millions de dollars visant à protéger les infrastructures énergétiques au Moyen-Orient contre la menace des drones.",
+   "incomplet": false,
+   "src": "B",
+   "media": "EnergyNow.com",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdkEwbjNiZFB0T3dHOWluU2NNa001NzNUZ3lGS3NNbmFLWHdwejRUY2ZZdWJJU3pmVWlHd0VOUnd4NGZNOExha2RGUkJ6NzZtTlhzR1pUd1FQb0lCV2tIMlFMUkY4cnRHQmJmUXhWUHZ4YWNpRUVrQlZUcW9wNWYwYUJSdHpCMFRJeFFGMjBXY0ZPYmxfZ0R4c0FWWndtWVpoR3BlYnhCMndzNFBfQnBBcEVBRmw3M1JPLWJXNFlCTERPeU1MRlBFem1B?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-01",
+   "date_incertaine": false,
+   "titre": "Chine : Dévoilement d'un nouveau destroyer lance-missiles hypersoniques",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a dévoilé un nouveau destroyer capable d'embarquer des missiles hypersoniques. Cette présentation officielle a eu lieu le jour du Nouvel An.",
+   "incomplet": false,
+   "src": "C",
+   "media": "헤럴드경제",
+   "lien": "https://mbiz.heraldcorp.com/article/10986070",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-01",
+   "date_incertaine": false,
+   "titre": "États-Unis : Test par Moog du système anti-drone léger MR SLED",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    840
+   ],
+   "resume": "L'entreprise de défense américaine Moog a testé avec succès son nouveau système de défense aérienne baptisé MR SLED, destiné à protéger l'infanterie contre les drones. Conçu pour être monté sur un camion léger de l'armée américaine, il peut utiliser trois armes différentes : une mitrailleuse M240, une mitrailleuse M2 de calibre .50 et un canon XM914 de 30 mm.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/moog-test-fires-light-drone-killer-system-for-u-s-army/",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-01",
+   "date_incertaine": false,
+   "titre": "Chine - Dévoilement du nouveau destroyer Jiujiang à 64 cellules",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a dévoilé un nouveau destroyer nommé Jiujiang, équipé de 64 cellules de lancement vertical, à l'issue d'exercices de combat en mer Jaune.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Interesting Engineering",
+   "lien": "https://interestingengineering.com/military/china-jiujiang-type-052d-destroyer",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "Suisse - Commande de 32 systèmes anti-drone Skyranger 35 TM à Rheinmetall",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    756,
+    276
+   ],
+   "resume": "La Suisse a signé un contrat avec l'industriel Rheinmetall pour l'acquisition de 32 systèmes de défense anti-drone Skyranger 35 TM.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Overt Defense -",
+   "lien": "https://www.overtdefense.com/2026/12/31/switzerland-signs-contract-with-rheinmetall-for-32-skyranger-35-tm-anti-drone-systems/",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-01",
+   "date_incertaine": false,
+   "titre": "Corée du Nord - Dévoilement d'un nouveau missile de défense aérienne",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    408
+   ],
+   "resume": "La Corée du Nord a dévoilé un nouveau missile de défense aérienne et a affirmé avoir réalisé sa première interception réussie de missile balistique.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Seoul Economic Daily",
+   "lien": "https://en.sedaily.com/world/2027/01/01/north-korea-unveils-new-air-defense-missile-claims-first",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Lituanie - Essais en vol réussis pour la munition rôdeuse Nocturn NO-02",
+   "cat": "nouveau",
+   "domaine": "Munitions",
+   "pays": [
+    440
+   ],
+   "resume": "La Lituanie a achevé les essais en vol de sa munition rôdeuse de type Shahed, baptisée Nocturn NO-02.",
+   "incomplet": false,
+   "src": "C",
+   "media": "ssbulten.com.tr",
+   "lien": "https://ssbulten.com.tr/en/gundem/detay/lithuania-completes-flight-tests-of-shahed-like-nocturn-no-02-loitering-munition--34581",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "Turquie - Otokar signe un contrat d'exportation de véhicules blindés pour 110,6 millions d'euros",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    792
+   ],
+   "resume": "L'entreprise turque Otokar a signé un contrat d'exportation de véhicules blindés d'un montant de 110,6 millions d'euros.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Foreks.com",
+   "lien": "https://www.foreks.com/haber/detay/6b35ea8d8e9c8544769838ff/PICNEWS/tr/otokar-dan-110-6-milyon-euroluk-zirhli-arac-ihracat-sozlesmesi-31-12-26/",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "République tchèque : Contrat de missiles IRIS-T pour les chasseurs Gripen",
+   "cat": "vente",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    203,
+    276
+   ],
+   "resume": "La République tchèque a signé un contrat pour l'acquisition de missiles IRIS-T destinés à équiper ses avions de chasse Gripen.",
+   "incomplet": false,
+   "src": "C",
+   "media": "UA.NEWS",
+   "lien": "https://ua.news/en/dovkolo-svitu/chekhiia-uklala-kontrakt-na-raketi-iris-t-dlia-vinishchuvachiv-gripen-uk-defence-journal",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Colombie : Contrat de système anti-drones avec Indumil",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    170
+   ],
+   "resume": "La présidence colombienne a signé un contrat de 33,471 millions de pesos avec l'entreprise Indumil pour l'acquisition d'un système anti-drones destiné à l'esquisse de sécurité d'Abelardo de la Espriella.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Infobae",
+   "lien": "https://www.infobae.com/colombia/2026/12/29/abelardo-de-la-espriella-tendra-un-sistema-antidrones-en-su-esquema-de-seguridad-presidencia-firmo-contrato-con-indumil-por-33471-millones/",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Bangladesh : Achat de six hélicoptères d'attaque à la Turquie",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    50,
+    792
+   ],
+   "resume": "Après un accord portant sur des avions de chasse avec la Chine, le Bangladesh a signé un contrat avec la Turquie pour l'achat de six hélicoptères d'attaque.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Times of India",
+   "lien": "https://timesofindia.indiatimes.com/world/south-asia/after-fighter-jet-deal-with-china-bangladesh-signs-contract-with-turkiye-to-buy-six-attack-helicopters/articleshow/137173029.cms",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-01",
+   "date_incertaine": false,
+   "titre": "Russie - Commande de 76 chasseurs Su-57",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    643
+   ],
+   "resume": "La Russie fait face à une échéance serrée fixée à 2027 pour achever sa commande de 76 avions de chasse Su-57, dans un contexte de difficultés de production et de désistements à l'exportation.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Howl.Link",
+   "lien": "https://t.co/uSmp7jLEA6",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-01",
+   "date_incertaine": false,
+   "titre": "Corée du Nord - Essai de missile et dévoilement d'une usine de production",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    408
+   ],
+   "resume": "La Corée du Nord revendique le succès d'une interception de missile et dévoile publiquement une installation de production militaire.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Chosunbiz",
+   "lien": "https://biz.chosun.com/en/en-policy/2027/01/01/LJULTUM7ZBHPFAIVDAOUJQ4ENQ/",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  }
+ ]
 }
