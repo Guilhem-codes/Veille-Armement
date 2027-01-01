@@ -1,23 +1,4 @@
 {
  "mise_a_jour": "2026-12-31",
- "propositions": [
-  {
-   "date": "2026-12-29",
-   "date_incertaine": true,
-   "titre": "Colombie : Contrat de système anti-drones pour le président et sa famille",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    170
-   ],
-   "resume": "Le Dapre a signé un contrat afin de se doter d'un système anti-drones destiné à assurer la sécurité du président et de sa famille. Aucun détail financier ou technique précis n'est mentionné dans le texte.",
-   "incomplet": true,
-   "src": "C",
-   "media": "Noticias Caracol",
-   "lien": "https://www.noticiascaracol.com/politica/dapre-firmo-contrato-para-tener-un-sistema-antidrones-para-la-seguridad-del-presidente-de-la-espriella-y-su-nucleo-familiar-rg10",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-30",
-   "statut": "rejete"
-  }
- ]
+ "propositions": []
 }
