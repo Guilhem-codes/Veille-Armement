@@ -38,25 +38,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-31",
-   "date_incertaine": false,
-   "titre": "Suisse - Commande de 32 systèmes anti-drone Skyranger 35 TM à Rheinmetall",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    756,
-    276
-   ],
-   "resume": "La Suisse a signé un contrat avec l'industriel Rheinmetall pour l'acquisition de 32 systèmes de défense anti-drone Skyranger 35 TM.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Overt Defense -",
-   "lien": "https://www.overtdefense.com/2026/12/31/switzerland-signs-contract-with-rheinmetall-for-32-skyranger-35-tm-anti-drone-systems/",
-   "autres_liens": [],
-   "ajoute_le": "2027-01-01",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-30",
    "date_incertaine": false,
    "titre": "Lituanie - Essais en vol réussis pour la munition rôdeuse Nocturn NO-02",
