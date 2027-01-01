@@ -8342,6 +8342,59 @@
    "summary": "L'industriel français Naval Group et le sud-coréen Hanwha Ocean sont en lice pour la vente de deux sous-marins au Chili.",
    "source": "Zone Militaire",
    "url": "https://www.opex360.com/2027/01/01/le-francais-naval-group-et-le-sud-coreen-hanwha-ocean-sont-en-lice-pour-vendre-deux-sous-marins-au-chili/"
+  },
+  {
+   "id": "a-625",
+   "date": "2027-01-01",
+   "pays": [
+    156
+   ],
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "title": "Chine : La marine dévoile un nouveau destroyer Type 052D armé de missiles hypersoniques",
+   "summary": "La marine de l'Armée populaire de libération chinoise a dévoilé un nouveau destroyer Type 052D capable de transporter des missiles hypersoniques et a mené des exercices dans la mer Jaune.",
+   "source": "Global Times",
+   "url": "https://www.globaltimes.cn/page/202701/1377270.shtml"
+  },
+  {
+   "id": "a-626",
+   "date": "2027-01-01",
+   "pays": [
+    76,
+    250
+   ],
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "title": "Brésil : Négociations avancées pour l'acquisition de plus de 50 hélicoptères Airbus H145M",
+   "summary": "Le Brésil se rapproche de la signature d'un contrat pour l'acquisition de plus de 50 hélicoptères militaires Airbus H145M.",
+   "source": "DefesaNet",
+   "url": "https://www.defesanet.com.br/nfab/brasil-se-aproxima-de-contrato-para-aquisicao-de-mais-de-50-helicopteros-militares-airbus-h145m/"
+  },
+  {
+   "id": "a-627",
+   "date": "2027-01-01",
+   "pays": [
+    356
+   ],
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "title": "Inde : Test réussi du missile antichar portable du DRDO à Ladakh",
+   "summary": "L'organisation indienne de recherche et développement pour la défense (DRDO) a testé avec succès son missile antichar portable de fabrication indigène à une altitude de 13 700 pieds dans la région du Ladakh. Cet essai réussi ouvre la voie à son introduction prochaine au sein de l'armée indienne.",
+   "source": "Hindusthan Samachar English",
+   "url": "https://english.hindusthansamachar.in/Encyc/2027/1/1/DRDO-Successfully-Test-fired-M.php"
+  },
+  {
+   "id": "a-628",
+   "date": "2027-01-01",
+   "pays": [
+    608
+   ],
+   "cat": "programme",
+   "domaine": "Drones",
+   "title": "Philippines : Projet d'investissement dans les drones militaires pour 170 millions de dollars",
+   "summary": "Les Philippines prévoient un investissement compris entre 170 et 180 millions de dollars pour développer leurs capacités en matière de drones militaires. Ce programme vise à renforcer la surveillance en mer de Chine méridionale tout en encourageant la production locale.",
+   "source": "Defence Security Asia",
+   "url": "https://defencesecurityasia.com/filipina-dron-tentera-170-juta-pengawasan-laut-china-selatan/"
   }
  ]
 }

@@ -26,98 +26,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2027-01-01",
-   "date_incertaine": false,
-   "titre": "Chine : La marine dévoile un nouveau destroyer Type 052D armé de missiles hypersoniques",
-   "cat": "nouveau",
-   "domaine": "Naval",
-   "pays": [
-    156
-   ],
-   "resume": "La marine de l'Armée populaire de libération chinoise a dévoilé un nouveau destroyer Type 052D capable de transporter des missiles hypersoniques et a mené des exercices dans la mer Jaune.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Global Times",
-   "lien": "https://www.globaltimes.cn/page/202701/1377270.shtml",
-   "autres_liens": [],
-   "ajoute_le": "2027-01-01",
-   "statut": "valide"
-  },
-  {
-   "date": "2027-01-01",
-   "date_incertaine": false,
-   "titre": "États-Unis et Inde : Signature d'un accord de sauvetage de sous-marins",
-   "cat": "programme",
-   "domaine": "Naval",
-   "pays": [
-    840,
-    356
-   ],
-   "resume": "Les États-Unis et l'Inde ont signé un accord de coopération de 10 ans portant sur le sauvetage de sous-marins.",
-   "incomplet": false,
-   "src": "C",
-   "media": "NavalToday",
-   "lien": "https://www.navaltoday.com/2027/01/01/us-and-india-sign-10-year-submarine-rescue-agreement",
-   "autres_liens": [],
-   "ajoute_le": "2027-01-01",
-   "statut": "rejete"
-  },
-  {
-   "date": "2027-01-01",
-   "date_incertaine": false,
-   "titre": "Brésil : Négociations avancées pour l'acquisition de plus de 50 hélicoptères Airbus H145M",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    76,
-    250
-   ],
-   "resume": "Le Brésil se rapproche de la signature d'un contrat pour l'acquisition de plus de 50 hélicoptères militaires Airbus H145M.",
-   "incomplet": false,
-   "src": "C",
-   "media": "DefesaNet",
-   "lien": "https://www.defesanet.com.br/nfab/brasil-se-aproxima-de-contrato-para-aquisicao-de-mais-de-50-helicopteros-militares-airbus-h145m/",
-   "autres_liens": [],
-   "ajoute_le": "2027-01-01",
-   "statut": "valide"
-  },
-  {
-   "date": "2027-01-01",
-   "date_incertaine": false,
-   "titre": "Inde : Test réussi du missile antichar portable du DRDO à Ladakh",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    356
-   ],
-   "resume": "L'organisation indienne de recherche et développement pour la défense (DRDO) a testé avec succès son missile antichar portable de fabrication indigène à une altitude de 13 700 pieds dans la région du Ladakh. Cet essai réussi ouvre la voie à son introduction prochaine au sein de l'armée indienne.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Hindusthan Samachar English",
-   "lien": "https://english.hindusthansamachar.in/Encyc/2027/1/1/DRDO-Successfully-Test-fired-M.php",
-   "autres_liens": [],
-   "ajoute_le": "2027-01-01",
-   "statut": "valide"
-  },
-  {
-   "date": "2027-01-01",
-   "date_incertaine": false,
-   "titre": "Philippines : Projet d'investissement dans les drones militaires pour 170 millions de dollars",
-   "cat": "programme",
-   "domaine": "Drones",
-   "pays": [
-    608
-   ],
-   "resume": "Les Philippines prévoient un investissement compris entre 170 et 180 millions de dollars pour développer leurs capacités en matière de drones militaires. Ce programme vise à renforcer la surveillance en mer de Chine méridionale tout en encourageant la production locale.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Defence Security Asia",
-   "lien": "https://defencesecurityasia.com/filipina-dron-tentera-170-juta-pengawasan-laut-china-selatan/",
-   "autres_liens": [],
-   "ajoute_le": "2027-01-01",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-30",
    "date_incertaine": false,
    "titre": "États-Unis - Moyen-Orient : Contrat anti-drone de 22,3 millions de dollars pour Powerus",
@@ -134,24 +42,6 @@
    "autres_liens": [],
    "ajoute_le": "2027-01-01",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2027-01-01",
-   "date_incertaine": false,
-   "titre": "Chine : Dévoilement d'un nouveau destroyer lance-missiles hypersoniques",
-   "cat": "nouveau",
-   "domaine": "Naval",
-   "pays": [
-    156
-   ],
-   "resume": "La Chine a dévoilé un nouveau destroyer capable d'embarquer des missiles hypersoniques. Cette présentation officielle a eu lieu le jour du Nouvel An.",
-   "incomplet": false,
-   "src": "C",
-   "media": "헤럴드경제",
-   "lien": "https://mbiz.heraldcorp.com/article/10986070",
-   "autres_liens": [],
-   "ajoute_le": "2027-01-01",
-   "statut": "rejete"
   },
   {
    "date": "2027-01-01",
