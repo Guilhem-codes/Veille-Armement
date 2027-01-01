@@ -1,23 +1,4 @@
 {
  "mise_a_jour": "2027-01-01",
- "propositions": [
-  {
-   "date": "2027-01-01",
-   "date_incertaine": false,
-   "titre": "Chine - Dévoilement du nouveau destroyer Jiujiang à 64 cellules",
-   "cat": "nouveau",
-   "domaine": "Naval",
-   "pays": [
-    156
-   ],
-   "resume": "La Chine a dévoilé un nouveau destroyer nommé Jiujiang, équipé de 64 cellules de lancement vertical, à l'issue d'exercices de combat en mer Jaune.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Interesting Engineering",
-   "lien": "https://interestingengineering.com/military/china-jiujiang-type-052d-destroyer",
-   "autres_liens": [],
-   "ajoute_le": "2027-01-01",
-   "statut": "rejete"
-  }
- ]
+ "propositions": []
 }
