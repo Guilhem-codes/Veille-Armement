@@ -2,24 +2,6 @@
  "mise_a_jour": "2027-01-01",
  "propositions": [
   {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "États-Unis - Moyen-Orient : Contrat anti-drone de 22,3 millions de dollars pour Powerus",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise américaine Powerus a remporté un contrat d'une valeur de 22,3 millions de dollars visant à protéger les infrastructures énergétiques au Moyen-Orient contre la menace des drones.",
-   "incomplet": false,
-   "src": "B",
-   "media": "EnergyNow.com",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdkEwbjNiZFB0T3dHOWluU2NNa001NzNUZ3lGS3NNbmFLWHdwejRUY2ZZdWJJU3pmVWlHd0VOUnd4NGZNOExha2RGUkJ6NzZtTlhzR1pUd1FQb0lCV2tIMlFMUkY4cnRHQmJmUXhWUHZ4YWNpRUVrQlZUcW9wNWYwYUJSdHpCMFRJeFFGMjBXY0ZPYmxfZ0R4c0FWWndtWVpoR3BlYnhCMndzNFBfQnBBcEVBRmw3M1JPLWJXNFlCTERPeU1MRlBFem1B?oc=5",
-   "autres_liens": [],
-   "ajoute_le": "2027-01-01",
-   "statut": "valide"
-  },
-  {
    "date": "2027-01-01",
    "date_incertaine": false,
    "titre": "Chine - Dévoilement du nouveau destroyer Jiujiang à 64 cellules",
@@ -36,80 +18,6 @@
    "autres_liens": [],
    "ajoute_le": "2027-01-01",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Lituanie - Essais en vol réussis pour la munition rôdeuse Nocturn NO-02",
-   "cat": "nouveau",
-   "domaine": "Munitions",
-   "pays": [
-    440
-   ],
-   "resume": "La Lituanie a achevé les essais en vol de sa munition rôdeuse de type Shahed, baptisée Nocturn NO-02.",
-   "incomplet": false,
-   "src": "C",
-   "media": "ssbulten.com.tr",
-   "lien": "https://ssbulten.com.tr/en/gundem/detay/lithuania-completes-flight-tests-of-shahed-like-nocturn-no-02-loitering-munition--34581",
-   "autres_liens": [],
-   "ajoute_le": "2027-01-01",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-31",
-   "date_incertaine": false,
-   "titre": "République tchèque : Contrat de missiles IRIS-T pour les chasseurs Gripen",
-   "cat": "vente",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    203,
-    276
-   ],
-   "resume": "La République tchèque a signé un contrat pour l'acquisition de missiles IRIS-T destinés à équiper ses avions de chasse Gripen.",
-   "incomplet": false,
-   "src": "C",
-   "media": "UA.NEWS",
-   "lien": "https://ua.news/en/dovkolo-svitu/chekhiia-uklala-kontrakt-na-raketi-iris-t-dlia-vinishchuvachiv-gripen-uk-defence-journal",
-   "autres_liens": [],
-   "ajoute_le": "2027-01-01",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-12-29",
-   "date_incertaine": false,
-   "titre": "Colombie : Contrat de système anti-drones avec Indumil",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    170
-   ],
-   "resume": "La présidence colombienne a signé un contrat de 33,471 millions de pesos avec l'entreprise Indumil pour l'acquisition d'un système anti-drones destiné à l'esquisse de sécurité d'Abelardo de la Espriella.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Infobae",
-   "lien": "https://www.infobae.com/colombia/2026/12/29/abelardo-de-la-espriella-tendra-un-sistema-antidrones-en-su-esquema-de-seguridad-presidencia-firmo-contrato-con-indumil-por-33471-millones/",
-   "autres_liens": [],
-   "ajoute_le": "2027-01-01",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-30",
-   "date_incertaine": false,
-   "titre": "Bangladesh : Achat de six hélicoptères d'attaque à la Turquie",
-   "cat": "vente",
-   "domaine": "Aéronautique",
-   "pays": [
-    50,
-    792
-   ],
-   "resume": "Après un accord portant sur des avions de chasse avec la Chine, le Bangladesh a signé un contrat avec la Turquie pour l'achat de six hélicoptères d'attaque.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Times of India",
-   "lien": "https://timesofindia.indiatimes.com/world/south-asia/after-fighter-jet-deal-with-china-bangladesh-signs-contract-with-turkiye-to-buy-six-attack-helicopters/articleshow/137173029.cms",
-   "autres_liens": [],
-   "ajoute_le": "2027-01-01",
-   "statut": "rejete"
   }
  ]
 }
