@@ -46,24 +46,6 @@
   {
    "date": "2027-01-01",
    "date_incertaine": false,
-   "titre": "États-Unis : Test par Moog du système anti-drone léger MR SLED",
-   "cat": "antidrone",
-   "domaine": "Anti-drone",
-   "pays": [
-    840
-   ],
-   "resume": "L'entreprise de défense américaine Moog a testé avec succès son nouveau système de défense aérienne baptisé MR SLED, destiné à protéger l'infanterie contre les drones. Conçu pour être monté sur un camion léger de l'armée américaine, il peut utiliser trois armes différentes : une mitrailleuse M240, une mitrailleuse M2 de calibre .50 et un canon XM914 de 30 mm.",
-   "incomplet": false,
-   "src": "B",
-   "media": "The Defence Blog – Military and Defense News",
-   "lien": "https://defence-blog.com/moog-test-fires-light-drone-killer-system-for-u-s-army/",
-   "autres_liens": [],
-   "ajoute_le": "2027-01-01",
-   "statut": "valide"
-  },
-  {
-   "date": "2027-01-01",
-   "date_incertaine": false,
    "titre": "Chine - Dévoilement du nouveau destroyer Jiujiang à 64 cellules",
    "cat": "nouveau",
    "domaine": "Naval",
