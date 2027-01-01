@@ -2,30 +2,6 @@
  "mise_a_jour": "2027-01-01",
  "propositions": [
   {
-   "date": "2026-12-31",
-   "date_incertaine": false,
-   "titre": "États-Unis et Taïwan : Loi PORCUPINE pour accélérer les ventes d'armes",
-   "cat": "programme",
-   "domaine": "Armement",
-   "pays": [
-    840,
-    158
-   ],
-   "resume": "Le président américain Donald Trump a signé la loi PORCUPINE Act visant à placer Taïwan sur une voie accélérée pour les ventes d'armes américaines.",
-   "incomplet": false,
-   "src": "C",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/31/us-taiwan-arms-sales-law/",
-   "autres_liens": [
-    {
-     "media": "VOA - Voice of America English News",
-     "lien": "https://www.voanews.com/a/trump-signs-porcupine-act-to-streamline-us-arms-sales-to-taiwan-20261231/8242344.html"
-    }
-   ],
-   "ajoute_le": "2027-01-01",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-30",
    "date_incertaine": false,
    "titre": "États-Unis - Moyen-Orient : Contrat anti-drone de 22,3 millions de dollars pour Powerus",
@@ -79,24 +55,6 @@
    "autres_liens": [],
    "ajoute_le": "2027-01-01",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2027-01-01",
-   "date_incertaine": false,
-   "titre": "Corée du Nord - Dévoilement d'un nouveau missile de défense aérienne",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    408
-   ],
-   "resume": "La Corée du Nord a dévoilé un nouveau missile de défense aérienne et a affirmé avoir réalisé sa première interception réussie de missile balistique.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Seoul Economic Daily",
-   "lien": "https://en.sedaily.com/world/2027/01/01/north-korea-unveils-new-air-defense-missile-claims-first",
-   "autres_liens": [],
-   "ajoute_le": "2027-01-01",
-   "statut": "valide"
   },
   {
    "date": "2026-12-30",
@@ -189,42 +147,6 @@
    "autres_liens": [],
    "ajoute_le": "2027-01-01",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2027-01-01",
-   "date_incertaine": false,
-   "titre": "Russie - Commande de 76 chasseurs Su-57",
-   "cat": "programme",
-   "domaine": "Aéronautique",
-   "pays": [
-    643
-   ],
-   "resume": "La Russie fait face à une échéance serrée fixée à 2027 pour achever sa commande de 76 avions de chasse Su-57, dans un contexte de difficultés de production et de désistements à l'exportation.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Howl.Link",
-   "lien": "https://t.co/uSmp7jLEA6",
-   "autres_liens": [],
-   "ajoute_le": "2027-01-01",
-   "statut": "valide"
-  },
-  {
-   "date": "2027-01-01",
-   "date_incertaine": false,
-   "titre": "Corée du Nord - Essai de missile et dévoilement d'une usine de production",
-   "cat": "nouveau",
-   "domaine": "Missiles et défense aérienne",
-   "pays": [
-    408
-   ],
-   "resume": "La Corée du Nord revendique le succès d'une interception de missile et dévoile publiquement une installation de production militaire.",
-   "incomplet": false,
-   "src": "C",
-   "media": "Chosunbiz",
-   "lien": "https://biz.chosun.com/en/en-policy/2027/01/01/LJULTUM7ZBHPFAIVDAOUJQ4ENQ/",
-   "autres_liens": [],
-   "ajoute_le": "2027-01-01",
-   "statut": "rejete"
   }
  ]
 }
