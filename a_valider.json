@@ -1,4 +1,351 @@
 {
- "mise_a_jour": "2027-01-01",
- "propositions": []
+ "mise_a_jour": "2027-01-02",
+ "propositions": [
+  {
+   "date": "2027-01-02",
+   "date_incertaine": false,
+   "titre": "Estonie - Concept de drone intercepteur Falceptor",
+   "cat": "antidrone",
+   "domaine": "Anti-drone",
+   "pays": [
+    233
+   ],
+   "resume": "Un inventeur estonien a dévoilé le concept d'un drone intercepteur en forme de fléchette baptisé Falceptor. Ce système est conçu pour neutraliser les menaces aériennes à l'aide d'un filet, d'une décharge de grenaille de calibre 12 ou d'une collision à haute vitesse, avant d'être récupéré pour être réutilisé.",
+   "incomplet": false,
+   "src": "B",
+   "media": "The Defence Blog – Military and Defense News",
+   "lien": "https://defence-blog.com/estonian-inventor-unveils-falceptor-interceptor-drone-concept/",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-02",
+   "date_incertaine": false,
+   "titre": "Pays-Bas - Surge Marine présente le concept de drone sous-marin Whiplash",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    528
+   ],
+   "resume": "La start-up néerlandaise Surge Marine a dévoilé de nouveaux détails concernant son véhicule sous-marin sans pilote modulaire à bas coût Whiplash. Ce concept hybride associe des capacités de surveillance sous-marine persistante et de frappe de type munition rôdeuse, avec de premiers essais sur l'eau prévus pour l'année prochaine.",
+   "incomplet": false,
+   "src": "B",
+   "media": "Naval News",
+   "lien": "https://www.navalnews.com/naval-news/2027/01/surge-marine-whiplash-unmanned-underwater-vehicle/",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-01",
+   "date_incertaine": false,
+   "titre": "États-Unis - Contrat de 20 milliards de dollars pour Boeing sur un chasseur de nouvelle génération",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "Boeing a décroché un contrat majeur de 20 milliards de dollars auprès de la Marine américaine portant sur un avion de chasse de nouvelle génération.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Stocktwits",
+   "lien": "https://stocktwits.com/news-articles/markets/equity/ba-stock-up-2-after-hours-boeing-secures-major-20-b-navy-contract-for-next-gen-fighter-jet/cZMnox4RBWj",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-01",
+   "date_incertaine": false,
+   "titre": "Lituanie / Pologne - Livraison de missiles Piorun",
+   "cat": "nouveau",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    440,
+    616
+   ],
+   "resume": "Dans le cadre d'un accord de 120 millions d'euros conclu avec la Pologne, la Lituanie a commencé à recevoir ses nouveaux missiles portables Piorun.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Zona Militar",
+   "lien": "https://www.zona-militar.com/en/2027/01/01/thanks-to-a-120-million-agreement-with-poland/",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-02",
+   "date_incertaine": false,
+   "titre": "Chine - Dévoilement d'un nouveau destroyer doté du missile hypersonique YJ-20",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a dévoilé son nouveau destroyer lors d'exercices à tir réel, confirmant que le missile balistique hypersonique YJ-20 constitue son armement principal.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Military Watch Magazine",
+   "lien": "https://militarywatchmagazine.com/article/china-latest-destroyer-yj20-hypersonic",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-02",
+   "date_incertaine": false,
+   "titre": "Inde - Appel d'informations pour trois avions de surveillance ISTAR",
+   "cat": "programme",
+   "domaine": "Aéronautique",
+   "pays": [
+    356
+   ],
+   "resume": "L'armée de l'air indienne a émis une demande d'informations en vue de l'acquisition de trois avions de surveillance ISTAR.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Avi-Go",
+   "lien": "https://avi-go.com/news/articles/e769b9add1a2041f98f23a3cc1401014",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-02",
+   "date_incertaine": false,
+   "titre": "Turquie - Otokar décroche un contrat d'exportation de véhicules blindés de 117 millions de dollars",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    792
+   ],
+   "resume": "L'entreprise turque Otokar a signé un contrat de 117 millions de dollars pour l'exportation de véhicules blindés avec un acheteur non divulgué.",
+   "incomplet": false,
+   "src": "C",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2027/01/02/turkeys-otokar-to-export-armored-vehicles-in-117m-deal-with-undisclosed-buyer/",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "Norvège : Fjord Defence signe un accord-cadre avec un pays de l'OTAN",
+   "cat": "vente",
+   "domaine": "Armement",
+   "pays": [
+    578
+   ],
+   "resume": "L'entreprise Fjord Defence a signé un accord-cadre avec un pays membre de l'OTAN pour la fourniture de ses équipements. Aucun détail chiffré sur les volumes ou les montants n'a été communiqué dans l'article.",
+   "incomplet": true,
+   "src": "C",
+   "media": "Nordic Defence Sector",
+   "lien": "https://nordicdefencesector.com/es/article/fjord-defence-signs-framework-agreement-with-nato-country",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-02",
+   "date_incertaine": false,
+   "titre": "Chine : Dévoilement du nouveau destroyer Type 052D Jiujiang à 64 cellules",
+   "cat": "nouveau",
+   "domaine": "Naval",
+   "pays": [
+    156
+   ],
+   "resume": "La Chine a dévoilé un nouveau destroyer de type 052D nommé Jiujiang, doté de 64 cellules de lancement vertical, à l'issue d'exercices menés en mer Jaune.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Marine Insight",
+   "lien": "https://www.marineinsight.com/china-type-052d-destroyer-jiujiang-unveiled/",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-02",
+   "date_incertaine": false,
+   "titre": "Inde : NewSpace présente un nouveau design de drone CCA orienté furtivité",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    356
+   ],
+   "resume": "L'entreprise NewSpace Research and Technologies a dévoilé une illustration du design de son aéronef de combat collaboratif (CCA), marquant une évolution vers des caractéristiques de furtivité.",
+   "incomplet": false,
+   "src": "C",
+   "media": "idrw.org",
+   "lien": "https://idrw.org/newspace-new-cca-flying-wing-design-promo/",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-02",
+   "date_incertaine": false,
+   "titre": "Turquie : Le drone AKINCI réussit un tir à 113 km avec le missile MORFOZ XR",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    792
+   ],
+   "resume": "Le drone de combat AKINCI a atteint avec succès une cible à 113 kilomètres de distance lors de son tout premier essai de tir utilisant le système MORFOZ XR.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Defence Turkey",
+   "lien": "https://defenceturkey.com/news/akinci-scores-direct-hit-from-113-km-in-first-firing-test-with-morfoz-xr",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-02",
+   "date_incertaine": false,
+   "titre": "États-Unis : Ondas décroche un contrat de robotique militaire",
+   "cat": "vente",
+   "domaine": "Drones",
+   "pays": [
+    840
+   ],
+   "resume": "La société Ondas a conclu l'année 2026 en remportant un contrat dans le domaine de la robotique militaire, tandis que les industriels RTX et Lockheed Martin se distinguent par le volume de leurs contrats de fin d'année.",
+   "incomplet": true,
+   "src": "C",
+   "media": "TradingView",
+   "lien": "https://www.tradingview.com/news/stocktwits:db3682458094b:0-ondas-caps-off-2026-with-military-robotics-contract-rtx-lockheed-martin-dominate-year-end-defense-deals/",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Bangladesh : Commande de six hélicoptères d'attaque turcs T129 ATAK",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    50,
+    792
+   ],
+   "resume": "L'armée de l'air du Bangladesh a passé commande de six hélicoptères d'attaque T129 ATAK auprès de la Turquie.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Overt Defense -",
+   "lien": "https://www.overtdefense.com/2026/12/30/bangladesh-air-force-orders-six-turkish-t129-atak-attack-helicopters/",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "Renault et John Cockerill dévoilent le drone terrestre Forefront Concept",
+   "cat": "nouveau",
+   "domaine": "Drones",
+   "pays": [
+    250,
+    56
+   ],
+   "resume": "Renault et John Cockerill ont dévoilé le drone terrestre baptisé Forefront Concept. Ce nouveau modèle marque une collaboration entre les deux entreprises dans le domaine des véhicules terrestres sans pilote.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Presse Agence",
+   "lien": "https://presseagence.fr/paris-industrie-de-defense-renault-group-et-john-cockerill-devoilent-leur-plateforme-robotisee-forefront-concept/",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-02",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : Lancement de la conception détaillée et de la construction d'un sous-marin nucléaire en 2027",
+   "cat": "programme",
+   "domaine": "Naval",
+   "pays": [
+    410
+   ],
+   "resume": "La Corée du Sud s'apprête à lancer la phase de conception détaillée et de construction de son sous-marin à propulsion nucléaire au cours de l'année 2027. Ce programme naval majeur franchit ainsi une nouvelle étape concrète.",
+   "incomplet": false,
+   "src": "C",
+   "media": "iMarine",
+   "lien": "https://www.imarinenews.com/42418.html",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Brésil : L'État de Rio de Janeiro avance sur l'achat de 16 blindés au Canada",
+   "cat": "vente",
+   "domaine": "Terrestre",
+   "pays": [
+    76,
+    124
+   ],
+   "resume": "L'État de Rio de Janeiro progresse dans l'acquisition de 16 véhicules blindés en provenance du Canada pour un montant de 60,6 millions de réaux. Cet accord d'achat vient renforcer les équipements terrestres des forces locales.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Tempo Real",
+   "lien": "https://temporealrj.com/estado-compra-16-blindados-policias-civil-militar/",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2027-01-01",
+   "date_incertaine": false,
+   "titre": "Inde : Le ministère de la Défense valide la mission Sudarshan Chakra avec des essais de missiles prévus en 2027",
+   "cat": "programme",
+   "domaine": "Missiles et défense aérienne",
+   "pays": [
+    356
+   ],
+   "resume": "Le ministère indien de la Défense a officiellement approuvé la mission Sudarshan Chakra. Des essais de missiles dans le cadre de ce programme sont programmés pour l'année 2027.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Outlook India",
+   "lien": "https://www.outlookindia.com/national/mission-sudarshan-chakra-india-missile-defence-shield-drdo-ad1-ad2-project-kusha-s400-air-defence-system-2027",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "Corée du Sud : KAI livre le huitième chasseur KF-21",
+   "cat": "nouveau",
+   "domaine": "Aéronautique",
+   "pays": [
+    410
+   ],
+   "resume": "L'industriel Korea Aerospace Industries (KAI) a livré le huitième chasseur KF-21, atteignant ainsi son objectif de livraisons prévu pour 2026.",
+   "incomplet": false,
+   "src": "C",
+   "media": "Air Data News",
+   "lien": "https://www.airdatanews.com/kai-delivers-eighth-kf-21-fighter-meeting-its-2026-delivery-target/",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "États-Unis : L'U.S. Air Force achète des hélicoptères de sauvetage supplémentaires",
+   "cat": "vente",
+   "domaine": "Aéronautique",
+   "pays": [
+    840
+   ],
+   "resume": "L'U.S. Air Force a passé commande de nouveaux hélicoptères de sauvetage du type de ceux utilisés lors de la mission en Iran. Aucun montant ni quantité précise n'est toutefois détaillé dans l'article.",
+   "incomplet": true,
+   "src": "C",
+   "media": "The Defence Blog",
+   "lien": "https://defence-blog.com/u-s-air-force-buys-more-rescue-helicopters-used-in-iran-mission/",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-02",
+   "statut": "à vérifier"
+  }
+ ]
 }
